@@ -1,0 +1,1094 @@
+{
+ "format": 1,
+ "code": "kiswahili-BL1",
+ "legacyId": "Kiswahili BL1",
+ "title": "Karibu Kiswahili Kidato cha Kwanza",
+ "subject": "Kiswahili",
+ "term": 1,
+ "week": 1,
+ "minutes": 17,
+ "lang": "sw",
+ "about": "Taratibu zetu, mada saba za mwaka, hatua tano za kipindi, kanuni za darasa na lengo lako la Kiswahili.",
+ "start": {
+  "kicker": "Form One Kiswahili",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Taratibu zetu, mada saba za mwaka, hatua tano za kipindi, kanuni za darasa na lengo lako la Kiswahili. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari la Kiswahili lenye pambizo, kalamu mbili na daftari dogo la msamiati. Utahitaji pia Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza, na kamusi kama unayo.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 990.41
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Karibu kwenye somo la kwanza la Kiswahili Kidato cha Kwanza.",
+      "Somo hili linahusu jinsi tutakavyofanya kazi pamoja mwaka huu.",
+      "Utahitaji daftari la Kiswahili lenye pambizo, kalamu mbili, na daftari dogo la msamiati.",
+      "Kitabu cha Mwanafunzi kitakusaidia pia.",
+      "Video itakaposimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Kila kipindi cha Kiswahili kina hatua tano:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Leo utajitambulisha, utaangalia mada saba za mwaka, na utajifunza hatua tano za kipindi.",
+      "Kisha utapendekeza kanuni za darasa, na utajibu tiketi ya kutoka.",
+      "Kuna swali moja la kukumbuka kipindi chote.",
+      "Ni hili:",
+      "Tutajifunza nini katika Kiswahili Kidato cha Kwanza, na tutajifunza vipi?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 35.78,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 72.94,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Mwisho wa somo hili, utajua mambo haya.",
+      "Kiswahili kina vipindi vinne vya dakika arobaini kwa wiki katika Kidato cha Kwanza.",
+      "Utajua mada saba za mwaka.",
+      "Kila kipindi kina hatua tano, na kinamalizika kwa tiketi ya kutoka.",
+      "Darasani tunazungumza Kiswahili sanifu, tunasikilizana, na tunaheshimu maoni ya wengine.",
+      "Pia utaweza kufanya mambo haya.",
+      "Utajitambulisha kwa Kiswahili sanifu kwa sentensi tatu kamili, na utataja angalau mada nne kati ya saba.",
+      "Utaandika kanuni tatu za darasa kwa maneno yako, na utaandika lengo lako la Kiswahili kwa mwaka huu, pamoja na jinsi utakavyolifikia."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 73.42,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 133.83,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Hujambo?",
+      "Habari za leo?",
+      "Jibu kwa sauti.",
+      "Kiswahili ni lugha yetu sote.",
+      "Tunakisoma, tunakisikiliza na tunakiandika.",
+      "Sasa ni zamu yako kujitambulisha, kwa Kiswahili sanifu na kwa sentensi tatu.",
+      "Kwenye skrini kuna mwanzo wa sentensi hizo.",
+      "Anza hivi:",
+      "Naitwa… Nilisoma shule ya msingi… Neno la Kiswahili ninalolipenda ni…",
+      "Fikiri kidogo.",
+      "Jitambulishe kwa Kiswahili sanifu.",
+      "Andika sentensi zako tatu kamili."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s03-C1-1",
+       "prompt": "Sentensi ya kwanza: Naitwa…",
+       "context": "Jitambulishe kwa Kiswahili sanifu",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C1-2",
+       "prompt": "Sentensi ya pili: Nilisoma shule ya msingi…",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C1-3",
+       "prompt": "Sentensi ya tatu: Neno la Kiswahili ninalolipenda ni…",
+       "kind": "write",
+       "model": "Mfano: Naitwa Neema. Nilisoma Shule ya Msingi Uhuru. Neno la Kiswahili ninalolipenda ni upendo.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 134.31,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Jitambulishe kwa Kiswahili sanifu"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Vizuri sana.",
+      "Mfano mmoja ni huu:",
+      "Naitwa Neema.",
+      "Nilisoma Shule ya Msingi Uhuru.",
+      "Neno la Kiswahili ninalolipenda ni upendo.",
+      "Hizo ni sentensi tatu kamili, zenye maana wazi.",
+      "Sasa tazama skrini.",
+      "Kipindi kimoja cha Kiswahili kina dakika arobaini.",
+      "Sasa swali la haraka kuhusu vipindi vyetu.",
+      "Fikiri kidogo.",
+      "Kipindi kimoja cha Kiswahili kina dakika ngapi?",
+      "Na kila wiki, kina vipindi vingapi?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s04-C2-1",
+       "prompt": "Kipindi kimoja kina dakika ngapi?",
+       "hint": "Kumbuka ulichosikia na kuona kuhusu muda wa kipindi, na idadi ya vipindi kwa wiki.",
+       "kind": "choice",
+       "options": [
+        "Dakika 30",
+        "Dakika 45",
+        "Dakika 40",
+        "Dakika 60"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C2-2",
+       "prompt": "Kila wiki, Kiswahili kina vipindi vingapi?",
+       "hint": "Kumbuka ulichosikia na kuona kuhusu muda wa kipindi, na idadi ya vipindi kwa wiki.",
+       "kind": "choice",
+       "options": [
+        "Vitatu",
+        "Vinne",
+        "Vitano"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 183.67,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 204.3,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 212.87,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Kipindi kimoja cha Kiswahili"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "Kipindi kimoja kina dakika arobaini, na kila wiki tuna vipindi vinne.",
+      "Tumia kila dakika vizuri.",
+      "Hili ndilo swali elekezi la leo:",
+      "Tutajifunza nini katika Kiswahili Kidato cha Kwanza, na tutajifunza vipi?",
+      "Likumbuke kipindi chote.",
+      "Tutalirudia mwishoni.",
+      "Sasa tunachunguza."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 234.29,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 234.44,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 244.42,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 260.5,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Mwaka huu utajifunza mada saba za Kiswahili.",
+      "Unadhani mada ipi itakuwa ya kwanza?",
+      "Fikiri kidogo.",
+      "Mada ya kwanza ni utaifa na utambulisho.",
+      "Inahusu Kiswahili kama sehemu ya utambulisho wa Mtanzania.",
+      "Ya pili ni sarufi.",
+      "Sarufi ni kanuni za lugha, yaani jinsi maneno yanavyopangwa katika sentensi.",
+      "Ya tatu ni kusikiliza.",
+      "Utajifunza kusikiliza mazungumzo na kuyaelewa.",
+      "Ya nne ni kusoma.",
+      "Utasoma matini kwa ufasaha na kuelewa.",
+      "Ya tano ni msamiati na kamusi.",
+      "Utajifunza maneno mapya, na jinsi ya kutumia kamusi.",
+      "Ya sita ni mazungumzo.",
+      "Utajifunza kuwasiliana kwa kuzungumza.",
+      "Ya saba ni maandishi.",
+      "Utajifunza kuwasiliana kwa kuandika.",
+      "Orodha hii ya mada saba inatoka kwenye muhtasari wa Taasisi ya Elimu Tanzania.",
+      "Kitabu chako cha Mwanafunzi pia kinaonyesha mada za mwaka kama sura.",
+      "Majina na mpangilio wa sura vinaweza kutofautiana kidogo na orodha hii.",
+      "Chukua Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza.",
+      "Fungua ukurasa wa Yaliyomo, yaani orodha ya sura.",
+      "Soma majina ya sura zote, na uone kila sura inahusu nini.",
+      "Simamisha video sasa, uangalie kitabu.",
+      "Kisha bonyeza kucheza video, ujibu.",
+      "Kitabu kina sura ngapi?",
+      "Na ukitaka kujifunza kutumia kamusi, ungefungua sura ya ngapi?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s06-C3-1",
+       "prompt": "Kitabu kina sura ngapi?",
+       "hint": "Rudi kwenye Yaliyomo. Hesabu sura zote, kisha soma majina ya sura moja moja.",
+       "kind": "choice",
+       "options": [
+        "Sura tano",
+        "Sura saba",
+        "Sura sita",
+        "Sura nane"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C3-2",
+       "prompt": "Ukitaka kujifunza kutumia kamusi, ungefungua sura ya ngapi?",
+       "hint": "Rudi kwenye Yaliyomo. Hesabu sura zote, kisha soma majina ya sura moja moja.",
+       "kind": "choice",
+       "options": [
+        "Ya pili",
+        "Ya nne",
+        "Ya tatu",
+        "Ya tano"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 263.02,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 277.18,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 288.36,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 297.29,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 305.15,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 311.55,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 319.71,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        },
+        {
+         "t": 328.31,
+         "src": "shots/s7_7.webp",
+         "n": 7
+        },
+        {
+         "t": 335.1,
+         "src": "shots/s7_8.webp",
+         "n": 7
+        }
+       ],
+       "of": 12
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Kiswahili Kidato cha Kwanza, Kitabu cha Mwanafunzi",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Fungua ukurasa wa Yaliyomo. Soma majina ya sura zote, na uone kila sura inahusu nini.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: Yaliyomo"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Kitabu kina sura saba, na sura ya tatu inahusu kamusi.",
+      "Ukurasa wa Yaliyomo unakusaidia kupata sura unayotaka haraka.",
+      "Tumia Yaliyomo kila unapotafuta sura.",
+      "Sasa swali la haraka kuhusu mada hizo.",
+      "Fikiri kidogo.",
+      "Ni mada ipi unadhani itakuwa ngumu zaidi kwako, na kwa nini?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s07-C4-1",
+       "prompt": "Mada ninayodhani itakuwa ngumu zaidi ni…",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s07-C4-2",
+       "prompt": "Kwa sababu…",
+       "context": "Mada ngumu zaidi kwako",
+       "kind": "write",
+       "model": "Jibu lolote lenye sababu, kwa mfano: sarufi, kwa sababu ina kanuni nyingi.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 391.01,
+         "src": "shots/s7_8.webp",
+         "n": 7
+        },
+        {
+         "t": 409.23,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mada ngumu zaidi kwako"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Jibu zuri lina sababu.",
+      "Kwa mfano: sarufi, kwa sababu ina kanuni nyingi.",
+      "Mada ngumu ni tofauti kwa kila mtu.",
+      "Ukijua mada ngumu kwako, unajua pa kujitahidi zaidi.",
+      "Sasa kumbuka mada ulizoziona.",
+      "Fikiri kidogo.",
+      "Ni kundi lipi lina mada nne zote za Kiswahili Kidato cha Kwanza?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s08-C5-1",
+       "prompt": "Ni kundi lipi lina mada nne zote za Kiswahili Kidato cha Kwanza?",
+       "hint": "Kumbuka orodha ya mada saba. Chagua kundi ambalo kila mada yake iko kwenye orodha hiyo.",
+       "kind": "choice",
+       "options": [
+        "Sarufi, historia, kusoma na uchumi",
+        "Sarufi, kusikiliza, kusoma na maandishi",
+        "Kusikiliza, jiografia, kamusi na hisabati"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 425.22,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 425.37,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mada za Kiswahili Kidato cha Kwanza"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Sarufi, kusikiliza, kusoma na maandishi ni mada nne za Kiswahili Kidato cha Kwanza.",
+      "Mada zote saba ni utaifa na utambulisho, sarufi, kusikiliza, kusoma, msamiati na kamusi, mazungumzo, na maandishi.",
+      "Sasa tunafafanua.",
+      "Kila kipindi kina dakika arobaini, na kimegawanywa katika hatua tano.",
+      "Hatua ya kwanza ni Kuvutia.",
+      "Inaanza dakika ya sifuri.",
+      "Tunasalimiana na kujitambulisha.",
+      "Hatua ya pili ni Kuchunguza.",
+      "Inaanza dakika ya tano.",
+      "Tunaangalia na kugundua mambo mapya.",
+      "Hatua ya tatu ni Kufafanua.",
+      "Inaanza dakika ya kumi na tano.",
+      "Tunaeleza mambo makuu.",
+      "Hatua ya nne ni Kupanua.",
+      "Inaanza dakika ya ishirini na tano.",
+      "Tunapanua tulichojifunza, kwa mfano kwa kuandika kanuni za darasa.",
+      "Hatua ya tano ni Kutathmini.",
+      "Inaanza dakika ya thelathini na tano.",
+      "Tunapima tulichojifunza kwa tiketi ya kutoka, yenye maswali matano mafupi.",
+      "Kipindi kinaisha dakika ya arobaini.",
+      "Sasa nakili kwenye daftari lako mada saba za mwaka na hatua tano za kipindi.",
+      "Simamisha video sasa, uandike.",
+      "Kisha bonyeza kucheza video, uendelee.",
+      "Kwa kila kipindi cha Kiswahili, unahitaji daftari la Kiswahili lenye pambizo, kalamu mbili, na daftari dogo la msamiati.",
+      "Tutatumia pia Kitabu cha Mwanafunzi na kamusi.",
+      "Fikiri kidogo.",
+      "Ni kipi kati ya hivi si kifaa cha Kiswahili?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s09-C6-1",
+       "prompt": "Ni kipi kati ya hivi si kifaa cha Kiswahili?",
+       "hint": "Vifaa vitatu viko kwenye orodha ya Kiswahili. Kimoja ni cha somo jingine.",
+       "kind": "choice",
+       "options": [
+        "Daftari la Kiswahili lenye pambizo",
+        "Kalamu mbili",
+        "Kikokotoo",
+        "Daftari dogo la msamiati"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.83,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 480.4,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 489.94,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 499.71,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 509.83,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 518.37,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 530.84,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Vifaa vya Kiswahili"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Kikokotoo ni kifaa cha Hisabati, si cha Kiswahili.",
+      "Kwa Kiswahili, leta daftari, kalamu mbili, daftari dogo la msamiati, Kitabu cha Mwanafunzi na kamusi.",
+      "Sasa swali la haraka kuhusu hatua za kipindi.",
+      "Fikiri hatua zote tano, kuanzia mwanzo wa kipindi hadi mwisho.",
+      "Fikiri kidogo.",
+      "Ni mpangilio upi sahihi wa hatua tano za kipindi?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s10-C7-1",
+       "prompt": "Ni mpangilio upi sahihi wa hatua tano za kipindi?",
+       "hint": "Fikiri kipindi kuanzia dakika ya sifuri hadi dakika ya arobaini. Hatua ipi inaanza, na ipi inamaliza?",
+       "kind": "choice",
+       "options": [
+        "Kuvutia, Kufafanua, Kuchunguza, Kupanua, Kutathmini",
+        "Kuchunguza, Kuvutia, Kufafanua, Kutathmini, Kupanua",
+        "Kuvutia, Kuchunguza, Kufafanua, Kupanua, Kutathmini"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 590.2,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 607.93,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Hatua tano za kipindi kwa mpangilio"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Huu ndio mpangilio sahihi:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua, Kutathmini.",
+      "Tiketi ya kutoka iko mwishoni kabisa.",
+      "Sasa maneno mapya matano ya daftari lako la msamiati.",
+      "Muhtasari ni mwongozo unaoonyesha mada za mwaka za somo.",
+      "Mada ni jambo kuu la kujifunza, kama sarufi au kusoma.",
+      "Matarajio ni mambo tunayotarajia kutoka kwako.",
+      "Daftari ni kitabu unachoandikia kazi zako.",
+      "Lengo ni jambo unalotaka kulifikia.",
+      "Yaandike maneno hayo kwenye daftari dogo la msamiati.",
+      "Sasa tunapanua.",
+      "Darasa zuri lina kanuni, na kila mtu anazifuata.",
+      "Fikiri kuhusu darasa lako la Kiswahili.",
+      "Ungependa kanuni zipi zitumike?",
+      "Fikiri kidogo.",
+      "Andika kanuni tatu za darasa kwa maneno yako mwenyewe."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "Kanuni ya kwanza",
+       "context": "Kanuni tatu za darasa kwa maneno yako",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C8-2",
+       "prompt": "Kanuni ya pili",
+       "context": "Kanuni tatu za darasa kwa maneno yako",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C8-3",
+       "prompt": "Kanuni ya tatu",
+       "context": "Kanuni tatu za darasa kwa maneno yako",
+       "kind": "write",
+       "model": "Mfano: Tutazungumza Kiswahili sanifu. Tutasikiliza mwenzetu hadi amalize. Tutafika na daftari na kalamu.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 630.53,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 630.68,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 678.96,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Kanuni tatu za darasa kwa maneno yako"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Hizi ni kanuni tano za darasa letu.",
+      "Kanuni ya kwanza: tutazungumza Kiswahili sanifu darasani.",
+      "Ya pili: tutasikilizana bila kukatiana.",
+      "Ya tatu: tutafika na vifaa vyote vya Kiswahili.",
+      "Ya nne: tutafanya kazi kwa bidii na ushirikiano.",
+      "Ya tano: tutaheshimu maoni ya wenzetu.",
+      "Linganisha na kanuni ulizoandika.",
+      "Kama kuna kanuni nzuri uliyoikosa, iongeze kwenye daftari lako.",
+      "Sasa sema kanuni ya kwanza kwa sauti, mara mbili.",
+      "Sasa tutumie kanuni hizi.",
+      "Fikiri hali hii.",
+      "Uko darasani, na mwenzako anazungumza.",
+      "Fikiri kidogo.",
+      "Wewe una jibu unalotaka kutoa.",
+      "Unafanya nini?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "Wewe una jibu unalotaka kutoa. Unafanya nini?",
+       "hint": "Rudia kanuni tano za darasa letu. Chagua kinachofuata kanuni hizo.",
+       "kind": "choice",
+       "options": [
+        "Ninamkatiza ili niseme haraka",
+        "Ninamsikiliza hadi amalize, kisha ninazungumza",
+        "Ninaongea na rafiki yangu pembeni"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 705.98,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 706.13,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 716.16,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 720.94,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 726.08,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 732.56,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mwenzako anazungumza darasani"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Ninamsikiliza hadi amalize, kisha ninazungumza.",
+      "Hii ndiyo kanuni ya kusikilizana bila kukatiana.",
+      "Tunapomsikiliza mwenzetu, tunamheshimu, na tunajifunza kutoka kwake.",
+      "Sasa tunatathmini.",
+      "Kwanza, jambo muhimu: lengo lako la Kiswahili mwaka huu.",
+      "Lengo zuri ni mahususi, yaani wazi, na lina hatua unazoweza kuzitekeleza.",
+      "Kusema tu nitajitahidi sana ni lengo la jumla mno.",
+      "Halina hatua.",
+      "Lengo bora linasema unataka nini, na utafanya nini ili ulifikie.",
+      "Fikiri kuhusu Kiswahili chako.",
+      "Unataka kuboresha nini mwaka huu?",
+      "Fikiri kidogo.",
+      "Kisha simamisha video, uandike lengo lako kwenye daftari.",
+      "Bonyeza kucheza video ukiwa tayari kujibu.",
+      "Andika lengo lako moja la Kiswahili kwa mwaka huu, na hatua mbili utakazochukua kulifikia."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "Lengo langu la Kiswahili mwaka huu ni…",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C10-2",
+       "prompt": "Hatua ya kwanza nitakayochukua…",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C10-3",
+       "prompt": "Hatua ya pili nitakayochukua…",
+       "kind": "write",
+       "model": "Mfano: Lengo: kusoma kwa ufasaha zaidi. Hatua ya kwanza: nitasoma ukurasa mmoja kwa sauti kila siku. Hatua ya pili: nitaandika maneno mapya kwenye daftari la msamiati.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 778.22,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 795.13,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Swali kuu: lengo langu na hatua mbili"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Hapa kuna mfano.",
+      "Lengo: kusoma kwa ufasaha zaidi.",
+      "Hatua ya kwanza: nitasoma ukurasa mmoja kwa sauti kila siku.",
+      "Hatua ya pili: nitaandika maneno mapya kwenye daftari la msamiati.",
+      "Lengo lako lina hatua mbili zilizo wazi?",
+      "Kama sivyo, liboreshe sasa.",
+      "Umeandika mambo mangapi kati ya matatu: lengo, hatua ya kwanza na hatua ya pili?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "Umeandika mambo mangapi kati ya matatu?",
+       "kind": "choice",
+       "options": [
+        "Mambo matatu: lengo na hatua mbili",
+        "Mambo mawili",
+        "Jambo moja",
+        "Bado sijaandika"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 860.05,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Linganisha jibu lako na mfano"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Vizuri.",
+      "Kama ulikosa jambo, liongeze kwenye daftari lako baadaye.",
+      "Sasa tiketi yako ya kutoka.",
+      "Ni maswali matano mafupi.",
+      "Jibu peke yako.",
+      "Kisha utasikia majibu.",
+      "Jibu maswali yote matano peke yako."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "1. Ni kundi lipi lina mada mbili za Kiswahili Kidato cha Kwanza?",
+       "kind": "choice",
+       "options": [
+        "Sarufi na jiografia",
+        "Kusoma na historia",
+        "Sarufi na kusoma"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C12-2",
+       "prompt": "2. Kipindi kimoja cha Kiswahili kina dakika ngapi?",
+       "kind": "text",
+       "a": "^\\s*(dakika\\s+)?(40|arobaini)(\\s+dakika)?\\s*[.!]?\\s*$",
+       "eg": "Dakika 40",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C12-3",
+       "prompt": "3. Ni ipi ni kanuni ya darasa letu?",
+       "kind": "choice",
+       "options": [
+        "Tutacheka maoni ya wenzetu",
+        "Tutapuuza maoni ya wenzetu",
+        "Tutaheshimu maoni ya wenzetu"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C12-4",
+       "prompt": "4. Ni ipi si hatua ya kipindi cha Kiswahili?",
+       "kind": "choice",
+       "options": [
+        "Kuchunguza",
+        "Kusahihisha",
+        "Kupanua"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C12-5",
+       "prompt": "5. Ni lengo lipi lililo mahususi, lenye hatua zinazotekelezeka?",
+       "kind": "choice",
+       "options": [
+        "Nataka kufaulu Kiswahili mwaka huu na kuwa wa kwanza darasani.",
+        "Nitaandika insha bila makosa ya tahajia: nitasoma hadithi moja kila wiki, na kutumia kamusi nikikosa neno.",
+        "Nitajitahidi sana katika masomo yote ya Kiswahili mwaka huu."
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 892.25,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Swali la kwanza: sarufi na kusoma ni mada za Kiswahili Kidato cha Kwanza.",
+      "Swali la pili: kipindi kimoja kina dakika arobaini.",
+      "Swali la tatu: kanuni ya darasa letu ni kuheshimu maoni ya wenzetu.",
+      "Swali la nne: kusahihisha si hatua ya kipindi.",
+      "Swali la tano: lengo bora lina hatua zinazotekelezeka.",
+      "Kabla ya kumaliza, kazi ya nyumbani.",
+      "Muulize mzazi au mlezi wako methali moja ya Kiswahili na maana yake.",
+      "Tutaanza nayo katika kipindi kijacho.",
+      "Sasa turudi kwenye swali elekezi la leo.",
+      "Jibu kwa maneno yako mwenyewe.",
+      "Tutajifunza nini katika Kiswahili Kidato cha Kwanza, na tutajifunza vipi?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "Jibu langu",
+       "context": "Tutajifunza nini na tutajifunza vipi?",
+       "kind": "write",
+       "model": "Tutajifunza mada saba: utaifa na utambulisho, sarufi, kusikiliza, kusoma, msamiati na kamusi, mazungumzo na maandishi. Tutajifunza kupitia hatua tano za kila kipindi, kwa kusikiliza, kuzungumza, kusoma na kuandika.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 916.04,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Tutajifunza nini na tutajifunza vipi?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Asante kwa kufanya kazi vizuri.",
+      "Mwaka huu utajifunza mada saba, kupitia hatua tano za kila kipindi, kwa kusikiliza, kuzungumza, kusoma na kuandika.",
+      "Tuonane darasani."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 974.14,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

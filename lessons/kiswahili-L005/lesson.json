@@ -1,0 +1,1509 @@
+{
+ "format": 1,
+ "code": "kiswahili-L005",
+ "legacyId": "Kiswahili L005",
+ "title": "Salamu, heshima na adabu katika mazungumzo ya Kiswahili",
+ "subject": "Kiswahili",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "sw",
+ "about": "Salamu kwa watu na wakati tofauti, majibu yake, maneno ya adabu, lugha ya mwili, na jinsi salamu zinavyoonesha utamaduni wa Mtanzania.",
+ "start": {
+  "kicker": "Form One Kiswahili",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Salamu kwa watu na wakati tofauti, majibu yake, maneno ya adabu, lugha ya mwili, na jinsi salamu zinavyoonesha utamaduni wa Mtanzania. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari la Kiswahili na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza; utasoma ukurasa wa tano hadi wa saba. Utasema salamu kwa sauti, kwa hiyo kaa mahali unapoweza kuzungumza.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 976.56
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Karibu kwenye somo la Kiswahili Kidato cha Kwanza.",
+      "Leo tunajifunza salamu, heshima na adabu katika mazungumzo ya Kiswahili.",
+      "Utahitaji daftari, kalamu, na Kitabu chako cha Mwanafunzi cha Kiswahili.",
+      "Video itakaposimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Kila somo lina hatua tano:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Kwenye skrini kuna swali elekezi la leo.",
+      "Tutalirudia mwishoni.",
+      "Mwisho wa somo hili, utajua kwamba mdogo humsalimu mkubwa kwanza kwa Shikamoo, na mkubwa hujibu Marahaba.",
+      "Utajua pia kwamba salamu hubadilika kulingana na wakati na hali, na kwamba maneno ya adabu na lugha ya mwili huonesha heshima.",
+      "Utaweza kuchagua salamu sahihi, kujibu salamu, na kusahihisha mazungumzo yasiyo na adabu.",
+      "Utaweza pia kusema kwa sauti mazungumzo mafupi yenye heshima.",
+      "Tuanze na mazungumzo mafupi.",
+      "Kijana anakutana na mzee asubuhi.",
+      "Kijana anasema:",
+      "Mambo!",
+      "Mzee anakaa kimya, na anakunja uso.",
+      "Kisha kijana anasema:",
+      "Shikamoo, mzee.",
+      "Mzee anajibu:",
+      "Marahaba, mwanangu.",
+      "Fikiri kidogo.",
+      "Mzee angefurahishwa zaidi na salamu ipi, Mambo au Shikamoo?",
+      "Kwa nini?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Mzee angefurahishwa zaidi na salamu ipi?",
+       "kind": "choice",
+       "options": [
+        "Mambo!",
+        "Shikamoo, mzee."
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "Kwa nini unadhani hivyo?",
+       "kind": "write",
+       "model": "Shikamoo, mzee: inaonesha heshima kwa mtu mzima. Mambo ni salamu ya marafiki wa rika moja.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.16,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 42.73,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 79.93,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 87.64,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 91.58,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 96.61,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 101.86,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu ya mzee"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Mzee angefurahishwa zaidi na salamu ya Shikamoo, kwa sababu inaonesha heshima kwa mtu mzima.",
+      "Mambo ni salamu ya marafiki wa rika moja.",
+      "Sasa swali la haraka.",
+      "Fikiri kidogo.",
+      "Jibu la Shikamoo ni lipi?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Jibu la Shikamoo ni lipi?",
+       "hint": "Kumbuka jinsi mzee alivyomjibu kijana kwenye mazungumzo ya mwanzo.",
+       "kind": "choice",
+       "options": [
+        "Sijambo",
+        "Hatujambo",
+        "Marahaba",
+        "Nzuri"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 122.29,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 122.44,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 135.16,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Jibu la Shikamoo"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Jibu la Shikamoo ni Marahaba.",
+      "Swali elekezi la leo ni hili:",
+      "Salamu na maneno ya adabu yanaoneshaje utamaduni wa Mtanzania?",
+      "Mwisho wa somo utaweza kulijibu.",
+      "Likumbuke kipindi chote.",
+      "Sasa tunachunguza.",
+      "Kila salamu ina jibu lake, na humwendea mtu fulani.",
+      "Fikiri kidogo.",
+      "Oanisha kila salamu na jibu lake, kisha uamue ni ya kumsalimu nani."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Hujambo? Jibu lake ni lipi?",
+       "hint": "Fikiria unamsalimu mtu mmoja au watu wengi. Jibu hubadilika kulingana na hilo, na kulingana na wakati wa siku.",
+       "kind": "choice",
+       "options": [
+        "Hatujambo",
+        "Sijambo",
+        "Marahaba",
+        "Nzuri"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Hamjambo? Jibu lake ni lipi?",
+       "hint": "Fikiria unamsalimu mtu mmoja au watu wengi. Jibu hubadilika kulingana na hilo, na kulingana na wakati wa siku.",
+       "kind": "choice",
+       "options": [
+        "Sijambo",
+        "Nzuri",
+        "Hatujambo",
+        "Marahaba"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Habari za asubuhi? Jibu lake ni lipi?",
+       "hint": "Fikiria unamsalimu mtu mmoja au watu wengi. Jibu hubadilika kulingana na hilo, na kulingana na wakati wa siku.",
+       "kind": "choice",
+       "options": [
+        "Marahaba",
+        "Nzuri",
+        "Sijambo",
+        "Hatujambo"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Salamu Hamjambo? ni ya kumsalimu nani?",
+       "hint": "Fikiria unamsalimu mtu mmoja au watu wengi. Jibu hubadilika kulingana na hilo, na kulingana na wakati wa siku.",
+       "kind": "choice",
+       "options": [
+        "Mtu mmoja wa rika lako",
+        "Mkubwa tu",
+        "Watu wengi"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 146.35,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 146.5,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 149.57,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 160.32,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 167.95,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu na majibu yake"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Tuone majibu.",
+      "Shikamoo ni ya mkubwa, na jibu lake ni Marahaba.",
+      "Hujambo? ni ya mtu wa rika lako, na jibu lake ni Sijambo.",
+      "Hamjambo? ni ya watu wengi, na jibu lake ni Hatujambo.",
+      "Habari za asubuhi? ni ya wakati wa siku, na jibu lake ni Nzuri.",
+      "Hapa kuna vyanzo vya ziada: picha mbili na makala ya Kiswahili.",
+      "Viungo viko chini ya video.",
+      "Sasa soma Kitabu chako cha Mwanafunzi cha Kiswahili, ukurasa wa tano hadi wa saba.",
+      "Ni mazungumzo ya bibi na wajukuu wake kuhusu heshima.",
+      "Simamisha video, usome.",
+      "Ukimaliza, endelea na ujibu.",
+      "Jibu maswali matatu kwa kutumia kurasa ulizosoma."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Mdogo akikutana na mkubwa, nani huanza kusalimia, kulingana na bibi?",
+       "hint": "Soma tena maneno ya bibi kwenye ukurasa wa sita na wa saba.",
+       "kind": "choice",
+       "options": [
+        "Mkubwa",
+        "Mdogo",
+        "Yeyote anayeanza"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Ni neno gani linalotumika kumfariji mtu anayeugua?",
+       "hint": "Soma tena maneno ya bibi kwenye ukurasa wa sita na wa saba.",
+       "kind": "choice",
+       "options": [
+        "Karibu",
+        "Asante",
+        "Samahani",
+        "Pole"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "Mdogo akikutana na mkubwa aliyebeba mzigo, anapaswa kufanya nini?",
+       "hint": "Soma tena maneno ya bibi kwenye ukurasa wa sita na wa saba.",
+       "kind": "choice",
+       "options": [
+        "Kumsaidia kubeba mzigo huo",
+        "Kumpita bila kumsalimu",
+        "Kumwambia aubebe mwenyewe"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 187.14,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 189.02,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 194.16,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 201.64,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 208.0,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 214.52,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 24
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Kiswahili Kidato cha Kwanza, Kitabu cha Mwanafunzi",
+       "where": "Open your textbook at pages 5–7. Read them, then answer below.",
+       "look": "Soma ukurasa wa 5 hadi 7. Ni mazungumzo kati ya bibi na wajukuu wake kuhusu heshima na utamaduni wetu. Unaposoma, angalia anayeanza kusalimia, neno la kumfariji mtu, na jambo analosema bibi kuhusu mkubwa mwenye mzigo.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: mazungumzo ya bibi"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Mdogo akikutana na mkubwa, mdogo ndiye huanza kusalimia.",
+      "Neno la kumfariji mtu anayeugua ni pole.",
+      "Na mdogo akikutana na mkubwa aliyebeba mzigo, anapaswa kumsaidia kubeba mzigo huo.",
+      "Swali jingine la haraka.",
+      "Fikiri kidogo.",
+      "Pole na kazi ni salamu ya kumsalimu nani?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Salamu Pole na kazi ni ya kumsalimu nani?",
+       "hint": "Fikiri: unamwambia pole mtu aliye katika hali gani?",
+       "kind": "choice",
+       "options": [
+        "Mgeni anayefika",
+        "Mtu anayefanya kazi",
+        "Mkubwa kwa umri",
+        "Wanafunzi wengi"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 251.25,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 272.1,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu ya Pole na kazi"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "Ni ya mtu anayefanya kazi, kama mkulima, fundi au muuzaji.",
+      "Sasa tunafafanua.",
+      "Haya ni maneno mapya, na tafsiri yake ya Kiingereza kwenye mabano.",
+      "Salamu.",
+      "Sema kwa sauti mara mbili.",
+      "Heshima.",
+      "Sema kwa sauti mara mbili.",
+      "Adabu.",
+      "Sema kwa sauti mara mbili.",
+      "Shikamoo.",
+      "Sema kwa sauti mara mbili.",
+      "Marahaba.",
+      "Sema kwa sauti mara mbili.",
+      "Maana ya maneno haya tutaiona sasa."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 285.39,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 285.54,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 291.54,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 300.52,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 310.98,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 321.23,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 331.28,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 341.96,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 356.22,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Salamu hubadilika kulingana na tunayemsalimu.",
+      "Mdogo humsalimu mkubwa kwanza kwa Shikamoo, na mkubwa hujibu Marahaba.",
+      "Kwa mtu wa rika lako, unasema Hujambo?",
+      "Jibu ni Sijambo.",
+      "Kwa watu wengi, unasema Hamjambo?",
+      "Jibu ni Hatujambo.",
+      "Asubuhi unasema Habari za asubuhi?",
+      "Jibu ni Nzuri.",
+      "Kumbuka: mdogo humsalimu mkubwa kwanza.",
+      "Rudia salamu hizi kwa sauti.",
+      "Shikamoo, Marahaba.",
+      "Sema kwa sauti mara mbili.",
+      "Hujambo, Sijambo.",
+      "Hamjambo, Hatujambo.",
+      "Sema kwa sauti mara mbili."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 356.55,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 361.01,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 367.51,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 373.42,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 379.74,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 419.63,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Tunachagua pia salamu kulingana na hali ya mtu, na wakati.",
+      "Mtu anayefanya kazi tunamwambia:",
+      "Pole na kazi.",
+      "Mgonjwa tunamwambia:",
+      "Pole kwa ugonjwa.",
+      "Jioni tunauliza:",
+      "Umeshindaje?",
+      "Wakubwa tunawaita kwa vyeo vyao:",
+      "Mzee, Bibi, Mwalimu au Daktari.",
+      "Sasa maneno ya adabu.",
+      "Tafadhali.",
+      "Tunaomba kwa upole.",
+      "Asante.",
+      "Tunashukuru tunapopewa kitu au msaada.",
+      "Samahani.",
+      "Pia tunaitumia tunapoomba kwa upole.",
+      "Naomba.",
+      "Ni neno la upole tunapoomba.",
+      "Karibu.",
+      "Tunamkaribisha mgeni.",
+      "Pole.",
+      "Tunamfariji mtu mwenye shida, au mgonjwa.",
+      "Kwa wakubwa tunatumia wingi wa heshima, kama Mama, mmeamkaje?",
+      "Adabu pia iko kwenye lugha ya mwili.",
+      "Fikiri kidogo.",
+      "Jibu maswali mawili kuhusu mwili na adabu mbele ya mkubwa."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Unapomsalimu mkubwa kwa kupeana mkono, unatumia mkono upi?",
+       "hint": "Fikiri jinsi unavyopaswa kuonekana na kutenda mbele ya mkubwa: kwa upole na heshima.",
+       "kind": "choice",
+       "options": [
+        "Mkono wa kushoto",
+        "Mkono wa kulia"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C6-2",
+       "prompt": "Mkubwa anazungumza nawe. Ni jambo lipi linaonesha adabu?",
+       "hint": "Fikiri jinsi unavyopaswa kuonekana na kutenda mbele ya mkubwa: kwa upole na heshima.",
+       "kind": "choice",
+       "options": [
+        "Kumkatiza anapozungumza",
+        "Kumtazama machoni kwa dharau",
+        "Kutomkatiza mkubwa"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 419.96,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 425.02,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 430.8,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 435.92,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 439.92,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 447.77,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 450.78,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 454.68,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 460.27,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 466.01,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 470.18,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 474.31,
+         "src": "shots/s13_6.webp",
+         "n": 13
+        },
+        {
+         "t": 480.56,
+         "src": "shots/s13_7.webp",
+         "n": 13
+        },
+        {
+         "t": 488.17,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Lugha ya mwili mbele ya mkubwa"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Inafaa kupeana mkono wa kulia.",
+      "Haifai kumtazama mkubwa machoni kwa dharau.",
+      "Inafaa kuinamisha kichwa.",
+      "Haifai kusalimia kwa mkono wa kushoto.",
+      "Inafaa kutomkatiza mkubwa.",
+      "Haifai kumkatiza mkubwa.",
+      "Kuna pia video fupi kuhusu maneno ya adabu na heshima.",
+      "Kiungo chake kiko chini ya video hii.",
+      "Sasa jaribu kusema mwenyewe.",
+      "Unamkuta fundi seremala akipiga randa.",
+      "Fikiri kidogo.",
+      "Sema kwa sauti salamu ungemwambia fundi huyo, kisha chagua jibu lako."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Umesema salamu yako kwa sauti?",
+       "kind": "choice",
+       "options": [
+        "Ndiyo, nimeisema kwa sauti",
+        "Bado, nitaisema sasa"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 503.81,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 503.96,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 511.27,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 518.15,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 535.34,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu kwa fundi: sema kwa sauti"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Unaweza kusema:",
+      "Shikamoo fundi, kama ni mkubwa.",
+      "Kisha unaongeza:",
+      "Pole na kazi.",
+      "Sasa dai moja.",
+      "Soma kwa makini, kisha uamue.",
+      "Fikiri kidogo.",
+      "Je, dai lililo kwenye skrini ni sahihi?",
+      "Na sababu yake ni ipi?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Dai: Ni sawa kumsalimu mwalimu kwa Mambo vipi kama ni kijana.",
+       "hint": "Fikiri mwalimu ni mtu wa aina gani kwa mwanafunzi, na unamsalimu mtu wa aina hiyo vipi.",
+       "kind": "choice",
+       "options": [
+        "Ni sahihi",
+        "Si sahihi"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "Sababu ni ipi?",
+       "hint": "Fikiri mwalimu ni mtu wa aina gani kwa mwanafunzi, na unamsalimu mtu wa aina hiyo vipi.",
+       "kind": "choice",
+       "options": [
+        "Mambo vipi ni salamu ya heshima kuliko Shikamoo",
+        "Mwalimu na mwanafunzi ni wa rika moja",
+        "Mwalimu ana hadhi ya heshima, kwa hiyo tunamsalimu kwa Shikamoo au Habari za asubuhi"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 554.81,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 554.96,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 565.52,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Dai kuhusu mwalimu na salamu"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Dai hili si sahihi.",
+      "Mwalimu ana hadhi ya heshima, kwa hiyo tunamsalimu kwa Shikamoo au kwa Habari za asubuhi.",
+      "Sasa swali la mtindo wa mtihani wa taifa.",
+      "Fikiri kidogo.",
+      "Eleza mambo mawili yanayoonesha kuwa salamu za Kiswahili hubeba utamaduni wa Mtanzania."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Jambo la kwanza linaloonesha kuwa salamu hubeba utamaduni",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "Jambo la pili",
+       "context": "Salamu na utamaduni wa Mtanzania",
+       "kind": "write",
+       "model": "Mfano: mdogo humsalimu mkubwa kwanza kwa Shikamoo, kuonesha heshima kwa umri. Pia salamu kama Pole na kazi huonesha kujali wengine.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 585.01,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 585.16,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 594.13,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu na utamaduni wa Mtanzania"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Mfano wa kwanza: mdogo humsalimu mkubwa kwanza kwa Shikamoo, kuonesha heshima kwa umri.",
+      "Mfano wa pili: salamu kama Pole na kazi huonesha kujali wengine.",
+      "Sasa tunapanua.",
+      "Maneno yasiyo na adabu yanaweza kuandikwa upya kwa adabu.",
+      "Fikiri kidogo.",
+      "Andika upya kwa adabu sentensi hii:",
+      "Wewe!",
+      "Nipe maji."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Andika upya kwa adabu: Wewe! Nipe maji.",
+       "hint": "Tumia neno la adabu la kuomba kwa upole, kisha taja kitu unachoomba.",
+       "kind": "text",
+       "a": "^(?=.*maji)(?=.*(tafad|sama?h?an|omb))",
+       "eg": "Samahani, naomba maji tafadhali.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 613.8,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 613.95,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 630.32,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Andika upya kwa adabu"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Tunaweza kusema:",
+      "Samahani, naomba maji tafadhali.",
+      "Tukitaka kupita mbele ya mzee, tunasema:",
+      "Samahani mzee, naomba kupita tafadhali.",
+      "Mzunguko wa pili.",
+      "Chagua hali moja, kwa mfano kumtembelea bibi mgonjwa.",
+      "Fikiria mazungumzo ya sekunde thelathini.",
+      "Fikiri kidogo.",
+      "Sema mazungumzo yako kwa sauti, kisha jipime kwa adabu."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Umesema mazungumzo yako kwa sauti?",
+       "kind": "choice",
+       "options": [
+        "Ndiyo, nimeyasema kwa sauti",
+        "Bado, nitayasema sasa"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Mazungumzo yako yalikuwa na nini?",
+       "kind": "choice",
+       "options": [
+        "Salamu ya heshima na neno la adabu",
+        "Salamu tu",
+        "Neno la adabu tu",
+        "Hakuna kati ya hivyo"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 652.29,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 652.44,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 658.21,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 668.44,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Mazungumzo ya sekunde thelathini"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Huu ni mfano wa kumtembelea bibi mgonjwa.",
+      "Unasema:",
+      "Shikamoo bibi.",
+      "Pole kwa ugonjwa.",
+      "Bibi anajibu:",
+      "Marahaba mjukuu wangu.",
+      "Nimeshapoa kidogo, asante.",
+      "Sasa swali kuu la leo.",
+      "Unaweza kutumia ulichojifunza na ulichosoma kitabuni.",
+      "Fikiri kidogo.",
+      "Umekutana na mjomba wako sokoni saa nne asubuhi, akiwa amebeba mzigo mzito.",
+      "Andika mazungumzo ya mistari sita yanayoonesha salamu, heshima na adabu."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Andika mazungumzo yako ya mistari sita",
+       "kind": "write",
+       "model": "Mfano: Wewe: Shikamoo, mjomba. Mjomba: Marahaba, mwanangu. Wewe: Habari za asubuhi? Mjomba: Nzuri. Wewe: Pole na mzigo, mjomba. Naomba nikusaidie. Mjomba: Asante sana, mwanangu.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 691.78,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 710.25,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Swali kuu: mjomba sokoni"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Sasa hakiki jibu lako.",
+      "Je, una mistari sita kamili?",
+      "Je, ulianza na salamu na jibu lake?",
+      "Je, ulitumia maneno ya adabu?",
+      "Hapa kuna jibu la mfano.",
+      "Wewe:",
+      "Shikamoo, mjomba.",
+      "Mjomba:",
+      "Marahaba, mwanangu.",
+      "Wewe:",
+      "Habari za asubuhi?",
+      "Mjomba:",
+      "Nzuri.",
+      "Wewe:",
+      "Pole na mzigo, mjomba.",
+      "Naomba nikusaidie.",
+      "Mjomba:",
+      "Asante sana, mwanangu.",
+      "Sasa mazoezi ya kujitegemea.",
+      "Kwa kila mtu aliye kwenye skrini, chagua salamu inayofaa.",
+      "Fikiri kidogo.",
+      "Chagua salamu sahihi kwa kila mtu."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "1. Unamsalimu bibi.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Hujambo?",
+        "Shikamoo bibi",
+        "Pole na kazi",
+        "Karibu"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "2. Rafiki wa rika lako.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Pole kwa ugonjwa",
+        "Hamjambo?",
+        "Hujambo?",
+        "Shikamoo"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "3. Wanafunzi wengi darasani.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Hamjambo?",
+        "Hujambo?",
+        "Karibu",
+        "Pole na kazi"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-4",
+       "prompt": "4. Mgonjwa hospitalini.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Karibu",
+        "Pole na kazi",
+        "Pole kwa ugonjwa",
+        "Hamjambo?"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-5",
+       "prompt": "5. Mkulima shambani.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Shikamoo bibi",
+        "Pole na kazi",
+        "Pole kwa ugonjwa",
+        "Hujambo?"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-6",
+       "prompt": "6. Mgeni anafika nyumbani.",
+       "context": "Salamu kwa watu sita",
+       "hint": "Kwa kila mtu, jiulize: ni mkubwa, rika langu, watu wengi, mgonjwa, mfanyakazi, au mgeni?",
+       "kind": "choice",
+       "options": [
+        "Pole kwa ugonjwa",
+        "Hamjambo?",
+        "Pole na kazi",
+        "Karibu"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 738.61,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 742.33,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 745.56,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 749.83,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 783.12,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Salamu kwa watu sita"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Bibi:",
+      "Shikamoo bibi.",
+      "Rafiki wa rika lako:",
+      "Hujambo?",
+      "Wanafunzi wengi:",
+      "Hamjambo?",
+      "Mgonjwa:",
+      "Pole kwa ugonjwa.",
+      "Mkulima:",
+      "Pole na kazi.",
+      "Mgeni:",
+      "Karibu.",
+      "Sasa tiketi ya kutoka.",
+      "Jibu maswali matano peke yako.",
+      "Kisha utaona majibu.",
+      "Jibu maswali matano yaliyo kwenye skrini."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. Unamsalimu bibi yako. Unasema nini, na yeye anajibu nini?",
+       "kind": "choice",
+       "options": [
+        "Hujambo, bibi. Sijambo",
+        "Shikamoo, bibi. Marahaba",
+        "Mambo, bibi. Poa",
+        "Hamjambo, bibi. Hatujambo"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. Andika salamu ya kumsalimu mtu anayefanya kazi.",
+       "kind": "text",
+       "a": "pole.*kazi|kazi.*pole",
+       "eg": "Pole na kazi (jibu: Asante au Tunashukuru).",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. Taja maneno matatu ya adabu.",
+       "kind": "text",
+       "a": "^(?:(?=.*tafad)(?=.*a?h?sante)(?=.*sama?h?an)|(?=.*tafad)(?=.*a?h?sante)(?=.*omb)|(?=.*tafad)(?=.*a?h?sante)(?=.*karibu)|(?=.*tafad)(?=.*a?h?sante)(?=.*pole)|(?=.*tafad)(?=.*sama?h?an)(?=.*omb)|(?=.*tafad)(?=.*sama?h?an)(?=.*karibu)|(?=.*tafad)(?=.*sama?h?an)(?=.*pole)|(?=.*tafad)(?=.*omb)(?=.*karibu)|(?=.*tafad)(?=.*omb)(?=.*pole)|(?=.*tafad)(?=.*karibu)(?=.*pole)|(?=.*a?h?sante)(?=.*sama?h?an)(?=.*omb)|(?=.*a?h?sante)(?=.*sama?h?an)(?=.*karibu)|(?=.*a?h?sante)(?=.*sama?h?an)(?=.*pole)|(?=.*a?h?sante)(?=.*omb)(?=.*karibu)|(?=.*a?h?sante)(?=.*omb)(?=.*pole)|(?=.*a?h?sante)(?=.*karibu)(?=.*pole)|(?=.*sama?h?an)(?=.*omb)(?=.*karibu)|(?=.*sama?h?an)(?=.*omb)(?=.*pole)|(?=.*sama?h?an)(?=.*karibu)(?=.*pole)|(?=.*omb)(?=.*karibu)(?=.*pole))",
+       "eg": "Yoyote matatu kati ya: tafadhali, asante, samahani, naomba, karibu, pole.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. Sahihisha: Wewe mzee, nipe njia!",
+       "kind": "text",
+       "a": "^(?=.*(tafad|sama?h?an|omb))(?=.*(njia|pita|pish|mzee))",
+       "eg": "Samahani mzee, naomba kupita tafadhali.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "5. Jibu Swali Kuu: andika mazungumzo mafupi na mjomba wako (mistari minne inatosha).",
+       "kind": "write",
+       "model": "Mfano: Shikamoo mjomba. Marahaba. Habari za asubuhi? Pole na mzigo. Naomba nikusaidie. Asante.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 802.97,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 827.57,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Hakiki majibu yako.",
+      "Swali la kwanza:",
+      "Shikamoo, bibi.",
+      "Jibu ni Marahaba.",
+      "Swali la pili:",
+      "Pole na kazi.",
+      "Jibu ni Asante au Tunashukuru.",
+      "Swali la tatu: maneno yoyote matatu kati ya tafadhali, asante, samahani, naomba, karibu na pole.",
+      "Swali la nne:",
+      "Samahani mzee, naomba kupita tafadhali.",
+      "Swali la tano:",
+      "Shikamoo mjomba, Marahaba.",
+      "Habari za asubuhi?",
+      "Pole na mzigo.",
+      "Naomba nikusaidie.",
+      "Asante.",
+      "Hongera.",
+      "Kazi ya nyumbani ni hii: wasalimu watu watatu wa umri tofauti nyumbani, kisha andika salamu na majibu yao.",
+      "Tumalizie kwa zoezi la kusema kwa sauti.",
+      "Nitataja mtu, nawe sema salamu yake.",
+      "Mwalimu.",
+      "Sema kwa sauti mara mbili.",
+      "Shikamoo mwalimu.",
+      "Mtoto.",
+      "Sema kwa sauti mara mbili.",
+      "Hujambo?",
+      "Sasa turudi kwenye swali elekezi.",
+      "Andika jibu lako kwa sentensi moja.",
+      "Fikiri kidogo.",
+      "Salamu na maneno ya adabu yanaoneshaje utamaduni wa Mtanzania?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "Salamu na maneno ya adabu yanaoneshaje utamaduni wa Mtanzania? Andika sentensi moja.",
+       "kind": "write",
+       "model": "Mdogo humsalimu mkubwa kwanza kwa Shikamoo, kuonesha heshima kwa umri, na salamu kama Pole na kazi huonesha kujali wengine.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 842.11,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 842.16,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 845.58,
+         "src": "shots/s23_1.webp",
+         "n": 23
+        },
+        {
+         "t": 851.97,
+         "src": "shots/s23_2.webp",
+         "n": 23
+        },
+        {
+         "t": 859.93,
+         "src": "shots/s23_3.webp",
+         "n": 23
+        },
+        {
+         "t": 869.82,
+         "src": "shots/s23_4.webp",
+         "n": 23
+        },
+        {
+         "t": 876.44,
+         "src": "shots/s23_5.webp",
+         "n": 23
+        },
+        {
+         "t": 891.21,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        },
+        {
+         "t": 938.08,
+         "src": "shots/s24_1.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Swali elekezi la leo"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Mfano wa jibu: mdogo humsalimu mkubwa kwanza kwa Shikamoo, na salamu kama Pole na kazi huonesha kujali wengine.",
+      "Asante kwa kujifunza.",
+      "Tutaonana kwenye somo lijalo."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 957.28,
+         "src": "shots/s24_1.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picha: Kupeana mikono (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Handshakes",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Soko la Kariakoo (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:The_close_view_of_the_Kariakoo_market_in_Dar_es_Salaam.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Matini: Utamaduni wa Waswahili (Wikipedia ya Kiswahili)",
+   "url": "https://sw.wikipedia.org/wiki/Utamaduni_wa_Waswahili",
+   "outlet": "sw.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "video",
+   "id": "o7gwb1Pl8rY",
+   "start": 0,
+   "title": "▶ Maneno ya adabu na heshima (YouTube)",
+   "url": "https://www.youtube.com/watch?v=o7gwb1Pl8rY"
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,1045 @@
+{
+ "format": 1,
+ "code": "kiswahili-BL2",
+ "legacyId": "Kiswahili BL2",
+ "title": "Jiandae kwa upimaji wa awali",
+ "subject": "Kiswahili",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "sw",
+ "about": "Upimaji wa awali ni wa nini, karatasi ina sehemu gani, na mazoea mazuri ya kusikiliza, kusoma na kuandika.",
+ "start": {
+  "kicker": "Form One Kiswahili",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Upimaji wa awali ni wa nini, karatasi ina sehemu gani, na mazoea mazuri ya kusikiliza, kusoma na kuandika. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari lako na kalamu au penseli. Upimaji wenyewe unafanyika darasani kwenye karatasi, kwa hiyo hakuna swali la upimaji linaloonyeshwa hapa.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 956.83
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Habari, na karibu kwenye somo la Kiswahili la Kidato cha Kwanza.",
+      "Hivi karibuni utafanya upimaji wa awali.",
+      "Utaufanya darasani, kwenye karatasi.",
+      "Somo hili fupi litakusaidia kujiandaa.",
+      "Halionyeshi swali lolote la upimaji.",
+      "Unahitaji daftari lako, na kalamu au penseli tu.",
+      "Video ikisimama, ni zamu yako.",
+      "Tuanze.",
+      "Huu ndio mpango wetu.",
+      "Kwanza, utajua upimaji wa awali ni wa nini.",
+      "Kisha utaona karatasi ya upimaji ilivyopangwa, na mambo ya kufanya katika kila sehemu: kusikiliza, kusoma na kuandika.",
+      "Mwishoni, utajipima kama uko tayari.",
+      "Kumbuka swali moja kuu: tuko wapi sasa katika kusikiliza, kusoma na kuandika Kiswahili?",
+      "Sasa fikiria upimaji wa awali na mwalimu wako.",
+      "Fikiri kidogo.",
+      "Upimaji wa awali ni wa nini?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Upimaji wa awali ni wa nini?",
+       "hint": "Fikiria jinsi ramani inavyomsaidia mtu anayeanza safari.",
+       "kind": "choice",
+       "options": [
+        "Kutoa alama ya mwisho ya ripoti ya shule",
+        "Kujua unaanzia wapi katika masomo",
+        "Kuamua nani atakaa mbele darasani"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 35.79,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Upimaji wa awali ni wa nini?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Upimaji wa awali ni kama ramani.",
+      "Unaonyesha ulipo sasa katika masomo, ili mwalimu wako ajue pa kuanzia.",
+      "Anautumia kupanga masomo yanayokufaa.",
+      "Si mtihani wa kufaulu au kufeli, wala si alama ya mwisho.",
+      "Hapa kuna malengo ya somo.",
+      "Upimaji wa awali unaonesha ulipo sasa katika kusikiliza, kusoma na kuandika.",
+      "Si alama ya mwisho.",
+      "Katika kusikiliza, unasikiliza kwa makini mara mbili kabla ya kujibu.",
+      "Majibu yako ya ufahamu yawe sentensi kamili, kwa maneno yako mwenyewe.",
+      "Na aya nzuri ina sentensi kuu na sentensi saidizi, pamoja na herufi kubwa, nukta na mkato mahali pake.",
+      "Mwishoni mwa somo, utajibu swali kuu na maswali machache ya kujipima.",
+      "Hii ni ramani ya dakika arobaini za upimaji wako darasani.",
+      "Tutaiangalia hatua kwa hatua.",
+      "Kwanza, fikiria wakati mwalimu anagawa karatasi ya upimaji.",
+      "Fikiri kidogo.",
+      "Karatasi iko mezani kwako.",
+      "Unafanya nini kwanza?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Karatasi iko mezani kwako. Unafanya nini kwanza?",
+       "hint": "Fikiria kinachoonyesha karatasi ni yako, na kinachokueleza jinsi ya kujibu.",
+       "kind": "choice",
+       "options": [
+        "Ninaanza kuandika majibu bila kusoma maelekezo",
+        "Ninamsubiri mwenzangu amalize kwanza",
+        "Ninaandika jina langu, kisha ninasoma maelekezo yote"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 77.53,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 98.78,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 142.44,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Karatasi iko mezani kwako. Unafanya nini kwanza?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Dakika tano za kwanza ni za maelekezo.",
+      "Mwalimu anagawa karatasi, na anaeleza kinachofuata.",
+      "Andika jina lako, kisha usome maelekezo yote kwa makini.",
+      "Weka vitabu chini.",
+      "Kuanzia dakika ya tano, kuna Sehemu A.",
+      "Hapa unasikiliza.",
+      "Dakika ya kumi na tano, Sehemu B inaanza.",
+      "Hapa unasoma.",
+      "Dakika ya ishirini na tano, Sehemu C inaanza.",
+      "Hapa unaandika.",
+      "Dakika ya thelathini na tano, mwalimu anakusanya karatasi.",
+      "Upimaji wote unaisha dakika ya arobaini.",
+      "Angalia ramani tena.",
+      "Fikiria dakika ambayo Sehemu C inaanza, na dakika ambayo karatasi zinakusanywa.",
+      "Fikiri kidogo.",
+      "Una dakika ngapi za kuandika katika Sehemu C?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Una dakika ngapi za kuandika katika Sehemu C?",
+       "hint": "Angalia dakika ambayo Sehemu C inaanza na dakika ambayo karatasi zinakusanywa.",
+       "kind": "choice",
+       "options": [
+        "Dakika kumi",
+        "Dakika tano",
+        "Dakika kumi na tano"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 168.86,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 169.01,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 187.97,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 195.41,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 202.39,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 209.21,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Una dakika ngapi za kuandika katika Sehemu C?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Sehemu C inaanza dakika ya ishirini na tano, na karatasi zinakusanywa dakika ya thelathini na tano.",
+      "Kwa hiyo una dakika kumi za kuandika.",
+      "Panga muda wako vizuri.",
+      "Kumbuka, si mtihani wa kufaulu au kufeli.",
+      "Unatuonyesha tunaanzia wapi.",
+      "Hili ndilo swali letu kuu: tuko wapi sasa katika kusikiliza, kusoma na kuandika Kiswahili?",
+      "Upimaji wa awali utakusaidia kulijibu.",
+      "Fikiria kuhusu kila stadi, kwa uaminifu.",
+      "Fikiri kidogo.",
+      "Unajisikiaje kuhusu kila stadi: kusikiliza, kusoma na kuandika?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Kusikiliza",
+       "context": "Unajisikiaje kuhusu kila stadi?",
+       "kind": "choice",
+       "options": [
+        "Rahisi",
+        "Wastani",
+        "Ngumu"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Kusoma",
+       "context": "Unajisikiaje kuhusu kila stadi?",
+       "kind": "choice",
+       "options": [
+        "Rahisi",
+        "Wastani",
+        "Ngumu"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "Kuandika",
+       "context": "Unajisikiaje kuhusu kila stadi?",
+       "kind": "choice",
+       "options": [
+        "Rahisi",
+        "Wastani",
+        "Ngumu"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 241.93,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 267.57,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Unajisikiaje kuhusu kila stadi?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Asante.",
+      "Uwe mkweli, kwa sababu majibu yako yanamsaidia mwalimu wako kupanga masomo yanayokufaa.",
+      "Sasa kuna sentensi ya kukumbuka siku ya upimaji.",
+      "Nitajaribu kila swali; nitaonyesha ninachojua.",
+      "Isome kwa sauti, mara mbili.",
+      "Vizuri.",
+      "Kumbuka: upimaji wa awali ni ramani, si mtihani wa kufaulu au kufeli.",
+      "Sehemu A ni kusikiliza.",
+      "Mwalimu atakusomea habari fupi kwa sauti.",
+      "Weka vitabu chini, na ukae kimya.",
+      "Mara mbili, mwalimu atasoma habari hiyo.",
+      "Fikiria mara ya kwanza.",
+      "Fikiri kidogo.",
+      "Mwalimu anaposoma habari mara ya kwanza, unafanya nini?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Mwalimu anaposoma mara ya kwanza, unafanya nini?",
+       "hint": "Fikiria: habari inasomwa mara mbili, na kila mara ina kazi yake.",
+       "kind": "choice",
+       "options": [
+        "Ninaandika kila neno analosema mwalimu",
+        "Ninasikiliza tu ili nielewe habari yote",
+        "Ninaanza kujibu maswali mara moja"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 301.47,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 337.85,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Mwalimu anaposoma mara ya kwanza, unafanya nini?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Mara ya kwanza, unasikiliza tu, ili uelewe habari yote.",
+      "Mara ya pili, unaandika maneno muhimu.",
+      "Kuna maswali matano, na alama kumi.",
+      "Baada ya mwalimu kusoma mara ya pili, una dakika tano za kujibu.",
+      "Maneno muhimu ni maneno yanayobeba habari kuu, kama majina ya watu, mahali na namba.",
+      "Hebu tujaribu kwa mfano wangu.",
+      "Sikiliza sentensi hii.",
+      "Baraka alisafiri kwa basi kutoka Mbeya hadi Arusha.",
+      "Huwezi kuandika kila neno.",
+      "Fikiri kidogo.",
+      "Katika sentensi hiyo, ni maneno gani ni muhimu kuandika?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Sentensi: Baraka alisafiri kwa basi kutoka Mbeya hadi Arusha.",
+       "hint": "Fikiria maneno yanayobeba habari kuu, si maneno madogo ya kuunganisha.",
+       "kind": "choice",
+       "options": [
+        "kwa, kutoka, hadi",
+        "alisafiri tu",
+        "Baraka, basi, Mbeya, Arusha"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 369.33,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 369.48,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Maneno gani ni muhimu kuandika?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Maneno muhimu ni Baraka, basi, Mbeya na Arusha.",
+      "Maneno madogo kama kwa, kutoka na hadi hayabebi habari kuu, kwa hiyo huhitaji kuyaandika.",
+      "Andika kwa ufupi, kwa sababu huwezi kuandika kila neno.",
+      "Wakati mwingine, unaweza kukosa sehemu ya habari mara ya kwanza.",
+      "Fikiria unachoweza kufanya.",
+      "Fikiri kidogo.",
+      "Umekosa kusikia sehemu ya habari mara ya kwanza.",
+      "Unafanya nini?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Umekosa kusikia sehemu ya habari. Unafanya nini?",
+       "hint": "Fikiria nafasi ambayo upimaji unakupa ili usikilize tena.",
+       "kind": "choice",
+       "options": [
+        "Ninasikiliza kwa makini zaidi mara ya pili",
+        "Ninamwuliza mwenzangu aliyeketi karibu",
+        "Ninaacha kusikiliza kabisa"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 427.06,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Umekosa kusikia sehemu ya habari. Unafanya nini?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Mara ya pili ni nafasi yako nyingine.",
+      "Sikiliza kwa makini zaidi, na uandike maneno muhimu uliyokosa.",
+      "Kila mtu afanye kazi yake mwenyewe, kwa utulivu.",
+      "Sasa fikiria sehemu inayofuata.",
+      "Ni kusoma.",
+      "Utapewa matini fupi kwenye karatasi yako, na maswali matano chini yake.",
+      "Fikiri kidogo.",
+      "Unaanzia wapi katika sehemu ya kusoma?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Unaanzia wapi katika sehemu ya kusoma?",
+       "hint": "Fikiria: huwezi kujibu vizuri swali kuhusu matini ambayo hujaisoma.",
+       "kind": "choice",
+       "options": [
+        "Ninajibu swali la kwanza bila kusoma matini",
+        "Ninasoma swali la mwisho tu",
+        "Ninasoma matini yote kwanza, kisha ninajibu maswali"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 469.61,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Unaanzia wapi katika sehemu ya kusoma?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Soma matini yote kwanza, kisha ujibu maswali.",
+      "Hii ni Sehemu B, kusoma.",
+      "Soma matini fupi kimya, na ujibu maswali kwa sentensi kamili.",
+      "Una dakika kumi, na alama kumi.",
+      "Kwa kila swali, soma swali kwa makini, kisha utafute jibu kwenye matini.",
+      "Sasa tuone jinsi ya kujibu.",
+      "Sikiliza matini fupi ya mfano.",
+      "Baada ya mvua kubwa, mto ulifurika na kubomoa daraja la kijiji.",
+      "Wanakijiji walivuka kwa mtumbwi.",
+      "Swali ni hili.",
+      "Wanakijiji walivukaje mto?",
+      "Fikiri kidogo.",
+      "Jibu lipi ni sentensi kamili inayojibu swali?",
+      "Jibu la kwanza.",
+      "Kwa mtumbwi.",
+      "Jibu la pili.",
+      "Wanakijiji walivuka mto kwa mtumbwi.",
+      "Jibu la tatu.",
+      "Baada ya mvua kubwa, mto ulifurika na kubomoa daraja la kijiji."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Matini: Baada ya mvua kubwa, mto ulifurika na kubomoa daraja la kijiji. Wanakijiji walivuka kwa mtumbwi. Swali: Wanakijiji walivukaje mto?",
+       "hint": "Fikiria jibu linalosema nani alifanya nini, na linalojibu swali lenyewe.",
+       "kind": "choice",
+       "options": [
+        "Kwa mtumbwi.",
+        "Wanakijiji walivuka mto kwa mtumbwi.",
+        "Baada ya mvua kubwa, mto ulifurika na kubomoa daraja la kijiji."
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 508.52,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 508.57,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 517.11,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Jibu lipi ni sentensi kamili inayojibu swali?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Jibu la pili ndilo sentensi kamili, na linajibu swali lenyewe.",
+      "Jibu la kwanza ni kipande cha sentensi tu.",
+      "Jibu la tatu ni sentensi kamili, lakini halisemi walivukaje.",
+      "Usinakili matini yote.",
+      "Chukua kipande kinachojibu swali, kisha uandike sentensi yako kamili.",
+      "Hata wasomaji wazuri hukutana na maneno wasiyoyajua.",
+      "Fikiri kidogo.",
+      "Kuna neno gumu kwenye matini.",
+      "Unafanya nini?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Kuna neno gumu kwenye matini. Unafanya nini?",
+       "hint": "Fikiria jinsi maneno yaliyo karibu yanavyoweza kukusaidia kuelewa neno gumu.",
+       "kind": "choice",
+       "options": [
+        "Ninakisia maana kutokana na maneno yaliyo karibu, kisha ninaendelea",
+        "Ninaacha kusoma na kukaa kimya",
+        "Ninamwomba mwenzangu aniambie maana"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 588.28,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Kuna neno gumu kwenye matini. Unafanya nini?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Angalia maneno yaliyo karibu nalo, na ukisie maana yake.",
+      "Kisha endelea kusoma.",
+      "Jibu la kukisia mara nyingi ni bora kuliko nafasi tupu.",
+      "Sasa fikiria sehemu ya mwisho.",
+      "Ni kuandika.",
+      "Utaandika aya fupi kuhusu mada utakayopewa kwenye karatasi yako.",
+      "Kabla ya kuandika, fikiria mwanzo na mwisho wa kila sentensi.",
+      "Fikiri kidogo.",
+      "Kila sentensi huanza na nini, na humalizika na nini?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Kila sentensi huanza na",
+       "context": "Mwanzo na mwisho wa kila sentensi",
+       "hint": "Fikiria jinsi kila sentensi inavyoandikwa kwenye kitabu chochote cha hadithi.",
+       "kind": "text",
+       "a": "herufi\\s*(kubwa|kuu)|\\b(kubwa|kuu)\\b|capital",
+       "eg": "herufi kubwa",
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Kila sentensi humalizika na",
+       "context": "Mwanzo na mwisho wa kila sentensi",
+       "hint": "Fikiria jinsi kila sentensi inavyoandikwa kwenye kitabu chochote cha hadithi.",
+       "kind": "text",
+       "a": "nuk{1,2}ta|nuta|nuqta|kituo|full\\s*stop|\\bdot\\b|^\\s*\\.\\s*$",
+       "eg": "nukta",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 633.24,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Mwanzo na mwisho wa kila sentensi"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Anza kila sentensi kwa herufi kubwa, na umalize kwa nukta.",
+      "Hii ni Sehemu C, kuandika.",
+      "Aya ya sentensi tano hadi sita, kuhusu mada iliyo kwenye karatasi yako.",
+      "Una dakika kumi, na alama kumi.",
+      "Majina ya watu na ya mahali pia huanza na herufi kubwa, kama Juma na Dodoma.",
+      "Kumbuka pia: fikiria, panga, kisha andika.",
+      "Aya ni sentensi kadhaa zinazohusu wazo moja.",
+      "Aya nzuri ina sentensi kuu moja, na sentensi saidizi zinazoieleza.",
+      "Sikiliza aya fupi yenye sentensi tatu.",
+      "Sentensi ya kwanza.",
+      "Mpira wa miguu ni mchezo ninaoupenda sana.",
+      "Sentensi ya pili.",
+      "Ninacheza na marafiki zangu kila jioni.",
+      "Sentensi ya tatu.",
+      "Mchezo huu unaniburudisha na kunipa afya.",
+      "Fikiri kidogo.",
+      "Ni sentensi gani ni sentensi kuu ya aya hii?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Aya hii ina sentensi tatu.",
+       "context": "Ni sentensi gani ni sentensi kuu ya aya hii?",
+       "hint": "Fikiria sentensi inayotaja wazo kuu, ambalo sentensi nyingine zinalieleza.",
+       "kind": "choice",
+       "options": [
+        "Ninacheza na marafiki zangu kila jioni.",
+        "Mpira wa miguu ni mchezo ninaoupenda sana.",
+        "Mchezo huu unaniburudisha na kunipa afya."
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 675.56,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 675.61,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 684.72,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Ni sentensi gani ni sentensi kuu ya aya hii?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Sentensi kuu ni ya kwanza.",
+      "Inataja wazo kuu la aya.",
+      "Sentensi nyingine mbili ni sentensi saidizi.",
+      "Zinaeleza wazo hilo kwa undani.",
+      "Kuna alama nyingine ndogo, inayotumika kwenye orodha.",
+      "Sikiliza sentensi hii.",
+      "Nilinunua nyanya, vitunguu na karoti.",
+      "Fikiria alama zilizo ndani ya sentensi hiyo.",
+      "Fikiri kidogo.",
+      "Ni alama gani inayotenganisha vitu kwenye orodha?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Orodha ya vitu: nyanya, vitunguu na karoti.",
+       "hint": "Fikiria alama ndogo inayomsaidia msomaji kupumzika kidogo katikati ya sentensi.",
+       "kind": "choice",
+       "options": [
+        "Mkato",
+        "Nukta",
+        "Alama ya kuuliza"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 754.93,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Alama ya kutenganisha vitu kwenye orodha"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Ni mkato.",
+      "Unatenganisha nyanya na vitunguu, na unamsaidia msomaji kupumzika kidogo.",
+      "Kwa hiyo, katika aya yako, weka herufi kubwa, nukta na mkato mahali pake.",
+      "Wakati mwingine, unamaliza kuandika kabla ya muda kuisha.",
+      "Fikiri kidogo.",
+      "Umemaliza aya mapema.",
+      "Unafanya nini?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "Umemaliza aya mapema. Unafanya nini?",
+       "hint": "Fikiria jinsi unavyoweza kutumia muda uliobaki kuboresha kazi yako.",
+       "kind": "choice",
+       "options": [
+        "Ninaweka kalamu chini na kunyamaza",
+        "Ninaanza kuzungumza na wenzangu",
+        "Ninasoma aya yangu na kuangalia herufi kubwa na nukta"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 799.3,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Umemaliza aya mapema. Unafanya nini?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Soma aya yako tena.",
+      "Angalia kama kila sentensi inaanza kwa herufi kubwa na inaisha kwa nukta.",
+      "Angalia pia kama kuna sentensi kuu na sentensi saidizi.",
+      "Mwishoni mwa upimaji, mwalimu anakusanya karatasi.",
+      "Hizi ndizo alama za kila sehemu.",
+      "Sehemu A, kusikiliza: alama kumi.",
+      "Sehemu B, kusoma: alama kumi.",
+      "Sehemu C, kuandika: alama kumi.",
+      "Jumla ni alama thelathini.",
+      "Matokeo yatamsaidia mwalimu wako kupanga masomo yanayokufaa.",
+      "Sasa rudi kwenye swali letu kuu: tuko wapi sasa katika kusikiliza, kusoma na kuandika Kiswahili?",
+      "Upimaji wa awali utalijibu darasani.",
+      "Kabla ya hapo, jaribu kuandika aya fupi ya mazoezi.",
+      "Hii ni mada ya mazoezi tu.",
+      "Mada ya upimaji iko kwenye karatasi yako, darasani.",
+      "Panga mawazo yako kwanza.",
+      "Fikiri kidogo.",
+      "Andika aya ya sentensi tano kuhusu chakula unachokipenda."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Andika aya ya sentensi tano",
+       "context": "Aya ya mazoezi: chakula ninachokipenda",
+       "kind": "write",
+       "model": "Chakula ninachokipenda ni wali na maharage. Mama yangu hupika chakula hicho vizuri kila Jumapili. Wali huwa laini, na maharage yana harufu nzuri. Mimi hula pamoja na ndugu zangu, tukicheka na kuzungumza. Chakula hiki kinanipa nguvu ya kusoma na kucheza.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 833.3,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 847.09,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 857.3,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 861.3,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 865.76,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 870.08,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Aya ya mazoezi: chakula ninachokipenda"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Vizuri.",
+      "Sasa isome aya yako.",
+      "Je, kila sentensi inaanza kwa herufi kubwa na kuisha kwa nukta?",
+      "Je, kuna sentensi kuu na sentensi saidizi?",
+      "Kama jibu ni ndiyo kwa yote mawili, umefanya vizuri sana.",
+      "Jibu maswali yote matano peke yako."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "1. Upimaji wa awali ni",
+       "context": "Jipime: uko tayari?",
+       "kind": "choice",
+       "options": [
+        "mtihani wa kufaulu au kufeli",
+        "ramani ya kujua unaanzia wapi",
+        "orodha ya wanafunzi bora"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-2",
+       "prompt": "2. Katika Sehemu A, mwalimu anasoma habari",
+       "kind": "choice",
+       "options": [
+        "mara tatu",
+        "mara moja",
+        "mara mbili"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-3",
+       "prompt": "3. Majibu ya ufahamu yanaandikwa kwa",
+       "kind": "choice",
+       "options": [
+        "sentensi kamili",
+        "neno moja tu",
+        "kunakili matini yote"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-4",
+       "prompt": "4. Sentensi kuu ya aya",
+       "context": "Jipime: uko tayari?",
+       "kind": "choice",
+       "options": [
+        "huonekana mwishoni tu",
+        "inataja wazo kuu la aya",
+        "haihitajiki kwenye aya"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-5",
+       "prompt": "5. Kila sentensi humalizika kwa",
+       "kind": "choice",
+       "options": [
+        "mkato",
+        "herufi kubwa",
+        "nukta"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 919.16,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Jipime: uko tayari?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Hongera!",
+      "Siku ya upimaji, jaribu kila swali, na uonyeshe unachojua.",
+      "Tuonane darasani."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 945.18,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        }
+       ],
+       "of": 9
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

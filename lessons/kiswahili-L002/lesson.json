@@ -1,0 +1,1428 @@
+{
+ "format": 1,
+ "code": "kiswahili-L002",
+ "legacyId": "Kiswahili L002",
+ "title": "Mawasiliano: mtumaji, ujumbe, njia, mpokeaji na mrejesho",
+ "subject": "Kiswahili",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "sw",
+ "about": "Vipengele vitano vya mawasiliano, njia za mawasiliano, na mambo yanayovuruga mawasiliano.",
+ "start": {
+  "kicker": "Form One Kiswahili",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Vipengele vitano vya mawasiliano, njia za mawasiliano, na mambo yanayovuruga mawasiliano. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari lako la Kiswahili na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza (ukurasa wa 3). Viungo vilivyo chini ya video vinahitaji intaneti.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 940.78
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Karibu kwenye somo la Kiswahili Kidato cha Kwanza.",
+      "Leo tunajifunza mawasiliano, na vipengele vyake vitano.",
+      "Utahitaji daftari lako, kalamu, na Kitabu chako cha Mwanafunzi.",
+      "Video ikisimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Kipindi hiki kina hatua tano:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Mwisho wa somo, utajua mawasiliano ni nini, vipengele vyake vitano, na njia zake.",
+      "Utaweza kuchora kielelezo, kubainisha vipengele katika matukio, na kupendekeza hatua mbili za kurekebisha.",
+      "Tuanze na mchezo wa kunong'ona: kila mwanafunzi anamnong'oneza mwenzake ujumbe.",
+      "Ujumbe wa kwanza ni huu:",
+      "Kesho tutaenda Dodoma kuona simba.",
+      "Katikati unakuwa:",
+      "Kesho tutaenda kuona simba.",
+      "Mtu wa mwisho anasema:",
+      "Kesho utakwenda Dodoma kununua samba.",
+      "Ujumbe wa mwisho si ule wa kwanza!",
+      "Fikiri kidogo.",
+      "Kwa nini ujumbe umebadilika njiani?",
+      "Andika sababu moja."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Sababu moja ya ujumbe kubadilika ni…",
+       "kind": "write",
+       "model": "Kelele, kunong’ona vibaya, kusikia vibaya, au kukosa kuuliza tena.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 23.94,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 33.23,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 51.51,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 59.64,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 66.83,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 72.17,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Kwa nini ujumbe ulibadilika?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Sababu ni kelele, kunong'ona vibaya, kusikia vibaya, na kukosa kuuliza tena.",
+      "Sasa swali la haraka.",
+      "Fikiri kidogo.",
+      "Taja vipengele vitano vya mawasiliano, vile unavyovikumbuka."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Vipengele ninavyovikumbuka ni…",
+       "kind": "write",
+       "model": "Mtumaji, ujumbe, njia, mpokeaji na mrejesho.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 95.57,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 95.72,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 103.0,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Vipengele vya mawasiliano"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Ni mtumaji, ujumbe, njia, mpokeaji na mrejesho.",
+      "Tutavijifunza kimoja kimoja.",
+      "Hili ndilo swali elekezi la leo:",
+      "Mawasiliano hufanikiwa lini, na hushindwa lini?",
+      "Mwisho wa kipindi utaweza kulijibu.",
+      "Likumbuke.",
+      "Sasa tunachunguza.",
+      "Fungua Kitabu cha Mwanafunzi, ukurasa wa tatu, na usome aya ya pili ya kisanduku cha Zingatia.",
+      "Angalia lugha ni nyenzo kuu ya nini, na inawawezesha wanajamii kufanya nini.",
+      "Pia andika jambo moja unalofanya kwa lugha kila siku.",
+      "Simamisha video, usome, kisha ucheze tena.",
+      "Ni zamu yako.",
+      "Jibu maswali matatu kuhusu ukurasa wa tatu."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Kulingana na kisanduku cha Zingatia, lugha ni nyenzo kuu ya nini?",
+       "hint": "Rudi kwenye ukurasa wa 3. Soma tena aya ya pili ya kisanduku cha Zingatia, polepole.",
+       "kind": "choice",
+       "options": [
+        "Mawasiliano",
+        "Michezo",
+        "Biashara",
+        "Usafiri"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Kisanduku kinasema lugha huwawezesha wanajamii kufanya nini?",
+       "hint": "Rudi kwenye ukurasa wa 3. Soma tena aya ya pili ya kisanduku cha Zingatia, polepole.",
+       "kind": "choice",
+       "options": [
+        "Kusafiri angani",
+        "Kupashana habari",
+        "Kutambua rangi"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Andika jambo moja unalofanya kwa lugha kila siku.",
+       "hint": "Rudi kwenye ukurasa wa 3. Soma tena aya ya pili ya kisanduku cha Zingatia, polepole.",
+       "kind": "write",
+       "model": "Mfano: ninamsalimia rafiki yangu, ninamweleza mwalimu jambo, au ninaomba msaada.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 118.76,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 118.91,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 126.98,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 135.76,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 141.15,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Kiswahili Kidato cha Kwanza, Kitabu cha Mwanafunzi",
+       "where": "Open your textbook at page 3. Read it, then answer below.",
+       "look": "Fungua ukurasa wa 3 na utafute kisanduku cha Zingatia. Soma aya ya pili ya kisanduku hicho, inayohusu lugha na jamii. Angalia lugha ni nyenzo kuu ya nini, na inawawezesha wanajamii kufanya nini.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: ukurasa wa 3"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Kisanduku kinasema lugha ndiyo nyenzo kuu ya mawasiliano.",
+      "Pia kinasema lugha huwawezesha wanajamii kupashana habari.",
+      "Sasa matukio manne.",
+      "Kwa kila moja, tutatafuta mtumaji, ujumbe, njia na mpokeaji.",
+      "Tukio la kwanza: kaka anampigia dada simu, kumjulisha kuwa amefaulu.",
+      "Mtumaji ni kaka.",
+      "Ujumbe ni kwamba amefaulu.",
+      "Njia ni simu.",
+      "Mpokeaji ni dada.",
+      "Tukio la pili: mtangazaji wa redio anatangaza mvua kubwa.",
+      "Mtumaji ni mtangazaji.",
+      "Ujumbe ni mvua kubwa.",
+      "Njia ni redio.",
+      "Mpokeaji ni wasikilizaji.",
+      "Tukio la tatu: mwalimu anaandika kazi ubaoni.",
+      "Tukio la nne: rafiki anakutumia barua ya mwaliko wa harusi.",
+      "Fikiri kidogo.",
+      "Njia ya tukio la tatu ni ipi?",
+      "Na mpokeaji wa tukio la nne ni nani?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Mwalimu anaandika kazi ubaoni. Njia ni ipi?",
+       "hint": "Kumbuka njia ni namna ujumbe unavyosafirishwa, na mpokeaji ni anayepokea ujumbe.",
+       "kind": "choice",
+       "options": [
+        "Simu",
+        "Maandishi ubaoni",
+        "Redio"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Rafiki anakutumia barua ya mwaliko wa harusi. Mpokeaji ni nani?",
+       "hint": "Kumbuka njia ni namna ujumbe unavyosafirishwa, na mpokeaji ni anayepokea ujumbe.",
+       "kind": "choice",
+       "options": [
+        "Rafiki anayetuma barua",
+        "Harusi yenyewe",
+        "Wewe, unayepokea barua"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 178.19,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 204.06,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 218.93,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Njia na mpokeaji katika matukio mawili"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Tukio la tatu: njia ni maandishi ubaoni, na mpokeaji ni wanafunzi.",
+      "Tukio la nne: njia ni barua, na mpokeaji ni wewe.",
+      "Njia nyingine ni mazungumzo ya ana kwa ana, televisheni, mtandao na ishara.",
+      "Sasa tunafafanua maneno sita mapya.",
+      "Mawasiliano ni kupashana habari kwa njia mbalimbali.",
+      "Mtumaji ni anayetuma ujumbe.",
+      "Ujumbe ni habari inayotumwa.",
+      "Njia ni namna ujumbe unavyosafirishwa.",
+      "Mpokeaji ni anayepokea ujumbe.",
+      "Mrejesho ni jibu, swali au kitendo kinachorudi kwa mtumaji.",
+      "Yaandike kwenye daftari lako.",
+      "Fikiri kidogo.",
+      "Mpokeaji ni nani?",
+      "Na mrejesho ni nini?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Mpokeaji ni nani?",
+       "hint": "Kumbuka maana ulizosikia kwa kila neno, kisha ulinganishe na kila chaguo.",
+       "kind": "choice",
+       "options": [
+        "Anayepokea ujumbe",
+        "Anayetuma ujumbe",
+        "Anayeandika kitabu"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Mrejesho ni nini?",
+       "hint": "Kumbuka maana ulizosikia kwa kila neno, kisha ulinganishe na kila chaguo.",
+       "kind": "choice",
+       "options": [
+        "Namna ujumbe unavyosafirishwa",
+        "Habari inayotumwa",
+        "Jibu, swali au kitendo kinachorudi kwa mtumaji"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 255.41,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 255.56,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 262.23,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 274.21,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 279.1,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 286.37,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 289.77,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 293.43,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 298.56,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 302.07,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Maana ya maneno mapya"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Mpokeaji anapokea ujumbe.",
+      "Mrejesho unarudi kwa mtumaji.",
+      "Sasa tunajenga kielelezo cha mawasiliano.",
+      "Kwanza kuna mtumaji, anayeanza mawasiliano.",
+      "Mtumaji ana ujumbe.",
+      "Ujumbe unasafiri kwa njia fulani, kama simu, barua au redio.",
+      "Njia inaufikisha ujumbe kwa mpokeaji.",
+      "Mpokeaji anajibu au anafanya kitendo.",
+      "Huo ni mrejesho: unarudi kwa mtumaji, na unaonyesha kama ujumbe umeeleweka.",
+      "Kwa kifupi: mtumaji, ujumbe, njia, mpokeaji na mrejesho.",
+      "Simamisha video, uchore kielelezo kwenye daftari lako, na uweke lebo vipengele vitano.",
+      "Kisha ucheze tena.",
+      "Sasa kisa kimoja:",
+      "Baraka anamtumia mama yake ujumbe.",
+      "Mtumaji ni Baraka.",
+      "Ujumbe wake ni:",
+      "Ninakuja kesho.",
+      "Njia ni ujumbe mfupi wa simu.",
+      "Mpokeaji ni mama.",
+      "Nini kinatokea baada ya ujumbe kufika?",
+      "Fikiri kidogo.",
+      "Mama hakujibu ujumbe wa Baraka.",
+      "Hii inamaanisha nini kuhusu mrejesho?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Mama hakujibu ujumbe wa Baraka. Hii inamaanisha nini kuhusu mrejesho?",
+       "hint": "Rudia maana ya mrejesho, kisha utazame tukio la Baraka kwenye skrini.",
+       "kind": "choice",
+       "options": [
+        "Mrejesho ulikuwepo na Baraka alielewa",
+        "Mrejesho ulikuwa ujumbe wenyewe",
+        "Mrejesho haukuwepo"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 323.44,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 330.62,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 335.44,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 340.13,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 343.38,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 351.4,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 357.3,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 370.87,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 386.22,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 394.28,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 396.73,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 401.11,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 404.04,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mama hakujibu ujumbe wa Baraka"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Mrejesho haukuwepo, kwa sababu mama hakujibu.",
+      "Kilichoshindwa ni mrejesho.",
+      "Baraka hajui kama mama ameelewa.",
+      "Sasa tuone mawasiliano yanashindwa lini.",
+      "Kuna vikwazo vinne.",
+      "Cha kwanza ni kelele, kama kunong'ona vibaya.",
+      "Cha pili ni lugha isiyoeleweka, kama maneno magumu.",
+      "Cha tatu ni njia mbovu, kama mtandao dhaifu.",
+      "Cha nne ni kukosa mrejesho, kama hakuna aliyeuliza tena.",
+      "Katika mchezo wetu, kulikuwa na kelele, na hakuna aliyeuliza tena.",
+      "Sasa tumia vikwazo hivyo kwenye matukio mawili.",
+      "Tukio la kwanza: daktari anamweleza mgonjwa kwa maneno magumu, na mgonjwa haelewi.",
+      "Tukio la pili: mama anaagiza kazi, na mtoto anaondoka bila kujibu wala kuuliza.",
+      "Fikiri kidogo.",
+      "Kwa kila tukio, kwa nini mawasiliano yameshindwa?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Daktari anamweleza mgonjwa kwa maneno magumu, na mgonjwa haelewi. Kwa nini mawasiliano yameshindwa?",
+       "hint": "Rudia vikwazo vinne vya mawasiliano. Chagua kikwazo kinachofanana na kila tukio.",
+       "kind": "choice",
+       "options": [
+        "Kulikuwa na kelele nyingi",
+        "Mgonjwa hakuelewa maneno yaliyotumika",
+        "Mtandao ulikuwa dhaifu"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Mama anaagiza kazi, na mtoto anaondoka bila kujibu wala kuuliza. Kwa nini mama hajui kama ameeleweka?",
+       "hint": "Rudia vikwazo vinne vya mawasiliano. Chagua kikwazo kinachofanana na kila tukio.",
+       "kind": "choice",
+       "options": [
+        "Mtoto alisikia vibaya",
+        "Njia ilikuwa mbovu",
+        "Hakupata jibu wala swali kutoka kwa mtoto"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 425.87,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 426.02,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 431.16,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 437.74,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 444.76,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 449.19,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 453.95,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 458.72,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 464.08,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Kwa nini mawasiliano yameshindwa?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Daktari alitumia maneno magumu, kwa hiyo lugha haikueleweka.",
+      "Mtoto hakujibu wala kuuliza, kwa hiyo mrejesho haukuwepo.",
+      "Sasa swali kuhusu njia.",
+      "Fikiri kidogo.",
+      "Mkuu wa shule anatangaza mkutano kwenye mkutano wa asubuhi.",
+      "Njia ni ipi?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Mkuu wa shule anatangaza mkutano kwenye mkutano wa asubuhi. Njia ni ipi?",
+       "hint": "Kumbuka njia za mawasiliano ulizozisikia, kisha uchague inayofaa tukio hili.",
+       "kind": "choice",
+       "options": [
+        "Barua kwa wazazi",
+        "Mtandao",
+        "Mazungumzo ya ana kwa ana, au kipaza sauti",
+        "Ishara za mkono"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 501.76,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 513.48,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Njia ya tangazo la mkuu wa shule"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Njia ni sauti ya mkuu wa shule, yaani mazungumzo ya ana kwa ana, au kipaza sauti.",
+      "Sasa kauli moja.",
+      "Fikiri kidogo.",
+      "Nikishatuma ujumbe, mawasiliano yamekamilika.",
+      "Kweli au si kweli?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Kweli au si kweli: Nikishatuma ujumbe, mawasiliano yamekamilika.",
+       "hint": "Rudia vipengele vitano vya mawasiliano, hasa kile cha mwisho.",
+       "kind": "choice",
+       "options": [
+        "Kweli: kutuma ujumbe kunakamilisha mawasiliano",
+        "Si kweli: mpokeaji lazima aelewe na kutoa mrejesho"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 530.02,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 530.17,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 538.17,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Kutuma ujumbe kunatosha?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Si kweli.",
+      "Mawasiliano hukamilika pale mpokeaji anapoelewa na kutoa mrejesho.",
+      "Sasa swali la mtindo wa mtihani.",
+      "Fikiri kidogo.",
+      "Eleza vipengele vitano vya mawasiliano ukitumia mfano wa simu kati ya mzazi na mwalimu."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Mtumaji",
+       "context": "Mfano wa simu kati ya mzazi na mwalimu",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Ujumbe",
+       "context": "Mfano wa simu kati ya mzazi na mwalimu",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "Njia",
+       "context": "Mfano wa simu kati ya mzazi na mwalimu",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-4",
+       "prompt": "Mpokeaji",
+       "context": "Mfano wa simu kati ya mzazi na mwalimu",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-5",
+       "prompt": "Mrejesho",
+       "context": "Mfano wa simu kati ya mzazi na mwalimu",
+       "kind": "write",
+       "model": "Mtumaji: mzazi. Ujumbe: kuuliza maendeleo. Njia: simu. Mpokeaji: mwalimu. Mrejesho: jibu la mwalimu.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 553.07,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 553.22,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 562.23,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mfano wa simu kati ya mzazi na mwalimu"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Mtumaji ni mzazi.",
+      "Ujumbe ni kuuliza maendeleo.",
+      "Njia ni simu.",
+      "Mpokeaji ni mwalimu.",
+      "Mrejesho ni jibu la mwalimu.",
+      "Sasa tunapanua.",
+      "Hapa kuna matukio manne mapya.",
+      "Tukio la kwanza: bibi anamtumia mjukuu ujumbe mfupi wa simu, na mjukuu anajibu.",
+      "Tukio la pili: mkuu wa shule anabandika tangazo la mkutano wa wazazi kwenye ubao wa matangazo, na wazazi wanahudhuria.",
+      "Tukio la tatu: daktari anamweleza mgonjwa jinsi ya kunywa dawa, na mgonjwa anarudia maelekezo.",
+      "Tukio la nne: mwandishi wa gazeti anaandika habari ya mafuriko, na wasomaji wanaandika barua kwa mhariri.",
+      "Simamisha video, ujaze jedwali kwenye daftari lako, kisha ujibu.",
+      "Njia ya tukio la pili ni ipi?",
+      "Mrejesho wa tukio la tatu ni upi?",
+      "Mpokeaji wa tukio la nne ni nani?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Tukio la pili: mkuu wa shule anabandika tangazo la mkutano wa wazazi kwenye ubao wa matangazo. Njia ni ipi?",
+       "hint": "Rudia kila tukio kwa makini. Tafuta anayetuma, njia ya kusafirisha ujumbe, anayepokea, na kinachorudi kwa mtumaji.",
+       "kind": "choice",
+       "options": [
+        "Wazazi",
+        "Ubao wa matangazo",
+        "Mkutano"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Tukio la tatu: daktari anamweleza mgonjwa jinsi ya kunywa dawa, na mgonjwa anarudia maelekezo. Mrejesho ni upi?",
+       "hint": "Rudia kila tukio kwa makini. Tafuta anayetuma, njia ya kusafirisha ujumbe, anayepokea, na kinachorudi kwa mtumaji.",
+       "kind": "choice",
+       "options": [
+        "Daktari anaeleza maelekezo",
+        "Mgonjwa anakunywa maji",
+        "Mgonjwa anarudia maelekezo"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "Tukio la nne: mwandishi wa gazeti anaandika habari ya mafuriko. Mpokeaji ni nani?",
+       "hint": "Rudia kila tukio kwa makini. Tafuta anayetuma, njia ya kusafirisha ujumbe, anayepokea, na kinachorudi kwa mtumaji.",
+       "kind": "choice",
+       "options": [
+        "Wasomaji",
+        "Mhariri",
+        "Mwandishi"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 580.64,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 580.79,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 593.94,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Matukio manne mapya"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Tukio la kwanza: bibi, ujumbe mfupi wa simu, mjukuu, jibu la mjukuu.",
+      "La pili: mkuu wa shule, ubao wa matangazo, wazazi, kuhudhuria.",
+      "La tatu: daktari, mazungumzo ya ana kwa ana, mgonjwa, kurudia maelekezo.",
+      "La nne: mwandishi, gazeti, wasomaji, barua kwa mhariri.",
+      "Linganisha na jedwali lako, na usahihishe.",
+      "Sasa mzunguko wa pili.",
+      "Tangazo la mkutano wa wazazi lilibandikwa ofisini, lakini wazazi wachache tu waliliona.",
+      "Fikiri kidogo.",
+      "Andika hatua mbili za kurekebisha mawasiliano hayo, na kwa nini kila moja itafanya kazi."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Hatua ya kwanza, na kwa nini itafanya kazi",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Hatua ya pili, na kwa nini itafanya kazi",
+       "kind": "write",
+       "model": "Mfano: kutangaza kwenye redio ya jamii, ili ujumbe uwafikie wengi; kuwapa wanafunzi barua kwa wazazi na kuomba sahihi kama mrejesho.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 655.65,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 655.8,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 662.28,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 669.59,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 676.78,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 687.1,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Hatua mbili za kurekebisha tangazo"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Hapa kuna mifano.",
+      "Kutangaza kwenye redio ya jamii, ili ujumbe uwafikie wengi.",
+      "Kuwapa wanafunzi barua kwa wazazi, na kuomba sahihi kama mrejesho.",
+      "Sasa swali kuu la tathmini.",
+      "Soma kisa cha Baraka kwenye skrini.",
+      "Fikiri kidogo.",
+      "Bainisha vipengele vitano vya mawasiliano katika kisa cha Baraka, eleza kipengele kilichoshindwa, na upendekeze hatua mbili za kurekebisha."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Vipengele vitano: mtumaji, ujumbe, njia, mpokeaji na mrejesho",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "Kipengele kilichoshindwa, na kwa nini",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "Hatua ya kwanza ya kurekebisha, na kwa nini itafanya kazi",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-4",
+       "prompt": "Hatua ya pili ya kurekebisha, na kwa nini itafanya kazi",
+       "kind": "write",
+       "model": "Mtumaji: Baraka. Ujumbe: Ninakuja kesho. Njia: ujumbe mfupi wa simu. Mpokeaji: mama. Mrejesho: haukuwepo. Kilichoshindwa: mrejesho, kwa sababu mama hakujibu; huenda pia ujumbe haukutaja saa wala kituo. Hatua ya kwanza: kumpigia mama simu au kumwomba ajibu Nimepata, ili Baraka apate mrejesho. Hatua ya pili: kutaja saa na kituo cha kufika kwenye ujumbe, ili ujumbe uwe kamili.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 712.94,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 725.4,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Swali kuu: kisa cha Baraka na mama"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Mtumaji ni Baraka.",
+      "Ujumbe ni:",
+      "Ninakuja kesho.",
+      "Njia ni ujumbe mfupi wa simu.",
+      "Mpokeaji ni mama.",
+      "Mrejesho haukuwepo.",
+      "Kilichoshindwa ni mrejesho, kwa sababu mama hakujibu.",
+      "Huenda pia ujumbe haukutaja saa wala kituo.",
+      "Hatua ya kwanza: kumpigia mama simu, ili Baraka apate mrejesho.",
+      "Hatua ya pili: kutaja saa na kituo cha kufika kwenye ujumbe.",
+      "Sasa jipime mwenyewe.",
+      "Jibu sahihi kabisa: jipe tiki.",
+      "Kosa dogo: lisahihishe.",
+      "Ulikosa mengi: utajifunza tena.",
+      "Mazoezi ya kujitegemea: nakili matukio manne, na uyamalize nyumbani.",
+      "Sasa jaribu matukio matatu: la kwanza, la tatu na la nne.",
+      "Fikiri kidogo.",
+      "Kwa kila tukio, mrejesho ni jibu, swali au kitendo?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "Mama anaandika barua kwa shangazi; shangazi anajibu wiki ijayo. Mrejesho ni upi?",
+       "hint": "Angalia mpokeaji alifanya nini baada ya kupokea ujumbe, kisha uchague kinachofaa.",
+       "kind": "choice",
+       "options": [
+        "Jibu",
+        "Swali",
+        "Kitendo"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "Mwalimu anasema Simameni; wanafunzi wanasimama. Mrejesho ni upi?",
+       "hint": "Angalia mpokeaji alifanya nini baada ya kupokea ujumbe, kisha uchague kinachofaa.",
+       "kind": "choice",
+       "options": [
+        "Jibu",
+        "Swali",
+        "Kitendo"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "Daktari anamweleza mgonjwa jinsi ya kumeza dawa; mgonjwa anauliza swali. Mrejesho ni upi?",
+       "hint": "Angalia mpokeaji alifanya nini baada ya kupokea ujumbe, kisha uchague kinachofaa.",
+       "kind": "choice",
+       "options": [
+        "Jibu",
+        "Swali",
+        "Kitendo"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 749.58,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 788.15,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 794.82,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 797.9,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 801.63,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mrejesho ni jibu, swali au kitendo?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Tukio la kwanza: shangazi anajibu, kwa hiyo mrejesho ni jibu.",
+      "La tatu: wanafunzi wanasimama, kwa hiyo ni kitendo.",
+      "La nne: mgonjwa anauliza, kwa hiyo ni swali.",
+      "Sasa tiketi yako ya kutoka: maswali matano mafupi.",
+      "Jibu maswali yote matano peke yako."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "1. Mawasiliano ni nini?",
+       "kind": "choice",
+       "options": [
+        "Kutuma ujumbe tu, bila kujali kama umeeleweka",
+        "Kupashana habari kwa njia mbalimbali, na mpokeaji akaelewa ujumbe",
+        "Kuzungumza kwa sauti kubwa darasani"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "2. Ni vipi vipengele vitano vya mawasiliano?",
+       "kind": "choice",
+       "options": [
+        "Mtumaji, ujumbe, kelele, mpokeaji, mwalimu",
+        "Mwandishi, kitabu, njia, msomaji, kelele",
+        "Mtumaji, ujumbe, njia, mpokeaji, mrejesho"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-3",
+       "prompt": "3. Katika tangazo la redio, njia ni ipi na mpokeaji ni nani?",
+       "kind": "choice",
+       "options": [
+        "Njia: redio; mpokeaji: wasikilizaji",
+        "Njia: mtangazaji; mpokeaji: redio",
+        "Njia: wasikilizaji; mpokeaji: tangazo"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-4",
+       "prompt": "4. Kwa nini mrejesho ni muhimu?",
+       "kind": "choice",
+       "options": [
+        "Unafanya ujumbe uwe mrefu zaidi",
+        "Unamzuia mpokeaji kusikia ujumbe",
+        "Unamwonyesha mtumaji kama ujumbe umeeleweka"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-5",
+       "prompt": "5. Kisa cha Baraka: ni kipengele kipi kilichoshindwa, na ungerekebisha vipi?",
+       "kind": "write",
+       "model": "Kilichoshindwa ni mrejesho, kwa sababu mama hakujibu. Hatua mbili: kumpigia mama simu au kumwomba ajibu, na kutaja saa na kituo cha kufika kwenye ujumbe.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 826.96,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 842.72,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Hizi ni majibu.",
+      "Mawasiliano ni kupashana habari kwa njia mbalimbali, na mpokeaji akaelewa ujumbe.",
+      "Vipengele ni mtumaji, ujumbe, njia, mpokeaji na mrejesho.",
+      "Njia ni redio, na mpokeaji ni wasikilizaji.",
+      "Mrejesho humwonyesha mtumaji kama ujumbe umeeleweka.",
+      "Swali la tano ni kisa cha Baraka.",
+      "Kilichoshindwa ni mrejesho.",
+      "Kazi ya nyumbani: andika tukio moja la mawasiliano lililotokea nyumbani jana, na ubainishe vipengele vyake vitano.",
+      "Sasa turudi kwenye swali elekezi la leo.",
+      "Fikiri kidogo.",
+      "Mawasiliano hufanikiwa lini, na hushindwa lini?",
+      "Jibu kwa sentensi moja."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "Jibu langu",
+       "context": "Mawasiliano hufanikiwa lini na hushindwa lini?",
+       "kind": "write",
+       "model": "Mawasiliano hufanikiwa pale mpokeaji anapoelewa ujumbe na kutoa mrejesho. Hushindwa pale kunapokuwa na kelele, lugha isiyoeleweka, njia mbovu, au kukosa mrejesho.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 852.39,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 852.44,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 855.19,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 864.74,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 871.02,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 874.88,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 882.03,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 889.27,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mawasiliano hufanikiwa lini na hushindwa lini?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Mawasiliano hufanikiwa pale mpokeaji anapoelewa ujumbe na kutoa mrejesho.",
+      "Hushindwa pale kukiwa na kelele, lugha isiyoeleweka, njia mbovu, au kukosa mrejesho.",
+      "Asante kwa kufanya kazi vizuri.",
+      "Tuonane kipindi kijacho."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 917.48,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 917.63,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "ZaQxVyULOyY",
+   "start": 0,
+   "title": "▶ Maana ya mawasiliano: Kiswahili Kidato cha Kwanza (YouTube)",
+   "url": "https://www.youtube.com/watch?v=ZaQxVyULOyY"
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Redio (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Radios",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Wanafunzi darasani, Tanzania (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom_Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

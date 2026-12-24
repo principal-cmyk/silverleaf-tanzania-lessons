@@ -1,0 +1,1409 @@
+{
+ "format": 1,
+ "code": "kiswahili-L004",
+ "legacyId": "Kiswahili L004",
+ "title": "Kiswahili kama kielelezo cha utaifa na utambulisho wa Mtanzania",
+ "subject": "Kiswahili",
+ "term": 1,
+ "week": 2,
+ "minutes": 18,
+ "lang": "sw",
+ "about": "Maana ya utaifa na utambulisho, na jinsi Kiswahili kinavyounganisha Watanzania wa makabila mengi na kinavyotambulika nje ya nchi.",
+ "start": {
+  "kicker": "Form One Kiswahili",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Maana ya utaifa na utambulisho, na jinsi Kiswahili kinavyounganisha Watanzania wa makabila mengi na kinavyotambulika nje ya nchi. About 18 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza. Utasoma mahojiano yaliyo kwenye ukurasa wa tisa hadi wa kumi na moja.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1079.73
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 18,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Karibu kwenye somo la Kiswahili Kidato cha Kwanza.",
+      "Leo tunajifunza jinsi Kiswahili kinavyoonyesha utaifa na utambulisho wa Mtanzania.",
+      "Utahitaji daftari, kalamu, na Kitabu chako cha Mwanafunzi cha Kiswahili.",
+      "Video itakaposimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Somo hili lina hatua tano:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Kwanza utafikiri kuhusu maandishi ya kanga, kisha utasoma mahojiano kwenye kitabu chako.",
+      "Baadaye utajifunza maana ya utaifa na utambulisho, utapanga hoja, na utajibu tiketi ya kutoka.",
+      "Kwenye skrini kuna swali elekezi la leo.",
+      "Tutalirudia mwishoni."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.79,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 62.01,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Mwisho wa somo hili, utajua maana ya utaifa na ya utambulisho.",
+      "Utajua kwa nini Kiswahili kinaunganisha Watanzania wote bila kupendelea kabila lolote.",
+      "Utajua pia alama nyingine za utaifa, na siku ambayo dunia huadhimisha Kiswahili.",
+      "Utaweza kueleza tofauti kati ya utaifa na utambulisho, na kutaja njia nne ambazo Kiswahili kinaunganisha Watanzania.",
+      "Utaweza pia kuandika hoja tatu zenye ushahidi.",
+      "Swali kuu la mwisho liko kwenye skrini.",
+      "Tuanze kwa kufikiri.",
+      "Kanga ni vazi tunalolijua sote, na mara nyingi lina maandishi.",
+      "Kwenye skrini kuna maandishi ya kanga moja:",
+      "Mama ni nguzo ya familia.",
+      "Maandishi haya yameandikwa kwa Kiswahili.",
+      "Hayakuandikwa kwa lugha ya kabila lolote.",
+      "Fikiri kidogo.",
+      "Kwa nini maandishi ya kanga huandikwa kwa Kiswahili, na si kwa lugha ya kabila moja?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "Kwa nini maandishi ya kanga huandikwa kwa Kiswahili, si kwa lugha ya kabila moja?",
+       "kind": "write",
+       "model": "Kiswahili ni lugha ya taifa inayoeleweka na Watanzania wote; lugha ya kabila moja ingeeleweka na watu wachache tu.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 62.49,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 106.08,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 124.11,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Maandishi ya kanga na lugha"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Kiswahili ni lugha ya taifa inayoeleweka na Watanzania wote.",
+      "Lugha ya kabila moja ingeeleweka na watu wachache tu.",
+      "Wazo hili ndilo tutakalolichunguza leo.",
+      "Sasa swali la haraka kuhusu neno muhimu la somo hili.",
+      "Fikiri kidogo.",
+      "Utambulisho ni nini?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Utambulisho ni nini?",
+       "hint": "Fikiri kwa nini kila mtu ana jina na kila nchi ina bendera. Vinatusaidia kufanya nini?",
+       "kind": "choice",
+       "options": [
+        "Hali ya watu wa nchi moja kujiona kitu kimoja",
+        "Kile kinachoonyesha sisi ni akina nani",
+        "Lugha ya kabila moja pekee",
+        "Mkutano wa viongozi wa nchi"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 145.77,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 145.92,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 161.98,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Maana ya utambulisho"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Utambulisho ni kile kinachoonyesha sisi ni akina nani, kama jina, bendera na lugha.",
+      "Hili ndilo swali elekezi la leo:",
+      "Kiswahili kinatufanyaje kuwa taifa moja?",
+      "Mwisho wa somo utaweza kulijibu.",
+      "Sasa tunachunguza.",
+      "Fungua Kitabu chako cha Mwanafunzi cha Kiswahili.",
+      "Soma mahojiano ya mwandishi wa habari na mwalimu wa Kiswahili, yanayoitwa Umuhimu wa kujifunza Kiswahili.",
+      "Yanaanzia chini ya ukurasa wa tisa, na kuendelea hadi ukurasa wa kumi na moja.",
+      "Unaposoma, jaza daftarini jedwali lenye safu mbili: hoja, na ushahidi wake kutoka kwenye mahojiano.",
+      "Simamisha video, usome.",
+      "Ukimaliza, endelea na ujibu.",
+      "Jibu maswali matatu kwa kutumia kurasa ulizosoma.",
+      "Kwanza, Tanzania ina watu zaidi ya milioni ngapi?",
+      "Pili, Kiswahili kilitumikaje wakati wa kupigania uhuru?",
+      "Tatu, ni nchi zipi zimekuwa zikihitaji wataalamu wa Kiswahili kwenda kukifundisha?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Kulingana na mwalimu, Tanzania ina watu zaidi ya milioni ngapi?",
+       "hint": "Rudi kwenye ukurasa wa kumi na wa kumi na moja wa kitabu. Tafuta sehemu inayotaja idadi ya watu, sehemu inayozungumzia kupigania uhuru, na sehemu inayotaja nchi za nje.",
+       "kind": "choice",
+       "options": [
+        "Zaidi ya milioni arobaini",
+        "Zaidi ya milioni hamsini",
+        "Zaidi ya milioni sitini",
+        "Zaidi ya milioni themanini"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Kulingana na mwalimu, Kiswahili kilitumikaje wakati wa kupigania uhuru?",
+       "hint": "Rudi kwenye ukurasa wa kumi na wa kumi na moja wa kitabu. Tafuta sehemu inayotaja idadi ya watu, sehemu inayozungumzia kupigania uhuru, na sehemu inayotaja nchi za nje.",
+       "kind": "choice",
+       "options": [
+        "Kama lugha ya mahakama tu",
+        "Kama chombo muhimu cha umoja na mawasiliano",
+        "Hakikutumika kabisa",
+        "Kama lugha ya biashara ya nje tu"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "Kulingana na mwalimu, ni nchi zipi zimekuwa zikihitaji wataalamu wa Kiswahili kwenda kukifundisha?",
+       "hint": "Rudi kwenye ukurasa wa kumi na wa kumi na moja wa kitabu. Tafuta sehemu inayotaja idadi ya watu, sehemu inayozungumzia kupigania uhuru, na sehemu inayotaja nchi za nje.",
+       "kind": "choice",
+       "options": [
+        "Kenya, Uganda na Rwanda",
+        "Misri, Libya na Algeria",
+        "Ghana, Mali na Senegal",
+        "Afrika Kusini, Nigeria na Sudani Kusini"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 175.26,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 175.41,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 184.17,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 192.57,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 197.39,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Kiswahili, Kitabu cha Mwanafunzi, Kidato cha Kwanza",
+       "where": "Open your textbook at pages 9–11. Read them, then answer below.",
+       "look": "Soma mahojiano ya mwandishi wa habari na mwalimu wa Kiswahili, yenye kichwa Umuhimu wa kujifunza Kiswahili. Yanaanzia chini ya ukurasa wa 9 na kuendelea hadi ukurasa wa 11. Unaposoma, jaza daftarini jedwali lenye safu mbili: hoja, na ushahidi wake kutoka kwenye mahojiano.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu: mahojiano ya Kiswahili"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Mwalimu alisema Tanzania ina watu zaidi ya milioni sitini, wenye makabila tofauti.",
+      "Wakati wa kupigania uhuru, Kiswahili kilikuwa chombo muhimu cha umoja na mawasiliano.",
+      "Nchi za Afrika Kusini, Nigeria na Sudani Kusini zimekuwa zikihitaji wataalamu wa Kiswahili kwenda kukifundisha.",
+      "Sasa tutumie ulichosoma kujaza jedwali.",
+      "Fikiri kidogo.",
+      "Andika hoja moja kuhusu umuhimu wa Kiswahili, na ushahidi wake kutoka kwenye mahojiano."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Andika hoja moja kuhusu umuhimu wa Kiswahili uliyoipata kwenye mahojiano.",
+       "kind": "write",
+       "model": "Mfano: Kiswahili kinaunganisha Watanzania wenye makabila tofauti.",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Andika ushahidi wa hoja hiyo kutoka kwenye mahojiano.",
+       "kind": "write",
+       "model": "Mfano: Tanzania ina watu zaidi ya milioni sitini wenye makabila tofauti, lakini wanaunganishwa na Kiswahili katika mawasiliano yao.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 263.53,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Hoja na ushahidi kutoka mahojiano"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "Linganisha jibu lako na jedwali hili.",
+      "Hoja ya kwanza:",
+      "Kiswahili kinaunganisha Watanzania wenye lugha nyingi.",
+      "Ushahidi ni kwamba wanafunzi wa makabila tofauti wanaelewana darasani.",
+      "Hoja ya pili: ni lugha ya kufundishia shule za msingi.",
+      "Ushahidi ni kwamba watoto wote wa msingi wanafundishwa kwa Kiswahili.",
+      "Hoja ya tatu: kinafundishwa nje ya nchi.",
+      "Ushahidi ni kwamba vyuo vya nje vinafundisha Kiswahili.",
+      "Hoja ya nne: ni lugha rasmi ya SADC na ya Umoja wa Afrika.",
+      "Ushahidi ni kwamba mikutano ya SADC na ya Umoja wa Afrika hutumia Kiswahili."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 308.92,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 309.07,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 328.53,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 339.7,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 351.19,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 363.86,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Hapa kuna vyanzo vya ziada: kanga yenye picha ya Mwalimu Nyerere, picha ya Mwalimu Julius Nyerere, na mahojiano ya kitabu chako.",
+      "Mwalimu Nyerere alitafsiri tamthilia za Shakespeare kwa Kiswahili, na alikitumia kuunganisha taifa.",
+      "Viungo viko chini ya video.",
+      "Sasa tunafafanua."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 364.34,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 388.68,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Haya ni maneno mapya, na tafsiri yake ya Kiingereza kwenye mabano.",
+      "Utaifa.",
+      "Sema kwa sauti mara mbili.",
+      "Utambulisho.",
+      "Sema kwa sauti mara mbili.",
+      "Umoja.",
+      "Sema kwa sauti mara mbili.",
+      "Kielelezo.",
+      "Sema kwa sauti mara mbili.",
+      "Lugha rasmi.",
+      "Sema kwa sauti mara mbili.",
+      "Maana ya maneno haya tutaiona sasa.",
+      "Maneno mawili yanafanana, lakini si sawa: utaifa na utambulisho.",
+      "Fikiri kidogo.",
+      "Eleza kwa maneno yako tofauti kati ya utaifa na utambulisho."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s08-C5-1",
+       "prompt": "Eleza kwa maneno yako tofauti kati ya utaifa na utambulisho.",
+       "kind": "write",
+       "model": "Utaifa ni hali ya watu wa nchi moja kujiona kuwa kitu kimoja. Utambulisho ni kile kinachoonyesha sisi ni akina nani, kama jina, bendera, wimbo na lugha.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 392.07,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 397.81,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 407.96,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 418.71,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 429.04,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 439.3,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 453.51,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Tofauti ya utaifa na utambulisho"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Utaifa ni hali ya watu wa nchi moja kujiona kuwa kitu kimoja.",
+      "Utambulisho ni kile kinachoonyesha sisi ni akina nani, kama jina, bendera, wimbo na lugha.",
+      "Lugha ni sehemu ya utambulisho wetu, kama jina na bendera.",
+      "Alama nyingine za utaifa ni bendera, wimbo wa taifa, Mwenge wa Uhuru na nembo ya taifa.",
+      "Kiswahili ni alama hai, inayotumika kila siku.",
+      "Kielelezo ni alama au mfano.",
+      "Kwa hiyo Kiswahili ni kielelezo cha utaifa na utambulisho wa Mtanzania.",
+      "Sasa tuone kwa nini Kiswahili ni muhimu.",
+      "Sababu ziko za aina mbili: za ndani ya Tanzania, na za kimataifa.",
+      "Ndani ya Tanzania, Kiswahili kinaunganisha Watanzania wa makabila zaidi ya mia moja na ishirini.",
+      "Kimataifa, kinafundishwa nje ya nchi.",
+      "Ni lugha ya kufundishia shule za msingi.",
+      "Kimataifa, ni lugha rasmi ya SADC.",
+      "Ni lugha ya Bunge na serikali.",
+      "Kimataifa, kinatumika katika Umoja wa Afrika.",
+      "Mwisho, tarehe saba Julai ni Siku ya Kiswahili Duniani, kwa uamuzi wa UNESCO.",
+      "Sasa tufikirie swali hili.",
+      "Tanzania ina makabila mengi, na kila kabila lina lugha yake.",
+      "Fikiri kidogo.",
+      "Kama Tanzania ingechagua lugha ya kabila moja kuwa lugha ya taifa, makabila mengine yangejisikiaje?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s09-C6-1",
+       "prompt": "Kama Tanzania ingechagua lugha ya kabila moja kuwa lugha ya taifa, makabila mengine yangejisikiaje?",
+       "hint": "Fikiria darasa ambalo lugha ya mwanafunzi mmoja tu ndiyo inayotumika shuleni. Wengine wangehisije?",
+       "kind": "choice",
+       "options": [
+        "Yangefurahi na kuungana zaidi",
+        "Yangejiona yametengwa",
+        "Yangehama nchi",
+        "Yasingejali kabisa"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 469.9,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 470.05,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 483.62,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 510.33,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 521.94,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 536.98,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 544.51,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 552.57,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 560.14,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Lugha ya kabila moja kuwa lugha ya taifa"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Wengine wangejiona wametengwa, kwa sababu lugha yao ingeachwa nje.",
+      "Kiswahili hakipendelei kabila lolote, kwa hiyo ni lugha ya wote.",
+      "Na hili ni muhimu, kwa sababu Tanzania ina makabila zaidi ya mia moja na ishirini.",
+      "Sasa swali la kwanza la kuhakiki uelewa.",
+      "Fikiri kidogo.",
+      "Taja njia mbili ambazo Kiswahili kinatumika rasmi Tanzania."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s10-C7-1",
+       "prompt": "Ni njia zipi mbili Kiswahili kinatumika rasmi Tanzania?",
+       "hint": "Rasmi ni kinyume cha mazungumzo ya kawaida na marafiki. Fikiri kuhusu kazi za serikali na za elimu.",
+       "kind": "choice",
+       "options": [
+        "Kwenye sherehe na michezo ya mtaani",
+        "Kwenye simu na ujumbe wa marafiki",
+        "Bungeni na kufundishia shule za msingi",
+        "Kwenye nyimbo na mazungumzo ya nyumbani"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 584.18,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 584.33,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 590.93,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 596.78,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 603.65,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Matumizi rasmi ya Kiswahili"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Kiswahili kinatumika rasmi Bungeni, kama lugha ya kufundishia shule za msingi, kwenye mahakama za mwanzo, na kwenye matangazo ya serikali.",
+      "Sasa dai moja.",
+      "Soma kwa makini, kisha uamue.",
+      "Fikiri kidogo.",
+      "Je, dai lililo kwenye skrini ni sahihi?",
+      "Na sababu yake ni ipi?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "Je, dai hili ni sahihi? Kuzungumza Kiswahili kunamaanisha kuacha lugha ya kabila lako.",
+       "hint": "Fikiria mwanafunzi anayezungumza lugha ya kabila lake nyumbani na Kiswahili shuleni. Nini kinatokea kwa lugha yake ya nyumbani?",
+       "kind": "choice",
+       "options": [
+        "Ni sahihi, kwa sababu lugha mbili haziwezi kutumika pamoja",
+        "Si sahihi, kwa sababu mtu anaweza kudumisha lugha ya nyumbani na kutumia Kiswahili kama lugha ya pamoja",
+        "Ni sahihi, kwa sababu Kiswahili kinachukua nafasi ya lugha za makabila",
+        "Si sahihi, kwa sababu Kiswahili hakitumiki shuleni"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 620.43,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 620.58,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 632.81,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Dai kuhusu Kiswahili na lugha ya kabila"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Dai hili si sahihi.",
+      "Mtu anaweza kudumisha lugha ya nyumbani, na kutumia Kiswahili kama lugha ya pamoja.",
+      "Hili ni swali la mtindo wa mtihani wa taifa.",
+      "Fikiri kidogo.",
+      "Chagua mambo mawili yanayothibitisha kuwa Kiswahili ni kielelezo cha utambulisho wa Mtanzania kimataifa."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "Ni mambo yapi mawili yanayothibitisha kuwa Kiswahili ni kielelezo cha utambulisho wa Mtanzania kimataifa?",
+       "hint": "Kimataifa maana yake ni nje ya Tanzania. Kumbuka upande wa Kimataifa kwenye slaidi ya sababu za umuhimu wa Kiswahili.",
+       "kind": "choice",
+       "options": [
+        "Kinatumika Bungeni na kufundishia shule za msingi",
+        "Kina siku yake ya dunia kila mwaka, na ni lugha rasmi ya SADC",
+        "Kinatumika kwenye kanga na sokoni",
+        "Kinatumika kwenye redio ya taifa na matangazo ya serikali"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 652.3,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 652.45,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 661.86,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Kiswahili kimataifa"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Kiswahili ni lugha rasmi ya SADC, na kinatumika katika Umoja wa Afrika.",
+      "Pia kuna Siku ya Kiswahili Duniani ya UNESCO, tarehe saba Julai.",
+      "Na kinafundishwa vyuo vya nje.",
+      "Sasa tunapanua.",
+      "Kwenye skrini kuna hoja nne.",
+      "Zisome kwa makini.",
+      "Fikiri kidogo.",
+      "Panga kila hoja: ni ya ndani ya Tanzania, au ya kimataifa?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "Kinatumika Bungeni",
+       "context": "Ndani ya Tanzania au kimataifa",
+       "hint": "Jiulize kwa kila hoja: je, linahusu Tanzania peke yake, au pia nchi nyingine na mashirika ya dunia?",
+       "kind": "choice",
+       "options": [
+        "Hutumika ndani ya Tanzania",
+        "Hutambuliwa kimataifa"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C10-2",
+       "prompt": "Lugha rasmi ya SADC",
+       "context": "Ndani ya Tanzania au kimataifa",
+       "hint": "Jiulize kwa kila hoja: je, linahusu Tanzania peke yake, au pia nchi nyingine na mashirika ya dunia?",
+       "kind": "choice",
+       "options": [
+        "Hutumika ndani ya Tanzania",
+        "Hutambuliwa kimataifa"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C10-3",
+       "prompt": "Kinaunganisha makabila 120+",
+       "context": "Ndani ya Tanzania au kimataifa",
+       "hint": "Jiulize kwa kila hoja: je, linahusu Tanzania peke yake, au pia nchi nyingine na mashirika ya dunia?",
+       "kind": "choice",
+       "options": [
+        "Hutumika ndani ya Tanzania",
+        "Hutambuliwa kimataifa"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C10-4",
+       "prompt": "Siku ya Kiswahili Duniani",
+       "context": "Ndani ya Tanzania au kimataifa",
+       "hint": "Jiulize kwa kila hoja: je, linahusu Tanzania peke yake, au pia nchi nyingine na mashirika ya dunia?",
+       "kind": "choice",
+       "options": [
+        "Hutumika ndani ya Tanzania",
+        "Hutambuliwa kimataifa"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 682.73,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 682.88,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 700.02,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Ndani ya Tanzania au kimataifa"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Kutumika Bungeni ni jambo la ndani ya Tanzania.",
+      "Kuwa lugha rasmi ya SADC ni jambo la kimataifa.",
+      "Kuunganisha makabila mengi ni jambo la ndani ya Tanzania.",
+      "Na Siku ya Kiswahili Duniani ni ya kimataifa.",
+      "Sasa mzunguko wa pili.",
+      "Hoja nzuri inahitaji ushahidi wenye nguvu.",
+      "Tazama mfano.",
+      "Hoja ni hii:",
+      "Kiswahili kinaunganisha makabila zaidi ya mia moja na ishirini.",
+      "Ushahidi ni kwamba wanafunzi wa makabila tofauti darasani mwetu wanaelewana.",
+      "Kwa nini una nguvu?",
+      "Kwa sababu ushahidi unaonekana na kila mtu, na unahusu maisha yetu.",
+      "Sasa chagua ushahidi wenye nguvu kwa hoja nyingine.",
+      "Fikiri kidogo.",
+      "Hoja ni kwamba Kiswahili ni lugha ya Bunge na serikali.",
+      "Ni ushahidi upi una nguvu zaidi?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "Hoja: Kiswahili ni lugha ya Bunge na serikali. Ni ushahidi upi una nguvu zaidi?",
+       "hint": "Tazama sehemu ya Kwa nini ina nguvu kwenye skrini. Chagua ushahidi unaoendana nayo.",
+       "kind": "choice",
+       "options": [
+        "Nadhani Kiswahili ni lugha nzuri sana",
+        "Watu wengi wanakipenda Kiswahili",
+        "Sheria na matangazo ya serikali hutolewa kwa Kiswahili",
+        "Rafiki yangu alisema ni hivyo"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 719.36,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 740.01,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 750.23,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 758.33,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 764.75,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Ushahidi wenye nguvu"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Ushahidi wenye nguvu ni kwamba sheria na matangazo ya serikali hutolewa kwa Kiswahili.",
+      "Kila mtu anaweza kuuona, na unahusu maisha yetu.",
+      "Maoni ya mtu mmoja hayana nguvu, kwa sababu wengine hawawezi kuyathibitisha.",
+      "Sasa swali kuu la somo la leo.",
+      "Soma kauli iliyo kwenye skrini.",
+      "Unaweza kutumia kitabu chako.",
+      "Fikiri kidogo.",
+      "Je, unakubali au unakataa kauli hii?",
+      "Toa hoja tatu zenye ushahidi."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "Kauli: Bila Kiswahili, Tanzania isingekuwa taifa moja. Je, unakubali au unakataa?",
+       "kind": "choice",
+       "options": [
+        "Nakubali",
+        "Nakataa"
+       ],
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "reflect"
+      },
+      {
+       "id": "s15-C12-2",
+       "prompt": "Hoja ya kwanza na ushahidi wake",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C12-3",
+       "prompt": "Hoja ya pili na ushahidi wake",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C12-4",
+       "prompt": "Hoja ya tatu na ushahidi wake",
+       "kind": "write",
+       "model": "Mfano: Ninakubali kauli hii. Kwanza, Kiswahili kinaunganisha makabila zaidi ya 120; wanafunzi wa makabila tofauti darasani mwetu wanaelewana. Pili, ni lugha ya Bunge na serikali; sheria na matangazo hutolewa kwa Kiswahili. Tatu, kinatutambulisha duniani; UNESCO imetenga tarehe 7 Julai kuwa Siku ya Kiswahili Duniani.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 794.52,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 815.58,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Swali kuu: kubali au kataa kauli"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Sasa hakiki jibu lako.",
+      "Je, ulisema wazi kama unakubali au unakataa?",
+      "Je, ulitoa hoja tatu?",
+      "Je, kila hoja ina ushahidi?",
+      "Tazama jibu la mfano.",
+      "Ninakubali kauli hii, kwa sababu tatu.",
+      "Kwanza, Kiswahili kinaunganisha makabila zaidi ya mia moja na ishirini.",
+      "Kwa mfano, wanafunzi wa makabila tofauti darasani mwetu wanaelewana.",
+      "Pili, ni lugha ya Bunge na serikali.",
+      "Sheria na matangazo hutolewa kwa Kiswahili.",
+      "Tatu, kinatutambulisha duniani.",
+      "UNESCO imetenga tarehe saba Julai kuwa Siku ya Kiswahili Duniani.",
+      "Jibu lako lilikuwa na mambo mangapi kati ya hayo matatu?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "Jibu langu lilikuwa na mambo mangapi kati ya matatu: nimesema nakubali au nakataa, nimetoa hoja tatu, na kila hoja ina ushahidi?",
+       "kind": "choice",
+       "options": [
+        "Matatu yote",
+        "Mawili",
+        "Moja",
+        "Bado hakuna"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 840.76,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 840.91,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 849.93,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 852.62,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Linganisha jibu lako na la mfano"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Kama ulikosa jambo, sasa unalo kwa wakati ujao.",
+      "Sasa mazoezi ya kujitegemea.",
+      "Hoja nane ziko kwenye skrini.",
+      "Nne za kwanza ulishazipanga.",
+      "Sasa soma nne za mwisho, kuanzia ya tano hadi ya nane.",
+      "Fikiri kidogo.",
+      "Panga hoja ya tano, ya sita, ya saba na ya nane: kila moja ni ya ndani ya Tanzania, au ya kimataifa?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "5. Lugha ya kufundishia shule za msingi",
+       "hint": "Tumia jinsi ulivyopanga hoja nne za kwanza. Jiulize kwa kila hoja: ni ya ndani ya Tanzania tu, au pia nje ya nchi?",
+       "kind": "choice",
+       "options": [
+        "Hutambuliwa kimataifa",
+        "Hutumika ndani ya Tanzania"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C14-2",
+       "prompt": "6. Kinafundishwa vyuo vikuu vya nje",
+       "hint": "Tumia jinsi ulivyopanga hoja nne za kwanza. Jiulize kwa kila hoja: ni ya ndani ya Tanzania tu, au pia nje ya nchi?",
+       "kind": "choice",
+       "options": [
+        "Hutambuliwa kimataifa",
+        "Hutumika ndani ya Tanzania"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C14-3",
+       "prompt": "7. Matangazo ya serikali na redio ya taifa",
+       "hint": "Tumia jinsi ulivyopanga hoja nne za kwanza. Jiulize kwa kila hoja: ni ya ndani ya Tanzania tu, au pia nje ya nchi?",
+       "kind": "choice",
+       "options": [
+        "Hutambuliwa kimataifa",
+        "Hutumika ndani ya Tanzania"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C14-4",
+       "prompt": "8. Kinatumika Umoja wa Afrika",
+       "hint": "Tumia jinsi ulivyopanga hoja nne za kwanza. Jiulize kwa kila hoja: ni ya ndani ya Tanzania tu, au pia nje ya nchi?",
+       "kind": "choice",
+       "options": [
+        "Hutambuliwa kimataifa",
+        "Hutumika ndani ya Tanzania"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 901.53,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 906.89,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Panga hoja za mazoezi"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Kuwa lugha ya kufundishia shule za msingi ni jambo la ndani ya Tanzania.",
+      "Kufundishwa vyuo vikuu vya nje ni jambo la kimataifa.",
+      "Matangazo ya serikali na redio ya taifa ni ya ndani ya Tanzania.",
+      "Na kutumika katika Umoja wa Afrika ni jambo la kimataifa.",
+      "Ukipata muda, panga hoja zote nane daftarini.",
+      "Sasa tiketi ya kutoka.",
+      "Jibu maswali matano peke yako.",
+      "Kisha utaona majibu.",
+      "Jibu maswali matano yaliyo kwenye skrini."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s18-C15-1",
+       "prompt": "1. Utaifa ni nini?",
+       "kind": "choice",
+       "options": [
+        "Kile kinachoonyesha sisi ni akina nani",
+        "Hali ya watu wa nchi moja kujiona kuwa kitu kimoja",
+        "Lugha ya kabila moja",
+        "Idadi ya makabila ya nchi"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-2",
+       "prompt": "2. Kwa nini Kiswahili hakipendelei kabila lolote Tanzania?",
+       "kind": "choice",
+       "options": [
+        "Ni lugha ya kabila kubwa zaidi tu",
+        "Hakifundishwi shuleni",
+        "Si lugha ya kabila moja; kila mtu anakijua kama lugha ya pamoja",
+        "Kinatumika nje ya nchi tu"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-3",
+       "prompt": "3. Taja jumuiya moja ya kimataifa inayotumia Kiswahili.",
+       "kind": "text",
+       "a": "\\bsadc\\b|\\beac\\b|\\bau\\b|umoja\\s+wa\\s+afri[ck]a|afri[ck]a\\s+mashariki|maendeleo\\s+(ya\\s+)?kusini",
+       "eg": "SADC, Umoja wa Afrika au Jumuiya ya Afrika Mashariki (yoyote).",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-4",
+       "prompt": "4. Siku ya Kiswahili Duniani ni tarehe ngapi?",
+       "kind": "choice",
+       "options": [
+        "Tarehe 9 Desemba",
+        "Tarehe 1 Mei",
+        "Tarehe 12 Januari",
+        "Tarehe 7 Julai"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-5",
+       "prompt": "5. Jibu Swali Kuu kwa hoja mbili: bila Kiswahili, Tanzania isingekuwa taifa moja. Unakubali au unakataa?",
+       "kind": "write",
+       "model": "Hoja mbili zenye ushahidi, kwa mfano: kinatumika Bungeni na shuleni; kinaunganisha makabila zaidi ya 120.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 937.04,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 964.66,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Hakiki majibu yako.",
+      "Swali la kwanza.",
+      "Utaifa ni hali ya watu wa nchi moja kujiona kuwa kitu kimoja.",
+      "Swali la pili.",
+      "Kiswahili si lugha ya kabila moja, na kila mtu anakijua kama lugha ya pamoja.",
+      "Swali la tatu.",
+      "Jumuiya yoyote kati ya SADC, Umoja wa Afrika au Jumuiya ya Afrika Mashariki inakubalika.",
+      "Swali la nne.",
+      "Siku ya Kiswahili Duniani ni tarehe saba Julai.",
+      "Swali la tano.",
+      "Hoja mbili zenye ushahidi zinakubalika, kama kinatumika Bungeni na shuleni, au kinaunganisha makabila mengi.",
+      "Hongera.",
+      "Kazi ya nyumbani ni hii: muulize mtu mzima mmoja jinsi Kiswahili kilivyomsaidia maishani.",
+      "Kisha andika jibu lake kwa sentensi tatu.",
+      "Sasa turudi kwenye swali elekezi.",
+      "Fikiri kidogo.",
+      "Kiswahili kinatufanyaje kuwa taifa moja?",
+      "Jibu kwa sentensi moja."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s19-C16-1",
+       "prompt": "Kiswahili kinatufanyaje kuwa taifa moja? Jibu kwa sentensi moja.",
+       "kind": "write",
+       "model": "Kiswahili kinaunganisha Watanzania wa makabila mengi, hakipendelei kabila lolote, na kinatutambulisha ndani na nje ya nchi.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 979.35,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 979.4,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 982.82,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 990.51,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 1000.1,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 1011.48,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 1018.16,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 1030.39,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 1045.61,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Swali elekezi la leo"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "Kiswahili kinaunganisha Watanzania wa makabila mengi, hakipendelei kabila lolote, na kinatutambulisha ndani na nje ya nchi.",
+      "Asante kwa kujifunza.",
+      "Tutaonana kwenye somo lijalo."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1062.44,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picha: Kanga yenye picha ya Mwalimu Nyerere",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanga_memorialising_Julius_Nyerere.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Mwalimu Julius Nyerere",
+   "url": "https://commons.wikimedia.org/wiki/File:Julius_Nyerere.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "video",
+   "id": "BW-qGikLSJo",
+   "start": 0,
+   "title": "▶ Hadhi ya lugha: lugha ya taifa, sifa na majukumu yake",
+   "url": "https://www.youtube.com/watch?v=BW-qGikLSJo"
+  }
+ ],
+ "vocab": []
+}

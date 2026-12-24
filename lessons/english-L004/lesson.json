@@ -1,0 +1,1473 @@
+{
+ "format": 1,
+ "code": "english-L004",
+ "legacyId": "English L004",
+ "title": "Browsers and search engines",
+ "subject": "English",
+ "term": 1,
+ "week": 2,
+ "minutes": 13,
+ "lang": "en",
+ "about": "What a web browser is, what a search engine is, and how they work together.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What a web browser is, what a search engine is, and how they work together. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a video of about a minute.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 762.38
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we ask: what is the difference between a web browser and a search engine?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a part of your book and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a screen, decide which pictures show a browser and which show a search engine, learn the meanings, and practise the four steps for finding information.",
+      "Keep one question in mind.",
+      "What is the difference between a web browser and a search engine?",
+      "By the end, you will know what a web browser is, and what a search engine is, with an example of each.",
+      "You will name the address bar and the search box, and explain step by step how a browser and a search engine work together to find information.",
+      "You will also explain the difference in one sentence.",
+      "Look at this screen: a window, and a page inside the window.",
+      "How many different programs can you see here?",
+      "One, two or three?",
+      "Make a guess.",
+      "How many different programs can you see on this screen?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "How many different programs can you see on this screen?",
+       "hint": "Think about the window, and about the page inside the window.",
+       "kind": "choice",
+       "options": [
+        "One program",
+        "Two programs",
+        "Three programs"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.54,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 55.17,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 74.68,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "How many programs?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "There are two.",
+      "The window is the browser.",
+      "And the page inside the window is the search engine.",
+      "Here is a sentence to remember:",
+      "A browser opens websites; a search engine finds them.",
+      "Now say it aloud, twice.",
+      "Have you used Google before?",
+      "Think about it.",
+      "Yes or no, both answers are fine.",
+      "Many people have used Google.",
+      "Today you will learn exactly what it is."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 91.69,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 91.84,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 96.08,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 100.17,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 127.3,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 134.04,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Look at the four screenshots.",
+      "Find every part you recognise.",
+      "Then decide: which pictures show a browser, and which show a search engine?",
+      "Say B or S for each picture.",
+      "Think for a moment.",
+      "Is picture one, the Chrome window, a browser or a search engine?",
+      "And picture three, the Google search page?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Picture 1, the Chrome window",
+       "context": "Browser or search engine?",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Picture 3, the Google search page",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 134.37,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Browser or search engine?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Pictures one and two, the Chrome and Firefox windows, are browsers.",
+      "Pictures three and four, the Google and Bing search pages, are search engines.",
+      "Now think: where do you type a website address?",
+      "And where do you type a question?",
+      "Think for a moment.",
+      "Where do you type a website address?",
+      "And where do you type a question?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "A website address",
+       "context": "Where do you type?",
+       "hint": "Think about the long bar at the top, and the box in the middle of the page.",
+       "kind": "choice",
+       "options": [
+        "In the browser’s address bar",
+        "In the search engine’s search box"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "A question",
+       "context": "Where do you type?",
+       "hint": "Think about the long bar at the top, and the box in the middle of the page.",
+       "kind": "choice",
+       "options": [
+        "In the browser’s address bar",
+        "In the search engine’s search box"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 164.18,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 164.33,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 177.11,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Where do you type?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "A website address goes in the browser’s address bar.",
+      "A question goes in the search engine’s search box.",
+      "Look at this picture.",
+      "Find the address bar.",
+      "Think for a moment.",
+      "It is the long bar at the very top of the browser window.",
+      "This is where you type a website address.",
+      "Now find the search box.",
+      "This is where you type a question.",
+      "Now watch a short video, about a minute.",
+      "It shows that the web is a collection of pages, and that a browser opens them.",
+      "Listen for these things: how are web pages written?",
+      "What does a browser do with the code?",
+      "And who owns the Web?",
+      "There is also a link to read more about search engines.",
+      "You can open it after the lesson.",
+      "How are web pages written?",
+      "What does a browser do with the code?",
+      "Who owns the Web?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "How are web pages written?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "In web languages, which are code",
+        "In Kiswahili only",
+        "By hand, on paper"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "What does a browser do with the code?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "It deletes the code",
+        "It turns the code into words, pictures and video",
+        "It sends the code to your teacher"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "Who owns the Web?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "Google",
+        "The government of Tanzania",
+        "Nobody owns it"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 196.22,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 196.37,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 204.75,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 213.89,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 220.77,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 227.13,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "video",
+       "id": "J8hzJxb0rpc",
+       "start": 87,
+       "end": 150,
+       "title": "What is the World Wide Web? (TED-Ed)",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "The video: pages and browsers"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Web pages are written in web languages, which are code.",
+      "A browser turns the code into words, pictures and video.",
+      "And nobody owns the Web.",
+      "Now we Explain.",
+      "Open your Student’s Book at Chapter One, Activity 1, and find task f.",
+      "It asks you to list the browsers and search engines you use.",
+      "Pause the video now, and do task f.",
+      "Then press play, and answer.",
+      "Which browsers and which search engines do you use?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Browsers I use",
+       "context": "Student’s Book: task f",
+       "kind": "write",
+       "model": "For example: Chrome, Firefox, Edge, Safari or Opera Mini.",
+       "mode": "write"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Search engines I use",
+       "context": "Student’s Book: task f",
+       "kind": "write",
+       "model": "For example: Google, Bing, Yahoo or DuckDuckGo.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 261.35,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 272.62,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "English for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Activity 1, task (f): list the browsers and search engines you use.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: task f"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now compare your lists with these two columns.",
+      "A web browser, in Kiswahili kivinjari, is a program we use to open and view websites.",
+      "Chrome.",
+      "Firefox.",
+      "Edge.",
+      "Safari.",
+      "Opera Mini.",
+      "A search engine, in Kiswahili injini ya utafutaji, is a website that finds information or websites when we type keywords.",
+      "Google.",
+      "Bing.",
+      "Yahoo.",
+      "DuckDuckGo.",
+      "Copy the two meanings and the two lists into your exercise book.",
+      "A browser and a search engine work together.",
+      "Here are four steps, with an example: finding the TIE Online Library.",
+      "Step one: open the browser.",
+      "Step two: go to a search engine.",
+      "Can you guess steps three and four?",
+      "Think for a moment.",
+      "What is step three?",
+      "And what is step four?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Step 3",
+       "context": "Steps three and four",
+       "hint": "Step 1 is to open the browser. Step 2 is to go to a search engine.",
+       "kind": "choice",
+       "options": [
+        "Choose a result",
+        "Type keywords",
+        "Open the browser"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "Step 4",
+       "context": "Steps three and four",
+       "hint": "Step 1 is to open the browser. Step 2 is to go to a search engine.",
+       "kind": "choice",
+       "options": [
+        "Choose a result",
+        "Type keywords",
+        "Go to a search engine"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 296.71,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 296.87,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 309.11,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 310.92,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 312.42,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 315.29,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 317.38,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 327.99,
+         "src": "shots/s9_7.webp",
+         "n": 9
+        },
+        {
+         "t": 330.64,
+         "src": "shots/s9_8.webp",
+         "n": 9
+        },
+        {
+         "t": 332.06,
+         "src": "shots/s9_9.webp",
+         "n": 9
+        },
+        {
+         "t": 339.48,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 349.87,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 352.8,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Steps three and four"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Step three: type keywords, for example, TIE online library.",
+      "Step four: choose a result, the one that fits.",
+      "Browser, search engine, keywords, result.",
+      "Remember the order.",
+      "Here is a mistake that many people make.",
+      "Asha says:",
+      "Google and Chrome are the same thing.",
+      "Is she right?",
+      "Think for a moment.",
+      "No.",
+      "Chrome is the browser, the window.",
+      "Google is the search engine, which we open inside the window.",
+      "Here are five new words, with Kiswahili.",
+      "Say each word twice, then listen to the meaning.",
+      "Web browser.",
+      "In Kiswahili, kivinjari.",
+      "Search engine.",
+      "In Kiswahili, injini ya utafutaji.",
+      "Website.",
+      "In Kiswahili, tovuti.",
+      "Address bar.",
+      "In Kiswahili, kisanduku cha anwani.",
+      "Link.",
+      "In Kiswahili, kiungo.",
+      "Now check yourself.",
+      "Here is the sentence again:",
+      "Google and Chrome are the same thing.",
+      "Right or wrong?",
+      "Think for a moment.",
+      "True or false?",
+      "Google and Chrome are the same thing."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Google and Chrome are the same thing",
+       "hint": "Think about which one is the window and which one is the page inside it.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 368.65,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 368.8,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 374.54,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 384.38,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 398.67,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 403.56,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 408.89,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 417.79,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 422.52,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 427.97,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 432.54,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 438.6,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 442.58,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Chrome is a browser.",
+      "Google is a search engine.",
+      "Here is an exam-style question.",
+      "Write the four steps to find information on the internet.",
+      "Think of the steps first, then choose the right order.",
+      "Think for a moment.",
+      "Which list has the four steps in the right order?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Which list has the four steps in the right order?",
+       "hint": "You cannot type keywords before you have a search engine open.",
+       "kind": "choice",
+       "options": [
+        "Open a browser, go to a search engine, type keywords, choose a result",
+        "Type keywords, open a browser, choose a result, go to a search engine",
+        "Choose a result, type keywords, go to a search engine, open a browser"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 462.06,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 462.21,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 468.62,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The four steps"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Open a browser.",
+      "Go to a search engine.",
+      "Type keywords.",
+      "Choose a result.",
+      "Check each step, and the order.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Read each name, and say browser or search engine:",
+      "Chrome, Google, Opera Mini, Yahoo, Safari, Bing.",
+      "Think for a moment.",
+      "Opera Mini, Yahoo, Safari and Bing.",
+      "Is each one a browser or a search engine?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Opera Mini",
+       "context": "Round one",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "Yahoo",
+       "context": "Round one",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-3",
+       "prompt": "Safari",
+       "context": "Round one",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-4",
+       "prompt": "Bing",
+       "context": "Round one",
+       "hint": "A browser opens websites. A search engine finds them.",
+       "kind": "choice",
+       "options": [
+        "It is a browser",
+        "It is a search engine"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 489.91,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 490.06,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 500.85,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round one"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Chrome is a browser.",
+      "Google is a search engine.",
+      "Opera Mini is a browser.",
+      "Yahoo is a search engine.",
+      "Safari is a browser.",
+      "Bing is a search engine.",
+      "Round two.",
+      "Copy the browser window into your exercise book, and label four parts: the address bar, the search box, the results, and the tabs.",
+      "Take three minutes.",
+      "Pause the video now, and label your picture.",
+      "Then press play, and answer.",
+      "Where are the tabs?",
+      "Where is the address bar?",
+      "Where is the search box?",
+      "What are the results?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Where are the tabs?",
+       "hint": "Look at the picture again, from the top of the window to the bottom.",
+       "kind": "choice",
+       "options": [
+        "At the very top of the window",
+        "In the middle of the search page",
+        "Below the list of links"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Where is the address bar?",
+       "hint": "Look at the picture again, from the top of the window to the bottom.",
+       "kind": "choice",
+       "options": [
+        "Just below the tabs",
+        "In the middle of the search page",
+        "At the bottom of the window"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-3",
+       "prompt": "Where is the search box?",
+       "hint": "Look at the picture again, from the top of the window to the bottom.",
+       "kind": "choice",
+       "options": [
+        "At the very top of the window",
+        "In the middle of the search engine page",
+        "Next to the tabs"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-4",
+       "prompt": "What are the results?",
+       "hint": "Look at the picture again, from the top of the window to the bottom.",
+       "kind": "choice",
+       "options": [
+        "The list of links after searching",
+        "The names of the tabs",
+        "The box where you type"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 526.27,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 526.42,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 528.53,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 530.72,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 532.94,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 535.3,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 537.72,
+         "src": "shots/s15_6.webp",
+         "n": 15
+        },
+        {
+         "t": 540.59,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round two: the parts of the window"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "The tabs are at the very top.",
+      "The address bar is below the tabs.",
+      "The search box is in the middle of the search engine page.",
+      "The results are the list of links after searching.",
+      "Now work alone.",
+      "Write the four steps to find the TIE Online Library, using a browser and a search engine.",
+      "Write them in your exercise book, and then type them here.",
+      "Write the four steps to find the TIE Online Library."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "The four steps to find the TIE Online Library",
+       "kind": "write",
+       "model": "Open a browser; go to a search engine; type keywords; choose a result.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 569.21,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 569.36,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 571.83,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 574.94,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 580.2,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 584.1,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Your four steps"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Step one: open a browser.",
+      "Step two: go to a search engine.",
+      "Step three: type keywords.",
+      "Step four: choose a result.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Asha says:",
+      "Google and Chrome are the same thing.",
+      "Is she correct?",
+      "Explain, and use evidence.",
+      "Asha says Google and Chrome are the same thing.",
+      "Is she correct?",
+      "Explain."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Asha says Google and Chrome are the same thing. Is she correct?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "reflect"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Explain your answer",
+       "context": "The big question",
+       "kind": "write",
+       "model": "No, Asha is not correct. Chrome is a browser: the program that opens websites (the window). Google is a search engine: the website we open inside the browser to find information.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 603.24,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 603.39,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 606.42,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 610.23,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 613.74,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 618.1,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "Point one:",
+      "No, Asha is not correct.",
+      "Point two:",
+      "Chrome is a browser, the program that opens websites.",
+      "Point three:",
+      "Google is a search engine, the website we open inside the browser to find information.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 646.07,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 650.66,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 655.8,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 660.52,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 666.72,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "1. What is a web browser?",
+       "kind": "choice",
+       "options": [
+        "A program used to open and view websites",
+        "A website that finds information when we type keywords",
+        "A laptop with a big screen"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "2. What is a search engine?",
+       "kind": "choice",
+       "options": [
+        "A program used to open and view websites",
+        "A website or tool that finds information using keywords",
+        "A tool for printing pages"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "3. Sort: Chrome, Google, Firefox, Bing.",
+       "kind": "choice",
+       "options": [
+        "Browsers: Chrome, Firefox. Search engines: Google, Bing",
+        "Browsers: Google, Bing. Search engines: Chrome, Firefox",
+        "Browsers: Chrome, Google. Search engines: Firefox, Bing"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "4. Name the address bar and the search box.",
+       "kind": "choice",
+       "options": [
+        "Address bar: type a website address. Search box: type a question",
+        "Address bar: type a question. Search box: type a website address",
+        "Both are places to type a website address"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-5",
+       "prompt": "5. Answer Asha’s claim with a reason",
+       "kind": "write",
+       "model": "No; Chrome is a browser (the program), Google is a search engine (used inside the browser). A good answer gives both roles.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 682.71,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 686.63,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Question one: a web browser is a program used to open and view websites.",
+      "Question two: a search engine is a website or tool that finds information, using keywords.",
+      "Question three: the browsers are Chrome and Firefox.",
+      "The search engines are Google and Bing.",
+      "Question four: type a website address in the address bar, and type a question in the search box.",
+      "Question five: no.",
+      "Chrome is a browser, the program.",
+      "Google is a search engine, used inside the browser.",
+      "A good answer gives both.",
+      "Well done.",
+      "For homework, ask a family member which browser is on their phone.",
+      "Write its name in your book.",
+      "Now go back to the guiding question.",
+      "What is the difference between a web browser and a search engine?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "My answer",
+       "context": "Browser or search engine: the difference",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 698.65,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 698.8,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 705.28,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 713.08,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 720.98,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 727.1,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 740.07,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Browser or search engine: the difference"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 757.4,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ What is the World Wide Web? (TED-Ed)",
+   "url": "https://ed.ted.com/lessons/what-is-the-world-wide-web-twila-camp",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Search engine (Wikipedia): more about how they work",
+   "url": "https://en.wikipedia.org/wiki/Search_engine",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Laptops",
+   "url": "https://commons.wikimedia.org/wiki/Category:Laptops",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

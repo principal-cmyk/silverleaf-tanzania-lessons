@@ -1,0 +1,1144 @@
+{
+ "format": 1,
+ "code": "english-BL2",
+ "legacyId": "English BL2",
+ "title": "Get ready for your baseline",
+ "subject": "English",
+ "term": 1,
+ "week": 1,
+ "minutes": 11,
+ "lang": "en",
+ "about": "Why you sit it, how the paper is set out and good habits for the day.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Why you sit it, how the paper is set out and good habits for the day. About 11 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. The baseline itself is done on paper in class, so nothing from the test is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 686.57
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 11,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Soon you will sit your baseline check.",
+      "You do it in class, on paper.",
+      "This short lesson helps you to get ready.",
+      "It does not show you any question from the test.",
+      "You only need your exercise book and a pen or pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Here is the plan.",
+      "First, you hear what a baseline check is for.",
+      "Then you learn how the paper begins, how it is set out, and four steps for every question.",
+      "You also learn how the test time works, and at the end you say how you feel about each skill.",
+      "Keep one question in mind.",
+      "What can I already do in English?",
+      "The baseline is not graded for reports.",
+      "It shows what you already know, so that lessons can start in the right place.",
+      "On the day, you read all the questions first, and you try every item, even when you are unsure.",
+      "You will also see how to write a good paragraph, and how to keep to the time.",
+      "In class you will do a baseline check.",
+      "In Kiswahili, baseline is kipimo cha awali.",
+      "It is not a test for marks or for your report.",
+      "What do you think your teacher will use it for?",
+      "Think for a moment.",
+      "What is a baseline check used for?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What is a baseline check used for?",
+       "hint": "Think about a map: it shows where you are now.",
+       "kind": "choice",
+       "options": [
+        "To give a mark for your school report",
+        "To plan lessons that start in the right place",
+        "To decide who sits at the front"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.72,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 51.78,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 75.67,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "What is a baseline check used for?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A baseline check is a map.",
+      "It shows where each of you is now.",
+      "So your teacher can plan the right lessons for you.",
+      "Here is a sentence to remember on the day:",
+      "I try every question; I show what I know.",
+      "Now say it aloud, twice.",
+      "Give yourself a thumbs up if you understand that this check is a map, not a report mark.",
+      "Thumbs up, I hope.",
+      "This check is a map.",
+      "In class, your paper is given out face down.",
+      "Do not turn it over yet.",
+      "What do you do first?",
+      "Think for a moment.",
+      "The paper is face down on your desk.",
+      "What do you do first?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "The paper is face down. What do you do first?",
+       "hint": "Think about what goes at the top of the paper.",
+       "kind": "choice",
+       "options": [
+        "Turn the paper over at once",
+        "Start Section A",
+        "Write your name at the top, then turn the paper over"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 97.93,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 98.08,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 100.99,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 103.93,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 108.07,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 130.84,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 135.33,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "The paper is face down. What do you do first?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "First, write your name at the top.",
+      "Then turn the paper over.",
+      "Next, read the instructions on the front page.",
+      "Answer all sections.",
+      "In Section A your teacher reads a story twice.",
+      "Then do B, C and D.",
+      "Write in English.",
+      "Now we look at the paper.",
+      "Think about it first.",
+      "How many sections do you think it has?",
+      "Think for a moment.",
+      "How many sections does the paper have?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "How many sections does the paper have?",
+       "hint": "Think about what the paper tests: listening, reading, grammar and vocabulary, and writing.",
+       "kind": "choice",
+       "options": [
+        "Three",
+        "Four",
+        "Five"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 153.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 154.08,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 160.33,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 179.76,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "How many sections does the paper have?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Section A is listening.",
+      "Section B is reading.",
+      "Section C is grammar and vocabulary.",
+      "Section D is writing.",
+      "So there are four sections:",
+      "A, B, C and D.",
+      "Show four fingers.",
+      "Now the marks and the suggested times.",
+      "Section A, listening: five marks, six minutes.",
+      "Your teacher reads a story twice, and you answer five questions: who, what, where, when and why.",
+      "Section B, reading: five marks, seven minutes.",
+      "You read a short passage.",
+      "There are three factual questions, one vocabulary question, and one why-do-you-think question.",
+      "Section C, grammar and vocabulary: ten marks, seven minutes.",
+      "It covers a, an and the, past tense, pronouns and prepositions.",
+      "Section D, writing: ten marks, ten minutes.",
+      "You write a paragraph of five to eight sentences.",
+      "Together that is thirty marks and thirty minutes.",
+      "Answer all sections, and write in English.",
+      "Before the four steps, look back at the table.",
+      "Which section has the most time?",
+      "And which two sections have the most marks?",
+      "Think for a moment.",
+      "Which section has the most time?",
+      "And which two sections carry the most marks?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Which section has the most time?",
+       "hint": "Look back at the table of marks and times.",
+       "kind": "choice",
+       "options": [
+        "A, Listening",
+        "B, Reading",
+        "C, Grammar and vocabulary",
+        "D, Writing"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Which two sections carry the most marks?",
+       "hint": "Look back at the table of marks and times.",
+       "kind": "choice",
+       "options": [
+        "A and B",
+        "B and C",
+        "C and D"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 195.19,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 195.34,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 198.52,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 201.21,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 205.09,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 208.0,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 216.48,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 221.43,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 235.82,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 252.58,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 263.76,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 272.5,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 280.65,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "The most time, the most marks"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Section D, writing, has ten minutes.",
+      "Sections C and D have ten marks each.",
+      "Now here are the four steps.",
+      "Step one: read the question.",
+      "Step two: answer what you can.",
+      "Step three: come back to the hard ones.",
+      "Step four: check capital letters and full stops.",
+      "Now think.",
+      "You do not know a word in a question.",
+      "What should you do?",
+      "You do not know a word in a question.",
+      "What should you do?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "You do not know a word in a question",
+       "hint": "Think about what shows your teacher more: an empty space or a try?",
+       "kind": "choice",
+       "options": [
+        "Leave the answer empty",
+        "Guess from the sentence and try",
+        "Ask your teacher to translate it"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 302.93,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 314.72,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 317.38,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 320.35,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 323.48,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "You do not know a word in a question"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Guess from the sentence, and try.",
+      "A short answer shows your teacher more than an empty space.",
+      "In Section D you write a paragraph of five to eight sentences, about the topic on your paper.",
+      "A paragraph is several sentences about one idea.",
+      "Think about the first and last letters of a sentence.",
+      "What goes at the start of every sentence, and what goes at the end?",
+      "What goes at the start of every sentence, and what goes at the end?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "At the start of every sentence",
+       "hint": "Think about how a paragraph is written correctly.",
+       "kind": "choice",
+       "options": [
+        "A capital letter",
+        "A full stop",
+        "A comma"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "At the end of every sentence",
+       "context": "The start and the end of a sentence",
+       "hint": "Think about how a paragraph is written correctly.",
+       "kind": "choice",
+       "options": [
+        "A capital letter",
+        "A comma",
+        "A full stop"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 342.01,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 342.16,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 350.64,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "The start and the end of a sentence"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Plan what each sentence will say before you write.",
+      "Start every sentence with a capital letter, and end it with a full stop.",
+      "You may plan in Kiswahili notes.",
+      "But write the paragraph in English.",
+      "Here are five new words for your New Words box.",
+      "Copy each one as it appears.",
+      "Baseline, kipimo cha awali.",
+      "Passage, kifungu cha habari.",
+      "A passage is a short piece of writing.",
+      "Paragraph, aya.",
+      "Instructions, maelekezo.",
+      "They tell you what to do.",
+      "Readiness, utayari.",
+      "It means being ready.",
+      "Copy all five words into your New Words box.",
+      "Then I will ask you two of them.",
+      "Now, from memory.",
+      "Which Kiswahili word means baseline?",
+      "And which means paragraph?",
+      "Think for a moment.",
+      "Which Kiswahili word means baseline?",
+      "And which means paragraph?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Baseline",
+       "context": "Two Kiswahili words",
+       "hint": "You saw both words a moment ago, on the vocabulary slide.",
+       "kind": "choice",
+       "options": [
+        "Aya",
+        "Maelekezo",
+        "Kipimo cha awali"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Paragraph",
+       "context": "Two Kiswahili words",
+       "hint": "You saw both words a moment ago, on the vocabulary slide.",
+       "kind": "choice",
+       "options": [
+        "Aya",
+        "Utayari",
+        "Kifungu cha habari"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 376.39,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 376.54,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 381.13,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 386.8,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 393.42,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 401.02,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 403.81,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 411.47,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 413.97,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 418.52,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 429.91,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Baseline is kipimo cha awali, and paragraph is aya.",
+      "Now think about Section A.",
+      "In class, you sit in silence with your pen ready.",
+      "First, the story is read.",
+      "Then there are ten seconds of silence.",
+      "Then it is read again.",
+      "Now you answer the five questions in Section A.",
+      "Do not talk.",
+      "Listen for who, what, where, when and why.",
+      "Next, the time.",
+      "Remember Section A.",
+      "Which five question words do you listen for?",
+      "Think for a moment.",
+      "Which five question words do you listen for in Section A?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Five question words",
+       "hint": "Think about the five questions in Section A.",
+       "kind": "choice",
+       "options": [
+        "Who, what, where, when and why",
+        "Who, which, whose, whom and how",
+        "Is, are, was, were and will"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 450.28,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 461.78,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 464.36,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 467.26,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 469.61,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 479.55,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Five question words"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Section A is at the start, with the listening.",
+      "At six minutes, you begin Section B, reading.",
+      "At thirteen minutes, you begin Section C.",
+      "At twenty minutes, you begin Section D, writing.",
+      "After six minutes, you continue with B, C and D.",
+      "Five minutes before the end, there is a warning.",
+      "Check your capital letters and full stops.",
+      "The finishing time is on the board.",
+      "Pens down when your teacher says stop.",
+      "While you write, there are four quiet working rules.",
+      "First, think about this.",
+      "You are stuck on a question.",
+      "What should you do?",
+      "Think for a moment.",
+      "You are stuck on a question.",
+      "What should you do?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "You are stuck on a question",
+       "hint": "Think about the quiet working rule: try every question.",
+       "kind": "choice",
+       "options": [
+        "Wait and do nothing",
+        "Ask your teacher to explain it",
+        "Go to the next question and try that one"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 496.85,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 497.0,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 500.72,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 505.88,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 509.65,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 514.24,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 519.18,
+         "src": "shots/s13_6.webp",
+         "n": 13
+        },
+        {
+         "t": 526.43,
+         "src": "shots/s13_7.webp",
+         "n": 13
+        },
+        {
+         "t": 532.84,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "You are stuck on a question"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Rule one: try every question, even when you are unsure.",
+      "Rule two: stuck?",
+      "Go to the next question, and try that one.",
+      "Rule three: your teacher will not translate or explain the questions.",
+      "Rule four: in Section D, Kiswahili notes are fine for planning, but the paragraph must be in English.",
+      "Remember, this is a map, not a report mark.",
+      "When your teacher says stop, pass your papers to the front.",
+      "Then you take three sticky notes.",
+      "Write Listening on the first, Reading on the second and Writing on the third.",
+      "Next to each, write one word: easy, OK or hard.",
+      "Here is an example:",
+      "Listening, OK.",
+      "Your teacher collects the notes.",
+      "They show how you feel about each skill.",
+      "Now try it yourself.",
+      "How do you feel about each skill: listening, reading and writing?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Listening",
+       "context": "How do you feel about each skill?",
+       "kind": "choice",
+       "options": [
+        "easy",
+        "OK",
+        "hard"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Reading",
+       "context": "How do you feel about each skill?",
+       "kind": "choice",
+       "options": [
+        "easy",
+        "OK",
+        "hard"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "Writing",
+       "context": "How do you feel about each skill?",
+       "kind": "choice",
+       "options": [
+        "easy",
+        "OK",
+        "hard"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 553.62,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 553.77,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 559.19,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 565.03,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 570.45,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 587.67,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 592.29,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 601.04,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 606.74,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "How do you feel about each skill?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Thank you.",
+      "Be honest.",
+      "Your answers help your teacher to plan.",
+      "Back to our guiding question:",
+      "What can I already do in English?",
+      "In class, you do the baseline paper, thirty marks.",
+      "It shows what you can do now, so lessons can start in the right place.",
+      "Your teacher marks it, and records each section score.",
+      "Next lesson, you get your results and your learning group.",
+      "Now answer the guiding question yourself.",
+      "What can you already do in English, and what do you need to learn this year?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "What I can already do in English",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "What I need to learn this year",
+       "kind": "write",
+       "model": "Any honest answer, for example: I can read short passages; I need to practise writing paragraphs.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 626.93,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 633.32,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 638.88,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 647.82,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 651.83,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "What can you already do in English?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "That is your own map.",
+      "On the day, show what you know.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "1. When your paper is face down, you first",
+       "kind": "choice",
+       "options": [
+        "turn it over at once",
+        "write your name at the top",
+        "start Section A"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "2. In Section A the story is read",
+       "kind": "choice",
+       "options": [
+        "Once",
+        "Twice",
+        "Three times"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s12-C12-3",
+       "prompt": "3. The section where you write a paragraph",
+       "kind": "choice",
+       "options": [
+        "Section A",
+        "Section B",
+        "Section C",
+        "Section D"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s12-C12-4",
+       "prompt": "4. A word you do not know",
+       "context": "Ready check",
+       "kind": "choice",
+       "options": [
+        "leave it empty",
+        "ask for a translation",
+        "guess from the sentence and try"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s12-C12-5",
+       "prompt": "5. One thing you will do to get ready",
+       "kind": "write",
+       "model": "Any sensible plan, for example: I will read all the questions first.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 667.28,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Ready check"
+    },
+    {
+     "id": "s13",
+     "type": "talk",
+     "narration": [
+      "Well done.",
+      "Try every question, and show what you know.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 676.63,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

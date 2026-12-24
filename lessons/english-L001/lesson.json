@@ -1,0 +1,1459 @@
+{
+ "format": 1,
+ "code": "english-L001",
+ "legacyId": "English L001",
+ "title": "ICT tools around us",
+ "subject": "English",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Which ICT tools can search, and which only receive?",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Which ICT tools can search, and which only receive? About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a video of about four and a half minutes.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 891.45
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we look at ICT tools around us: the computer, the phone, the tablet, the radio and the TV.",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a page of your book and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about tools that bring news, sort ten devices, learn what ICT means, practise choosing the best tool, and then take a short exit ticket.",
+      "By the end, you will be able to name six ICT tools and say what each is used for.",
+      "You will also sort ten devices, and choose the best tool for a job, giving a reason.",
+      "Last night there was news about a new road in Dodoma.",
+      "You want to know more.",
+      "Look at these three: a phone, a radio and a newspaper.",
+      "Which of them can help you?",
+      "And how?",
+      "Think for a moment.",
+      "Which of these three can bring you news about the new road?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which of these can bring you news about the road?",
+       "hint": "Think about how each tool could bring you the news.",
+       "kind": "choice",
+       "options": [
+        "Only the phone",
+        "All three, in different ways",
+        "Only the radio"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 31.88,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 51.34,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 64.17,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which of these can bring you news about the road?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "All three can bring you the news, but each in a different way.",
+      "The phone can search on the internet.",
+      "The radio brings the news by sound.",
+      "The newspaper brings it in print.",
+      "Today we find out which tools can search, and which only receive.",
+      "Now say it aloud:",
+      "I can find information using a phone.",
+      "Now try it with a radio, a newspaper and a TV.",
+      "Say it twice.",
+      "Which tool do you use at home to get information?",
+      "Write one."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "I can find information using a …",
+       "kind": "write",
+       "model": "A radio, a TV, a phone or a newspaper: any tool you really use.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 88.93,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 89.08,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 102.99,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 109.69,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Name one tool you use at home for information"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Many families use a radio, a TV, a phone or a newspaper.",
+      "Each one brings information in its own way.",
+      "Now we Explore.",
+      "Here are ten devices.",
+      "Sort them into two lists:",
+      "ICT tools, and not ICT tools.",
+      "Then put a tick by the ICT tools that can search the internet.",
+      "Ask yourself: does it need electricity or a network?",
+      "Can you type a question into it?",
+      "Pause the video now and do the sort in your book.",
+      "Then press play, and answer the questions.",
+      "Your turn.",
+      "Which of these is not an ICT tool?",
+      "And which of these can search the internet?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Which of these is NOT an ICT tool?",
+       "hint": "Think about electricity, a network, and typing a question.",
+       "kind": "choice",
+       "options": [
+        "A printer",
+        "A newspaper",
+        "A digital camera"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Which of these can SEARCH the internet?",
+       "hint": "Think about electricity, a network, and typing a question.",
+       "kind": "choice",
+       "options": [
+        "A radio",
+        "A television",
+        "A tablet"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 134.26,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 134.41,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 142.97,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Sorting the ten devices"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Let us check your lists.",
+      "Think of one device you were unsure about.",
+      "What did you decide?",
+      "Eight of the ten are ICT tools: the computer, the smartphone, the tablet, the radio, the television, the projector, the printer and the digital camera.",
+      "Three of them can search the internet: the computer, the smartphone and the tablet.",
+      "Remember the reason words: electricity, a network, and typing a question.",
+      "The newspaper and the book are not ICT tools.",
+      "They are printed, not electronic.",
+      "Now let us see how a phone or a computer reaches information on the internet.",
+      "You will watch a video of about four and a half minutes.",
+      "Listen for these things: what the internet is made of, what a server does, what an IP address is like, and what happens to a message on its journey.",
+      "Your turn.",
+      "Watch the video on your screen, then answer the questions below it."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "What is the internet really made of?",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "A cloud in the sky",
+        "One huge computer",
+        "Cables, fibre and radio links"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "What is a server?",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "A home computer that asks for web pages",
+        "A computer that holds web pages and is joined to the internet directly",
+        "A cable under the sea"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "A home computer is a client. How does it connect to the internet?",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "Through an internet service provider",
+        "Directly, like a server",
+        "Through a radio station"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-4",
+       "prompt": "An IP address is like a …",
+       "context": "Video: how the internet works",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "password for a web page",
+        "name for a cable",
+        "postal address for a device"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-5",
+       "prompt": "How does a message travel?",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "As one big piece",
+        "In small packets, put back together at the end",
+        "In small packets that are never put back together"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-6",
+       "prompt": "What does a router do with a packet?",
+       "hint": "Watch the video again, and listen for each word in the questions.",
+       "kind": "choice",
+       "options": [
+        "Keeps it until the end",
+        "Passes it one step closer to where it is going",
+        "Turns it into a web page"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 185.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 185.98,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 193.8,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 206.55,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 218.55,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 227.72,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "video",
+       "id": "7_LPdttKXPc",
+       "start": 0,
+       "end": 268,
+       "title": "How the Internet Works in 5 Minutes",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: how the internet works"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "The internet is not a cloud.",
+      "It is real cables, fibre and radio links.",
+      "A server is a computer joined to the internet directly, and it holds web pages.",
+      "Your home computer is a client, and it connects through an internet service provider.",
+      "Every device has an IP address, like a postal address for that device.",
+      "Names such as google.com stand for these addresses.",
+      "A message travels as small packets, which are put back together at the end.",
+      "Routers pass each packet one step closer.",
+      "That is how your phone finds an answer when you search.",
+      "There is also a Wikipedia page about ICT, with a link under the video, if you want to read more."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 254.44,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 305.01,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "First, read your Student’s Book.",
+      "Open it at Chapter One, page 1.",
+      "The chapter is called Using ICT tools to search for information.",
+      "Read the Introduction, and then the Think about questions.",
+      "Your turn.",
+      "Read page 1, then answer the questions on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Choose one Think about question. Write your answer.",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Write one idea from the Introduction in your own words.",
+       "kind": "write",
+       "model": "Answers will differ. Look for one idea from the page, in the student’s own words.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 305.34,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "English for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at page 1. Read it, then answer below.",
+       "look": "Read the Introduction and the Think about questions.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: Chapter One, page 1"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "There are no right or wrong answers here.",
+      "The page gets you thinking before the lesson explains the main words.",
+      "Keep your ideas, and compare them with what comes next.",
+      "ICT stands for Information and Communication Technology.",
+      "Information, in Kiswahili, is taarifa.",
+      "Communication is mawasiliano.",
+      "Technology is teknolojia.",
+      "In Kiswahili, ICT is TEHAMA.",
+      "ICT tools are electronic devices that create, store, send or find information.",
+      "Now we sort the tools under two headings: receive, and search.",
+      "A radio brings information to us by sound.",
+      "It receives.",
+      "So does a TV.",
+      "A computer can search.",
+      "So can a smartphone.",
+      "And so can a tablet.",
+      "A radio and a TV only receive.",
+      "They send information to us, but we cannot ask them a question.",
+      "A computer, a smartphone and a tablet can search: we type a question, and the internet gives answers.",
+      "To search, a device needs electricity or a battery, and a network."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 331.9,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 343.69,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 353.3,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 356.3,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 359.77,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 364.72,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 371.79,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 377.47,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 383.03,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 385.31,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 387.77,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 389.88,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 392.57,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 415.52,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "How do we choose the right tool?",
+      "Listen while I think aloud.",
+      "I need today’s bus times from Dar es Salaam to Mbeya.",
+      "Step one: what information do I need?",
+      "Specific, new information: today’s times.",
+      "Can the radio tell me?",
+      "Maybe not.",
+      "Step two: does it need searching?",
+      "Yes.",
+      "So I need a tool that can search.",
+      "Step three: which tool can do it?",
+      "A phone with internet.",
+      "So I use a phone with internet.",
+      "Here is a frame for your own answers:",
+      "I would use a phone, because it can search.",
+      "Say it twice.",
+      "Here are five new words."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 415.85,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 426.27,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 438.69,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 446.07,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 454.05,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 467.74,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Say each one after me.",
+      "ICT, or Information and Communication Technology.",
+      "In Kiswahili, TEHAMA.",
+      "Say it twice.",
+      "Device.",
+      "In Kiswahili, kifaa.",
+      "Say it twice.",
+      "Internet.",
+      "In Kiswahili, mtandao.",
+      "Say it twice.",
+      "Search.",
+      "In Kiswahili, kutafuta.",
+      "Say it twice.",
+      "Information.",
+      "In Kiswahili, taarifa.",
+      "Say it twice.",
+      "Now spot the mistake.",
+      "Here is a sentence about a radio.",
+      "True or false: a radio can search the internet for today’s bus times."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s09-C6-1",
+       "prompt": "A radio can search the internet. True or false?",
+       "hint": "Can you type a question into a radio?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 470.28,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 472.19,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 486.28,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 497.75,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 509.57,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 521.59,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 534.07,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A radio can search the internet. True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "A radio only receives.",
+      "It cannot search.",
+      "Now an exam-style question.",
+      "Look at the four tools.",
+      "You need today’s bus times from Dar es Salaam to Mbeya.",
+      "Which tool would you use, and why?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s10-C7-1",
+       "prompt": "Which tool would you use?",
+       "hint": "Today’s times are specific, new information. Which tool can search?",
+       "kind": "choice",
+       "options": [
+        "A radio",
+        "A TV",
+        "A smartphone or a computer"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C7-2",
+       "prompt": "Why?",
+       "hint": "Today’s times are specific, new information. Which tool can search?",
+       "kind": "choice",
+       "options": [
+        "It plays music and news",
+        "It can search for specific, new information",
+        "It shows pictures of buses"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 545.6,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 545.75,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 551.83,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which tool for today’s bus times?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A smartphone or a computer, because it can search for specific, new information.",
+      "The radio and the TV only receive.",
+      "Now we Elaborate.",
+      "Round one.",
+      "I name a device, and you decide: does it search, or does it only receive?",
+      "Radio.",
+      "Tablet.",
+      "TV.",
+      "Laptop.",
+      "Smartphone.",
+      "For each one, choose the answer on your screen."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "Radio",
+       "context": "Round 1: does it search or only receive?",
+       "hint": "Can you type a question into it and get answers from the internet?",
+       "kind": "choice",
+       "options": [
+        "It only receives",
+        "It can search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-2",
+       "prompt": "Tablet",
+       "context": "Round 1: does it search or only receive?",
+       "hint": "Can you type a question into it and get answers from the internet?",
+       "kind": "choice",
+       "options": [
+        "It only receives",
+        "It can search"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-3",
+       "prompt": "TV",
+       "context": "Round 1: does it search or only receive?",
+       "hint": "Can you type a question into it and get answers from the internet?",
+       "kind": "choice",
+       "options": [
+        "It can search",
+        "It only receives"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-4",
+       "prompt": "Laptop",
+       "context": "Round 1: does it search or only receive?",
+       "hint": "Can you type a question into it and get answers from the internet?",
+       "kind": "choice",
+       "options": [
+        "It can search",
+        "It only receives"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-5",
+       "prompt": "Smartphone",
+       "context": "Round 1: does it search or only receive?",
+       "hint": "Can you type a question into it and get answers from the internet?",
+       "kind": "choice",
+       "options": [
+        "It only receives",
+        "It can search"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 565.11,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 565.26,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 575.23,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round 1: does it search or only receive?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Radio: receive.",
+      "Tablet: search.",
+      "TV: receive.",
+      "Laptop: search.",
+      "A laptop is a computer you can carry.",
+      "Smartphone: search.",
+      "Round two.",
+      "Choose the best tool for each need, and give a reason.",
+      "Use the frame:",
+      "I would use a phone, because it can search.",
+      "The needs are: tomorrow’s weather; the meaning of a new word; NECTA results; and a football score happening now.",
+      "Your turn.",
+      "Choose a tool for the third and fourth needs, and say why."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "3. NECTA results: I would use a … because …",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C9-2",
+       "prompt": "4. A football score happening now: I would use a … because …",
+       "kind": "write",
+       "model": "For NECTA results: a smartphone or a computer, because you can search for the results. For a score happening now: a radio or a TV, because they bring it live, or a phone, because you can search for it. Many answers are right if the reason is good.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 596.32,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 596.47,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 598.86,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 601.77,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 604.6,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 609.66,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 612.36,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round 2: choose the best tool"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is a model for the first need.",
+      "For tomorrow’s weather, I would use a radio, because the weather forecast is broadcast every evening.",
+      "For NECTA results, I would use a phone or a computer, because I can search for the results.",
+      "For a football score happening now, I could use a radio or a TV, because they bring it live, or a phone, because I can search for it.",
+      "Many answers can be right, if the reason is good.",
+      "Now work on your own.",
+      "Complete the table in your book.",
+      "It has three columns: tool, what it does, and can it search.",
+      "Use the computer, the smartphone, the tablet, the radio and the TV.",
+      "Your turn.",
+      "Look at your table.",
+      "Which tools can search, and which only receive?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "These can SEARCH the internet",
+       "hint": "Look at your table again: can you type a question into it?",
+       "kind": "choice",
+       "options": [
+        "The radio and the TV",
+        "The computer, the smartphone and the tablet",
+        "The computer, the radio and the tablet"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C10-2",
+       "prompt": "These only RECEIVE",
+       "context": "Which tools can search?",
+       "hint": "Look at your table again: can you type a question into it?",
+       "kind": "choice",
+       "options": [
+        "The smartphone and the TV",
+        "The computer and the radio",
+        "The radio and the TV"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 641.84,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 641.99,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 671.4,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which tools can search?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The computer, the smartphone and the tablet can search.",
+      "The radio and the TV cannot.",
+      "They only receive.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "Use the frame on your screen, and give evidence.",
+      "Neema needs today’s bus times from Dar es Salaam to Mbeya.",
+      "Which ICT tool should she use, and why?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "Which ICT tool should Neema use?",
+       "kind": "choice",
+       "options": [
+        "A radio",
+        "A smartphone or a computer with internet",
+        "A TV"
+       ],
+       "a": 1,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C11-2",
+       "prompt": "Why? Use the frame: Neema should use a … because …",
+       "kind": "write",
+       "model": "Neema should use a smartphone or a computer with internet, because she can search the bus company website for today’s times.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 695.5,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 695.65,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 705.27,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question (UAQ): Neema’s bus times"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Let us check your answer.",
+      "Neema should use a smartphone or a computer with internet.",
+      "The radio and the TV only receive, so they cannot help her.",
+      "Why?",
+      "Because she can search the bus company website for today’s times.",
+      "A good answer names the tool, and gives a reason: the tool can search for specific, new information.",
+      "Now mark your own answer.",
+      "Did you give the tool, the reason, or both?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "What did your answer have?",
+       "kind": "choice",
+       "options": [
+        "The tool and a reason",
+        "The tool only",
+        "A reason only",
+        "Neither yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 729.46,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 729.51,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 732.0,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 741.99,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: what do the letters ICT stand for?",
+      "Two: name three ICT tools in your school.",
+      "Three: which of these can search the internet: radio, smartphone, TV, tablet?",
+      "Four: write one sentence saying how a radio gives information.",
+      "Five:",
+      "Neema needs today’s bus times.",
+      "Which tool should she use, and why?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "1. What do the letters ICT stand for?",
+       "kind": "choice",
+       "options": [
+        "Internet and Computer Technology",
+        "Information and Communication Technology",
+        "Information and Computer Tools"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-2",
+       "prompt": "2. Name three ICT tools in your school.",
+       "kind": "write",
+       "model": "Any three ICT tools, such as a computer, a phone, a radio, a TV or a projector.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C13-3",
+       "prompt": "3. Which of these can search the internet: radio, smartphone, TV, tablet?",
+       "kind": "choice",
+       "options": [
+        "Radio and TV",
+        "Smartphone and tablet",
+        "Radio and smartphone"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-4",
+       "prompt": "4. Write one sentence saying how a radio gives information.",
+       "kind": "write",
+       "model": "For example: A radio gives news and announcements by sound.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C13-5",
+       "prompt": "5. Neema needs today’s bus times. Which tool should she use?",
+       "kind": "choice",
+       "options": [
+        "A radio",
+        "A smartphone or a computer",
+        "A TV"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-6",
+       "prompt": "5. Why should she use it?",
+       "kind": "choice",
+       "options": [
+        "Because it shows pictures",
+        "Because it gives news by sound",
+        "Because it can search for today’s times"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 768.2,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 773.72,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "Information and Communication Technology.",
+      "Two: any three ICT tools, such as a computer, a phone or a projector.",
+      "Three: the smartphone and the tablet.",
+      "Four: for example, a radio gives news and announcements by sound.",
+      "Five: a smartphone or a computer with internet, because she can search the bus company website for today’s times.",
+      "Count your correct answers.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, ask an adult at home which ICT tools they use to get news.",
+      "Write two sentences.",
+      "Last of all, answer our big question.",
+      "What ICT tools do we use to find information?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "My answer",
+       "context": "What ICT tools do we use to find information?",
+       "kind": "write",
+       "model": "Some tools only receive information, such as the radio and the TV. Others can search the internet, such as the computer, the smartphone and the tablet. The best tool depends on what you need to know.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 811.99,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 812.14,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 817.16,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 823.26,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 826.99,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 832.55,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 856.35,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What ICT tools do we use to find information?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Some tools only receive information, like the radio and the TV.",
+      "Others can search the internet, like the computer, the smartphone and the tablet.",
+      "The best tool depends on what you need to know.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 872.44,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ Video: How the Internet works in 5 minutes (TED-Ed)",
+   "url": "https://ed.ted.com/on/tdUFCocK",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Smartphones (photo collection)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Smartphones",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Information and communications technology",
+   "url": "https://en.wikipedia.org/wiki/Information_and_communications_technology",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

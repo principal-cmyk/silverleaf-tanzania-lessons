@@ -1,0 +1,1292 @@
+{
+ "format": 1,
+ "code": "english-BL3",
+ "legacyId": "English BL3",
+ "title": "Learning from my mistakes",
+ "subject": "English",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Sort your mistakes, correct them and set a target.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Sort your mistakes, correct them and set a target. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. If you have your marked baseline paper, keep it near, but you can do the lesson without it.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 936.6
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today you learn from your mistakes.",
+      "Mistakes show you what to practise next.",
+      "If your teacher has given you your marked baseline paper, keep it near.",
+      "If you do not have it, do not worry.",
+      "You can do the whole lesson without it.",
+      "You need your exercise book and a pencil or pen.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Every English lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will look at a bar chart, record your scores, learn three labels, and correct a paragraph.",
+      "Then you will answer an exit ticket.",
+      "Keep one question in mind.",
+      "What do my baseline results tell me, and how will I improve?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 34.56,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 60.24,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end, you will know that your score in each section places you in a learning group, and that the groups change after each topic check.",
+      "You will know three labels for mistakes:",
+      "C for careless, G for grammar rule, and V for vocabulary or meaning.",
+      "You will know that a good target names one skill, and gives evidence.",
+      "You will show it.",
+      "You will correct at least three errors, and label each one.",
+      "You will rewrite a paragraph, and fix at least three errors.",
+      "You will correct the model paragraph, and give the rule for each correction.",
+      "And you will write a target.",
+      "At the end, you will answer one big question: which error type did you make most often, and what is your Term One target?",
+      "Look at this bar chart.",
+      "It shows an example class, not one person.",
+      "Each bar is the average mark in one section:",
+      "A listening, B reading, C grammar and vocabulary, and D writing.",
+      "The strength is the tallest bar.",
+      "The challenge is the shortest bar.",
+      "Think for a moment.",
+      "Which section is the strength of this class?",
+      "And which section is the challenge?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "The strength (the tallest bar)",
+       "hint": "The strength is the tallest bar. The challenge is the shortest bar.",
+       "kind": "choice",
+       "options": [
+        "A, Listening",
+        "B, Reading",
+        "C, Grammar and vocabulary",
+        "D, Writing"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C1-2",
+       "prompt": "The challenge (the shortest bar)",
+       "hint": "The strength is the tallest bar. The challenge is the shortest bar.",
+       "kind": "choice",
+       "options": [
+        "A, Listening",
+        "B, Reading",
+        "C, Grammar and vocabulary",
+        "D, Writing"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 60.57,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 110.45,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Strength and challenge of the example class"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The tallest bar is section A, listening.",
+      "That is the strength.",
+      "The shortest bar is section D, writing.",
+      "That is the challenge.",
+      "Now think about yourself.",
+      "Say this sentence aloud.",
+      "My strength is, blank.",
+      "My challenge is, blank.",
+      "Now write the letter of your strongest section on your slate, or on a piece of paper.",
+      "Think for a moment.",
+      "Which section is your strength, and which is your challenge?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "My strength is section",
+       "context": "Your own strength and challenge",
+       "kind": "choice",
+       "options": [
+        "A, Listening",
+        "B, Reading",
+        "C, Grammar and vocabulary",
+        "D, Writing"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "My challenge is section",
+       "context": "Your own strength and challenge",
+       "kind": "choice",
+       "options": [
+        "A, Listening",
+        "B, Reading",
+        "C, Grammar and vocabulary",
+        "D, Writing"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 146.83,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 157.45,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Your own strength and challenge"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Your strength is the letter of your best section.",
+      "Your challenge is the section that feels hardest.",
+      "There is no wrong answer here, so be honest.",
+      "Now we Explore.",
+      "Take out your exercise book.",
+      "If you have your marked paper, take it out too.",
+      "On the first line of your page, write your score for each section.",
+      "Section A is out of five.",
+      "Section B is out of five.",
+      "Section C is out of ten, and section D is out of ten.",
+      "The total is out of thirty.",
+      "Now underline three answers that were wrong.",
+      "If you do not have your paper, think of three mistakes that you remember.",
+      "For each wrong answer, ask yourself: was it a rule I forgot, a word I did not know, or a slip?",
+      "Have you written your scores, and found three wrong answers?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "My page",
+       "context": "How is your page going?",
+       "kind": "choice",
+       "options": [
+        "Scores written and three wrong answers found",
+        "No marked paper: I wrote three mistakes I remember",
+        "Not yet: I will finish after the video"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 183.66,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 183.81,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 194.64,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 202.92,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 222.05,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 231.03,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How is your page going?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "If you have not finished, pause the video and finish now.",
+      "You can also finish it after the lesson.",
+      "Now look at the wrong answers on your page.",
+      "There are three kinds of cause.",
+      "A rule you forgot.",
+      "A word you did not know.",
+      "Or a slip, when you knew it but wrote too fast.",
+      "Think for a moment.",
+      "Think of one error.",
+      "Why did it happen?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "The cause of my error",
+       "context": "Why did one error happen?",
+       "kind": "choice",
+       "options": [
+        "A rule I forgot",
+        "A word I did not know",
+        "A slip: I knew it"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 243.24,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 251.81,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Why did one error happen?"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "Here is an example.",
+      "A learner wrote goed, but the right word is went.",
+      "The learner said:",
+      "I wrote goed because I forgot go is irregular.",
+      "That names the cause.",
+      "It was a rule that the learner forgot."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 276.75,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 276.9,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 295.05,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Mistakes are information.",
+      "Today you label them and fix them.",
+      "There are three labels.",
+      "The letter C means careless.",
+      "You knew it, but you slipped.",
+      "For example, i went home should be, I went home, with a capital I.",
+      "The letter G means a grammar rule.",
+      "You did not know the rule, or you forgot it.",
+      "For example, she go to school should be, she goes to school, because he, she and it take an s in the present simple.",
+      "The letter V means vocabulary or meaning.",
+      "You used the wrong word.",
+      "For example, I borrowed him a pen should be, I lent him a pen.",
+      "Borrow means take, and lend means give.",
+      "Here is a model paragraph, written by a learner called Rehema.",
+      "The errors are in red.",
+      "To fix each error, you will use four steps: find the error, label it, write the correct form, and say why.",
+      "Look at the first line.",
+      "My name is rehema.",
+      "Think for a moment.",
+      "What kind of error is in the first line?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "my name is rehema.",
+       "context": "Label the first line of the paragraph",
+       "hint": "Look at the first letter of my and of rehema.",
+       "kind": "choice",
+       "options": [
+        "C, careless",
+        "G, grammar rule",
+        "V, vocabulary or meaning"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 295.38,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 304.96,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 315.01,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 329.63,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 345.51,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Label the first line of the paragraph"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is C, careless.",
+      "The words my and rehema need capital letters.",
+      "So my becomes My, and rehema becomes Rehema.",
+      "Next, I am study at Upendo Primary School.",
+      "That is G, a grammar rule.",
+      "It is the past tense.",
+      "So it becomes, I studied.",
+      "Then, My favourite subject were Maths.",
+      "That is G, subject and verb agreement.",
+      "The right word is was.",
+      "Then, I like number, and I have two brother.",
+      "Both are G, plurals.",
+      "So it becomes, numbers, and two brothers.",
+      "Last, I want to be an doctor.",
+      "That is G, the article.",
+      "We say a before a consonant sound.",
+      "So it becomes, a doctor.",
+      "Now, the four steps to fix an error.",
+      "Step one: find the error.",
+      "You can also see three learning groups on this slide.",
+      "I will explain them in a moment.",
+      "Think about what comes next.",
+      "You found the error.",
+      "What is the next step?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Step two",
+       "context": "After you find the error, what is the next step?",
+       "hint": "Step two names the kind of error with one letter.",
+       "kind": "choice",
+       "options": [
+        "Write the correct form",
+        "Label it C, G or V",
+        "Say why"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 375.36,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 375.51,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 389.87,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 403.64,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 414.75,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 426.19,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 440.42,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 444.57,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "After you find the error, what is the next step?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Step two: label it C, G or V.",
+      "Step three: write the correct form.",
+      "Step four: say why.",
+      "Now the three learning groups.",
+      "In class, your teacher puts you in a group after the baseline, using your section scores.",
+      "Extension has reading-ahead tasks, and coaching of classmates.",
+      "Core has regular checks and sentence frames.",
+      "Support has a weekly twenty-minute catch-up on sentence structure and phonics.",
+      "Groups show what to practise next, not how clever you are.",
+      "They change after every topic check.",
+      "Here are five new words for your vocabulary notebook.",
+      "Say each one aloud.",
+      "Correction.",
+      "In Kiswahili, usahihishaji.",
+      "A correction is the right form.",
+      "Error.",
+      "In Kiswahili, kosa.",
+      "An error is a mistake.",
+      "Target.",
+      "In Kiswahili, lengo mahususi.",
+      "A target is one thing that you will improve.",
+      "Group.",
+      "In Kiswahili, kikundi.",
+      "Now think about the fifth word, the one you have not seen yet.",
+      "Think for a moment.",
+      "Which English word means mrejesho?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "The English word",
+       "context": "Which English word means mrejesho?",
+       "hint": "It is the fifth word in the list. It starts with F.",
+       "kind": "text",
+       "a": "^\\s*feedback\\s*\\.?\\s*$",
+       "eg": "Feedback",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.53,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 460.68,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 464.67,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 468.52,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 500.5,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 507.4,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 515.22,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 522.23,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 530.94,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which English word means mrejesho?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Feedback.",
+      "In Kiswahili, mrejesho.",
+      "Feedback tells you what you did well, and what to do next.",
+      "Copy all five words into your vocabulary notebook, with their Kiswahili meanings.",
+      "Now, a check.",
+      "Look at this sentence.",
+      "He have two brothers.",
+      "Think for a moment.",
+      "Which label fits the error in, He have two brothers?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "He have two brothers.",
+       "context": "Which label fits this sentence?",
+       "hint": "Think about the verb after He. Which rule does it break?",
+       "kind": "choice",
+       "options": [
+        "C, careless",
+        "G, grammar rule",
+        "V, vocabulary or meaning"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 549.41,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 549.56,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 563.93,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which label fits this sentence?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is G, a grammar rule.",
+      "He, she and it take an s.",
+      "So we write, he has two brothers.",
+      "Now we Elaborate.",
+      "Round one: correct the paragraph yourself.",
+      "Copy the model paragraph into your book.",
+      "Correct every error, and write the rule beside each correction.",
+      "Pause the video if you need more time.",
+      "The errors are in red.",
+      "Count them.",
+      "How many errors are in red?",
+      "Count each red word, or red phrase, once."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Number of errors",
+       "context": "How many errors are in red?",
+       "hint": "Count each red word or red phrase once. A phrase such as am study counts as one.",
+       "kind": "text",
+       "a": "^\\s*(7|seven)(\\s*errors?)?\\s*\\.?\\s*$",
+       "eg": "7 errors",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 581.06,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 581.21,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 591.44,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How many errors are in red?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Here is the answer key.",
+      "There are seven corrections.",
+      "My and Rehema are C.",
+      "Studied is G, past tense.",
+      "Was is G, agreement.",
+      "Numbers and brothers are G, plurals.",
+      "And a doctor is G, the article.",
+      "Check your work against the key, and fix any that you missed.",
+      "Round two is on your own, in two parts.",
+      "Part one: correct and label your three errors, with the four steps: find, label, correct, and say why.",
+      "Use your marked paper if you have it.",
+      "Part two: rewrite your Section D paragraph, and fix at least three errors.",
+      "If you do not have your paper, write five sentences about yourself, and find three errors in your own writing.",
+      "Do not make new errors.",
+      "The target is at least three errors fixed, and no new ones.",
+      "Pause the video, and do both parts now.",
+      "How did Round two go?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Round two",
+       "context": "How did Round two go?",
+       "kind": "choice",
+       "options": [
+        "At least three errors fixed, and no new errors",
+        "Some errors fixed, but I need more practice",
+        "I have not finished yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 620.02,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 620.17,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 645.06,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 660.17,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 675.92,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How did Round two go?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Keep your corrected paragraph in your exercise book.",
+      "It shows how you are improving.",
+      "Now your Term One target.",
+      "Think about it while you write.",
+      "You will use it in the exit ticket, and on a target card.",
+      "A good target names one skill.",
+      "It also gives evidence.",
+      "The evidence can be a section score, or a mistake that you remember.",
+      "Think for a moment.",
+      "Which target names one skill and gives evidence?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "A good target",
+       "context": "Which target is a good target?",
+       "hint": "A good target names ONE skill and gives evidence.",
+       "kind": "choice",
+       "options": [
+        "My target is to be better at English because English is important.",
+        "My target is to use capital letters correctly because I lost marks for capitals in Section D.",
+        "My target is to read, write, listen and speak better because my results were low."
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 689.24,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 695.91,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 706.08,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 709.44,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which target is a good target?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here is the frame.",
+      "My target is to, blank, because my score in Section, blank, was, blank.",
+      "If you do not have your paper, use a mistake that you remember.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone.",
+      "Think about the error types C, G and V.",
+      "Then think about your target.",
+      "A good target names one skill, and gives evidence.",
+      "Which error type did you make most often, and what is your Term One target?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "The error type I made most often",
+       "kind": "choice",
+       "options": [
+        "C, careless",
+        "G, grammar rule",
+        "V, vocabulary or meaning"
+       ],
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "reflect"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "My Term One target, with evidence",
+       "kind": "write",
+       "model": "For example: My target is to use the correct verb form after he, she and it, because I wrote He have two brothers.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 727.23,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 727.38,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 740.3,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question: your error type and your target"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Look again at your target.",
+      "Does it name one skill?",
+      "Does it give evidence?",
+      "If not, make it better now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Read all five questions, and write your answers in your exercise book.",
+      "One: what do the letters C, G and V stand for?",
+      "Two: correct this sentence.",
+      "The children plays in the garden.",
+      "Three: label this error C, G or V. my sister is a nurse.",
+      "Four: name the four steps to fix an error.",
+      "Five: write your Term One target, with evidence."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "1. What the letters C, G and V stand for",
+       "kind": "choice",
+       "options": [
+        "C careless, G grammar rule, V vocabulary or meaning",
+        "C correct, G good, V verb",
+        "C capital, G grammar, V vowel"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "2. Correct: The children plays in the garden.",
+       "kind": "choice",
+       "options": [
+        "The children play in the garden.",
+        "The childrens plays in the garden.",
+        "The children playing in the garden."
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "3. Label the error in: my sister is a nurse.",
+       "kind": "choice",
+       "options": [
+        "C, careless",
+        "G, grammar rule",
+        "V, vocabulary or meaning"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-4",
+       "prompt": "4. The four steps, in order",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Find the error, label it, write the correct form, say why",
+        "Label it, find the error, say why, write the correct form",
+        "Say why, find the error, label it, write the correct form"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-5",
+       "prompt": "5. Your Term One target, with evidence",
+       "kind": "write",
+       "model": "For example: My target is to use capital letters correctly, because I lost marks for capitals in Section D.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 764.93,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 774.04,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "C is careless, G is grammar rule, and V is vocabulary or meaning.",
+      "Two: the children play in the garden.",
+      "It is G, agreement.",
+      "Three: it is C, because the capital letter is missing.",
+      "My sister is a nurse.",
+      "Four: find the error, label it, write the correct form, and say why.",
+      "Five: a good target names one skill, and gives evidence, such as a section score or a mistake.",
+      "Give yourself one mark for each.",
+      "With four or five marks, you are Secure.",
+      "With two or three, go over the four steps again.",
+      "With fewer, ask your teacher for help.",
+      "This is a Target wall.",
+      "Every learner has a target card on it.",
+      "Each card says, my target is to, blank, because my score in Section, blank, was, blank.",
+      "Soon the wall is full, and every learner knows what to practise.",
+      "Now take a small card or a piece of paper.",
+      "Copy your target onto it.",
+      "Then stick it inside your book.",
+      "In class, your teacher shows you the Target wall.",
+      "Have you copied your target onto a card?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "My target card",
+       "context": "Is your target on a card?",
+       "kind": "choice",
+       "options": [
+        "Yes, it is in my book",
+        "I will do it after the video"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 811.25,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 811.4,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 820.34,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 826.44,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 834.25,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 840.02,
+         "src": "shots/s17_5.webp",
+         "n": 17
+        },
+        {
+         "t": 860.88,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 865.7,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 873.78,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 879.54,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Is your target on a card?"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Keep the card where you can see it.",
+      "Look at it before every English lesson.",
+      "For homework, read the introduction to Chapter One, on page one of your Student's Book.",
+      "It is called, Using ICT tools to search for information.",
+      "Now, back to our guiding question.",
+      "What do your baseline results tell you, and how will you improve?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "My answer",
+       "context": "What do your results tell you?",
+       "kind": "write",
+       "model": "For example: My results show my strength and my challenge. I will improve by correcting my errors, labelling them C, G or V, and working on my target.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 896.45,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 903.48,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What do your results tell you?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Your results tell you what to practise next, and your target tells you how.",
+      "Label your mistakes, correct them, and look at your target card.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 923.73,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

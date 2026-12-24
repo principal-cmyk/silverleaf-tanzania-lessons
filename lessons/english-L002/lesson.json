@@ -1,0 +1,1206 @@
+{
+ "format": 1,
+ "code": "english-L002",
+ "legacyId": "English L002",
+ "title": "Reading the ICT poem",
+ "subject": "English",
+ "term": 1,
+ "week": 2,
+ "minutes": 13,
+ "lang": "en",
+ "about": "The good and bad things ICT brings into our lives, and five new words.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "The good and bad things ICT brings into our lives, and five new words. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a video of about a minute and a half.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 786.17
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we read the ICT poem, and ask: what good and bad things does ICT bring into our lives?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a page of your book and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about whether ICT is good or bad.",
+      "Then you will read the poem, watch a short video, learn five new words, and practise answering with evidence.",
+      "Keep one question in mind.",
+      "What good and bad things does ICT bring into our lives?",
+      "By the end, you will know what the ICT poem on page two of your Student’s Book says about the good and bad sides of ICT.",
+      "You will know five new words from the poem, and how to support an opinion by quoting a line.",
+      "You will also use a frame:",
+      "ICT helps us to, blank, but it can, blank.",
+      "Your grandparents sent letters.",
+      "A letter took two weeks to arrive.",
+      "Today you can send an S M S in two seconds.",
+      "But phones can have a bad side too.",
+      "What bad thing can happen when we use phones too much?",
+      "Think for a moment.",
+      "What bad thing can happen when we use phones too much?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "A bad side of phones",
+       "hint": "Think about people who stay on the phone all night.",
+       "kind": "choice",
+       "options": [
+        "Our letters arrive late",
+        "We forget to talk to our families",
+        "Our phones take two weeks to work"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.67,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 59.55,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 84.39,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A bad side of phones"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "An S M S takes two seconds.",
+      "That is a good thing.",
+      "But some people stay on the phone all night, and forget to talk to their family.",
+      "So, is ICT good or bad?",
+      "Keep that question in mind.",
+      "We will use it all lesson.",
+      "Here is a frame to use all lesson:",
+      "ICT helps us to, blank, but it can, blank.",
+      "For example:",
+      "ICT helps us to learn, but it can waste our time.",
+      "Now say the frame aloud, twice.",
+      "Think about your own family.",
+      "What do they do with a phone?",
+      "Write one thing.",
+      "What does your family do with a phone?",
+      "Write one thing."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing my family does with a phone",
+       "kind": "write",
+       "model": "Any sensible answer: call, mobile money, news, learning, music.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 110.49,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 110.64,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 115.23,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 120.52,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 127.64,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Your family and the phone"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Many families use a phone to call, to pay with mobile money, to get news, to learn, or to listen to music.",
+      "Now we Explore.",
+      "Open your Student’s Book at page two, and find the ICT poem.",
+      "Read it slowly, once.",
+      "As you read, put a straight line under every benefit.",
+      "A benefit is a good thing that ICT brings.",
+      "Put a wavy line under every risk.",
+      "A risk is a bad thing that ICT brings.",
+      "Here is a model:",
+      "Reading enriches my vocabulary.",
+      "That is a benefit.",
+      "Ask yourself: is this line about something good or something bad?",
+      "How do I know?",
+      "Pause the video now, and read the poem.",
+      "Then press play, and answer.",
+      "Which of these is a benefit in the poem?",
+      "And which is a risk?",
+      "Then write one line you marked."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Which of these is a benefit in the poem?",
+       "hint": "A benefit is a good thing ICT brings. A risk is a bad thing.",
+       "kind": "choice",
+       "options": [
+        "Loss of privacy",
+        "Quick knowledge",
+        "Isolation"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Which of these is a risk in the poem?",
+       "hint": "A benefit is a good thing ICT brings. A risk is a bad thing.",
+       "kind": "choice",
+       "options": [
+        "Entertainment",
+        "Learning",
+        "Loss of privacy"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Write one line from the poem that you marked, in quotation marks",
+       "hint": "A benefit is a good thing ICT brings. A risk is a bad thing.",
+       "kind": "write",
+       "model": "Any line that the student marked from the poem.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 161.71,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 161.86,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 170.68,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 181.35,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 188.34,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 194.92,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        }
+       ],
+       "of": 19
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "English for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at page 2. Read it, then answer below.",
+       "look": "Read the ICT poem (Activity 1). Put a straight line under every benefit and a wavy line under every risk.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: the ICT poem"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Now compare your marks with the table on the next slide.",
+      "Here are the benefits and the risks in the poem.",
+      "A benefit is a good thing.",
+      "A risk is a bad thing.",
+      "Quick knowledge is a benefit.",
+      "Loss of privacy is a risk.",
+      "Learning is a benefit.",
+      "Not knowing what to believe is a risk.",
+      "Entertainment is a benefit.",
+      "Isolation is a risk.",
+      "Isolation means being alone.",
+      "Did you mark the same ones?",
+      "Say one benefit and one risk aloud.",
+      "Now watch a short video, about a minute and a half.",
+      "It shows how the web brings us information quickly, which is one of the benefits in the poem.",
+      "Listen for these things: is the web the same as the internet?",
+      "What is the internet?",
+      "And what are web servers like?",
+      "Is the web the same as the internet?",
+      "How do computers connect?",
+      "And what are web servers like?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Is the web the same as the internet?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "Yes, they are the same thing",
+        "No, the web is not the internet"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "The internet is…",
+       "context": "The video: the web and the internet",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "a kind of website",
+        "how computers connect to each other",
+        "a web browser"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "Web servers are like…",
+       "context": "The video: the web and the internet",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "roads between cities",
+        "skyscrapers that hold information",
+        "telephone wires"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 223.9,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 231.2,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 240.38,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 245.57,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 251.29,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 265.75,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      },
+      {
+       "kind": "video",
+       "id": "J8hzJxb0rpc",
+       "start": 7,
+       "end": 87,
+       "title": "What is the World Wide Web? (TED-Ed)",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "The video: the web and the internet"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The web is not the same as the internet.",
+      "The internet is how computers connect to each other.",
+      "Web servers are like skyscrapers that hold a lot of information.",
+      "Now we Explain.",
+      "The book asks: what is the topic of the poem?",
+      "Think for a moment.",
+      "What is the topic of the poem?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "The topic of the poem",
+       "hint": "Think about the poem’s good effects and its bad effects.",
+       "kind": "choice",
+       "options": [
+        "Mobile money in Tanzania",
+        "Old letters and stamps",
+        "ICT and its effects on our lives, both good and bad"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 295.26,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 308.96,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The topic of the poem"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The topic is ICT, Information and Communication Technology, and how it affects our lives, both good and bad.",
+      "Copy the topic into your book.",
+      "Good effects are benefits, and bad effects are risks.",
+      "Here are five words from the poem.",
+      "For each word, say it twice, listen to the meaning, then hear an example.",
+      "Say each word twice.",
+      "Ease.",
+      "Ease means without difficulty.",
+      "In Kiswahili, urahisi.",
+      "With a phone I can send money with ease.",
+      "Enrich.",
+      "To enrich means to make better or richer.",
+      "In Kiswahili, kuboresha.",
+      "Reading enriches my vocabulary.",
+      "Wary.",
+      "Wary means careful because of danger.",
+      "In Kiswahili, mwenye tahadhari.",
+      "Be wary of messages from strangers.",
+      "Woe.",
+      "Woe means great sadness or trouble.",
+      "In Kiswahili, huzuni.",
+      "Losing his phone brought him woe.",
+      "Antisocial.",
+      "Antisocial means not wanting to be with other people.",
+      "Too much gaming made him antisocial.",
+      "Now we learn how to answer the question: is ICT good or bad?",
+      "First, look back at the five words.",
+      "Which word means careful because of danger?",
+      "And which means great sadness?",
+      "Think for a moment.",
+      "Which word means careful because of danger?",
+      "And which means great sadness or trouble?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Careful because of danger",
+       "context": "Two of the five words",
+       "hint": "Think back to the five words and their meanings.",
+       "kind": "choice",
+       "options": [
+        "Ease",
+        "Wary",
+        "Woe",
+        "Enrich"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Great sadness or trouble",
+       "context": "Two of the five words",
+       "hint": "Think back to the five words and their meanings.",
+       "kind": "choice",
+       "options": [
+        "Woe",
+        "Ease",
+        "Antisocial",
+        "Wary"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 323.58,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 323.73,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 340.43,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 356.87,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 367.46,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 377.82,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 390.07,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 400.81,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 411.3,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Two of the five words"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Wary means careful because of danger.",
+      "Woe means great sadness.",
+      "Be careful: wary is not weary, which means tired.",
+      "Now the three steps.",
+      "Step one: read the question.",
+      "Step two: find a line in the poem that answers it.",
+      "Step three: explain in your own words.",
+      "Here is a model:",
+      "The poet thinks ICT is useful but also dangerous, because he warns about losing privacy.",
+      "Now check yourself.",
+      "Here is a statement about a word you learned:",
+      "Antisocial means someone who loves meeting people.",
+      "True or false?",
+      "Think for a moment.",
+      "True or false?",
+      "Antisocial means someone who loves meeting people."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Antisocial means someone who loves meeting people",
+       "hint": "Think about the word: social means being with people.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 440.59,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 453.6,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 456.41,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 461.03,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 465.05,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 474.44,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Antisocial means avoiding other people.",
+      "Here is an exam-style question.",
+      "Does ICT bring more benefits or risks to young people?",
+      "Answer in two sentences, and quote one line from the poem.",
+      "Write your answer in your book, and then type it here.",
+      "Does ICT bring more benefits or risks to young people?",
+      "Answer in two sentences, and quote one line."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Your answer in two sentences, with one quoted line",
+       "kind": "write",
+       "model": "A clear opinion, a line from the poem in quotation marks, and an explanation.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 498.4,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 498.55,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 504.32,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "More benefits or more risks?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "A good answer has three things: a clear opinion, a quoted line, and an explanation.",
+      "Does yours have all three?",
+      "Now we Elaborate.",
+      "Round one: copy the table, benefits of ICT and risks of ICT.",
+      "Write two rows from the poem, and two rows from your own community.",
+      "Here is a model community row.",
+      "Benefit: my mother pays school fees by mobile money.",
+      "Risk: people receive fake messages asking for money.",
+      "Pause the video now, and fill in your table.",
+      "Then press play, and answer.",
+      "Write one benefit and one risk of ICT from your own community."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "A benefit of ICT in my community",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "A risk of ICT in my community",
+       "kind": "write",
+       "model": "For example: people receive fake messages asking for money.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 528.39,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 528.54,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 538.56,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A benefit and a risk near you"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Here is a model table.",
+      "Benefits: quick access to knowledge, learning and entertainment, paying fees by mobile money, and talking to relatives far away.",
+      "Risks: loss of privacy, not knowing what to believe, fake messages asking for money, and too much time alone on the phone.",
+      "Yours may be different.",
+      "Check that each one is really a good thing or a bad thing.",
+      "Round two.",
+      "Write one sentence for each of the five words: ease, enrich, wary, woe and antisocial.",
+      "Take three minutes.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Which sentence uses the word wary correctly?",
+      "Then write your own sentence with the word woe."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Which sentence uses “wary” correctly?",
+       "hint": "Wary means careful because of danger. Weary means tired.",
+       "kind": "choice",
+       "options": [
+        "I felt wary after the long walk, so I slept.",
+        "The wary phone has a big screen.",
+        "I am wary of messages from strangers."
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Your own sentence with the word “woe”",
+       "hint": "Wary means careful because of danger. Weary means tired.",
+       "kind": "write",
+       "model": "Losing his phone brought him woe.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 576.42,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 576.57,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 604.09,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Using the words"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Wary means careful because of danger.",
+      "It does not mean tired.",
+      "A good sentence shows the meaning, like this:",
+      "Losing his phone brought him woe.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Does the poet think ICT is good, bad or both?",
+      "Use one line from the poem to support your answer.",
+      "Does the poet think ICT is good, bad or both?",
+      "Use one line from the poem to support your answer."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Does the poet think ICT is good, bad or both? Say why.",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "The line from the poem that you used, in quotation marks",
+       "kind": "write",
+       "model": "The poet thinks ICT is both good and bad. A quoted line, such as one about quick knowledge or loss of privacy, with an explanation in your own words.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 629.94,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 643.41,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question: good, bad or both?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "Point one: the poet thinks ICT is both good and bad.",
+      "Point two: a quoted line, for example the line about quick knowledge or loss of privacy, copied exactly, in quotation marks.",
+      "Point three: explain, in your own words, why that line shows a benefit or a risk.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 670.42,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 675.24,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 680.51,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 685.08,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 694.53,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "1. The topic of the poem",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "How letters are sent",
+        "ICT and its effects on our lives",
+        "Mobile money only"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "2. Two benefits of ICT from the poem",
+       "kind": "choice",
+       "options": [
+        "Loss of privacy and isolation",
+        "Quick knowledge and isolation",
+        "Quick knowledge and learning"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "3. Two risks of ICT from the poem",
+       "kind": "choice",
+       "options": [
+        "Loss of privacy and isolation",
+        "Learning and entertainment",
+        "Quick knowledge and entertainment"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-4",
+       "prompt": "4. Which sentence uses “enrich” correctly?",
+       "kind": "choice",
+       "options": [
+        "Reading stories will enrich me tired.",
+        "Reading stories will enrich my vocabulary.",
+        "I enrich to school every day."
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-5",
+       "prompt": "5. Good, bad or both? Use one line from the poem",
+       "kind": "write",
+       "model": "A clear view, such as both, and a line from the poem in quotation marks.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 709.18,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 713.81,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Question one: the topic is ICT, and its effects on our lives.",
+      "Question two: any two benefits, such as quick access to knowledge, learning or entertainment.",
+      "Question three: any two risks, such as loss of privacy, not knowing what to believe, or isolation.",
+      "Question four: a sentence that shows the meaning of wary or enrich.",
+      "Question five: a clear view, and a line from the poem in quotation marks.",
+      "Well done.",
+      "For homework, answer the book’s last question on the poem.",
+      "List two advantages and two disadvantages of ICT in your home.",
+      "Now go back to the guiding question.",
+      "What good and bad things does ICT bring into our lives?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "My answer",
+       "context": "What good and bad things does ICT bring?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 726.16,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 726.31,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 732.68,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 739.54,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 747.81,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 753.66,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        },
+        {
+         "t": 759.56,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What good and bad things does ICT bring?"
+    },
+    {
+     "id": "s15",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 780.92,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ What is the World Wide Web? (TED-Ed)",
+   "url": "https://ed.ted.com/lessons/what-is-the-world-wide-web-twila-camp",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Internet (Wikipedia): benefits and risks",
+   "url": "https://en.wikipedia.org/wiki/Internet",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Telecommunications in Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/Category:Telecommunications_in_Tanzania",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

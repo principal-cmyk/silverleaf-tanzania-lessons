@@ -1,0 +1,1457 @@
+{
+ "format": 1,
+ "code": "english-L005",
+ "legacyId": "English L005",
+ "title": "Five common web browsers",
+ "subject": "English",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Chrome, Firefox, Edge, Safari and Opera Mini, and how to choose the best browser for a user.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Chrome, Firefox, Edge, Safari and Opera Mini, and how to choose the best browser for a user. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a video of about a minute.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 886.17
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we meet five common web browsers, and ask: which browser is best for which user?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a page of your book and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at five browsers, match facts to each one, learn the parts every browser has, and practise recommending a browser.",
+      "Keep one question in mind.",
+      "Which browser is best for which user?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 30.06,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 55.73,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end, you will know five common browsers:",
+      "Chrome, Firefox, Edge, Safari and Opera Mini, and who makes each one.",
+      "You will name the parts that all browsers share: the address bar, tabs, back and forward buttons, refresh and bookmarks.",
+      "You will also recommend a browser for a student with little data, and give a reason.",
+      "Use this frame:",
+      "I recommend, blank, because, blank.",
+      "Today you meet five common web browsers.",
+      "Each question mark stands for one of them.",
+      "Which have you seen or used on a phone or a computer?",
+      "Think for a moment.",
+      "Here are the names:",
+      "Chrome, Firefox, Edge, Safari and Opera.",
+      "Here is a sentence to remember:",
+      "A browser helps me open websites.",
+      "Say it aloud, twice.",
+      "How many of the five browsers do you recognise?",
+      "Count on your fingers.",
+      "There is no wrong answer.",
+      "How many of the five browsers do you recognise?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "How many of the five browsers do you recognise?",
+       "kind": "choice",
+       "options": [
+        "None yet",
+        "One or two",
+        "Three or four",
+        "All five"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 56.06,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 87.06,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 104.21,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 111.17,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 125.06,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "How many do you know?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Any honest count is fine.",
+      "By the end of this lesson, you will know all five.",
+      "Now we Explore.",
+      "Read the five fact cards.",
+      "Each question mark on the left is a browser name.",
+      "Match each card to its browser:",
+      "Chrome, Firefox, Edge, Safari or Opera.",
+      "Take four minutes.",
+      "Pause the video now, and match the cards.",
+      "Then press play, and answer.",
+      "Which browser is made by Google?",
+      "By Mozilla?",
+      "By Microsoft?",
+      "And by Apple?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Made by Google",
+       "context": "Match the browsers",
+       "hint": "Read the fact cards again. Each one starts with who made the browser.",
+       "kind": "choice",
+       "options": [
+        "Chrome",
+        "Firefox",
+        "Edge"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Made by Mozilla",
+       "context": "Match the browsers",
+       "hint": "Read the fact cards again. Each one starts with who made the browser.",
+       "kind": "choice",
+       "options": [
+        "Safari",
+        "Firefox",
+        "Chrome"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "Made by Microsoft",
+       "context": "Match the browsers",
+       "hint": "Read the fact cards again. Each one starts with who made the browser.",
+       "kind": "choice",
+       "options": [
+        "Safari",
+        "Edge",
+        "Firefox"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-4",
+       "prompt": "Made by Apple",
+       "context": "Match the browsers",
+       "hint": "Read the fact cards again. Each one starts with who made the browser.",
+       "kind": "choice",
+       "options": [
+        "Chrome",
+        "Edge",
+        "Safari"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 137.24,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 137.39,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 144.79,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Match the browsers"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Chrome is made by Google.",
+      "It is usual on Android phones.",
+      "Firefox is made by Mozilla.",
+      "It is free on all devices.",
+      "Edge is made by Microsoft.",
+      "It is usual on Windows computers.",
+      "Safari is made by Apple.",
+      "It is on iPhones and Mac computers.",
+      "Opera is made by Opera.",
+      "Opera Mini compresses pages, to save data.",
+      "Now find three parts that all browsers have.",
+      "Look at this browser window.",
+      "Name one part.",
+      "Think for a moment.",
+      "Every browser has an address bar, tabs, a back button, a refresh button, and bookmarks.",
+      "Now watch a short video, about a minute.",
+      "It is a reminder of how a browser opens web pages.",
+      "It shows how pages are joined by links.",
+      "Listen for these things: how do we usually read a book?",
+      "Who is the person named in the video?",
+      "And what do hyperlinks do?",
+      "There is also a link to read more about browser features.",
+      "You can open it after the lesson.",
+      "How do we usually read a book?",
+      "Who is the person named in the video?",
+      "What do hyperlinks do?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "How do we usually read a book?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "In a straight line, one page after another",
+        "By jumping between pages like links",
+        "Only from the last page"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Who is the person named in the video?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "Tim Berners-Lee",
+        "Mark Zuckerberg",
+        "Larry Page"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "What do hyperlinks do?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "They delete old pages",
+        "They join pages together",
+        "They make pages smaller"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 177.21,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 177.36,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 183.1,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 190.19,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 195.91,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 201.84,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 208.53,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 221.73,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 229.97,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "video",
+       "id": "J8hzJxb0rpc",
+       "start": 152,
+       "end": 210,
+       "title": "What is the World Wide Web? (TED-Ed)",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "The video: books and links"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Books are read in a straight line, but ideas link together like a web.",
+      "The video names Tim Berners-Lee.",
+      "And hyperlinks join one page to another.",
+      "Now we Explain.",
+      "Open your Student’s Book at page five, and find the browsers the book names.",
+      "Look at each browser’s name and logo.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Which browsers does the book name on this page?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "The browsers the book names on this page",
+       "kind": "write",
+       "model": "The book names Firefox and Opera Mini.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 268.01,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 280.58,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "English for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at page 5. Read it, then answer below.",
+       "look": "Find the browsers that the book names (Activity 1, task f). Look at each browser’s name and logo.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: page five"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Now compare with this table.",
+      "Chrome, made by Google, usually on Android phones.",
+      "It syncs bookmarks with a Google account.",
+      "Firefox, made by Mozilla, free on all devices.",
+      "It has strong privacy protection.",
+      "Edge, made by Microsoft, usually on Windows computers.",
+      "It has a reading mode for long pages.",
+      "Safari, made by Apple, on iPhones and Mac computers.",
+      "It is made for Apple devices.",
+      "Opera, or Opera Mini, made by Opera, on phones, especially basic smartphones.",
+      "Opera Mini saves data, with a data-saving mode.",
+      "Copy the five browsers, with their makers and devices, into your exercise book.",
+      "Every browser has the same main parts.",
+      "Here they are on a picture.",
+      "Number one, tabs.",
+      "Tabs let you open many pages at once.",
+      "Number two, the back and forward buttons.",
+      "Number three, refresh.",
+      "It loads the page again.",
+      "Number four, the address bar.",
+      "You type a website address here.",
+      "Number five, bookmarks.",
+      "They save a page, so you can come back to it.",
+      "Later, draw a browser window in your exercise book, and label these five parts.",
+      "Now a quick check on the parts of a browser.",
+      "What do tabs let you do?",
+      "What does refresh do?",
+      "And what are bookmarks for?",
+      "Think for a moment.",
+      "What do tabs let you do?",
+      "What does refresh do?",
+      "What are bookmarks for?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Tabs let you…",
+       "context": "Parts of a browser",
+       "hint": "Think about the picture of the browser window with its five numbered parts.",
+       "kind": "choice",
+       "options": [
+        "open many pages at once",
+        "load the page again",
+        "save a page to come back to"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Refresh will…",
+       "context": "Parts of a browser",
+       "hint": "Think about the picture of the browser window with its five numbered parts.",
+       "kind": "choice",
+       "options": [
+        "save a page",
+        "load the page again",
+        "open many pages"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-3",
+       "prompt": "Bookmarks…",
+       "context": "Parts of a browser",
+       "hint": "Think about the picture of the browser window with its five numbered parts.",
+       "kind": "choice",
+       "options": [
+        "save a page to come back to",
+        "show your phone battery",
+        "close every page"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 300.0,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 300.15,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 309.47,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 316.39,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 324.79,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 332.75,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 349.7,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 355.54,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 361.78,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 365.61,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 370.25,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 376.21,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 391.69,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Parts of a browser"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Tabs let you open many pages at once.",
+      "Refresh loads the page again.",
+      "Bookmarks save a page, so you can come back to it.",
+      "Now, how do we choose a browser for someone?",
+      "Juma has an Android phone, and buys only small data bundles.",
+      "We use four steps.",
+      "Step one: who is the user?",
+      "Juma.",
+      "Step two: what are his device and his need?",
+      "An Android phone, and little data.",
+      "Which browser fits?",
+      "Think for a moment.",
+      "Step three: which browser fits?",
+      "Opera Mini.",
+      "Step four: give a reason.",
+      "Its data-saving mode makes pages smaller, so it uses less data.",
+      "Now use the frame:",
+      "I recommend, blank, because, blank.",
+      "I recommend Opera Mini, because its data-saving mode uses less data.",
+      "Here are five new words, with Kiswahili.",
+      "Say each word twice, then listen to the meaning.",
+      "Logo.",
+      "In Kiswahili, nembo.",
+      "Feature.",
+      "In Kiswahili, sifa.",
+      "Data bundle.",
+      "In Kiswahili, kifurushi cha data.",
+      "Default.",
+      "In Kiswahili, chaguo-msingi.",
+      "Tab.",
+      "In Kiswahili, kichupo.",
+      "Now check yourself.",
+      "Here is a sentence:",
+      "Only Chrome can open websites.",
+      "Right or wrong?",
+      "Think for a moment.",
+      "True or false?",
+      "Only Chrome can open websites."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Only Chrome can open websites",
+       "hint": "Think about the other four browsers on the list.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 414.82,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 435.57,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 441.07,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 454.75,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 459.46,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 467.49,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 480.33,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 489.18,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 492.55,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 496.17,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 501.37,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 506.53,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 511.79,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Every browser opens websites:",
+      "Chrome, Firefox, Edge, Safari and Opera Mini all do.",
+      "Here is an exam-style question.",
+      "Juma has an Android phone and small data bundles.",
+      "Which browser do you recommend, and why?",
+      "Think for a moment.",
+      "Which browser do you recommend for Juma, and why?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Which browser do you recommend for Juma?",
+       "hint": "Juma has an Android phone and buys only small data bundles.",
+       "kind": "choice",
+       "options": [
+        "Opera Mini",
+        "Chrome",
+        "Safari"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Why?",
+       "hint": "Juma has an Android phone and buys only small data bundles.",
+       "kind": "choice",
+       "options": [
+        "Its data-saving mode uses less data",
+        "It is made by Apple",
+        "It is the only browser that opens websites"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 532.54,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 532.69,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 541.78,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A browser for Juma"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Opera Mini, because its data-saving mode uses less data.",
+      "Another browser is fine only with a correct reason about data.",
+      "Now we Elaborate.",
+      "Round one.",
+      "I give a clue, and you say the browser.",
+      "Which browser is usual on Android phones?",
+      "Think for a moment.",
+      "Chrome, from Google.",
+      "Which browser is free on all devices, with strong privacy protection?",
+      "Think for a moment.",
+      "Firefox, from Mozilla.",
+      "Which browser is usual on Windows computers?",
+      "Think for a moment.",
+      "Edge, from Microsoft.",
+      "Which browser is on iPhones and Mac computers?",
+      "Think for a moment.",
+      "Safari, from Apple.",
+      "And which browser compresses pages to save data?",
+      "Think for a moment.",
+      "Opera, from Opera.",
+      "Round two.",
+      "Copy the comparison table into your exercise book, and complete it:",
+      "Chrome and Opera Mini, usual device, special feature and data use.",
+      "Take three minutes.",
+      "Pause the video now, and complete your table.",
+      "Then press play, and answer.",
+      "What is Chrome’s special feature?",
+      "What is Opera Mini’s special feature?",
+      "Which one uses normal data, and which uses low data?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Chrome’s special feature",
+       "context": "Chrome or Opera Mini?",
+       "hint": "Look at your table again: usual device, special feature, data use.",
+       "kind": "choice",
+       "options": [
+        "It syncs with a Google account",
+        "It has a data-saving mode",
+        "It is made for Apple devices"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "Opera Mini’s special feature",
+       "context": "Chrome or Opera Mini?",
+       "hint": "Look at your table again: usual device, special feature, data use.",
+       "kind": "choice",
+       "options": [
+        "It syncs with a Google account",
+        "It has a data-saving mode",
+        "It is made for Apple devices"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-3",
+       "prompt": "Chrome’s data use",
+       "context": "Chrome or Opera Mini?",
+       "hint": "Look at your table again: usual device, special feature, data use.",
+       "kind": "choice",
+       "options": [
+        "Normal data use",
+        "Low data use"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-4",
+       "prompt": "Opera Mini’s data use",
+       "context": "Chrome or Opera Mini?",
+       "hint": "Look at your table again: usual device, special feature, data use.",
+       "kind": "choice",
+       "options": [
+        "Normal data use",
+        "Low data use"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 561.96,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 562.11,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 572.91,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 589.07,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 601.09,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 611.8,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 623.7,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 635.2,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 637.56,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Chrome or Opera Mini?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Usual device.",
+      "Chrome:",
+      "Android phones and computers.",
+      "Opera Mini: phones, especially basic smartphones.",
+      "Special feature.",
+      "Chrome syncs with a Google account.",
+      "Opera Mini has a data-saving mode.",
+      "Data use.",
+      "Chrome uses normal data, and has a lite setting.",
+      "Opera Mini uses low data.",
+      "Now work alone.",
+      "Recommend a browser for three users, and give a reason for each.",
+      "One: a teacher with a Windows laptop.",
+      "Two:",
+      "Juma, with little data.",
+      "Three: an iPhone user.",
+      "Use the frame:",
+      "I recommend, blank, because, blank.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Which browser do you recommend for the teacher with a Windows laptop, for Juma, and for the iPhone user?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "A teacher with a Windows laptop",
+       "hint": "Match each user’s device or need to the browser that fits it.",
+       "kind": "choice",
+       "options": [
+        "Edge",
+        "Safari",
+        "Opera Mini"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "Juma, with little data",
+       "context": "A browser for three users",
+       "hint": "Match each user’s device or need to the browser that fits it.",
+       "kind": "choice",
+       "options": [
+        "Opera Mini",
+        "Safari",
+        "Edge"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-3",
+       "prompt": "An iPhone user",
+       "context": "A browser for three users",
+       "hint": "Match each user’s device or need to the browser that fits it.",
+       "kind": "choice",
+       "options": [
+        "Safari",
+        "Edge",
+        "Chrome"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-4",
+       "prompt": "Write one full sentence: I recommend … because …",
+       "hint": "Match each user’s device or need to the browser that fits it.",
+       "kind": "write",
+       "model": "For example: I recommend Edge because it is usual on Windows computers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 668.86,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 669.01,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 679.36,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 687.1,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 696.68,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A browser for three users"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "Edge, because it is usual on Windows computers.",
+      "Two:",
+      "Opera Mini, because of its data-saving mode.",
+      "Three:",
+      "Safari, because it is on iPhones.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Juma has an Android phone and buys only small data bundles.",
+      "Which browser would you recommend, and why?",
+      "Use evidence.",
+      "Juma has an Android phone and buys only small data bundles.",
+      "Which browser would you recommend, and why?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Which browser would you recommend for Juma?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Because…",
+       "context": "The big question",
+       "kind": "write",
+       "model": "Opera Mini, because its data-saving mode uses less data, and Juma buys only small data bundles.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 733.43,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 733.58,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 738.91,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 744.67,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 748.81,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "Point one:",
+      "Opera Mini.",
+      "Point two: because its data-saving mode uses less data, and Juma buys only small data bundles.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the two points did you write?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "How many of the two points did you write?",
+       "kind": "choice",
+       "options": [
+        "Both points",
+        "One point",
+        "None yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 779.93,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 784.69,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 790.71,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 793.97,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "1. Name four web browsers.",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Chrome, Firefox, Edge, Safari",
+        "Google, Bing, Yahoo, DuckDuckGo",
+        "Chrome, Bing, Edge, YouTube"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "2. Which browser usually comes on iPhones?",
+       "kind": "choice",
+       "options": [
+        "Safari",
+        "Edge",
+        "Firefox"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "3. Name two parts that all browsers have.",
+       "kind": "choice",
+       "options": [
+        "The address bar and tabs",
+        "A camera and a speaker",
+        "A keyboard and a mouse"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C12-4",
+       "prompt": "4. Write one difference between Chrome and Opera",
+       "kind": "write",
+       "model": "For example: Opera Mini has a data-saving mode; Chrome is the default on most Android phones.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-5",
+       "prompt": "5. Answer Juma’s question with a reason.",
+       "kind": "choice",
+       "options": [
+        "Opera Mini, because its data-saving mode uses less data",
+        "Safari, because it is made by Apple",
+        "Edge, because it is for Windows computers"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 810.68,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 815.82,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Question one: any four of Chrome, Firefox, Edge, Safari and Opera.",
+      "Question two:",
+      "Safari usually comes on iPhones.",
+      "Question three: any two of the address bar, tabs, the back button, bookmarks and refresh.",
+      "Question four: for example, Opera Mini has a data-saving mode, and Chrome is the default on most Android phones.",
+      "Question five:",
+      "Opera Mini, because its data-saving mode uses less data.",
+      "Another browser is fine only with a correct reason about data.",
+      "Well done.",
+      "For homework, look at any phone at home.",
+      "Find the browser’s address bar and tabs, and draw them in your book.",
+      "Now go back to the guiding question.",
+      "Which browser is best for which user?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "My answer",
+       "context": "Which browser for which user?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 825.74,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 825.89,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 831.12,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 835.65,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 841.67,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 850.02,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 862.6,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which browser for which user?"
+    },
+    {
+     "id": "s15",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 880.9,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ What is the World Wide Web? (TED-Ed)",
+   "url": "https://ed.ted.com/lessons/what-is-the-world-wide-web-twila-camp",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Web browser (Wikipedia): features such as tabs and bookmarks",
+   "url": "https://en.wikipedia.org/wiki/Web_browser",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Web browsers (screenshots)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Web_browsers",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

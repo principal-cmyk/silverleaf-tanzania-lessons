@@ -1,0 +1,1436 @@
+{
+ "format": 1,
+ "code": "english-L006",
+ "legacyId": "English L006",
+ "title": "Four types of search engines",
+ "subject": "English",
+ "term": 1,
+ "week": 2,
+ "minutes": 13,
+ "lang": "en",
+ "about": "General, academic, image and video search engines, and how to choose the right one.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "General, academic, image and video search engines, and how to choose the right one. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a short video of less than a minute.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 774.4
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we meet four types of search engine, and ask: which search engine should I use for which kind of information?",
+      "You will need your exercise book and a pencil, and your Student’s Book if you have it.",
+      "You will also watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will meet Mr Mushi and his three needs, sort eight search needs into four types, and watch a short video.",
+      "Then you will practise choosing the right search engine.",
+      "Keep one question in mind.",
+      "Which search engine should I use for which kind of information?",
+      "By the end, you will know four types of search engine: general, academic, image and video, with an example of each.",
+      "You will sort eight search needs under the four types, with a reason for each, and choose the type for three new needs.",
+      "You will also justify your choice of search engine for a school research task.",
+      "Mr Mushi goes to a library.",
+      "He wants three things: a song by his favourite musician, a picture of a baobab tree, and a science article on malaria.",
+      "In a library, he goes to different sections.",
+      "On the internet, would he search in the same place for all three?",
+      "Think for a moment.",
+      "On the internet, would Mr Mushi search in the same place for all three needs?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Would Mr Mushi search in the same place for all three needs?",
+       "hint": "Think about the library sections: music, pictures and science.",
+       "kind": "choice",
+       "options": [
+        "Yes, the same place for all three",
+        "No, a different search for each need"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.21,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 56.06,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 80.12,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The same place?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "A different kind of search for each need.",
+      "The information he needs decides where he searches.",
+      "Here is a sentence to remember:",
+      "The information I need decides the search engine I use.",
+      "Say it aloud, twice.",
+      "Where would you find the song?",
+      "Think about it.",
+      "Where would you find the song?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Where would you find the song?",
+       "hint": "A song by a musician is a kind of video or sound.",
+       "kind": "choice",
+       "options": [
+        "YouTube or a video search",
+        "Google Scholar",
+        "A map"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 109.76,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 109.91,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 117.22,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Where is the song?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "You would look on YouTube, or use a video search.",
+      "Now we Explore.",
+      "Here are eight search needs.",
+      "Sort them under four headers: general, academic, image or video.",
+      "Write one reason for each.",
+      "Ask yourself: is the information words, a picture, a video or a research article?",
+      "Take five minutes.",
+      "Pause the video now, and sort the cards in your exercise book.",
+      "Then press play, and answer.",
+      "Which type of search is best for each need?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "The capital city of Rwanda",
+       "context": "Sort the needs",
+       "hint": "Ask yourself: is the information words, a picture, a video or a research article?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "A research article on malaria",
+       "hint": "Ask yourself: is the information words, a picture, a video or a research article?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "A photo of a baobab tree",
+       "context": "Sort the needs",
+       "hint": "Ask yourself: is the information words, a picture, a video or a research article?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "A video on how to plant seaweed",
+       "hint": "Ask yourself: is the information words, a picture, a video or a research article?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 143.33,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 143.48,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 148.08,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Sort the needs"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Now check all eight cards against the key on the next slide.",
+      "Here is the key.",
+      "Check your sorting.",
+      "General: the capital city of Rwanda, and today’s football results.",
+      "Academic: a research article on malaria, and a study on maize yields in Tanzania.",
+      "Image: a photo of a baobab tree, and a diagram of the human heart.",
+      "Video: a video on how to plant seaweed, and a Bongo Flava music video.",
+      "Which card was hardest for you?",
+      "Say your reason.",
+      "Which card was the hardest, and what was your reason?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "The hardest card, and my reason",
+       "kind": "write",
+       "model": "A need placed under the right type, with a reason.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 181.5,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 187.86,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 191.7,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 196.64,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 203.69,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 210.27,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Your hardest card"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "A need placed under the right type, with a reason, is a good answer.",
+      "Now watch a short video, less than a minute.",
+      "It shows how the internet carries different kinds of information, like text, pictures and video.",
+      "Listen for these things: what is the internet?",
+      "What do servers hold?",
+      "And what does each server have?",
+      "There is also a link to read more about the types of search engines.",
+      "You can open it after the lesson.",
+      "What is the internet?",
+      "What do servers hold?",
+      "What does each server have?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "What is the internet?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "A physical link that connects computers",
+        "A single website",
+        "A search engine"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "What do servers hold?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "Web pages",
+        "Phone batteries",
+        "Only pictures of animals"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "What does each server have?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "An IP address and a name, such as google.com",
+        "A screen and a keyboard",
+        "A teacher and a classroom"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 225.02,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 230.86,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "video",
+       "id": "7_LPdttKXPc",
+       "start": 49,
+       "end": 95,
+       "title": "How the Internet works in 5 minutes (TED-Ed)",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "The video: the internet and servers"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The internet is a physical link between computers.",
+      "Servers hold web pages.",
+      "And each server has an IP address, and a name, such as google.com.",
+      "Now we Explain.",
+      "Here are the four types of search.",
+      "Task f in your Student’s Book, Chapter One, Activity 1, is about the browsers and search engines you use.",
+      "General search engines search the whole web for anything:",
+      "Google, Bing, Yahoo and DuckDuckGo.",
+      "Academic search engines find research articles and books:",
+      "Google Scholar.",
+      "Image search finds pictures.",
+      "Use the Images tab on Google or Bing.",
+      "Video search finds videos:",
+      "YouTube, which has its own search box, or the Videos tab.",
+      "Copy the four types, with their examples, into your exercise book.",
+      "Think about this need: a science article on malaria.",
+      "Which is better, a general search or an academic search?",
+      "Here is a model answer.",
+      "A general search gives many websites, and some are not reliable.",
+      "Google Scholar gives articles written by researchers.",
+      "So it is better for a school project.",
+      "Now a quick check on the four types.",
+      "Which type of search finds pictures?",
+      "And which finds research articles and books?",
+      "Think for a moment.",
+      "Which type of search finds pictures?",
+      "And which finds research articles and books?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Which type of search finds pictures?",
+       "hint": "Think back to the four types and what each one finds.",
+       "kind": "choice",
+       "options": [
+        "An image search",
+        "A general search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Which type finds research articles and books?",
+       "hint": "Think back to the four types and what each one finds.",
+       "kind": "choice",
+       "options": [
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 263.16,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 276.96,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 291.27,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 299.47,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 305.39,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 311.4,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 324.99,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 336.33,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 341.06,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 345.26,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 348.26,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Four types"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "An image search finds pictures.",
+      "An academic search finds research articles and books.",
+      "Now we learn three steps to choose.",
+      "Step one: what form is the information?",
+      "Text, picture, video or article.",
+      "Step two: choose the type: general, academic, image or video.",
+      "Step three: name an example:",
+      "Google, Google Scholar, the Images tab, or YouTube.",
+      "Here is an example: a science article on malaria.",
+      "It is an article, so the type is academic, and the example is Google Scholar.",
+      "Here are five new words, with Kiswahili.",
+      "Say each word twice, then listen to the meaning.",
+      "General.",
+      "In Kiswahili, jumla.",
+      "Academic.",
+      "In Kiswahili, kitaaluma.",
+      "Image.",
+      "In Kiswahili, picha.",
+      "Video.",
+      "In Kiswahili, video.",
+      "Result.",
+      "In Kiswahili, tokeo.",
+      "Now check yourself.",
+      "Here is a sentence:",
+      "YouTube is not a search engine.",
+      "Right or wrong?",
+      "Think for a moment.",
+      "True or false?",
+      "YouTube is not a search engine."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "YouTube is not a search engine",
+       "hint": "Think about what YouTube searches for.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 370.17,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 380.2,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 387.53,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 394.65,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 401.2,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 413.17,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 420.77,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 424.98,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 429.37,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 433.65,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 437.78,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 442.08,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "YouTube searches for videos, so it is a video search engine.",
+      "Here is an exam-style question.",
+      "You need a science article on malaria for a project.",
+      "Which type of search engine is best, and why?",
+      "Think for a moment.",
+      "Which type of search engine is best for a science article on malaria, and why?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Which type of search engine is best?",
+       "hint": "A science article for a project should be written by experts.",
+       "kind": "choice",
+       "options": [
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-2",
+       "prompt": "Why?",
+       "hint": "A science article for a project should be written by experts.",
+       "kind": "choice",
+       "options": [
+        "It finds research articles written by experts",
+        "It finds pictures",
+        "It finds videos"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.3,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 460.45,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 466.91,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A science article"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Academic, with Google Scholar, because it finds research articles written by experts.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Read each need, and say the type: a recipe for pilau, a photo of a giraffe, a research article on maize disease, and a video of how to tie a tie.",
+      "Think for a moment.",
+      "A recipe for pilau.",
+      "A photo of a giraffe.",
+      "A research article on maize disease.",
+      "A video of how to tie a tie.",
+      "Which type is each one?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "A recipe for pilau",
+       "context": "Round one",
+       "hint": "Ask yourself: is it words, a picture, a research article or a video?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "A photo of a giraffe",
+       "context": "Round one",
+       "hint": "Ask yourself: is it words, a picture, a research article or a video?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-3",
+       "prompt": "A research article on maize disease",
+       "hint": "Ask yourself: is it words, a picture, a research article or a video?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-4",
+       "prompt": "A video of how to tie a tie",
+       "context": "Round one",
+       "hint": "Ask yourself: is it words, a picture, a research article or a video?",
+       "kind": "choice",
+       "options": [
+        "A general search",
+        "An academic search",
+        "An image search",
+        "A video search"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 489.88,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 490.03,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 496.33,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round one"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "A recipe for pilau: general.",
+      "A photo of a giraffe: image.",
+      "A research article on maize disease: academic.",
+      "A video of how to tie a tie: video.",
+      "Round two.",
+      "You have a Geography project on Lake Victoria.",
+      "List three things you need: a map, an article, and a video of fishing.",
+      "For each one, name the search engine.",
+      "Take four minutes.",
+      "Pause the video now, and plan your search.",
+      "Then press play, and answer.",
+      "Which search would you use for a map?",
+      "For an article?",
+      "For a video of fishing?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "A map",
+       "context": "Plan a search",
+       "hint": "Think about the form of each thing you need: picture, writing or video.",
+       "kind": "choice",
+       "options": [
+        "An image search (the Images tab)",
+        "An academic search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "An article",
+       "context": "Plan a search",
+       "hint": "Think about the form of each thing you need: picture, writing or video.",
+       "kind": "choice",
+       "options": [
+        "A general search, or Google Scholar",
+        "An image search",
+        "A video search"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "A video of fishing",
+       "context": "Plan a search",
+       "hint": "Think about the form of each thing you need: picture, writing or video.",
+       "kind": "choice",
+       "options": [
+        "YouTube, a video search",
+        "Google Scholar",
+        "The Images tab"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 530.37,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 530.52,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 534.08,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 537.2,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 541.47,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 545.38,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Plan a search"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A map: use an image search, the Images tab.",
+      "An article: use a general search, or Google Scholar.",
+      "A video of fishing: use YouTube.",
+      "Now work alone.",
+      "Complete the four-type table in your exercise book: type, example, and use it for.",
+      "Take three minutes.",
+      "Pause the video now, and complete your table.",
+      "Then press play, and answer.",
+      "Which is an academic search engine?",
+      "Which is for videos?",
+      "What are Google Images and Bing Images used for?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Which is an academic search engine?",
+       "hint": "Look at your table again: type, example, use it for.",
+       "kind": "choice",
+       "options": [
+        "Google Scholar",
+        "Bing",
+        "YouTube"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Which is for videos?",
+       "hint": "Look at your table again: type, example, use it for.",
+       "kind": "choice",
+       "options": [
+        "YouTube",
+        "Google Scholar",
+        "DuckDuckGo"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "Google Images and Bing Images are used for…",
+       "hint": "Look at your table again: type, example, use it for.",
+       "kind": "choice",
+       "options": [
+        "pictures",
+        "research articles",
+        "videos"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 576.72,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 576.87,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 581.61,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 585.66,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 588.91,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The four-type table"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "General:",
+      "Google, Bing, Yahoo and DuckDuckGo.",
+      "Use it for anything on the web.",
+      "Academic:",
+      "Google Scholar.",
+      "Use it for research articles and books.",
+      "Image:",
+      "Google Images and Bing Images.",
+      "Use them for pictures.",
+      "Video:",
+      "YouTube.",
+      "Use it for videos.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "You need a picture of the Kilimanjaro glaciers and a short article about why they are shrinking.",
+      "Which search engines would you use, and why?",
+      "Use evidence.",
+      "Which search engines would you use for the picture and for the article, and why?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Which search engine for the picture of the Kilimanjaro glaciers, and why?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Which search engine for the article about why they are shrinking, and why?",
+       "kind": "write",
+       "model": "Image search for the picture, because it finds pictures. Google Scholar or a general search engine for the article, because it finds written articles.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 615.7,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 615.85,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 623.6,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 630.12,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 637.22,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 641.99,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "For the picture: image search, because it finds pictures.",
+      "For the article:",
+      "Google Scholar or a general search engine, because it finds written articles.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the two points did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "How many of the two points did you write?",
+       "kind": "choice",
+       "options": [
+        "Both points",
+        "One point",
+        "None yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 669.08,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 673.92,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 679.71,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 684.29,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "1. Name two general search engines.",
+       "kind": "choice",
+       "options": [
+        "Bing and DuckDuckGo",
+        "Google Scholar and YouTube",
+        "The Images tab and the Videos tab"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "2. Which search engine finds academic articles?",
+       "kind": "choice",
+       "options": [
+        "Google Scholar, for research articles",
+        "YouTube, for videos",
+        "Yahoo, for anything"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "3. Where would you look for a video of how to plant seaweed?",
+       "kind": "choice",
+       "options": [
+        "YouTube, or a video search",
+        "Google Scholar",
+        "The Images tab"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "4. Classify: Bing, YouTube, Google Scholar.",
+       "kind": "choice",
+       "options": [
+        "General; video; academic",
+        "Video; general; academic",
+        "Academic; video; general"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-5",
+       "prompt": "5. Answer the Kilimanjaro question with reasons",
+       "kind": "write",
+       "model": "Image search for the picture, because it finds pictures; Google Scholar or a general search engine for the article, because it finds written articles.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 700.28,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 705.59,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Question one: any two of Google, Bing, Yahoo and DuckDuckGo.",
+      "Question two:",
+      "Google Scholar finds academic articles.",
+      "Question three:",
+      "YouTube, or a video search.",
+      "Question four:",
+      "Bing is general.",
+      "YouTube is video.",
+      "Google Scholar is academic.",
+      "Question five: image search for the picture; Google Scholar or a general engine for the article.",
+      "A good answer gives a reason for each.",
+      "Well done.",
+      "For homework, write one thing you would like to search for this week, and the type of search engine you would use.",
+      "Now go back to the guiding question.",
+      "Which search engine should I use for which kind of information?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "My answer",
+       "context": "Which search engine for what?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 717.63,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 717.78,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 722.35,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 727.5,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 731.88,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 740.01,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 750.42,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which search engine for what?"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 769.31,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ How the Internet works in 5 minutes (TED-Ed)",
+   "url": "https://ed.ted.com/on/tdUFCocK",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Search engine (Wikipedia): types of search engines",
+   "url": "https://en.wikipedia.org/wiki/Search_engine",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Libraries",
+   "url": "https://commons.wikimedia.org/wiki/Category:Libraries",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

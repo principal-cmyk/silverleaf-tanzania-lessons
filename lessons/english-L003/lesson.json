@@ -1,0 +1,1362 @@
+{
+ "format": 1,
+ "code": "english-L003",
+ "legacyId": "English L003",
+ "title": "How information saved Lwaga",
+ "subject": "English",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "A story about a phone and the internet in an emergency, and six new words.",
+ "start": {
+  "kicker": "Form One English",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "A story about a phone and the internet in an emergency, and six new words. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a video of about two minutes.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 876.89
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One English.",
+      "I will guide you through this lesson.",
+      "Today we read a story called Lost in the wild, and ask: how can a phone and the internet help a person in danger?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a page of your book and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about a phone in an emergency.",
+      "Then you will read a story, watch a short video, learn six words, and practise answering with evidence.",
+      "Keep one question in mind.",
+      "How can a phone and the internet help a person in danger?",
+      "By the end, you will be able to complete a story map: who, where, the problem, the actions, and the ending.",
+      "You will match six words to their meanings, and list Lwaga’s actions in order, saying how each one helped.",
+      "You will also suggest two other ways the internet can improve a person’s life, with an example each.",
+      "Imagine you are lost and hurt in a strange place.",
+      "Your phone shows an aeroplane sign.",
+      "That means flight mode, and in flight mode the phone has no network.",
+      "What would you do first?",
+      "Think for a moment.",
+      "Your phone is in flight mode, and you are lost and hurt.",
+      "What would you do first?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What I would do first",
+       "context": "What would you do first?",
+       "kind": "write",
+       "model": "For example: switch off flight mode, then call or send a message.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 30.26,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 55.92,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 79.38,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What would you do first?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A phone sends a message through network towers like these.",
+      "Without a network, the message cannot go.",
+      "So one good first step is to switch off flight mode.",
+      "Here is a sentence to remember:",
+      "In an emergency, information helps us to, blank.",
+      "Information helps us to get help, to find the way, or to call family.",
+      "Now say the sentence aloud, twice.",
+      "Think of one thing you would do with a phone in an emergency.",
+      "Write it.",
+      "Write one thing you would do with a phone in an emergency."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing I would do with a phone in an emergency",
+       "kind": "write",
+       "model": "For example: switch off flight mode, call, send a message, or share my location.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 106.36,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 106.51,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 118.21,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "One thing you would do"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Good answers are: switch off flight mode, call, send a message, or share your location.",
+      "Now we Explore.",
+      "Open your Student’s Book at page three.",
+      "This is the story of Lwaga.",
+      "Read the story slowly, one paragraph at a time.",
+      "Then fill in a story map in your exercise book, with five boxes: who, where, problem, actions, and rescued.",
+      "You have about seven minutes.",
+      "Pause the video now, and read.",
+      "Then press play, and answer three questions.",
+      "Why was he travelling?",
+      "What did he see on his phone when he woke up?",
+      "How much battery did he have?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Why was Lwaga travelling?",
+       "hint": "Look again at the part where Lwaga wakes up and checks his phone.",
+       "kind": "choice",
+       "options": [
+        "To Uganda, to visit his family",
+        "To Lesotho, because he won a Geography essay competition",
+        "To Dodoma, to start a new school"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "What did he see on his phone when he woke up?",
+       "hint": "Look again at the part where Lwaga wakes up and checks his phone.",
+       "kind": "choice",
+       "options": [
+        "A message from his mother",
+        "His phone was in flight mode",
+        "A map of Lesotho"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "How much battery did he have?",
+       "hint": "Look again at the part where Lwaga wakes up and checks his phone.",
+       "kind": "choice",
+       "options": [
+        "73%",
+        "17%",
+        "37%"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 154.47,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 154.62,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 160.9,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "English for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at page 3. Read it, then answer below.",
+       "look": "Read the story “Lost in the wild” (Activity 1), one paragraph at a time. Then fill in a story map in your exercise book: WHO, WHERE, PROBLEM, ACTIONS, RESCUED.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: Lost in the wild"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Now check your answers on the next slide.",
+      "Here are the three questions again, with the answers.",
+      "Why was he travelling?",
+      "To Lesotho, because he won a Geography essay competition.",
+      "What did he see on his phone when he woke up?",
+      "His phone was in flight mode.",
+      "How much battery did he have?",
+      "Thirty-seven percent.",
+      "Now say the problem in one sentence.",
+      "Think for a moment.",
+      "What was Lwaga’s problem?",
+      "Say it in one sentence, then type it."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "The problem, in one sentence",
+       "context": "The problem in one sentence",
+       "kind": "write",
+       "model": "Lwaga survived a plane crash and was alone, injured and lost.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 198.68,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 204.61,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 209.43,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 215.53,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 222.5,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The problem in one sentence"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Here is a model:",
+      "Lwaga survived a plane crash and was alone, injured and lost.",
+      "Now watch a short video, about two minutes.",
+      "It shows how a message travels from a phone across the internet.",
+      "That is how Lwaga’s SOS travelled.",
+      "Listen for these things: how does information travel?",
+      "What does every device have?",
+      "And what do routers do?",
+      "There is also a link about emergency numbers.",
+      "You can open it after the lesson.",
+      "How does information travel?",
+      "What does every device have?",
+      "What do routers do with packets?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "How does information travel across the internet?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "As one big file, all at once",
+        "In small packets that are put back together",
+        "Only through the air, like a radio"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "What does every device on the internet have?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "An IP address",
+        "A postbox",
+        "A school badge"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "What do routers do with packets?",
+       "hint": "Watch the clip again and listen for these three points.",
+       "kind": "choice",
+       "options": [
+        "They keep the packets for ever",
+        "They pass the packets on towards where they are going",
+        "They turn the packets into pictures"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 240.75,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 240.9,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 249.87,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "video",
+       "id": "7_LPdttKXPc",
+       "start": 156,
+       "end": 268,
+       "title": "How the Internet works in 5 minutes (TED-Ed)",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "The video: how a message travels"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Information travels in small pieces called packets, and they are put back together at the end.",
+      "Every device has an IP address.",
+      "Routers pass the packets on, towards where they are going.",
+      "Now we Explain.",
+      "Check your story map against this one.",
+      "Who?",
+      "Lwaga, a Geography essay winner.",
+      "Where?",
+      "In an unknown place, after a plane crash on the way to Lesotho.",
+      "Problem?",
+      "He was injured, alone and lost.",
+      "His phone was his tool.",
+      "Actions?",
+      "He switched off flight mode, sent an SOS, found a signal, used Google Maps and shared his location.",
+      "Solution?",
+      "Rescuers found him, and he woke up in hospital.",
+      "How many boxes in your story map were correct?",
+      "Think for a moment.",
+      "How many of the five boxes in your story map were correct?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "How many of the five boxes in your story map were correct?",
+       "kind": "choice",
+       "options": [
+        "All five",
+        "Three or four",
+        "One or two"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 286.61,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 301.03,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 306.77,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 311.24,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 318.15,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 325.44,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 335.51,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your story map"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "If a box was wrong or empty, fix it now, in a different colour.",
+      "Here are six words from the story.",
+      "In your book, this is task c: match each word with its meaning.",
+      "Say each word twice, then listen to the meaning.",
+      "Daze.",
+      "A daze is a state of being unable to think clearly.",
+      "Flight mode.",
+      "It is a phone setting that switches off the network.",
+      "In Kiswahili, hali ya ndegeni.",
+      "Landlocked.",
+      "It means having no sea coast, like Lesotho, Uganda or Rwanda.",
+      "Pinpoint.",
+      "To pinpoint is to find the exact position.",
+      "SOS.",
+      "It is a message sent by a person in danger who needs help.",
+      "In Kiswahili, ujumbe wa dharura.",
+      "Signal.",
+      "It is the network strength that lets a phone connect.",
+      "In Kiswahili, mtandao wa simu.",
+      "Now we ask: how did information save Lwaga?",
+      "First, a quick check on the six words.",
+      "Which word means to find the exact position?",
+      "Which is a phone setting that switches off the network?",
+      "And which means having no sea coast?",
+      "Think for a moment.",
+      "Which word means to find the exact position?",
+      "Which is a phone setting that switches off the network?",
+      "Which means having no sea coast?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "To find the exact position",
+       "context": "Three of the six words",
+       "hint": "Think back to the six words and their meanings.",
+       "kind": "choice",
+       "options": [
+        "Signal",
+        "Pinpoint",
+        "Daze"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "A phone setting that switches off the network",
+       "hint": "Think back to the six words and their meanings.",
+       "kind": "choice",
+       "options": [
+        "Signal",
+        "SOS",
+        "Flight mode"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-3",
+       "prompt": "Having no sea coast",
+       "context": "Three of the six words",
+       "hint": "Think back to the six words and their meanings.",
+       "kind": "choice",
+       "options": [
+        "Daze",
+        "Landlocked",
+        "Pinpoint"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 354.93,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 359.7,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 372.87,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 379.88,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 388.47,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 395.96,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 401.75,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 410.87,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 421.27,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Three of the six words"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "To pinpoint is to find the exact position.",
+      "Flight mode switches off the network, but the phone is still on.",
+      "Landlocked means having no sea coast.",
+      "Now I will think aloud, in three steps.",
+      "Step one: find the problem.",
+      "In flight mode he could not send anything, so first he switched off flight mode.",
+      "His battery was at thirty-seven percent.",
+      "Then he sent an SOS to his emergency contacts.",
+      "It told people he needed help.",
+      "Step two: list the actions in order.",
+      "Next, he found a strong signal.",
+      "He dragged himself until the phone could connect.",
+      "After that, he used Google Maps, to know where he was.",
+      "Step three: say how each action helped.",
+      "Finally, he shared his location, so rescuers could pinpoint him.",
+      "Here are the new words again, with Kiswahili.",
+      "SOS.",
+      "In Kiswahili, ujumbe wa dharura.",
+      "Flight mode.",
+      "In Kiswahili, hali ya ndegeni.",
+      "Signal.",
+      "In Kiswahili, mtandao wa simu.",
+      "Pinpoint.",
+      "In Kiswahili, kubainisha mahali hasa.",
+      "Landlocked.",
+      "In Kiswahili, isiyopakana na bahari.",
+      "Now check yourself.",
+      "Here is a sentence:",
+      "In flight mode, Lwaga could send an SOS.",
+      "Is it right, or is it wrong?",
+      "Think for a moment.",
+      "True or false?",
+      "In flight mode, Lwaga could send an SOS."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "In flight mode, Lwaga could send an SOS",
+       "hint": "Think about what flight mode does to the signal.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 452.85,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 468.46,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 478.82,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 486.58,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 496.33,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 500.93,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 510.74,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 514.53,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 519.73,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 524.74,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 530.4,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 536.56,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 542.6,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Flight mode blocks the signal.",
+      "He had to switch to normal mode first.",
+      "Here is an exam-style question.",
+      "Explain how two of Lwaga’s actions helped rescuers find him.",
+      "Say your answer aloud first, then answer here.",
+      "Think for a moment.",
+      "Explain how two of Lwaga’s actions helped rescuers find him."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "He sent an SOS, so…",
+       "context": "Two actions that helped",
+       "hint": "Ask yourself: what did each action tell the rescuers?",
+       "kind": "choice",
+       "options": [
+        "people knew he needed help",
+        "his battery lasted longer",
+        "he could switch on flight mode"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "He shared his location, so…",
+       "context": "Two actions that helped",
+       "hint": "Ask yourself: what did each action tell the rescuers?",
+       "kind": "choice",
+       "options": [
+        "the plane could fly again",
+        "rescuers could pinpoint where he was",
+        "his phone could take photos"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-3",
+       "prompt": "Now write both sentences in full",
+       "hint": "Ask yourself: what did each action tell the rescuers?",
+       "kind": "write",
+       "model": "The SOS told people he needed help; sharing his location pinpointed where he was.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 565.15,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 565.3,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 572.89,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two actions that helped"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The SOS told people he needed help.",
+      "Sharing his location pinpointed where he was.",
+      "A good answer has both, and uses the word so.",
+      "Now we Elaborate.",
+      "Round one: retell the story in five sentences.",
+      "Start your sentences with First, Then, After that, Next, and Finally.",
+      "Take three minutes.",
+      "Here is a model for the first sentence:",
+      "First, Lwaga woke up after a plane crash.",
+      "Pause the video now, and write your five sentences.",
+      "Then press play, and answer.",
+      "Retell the story in five sentences.",
+      "Start with First, Then, After that, Next and Finally."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "My five sentences",
+       "context": "Retell the story",
+       "kind": "write",
+       "model": "First, Lwaga woke up after a plane crash. Then, he switched his phone to normal mode and sent an SOS. After that, he found a strong signal. Next, he used Google Maps. Finally, he shared his location and rescuers found him.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 594.15,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 594.3,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 606.17,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 623.32,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Retell the story"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Here is a model.",
+      "First, Lwaga woke up after a plane crash.",
+      "Then, he switched his phone to normal mode and sent an SOS.",
+      "After that, he found a strong signal.",
+      "Next, he used Google Maps.",
+      "Finally, he shared his location, and rescuers found him.",
+      "The actions follow in order.",
+      "Round two.",
+      "How else can the internet improve a person’s life?",
+      "Write three ideas.",
+      "Take three minutes.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Write three more ways the internet can improve a person’s life."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Three ways the internet can improve a person’s life",
+       "kind": "write",
+       "model": "For example: learning online, mobile money, finding jobs, health information, talking to family.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 646.37,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 646.52,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 671.38,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "More ways the internet helps"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Here are some ideas.",
+      "Learning online.",
+      "Mobile money.",
+      "Finding jobs.",
+      "Health information.",
+      "Talking to family.",
+      "Did you write three of these, or other good ideas of your own?",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "What facilitated, that means made possible, Lwaga’s rescue?",
+      "Explain the steps he took with his phone.",
+      "Use evidence from the story.",
+      "What facilitated Lwaga’s rescue?",
+      "Explain the steps he took with his phone."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "What facilitated Lwaga’s rescue? List the steps he took with his phone, in order",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "How did those steps lead to his rescue?",
+       "kind": "write",
+       "model": "He switched to normal mode, sent an SOS to his emergency contacts, found a strong signal, used Google Maps and shared his location. Rescuers used the messages and the location to find him.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 692.7,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 692.85,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 697.18,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 699.22,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 701.53,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 703.63,
+         "src": "shots/s16_5.webp",
+         "n": 16
+        },
+        {
+         "t": 710.68,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each step you wrote, in the right order.",
+      "Step one: he switched to normal mode.",
+      "Step two: he sent an SOS to his emergency contacts.",
+      "Step three: he found a strong signal.",
+      "Step four: he used Google Maps.",
+      "Step five: he shared his location, and rescuers used the messages and the location to find him.",
+      "Missing a step?",
+      "Add it in a different colour.",
+      "How many of the five steps did you write, in the right order?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "How many of the five steps did you write, in the right order?",
+       "kind": "choice",
+       "options": [
+        "All five",
+        "Three or four",
+        "One or two"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 740.37,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 744.5,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 751.31,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 755.28,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 761.44,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 765.23,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 769.0,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "If you missed a step, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "1. Who is the main character of the story?",
+       "kind": "choice",
+       "options": [
+        "Lwaga, a Geography essay winner",
+        "A pilot who flew the plane",
+        "A rescuer from the hospital"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "2. Where was he travelling to, and why?",
+       "kind": "choice",
+       "options": [
+        "Uganda, because he wanted to see his family",
+        "Lesotho, because he had won a Geography essay competition",
+        "Dodoma, because he was starting school"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "3. What does SOS mean?",
+       "kind": "choice",
+       "options": [
+        "A message a person sends when in danger and needs help",
+        "A game played on a phone",
+        "The name of a phone network"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "4. Why did Lwaga switch off flight mode?",
+       "kind": "choice",
+       "options": [
+        "In flight mode the phone cannot send messages or connect to the network",
+        "Flight mode used up all his battery",
+        "The rescuers told him to"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-5",
+       "prompt": "5. Answer the Ultimate Assessment Question in order",
+       "kind": "write",
+       "model": "Switched to normal mode → sent an SOS to emergency contacts → found a strong signal → used Google Maps → shared his location; rescuers used the messages and the location. A good answer gives at least three steps in order.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 785.46,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        },
+        {
+         "t": 789.66,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Question one: the main character is Lwaga.",
+      "Question two: he was travelling to Lesotho, because he had won a Geography essay competition.",
+      "Question three: an SOS is a signal or message that a person sends when in danger and needs help.",
+      "Question four: he switched off flight mode because, in flight mode, the phone cannot send messages or connect to the network.",
+      "Question five: he switched to normal mode, sent an SOS, found a strong signal, used Google Maps and shared his location.",
+      "A good answer gives at least three steps, in order.",
+      "Well done.",
+      "For homework, ask an adult at home: what is the emergency number in Tanzania?",
+      "Write the number in your book, with one sentence about when to use it.",
+      "The number is on the slide.",
+      "Now go back to the guiding question.",
+      "How can a phone and the internet help a person in danger?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "My answer",
+       "context": "A phone and the internet in danger",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 801.45,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 801.6,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 805.52,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 813.52,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 822.22,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 830.04,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 845.84,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A phone and the internet in danger"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 871.64,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ How the Internet works in 5 minutes (TED-Ed)",
+   "url": "https://ed.ted.com/on/tdUFCocK",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Emergency telephone number (Wikipedia): how SOS calls work",
+   "url": "https://en.wikipedia.org/wiki/Emergency_telephone_number",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Telecommunications in Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/Category:Telecommunications_in_Tanzania",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

@@ -1,7 +1,7 @@
 {
  "school": "Silverleaf",
  "form": "Form One",
- "service": "",
+ "service": "https://script.google.com/macros/s/AKfycbwVf6zGMiIIkne7asrvu01ySM-oEeuznHm3Dm3qi8XMAHD3FQEDxHPb1UvNFKNWH-7Gjg/exec",
  "lock": true,
  "notReady": "Coming soon",
  "lessons": [

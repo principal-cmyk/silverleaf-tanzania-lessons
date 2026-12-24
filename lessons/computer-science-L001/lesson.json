@@ -75,10 +75,41 @@
         "The shop sells more, because everyone pays in cash"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A bus company sells tickets by phone. Its computers stop working for a day. What happens?",
+         "options": [
+          "Passengers cannot buy tickets by phone",
+          "The buses drive faster",
+          "The tickets become free"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A hospital keeps patient records on computers. The computers stop for a day. What is the first problem?",
+         "options": [
+          "Patients get better faster",
+          "Staff cannot quickly find the records of patients",
+          "The hospital becomes bigger"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The shop till and the computers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -140,6 +171,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your day and computers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I did today that used a computer or a phone",
+        "m": "Any sensible answer: sent a message, paid with mobile money, set an alarm, listened to music."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -202,7 +244,29 @@
         "The cameras and sensors on the roof"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. How does the passenger call the car?",
+         "options": [
+          "By waving a flag",
+          "With a phone",
+          "By shouting at the car"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "1. A self-driving car has cameras and sensors. What are they used for?",
+         "options": [
+          "To sense the road and the things around the car",
+          "To play music for the passenger",
+          "To make the car look nice"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -215,7 +279,29 @@
         "It waits for a person to press a button"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Where does the car take the passenger?",
+         "options": [
+          "To the school gate",
+          "To the airport",
+          "To the bus station"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "2. A person is crossing the road. What does a self-driving car do?",
+         "options": [
+          "It drives faster",
+          "It slows down for the person",
+          "It switches off its lights"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -228,10 +314,47 @@
         "The traffic police"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Who turns the steering wheel of the car?",
+         "options": [
+          "The passenger",
+          "The company programmers",
+          "Nobody: the car steers itself"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "3. Who writes the instructions that a self-driving car follows?",
+         "options": [
+          "The weather",
+          "The road",
+          "People who work for the company"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The taxi story: three questions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -355,7 +478,29 @@
         "They open when it rains"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Scenario 1.1 says that some vehicles do not need…",
+         "options": [
+          "tyres",
+          "roads",
+          "human drivers"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "In Scenario 1.1, a tap pours water when it senses your…",
+         "options": [
+          "voice",
+          "hand",
+          "shoes"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -368,7 +513,29 @@
         "A recipe"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the cake example on page 2, the recipe is like…",
+         "options": [
+          "the instructions a computer follows",
+          "the screen of a computer",
+          "the battery of a computer"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Page 2 says that Computer Science is the study of how computers…",
+         "options": [
+          "are sold",
+          "are painted",
+          "work"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -380,6 +547,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student Book: Think box and Scenario 1.1",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Have you met an autonomous system? Describe one",
+        "m": "Any sensible example, such as an automatic door, a tap that senses your hand, a smart traffic light or a self-driving car."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -445,7 +629,29 @@
         "The time on a clock"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "SENSE: what does an automatic door sense?",
+         "options": [
+          "The price of the door",
+          "A person coming near",
+          "The colour of the floor"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "SENSE: what does a robot cleaner sense?",
+         "options": [
+          "A wall or a chair in its way",
+          "The name of the owner",
+          "The price of soap"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-2",
@@ -458,7 +664,29 @@
         "How fast the wind blows"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "DECIDE: what does it decide, using its instructions?",
+         "options": [
+          "To open for the person",
+          "To sing a song",
+          "To lock itself for ever"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "DECIDE: when it senses a wall, what does it decide?",
+         "options": [
+          "To eat the wall",
+          "To turn away from it",
+          "To go to sleep for a year"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-3",
@@ -471,10 +699,47 @@
         "It changes the light"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "ACT: what does it do?",
+         "options": [
+          "The door paints itself",
+          "The door disappears",
+          "The door opens"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "ACT: what does it do?",
+         "options": [
+          "It cooks a meal",
+          "It flies away",
+          "It turns and keeps cleaning"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A smart traffic light in three steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -564,7 +829,29 @@
         "Green means go"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A person steps onto the crossing. What should the car decide?",
+         "options": [
+          "To speed up",
+          "To slow down and stop",
+          "To ignore the person"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The car senses a fallen tree across the road. What should it decide?",
+         "options": [
+          "To drive into it",
+          "To stop, and not drive into it",
+          "To turn off its cameras"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -577,10 +864,44 @@
         "The car switches off"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Then what does the car do?",
+         "options": [
+          "The brakes press",
+          "The horn plays music",
+          "The doors open"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Then what does the car do?",
+         "options": [
+          "It switches on the radio",
+          "The brakes press and the car stops",
+          "It drives faster"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The light changes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -671,7 +992,29 @@
         "A place to buy phones"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does the word computer mean?",
+         "options": [
+          "A machine that follows instructions to work with information",
+          "A machine that only washes clothes",
+          "A tool for cutting wood"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which word means a step that tells a computer what to do?",
+         "options": [
+          "Technology",
+          "Computer",
+          "Instruction"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -684,10 +1027,44 @@
         "Tools and machines that people make, using science"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does an autonomous system do?",
+         "options": [
+          "It only works when a person controls every action",
+          "It senses its surroundings and acts by itself",
+          "It stays switched off"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Computer Science is the study of how computers work, and how they are…",
+         "options": [
+          "painted",
+          "used",
+          "sold"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two new words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -773,10 +1150,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A smart traffic light follows instructions that people wrote",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A computer thinks in the same way as a person does",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false about computers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -823,7 +1229,29 @@
         "A system that senses its surroundings and acts by itself, following instructions"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which sentence describes an autonomous system best?",
+         "options": [
+          "It sleeps all day",
+          "It works by itself, following instructions that people wrote",
+          "It needs a person to control every action"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(a) An autonomous system can…",
+         "options": [
+          "only stay in one place",
+          "only work when it is very big",
+          "sense, decide and act by itself"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-2",
@@ -836,7 +1264,29 @@
         "A hand water pump"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which of these is an autonomous system?",
+         "options": [
+          "A hoe",
+          "An automatic door",
+          "A paper map"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which of these is an autonomous system?",
+         "options": [
+          "A robot cleaner",
+          "A wheelbarrow",
+          "A kitchen knife"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-3",
@@ -849,10 +1299,47 @@
         "A wooden spoon"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which other one is an autonomous system?",
+         "options": [
+          "A self-driving car",
+          "A wooden bench",
+          "A hand drum"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which other one is an autonomous system?",
+         "options": [
+          "A hand-held fan",
+          "A bucket",
+          "An aeroplane autopilot"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: autonomous systems",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -901,10 +1388,41 @@
         "It gets tired and needs a rest"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why does a robot cleaner need instructions written by a person?",
+         "options": [
+          "Without instructions it cannot decide what to do",
+          "It likes to read",
+          "It is too heavy to move"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "How does an automatic door know what to do when it senses a person?",
+         "options": [
+          "It thinks of it by itself",
+          "The wind decides",
+          "It follows instructions that people wrote"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The car and its instructions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -963,6 +1481,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Computers in Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Five services in Tanzania that use computers, and what each one does for people",
+        "m": "For example: mobile money (sends money), bank ATM (gives cash), traffic lights (control cars), hospital records (store patient details), airport (booking and flight control)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1021,7 +1550,27 @@
         "No, not computer-controlled"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cash machine at a bank",
+         "context": "Computer-controlled or not? More machines",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "An aeroplane autopilot",
+         "context": "Computer-controlled or not? A last set",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C12-2",
@@ -1034,7 +1583,27 @@
         "No, not computer-controlled"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A hoe used for digging",
+         "context": "Computer-controlled or not? More machines",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "A broom",
+         "context": "Computer-controlled or not? A last set",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C12-3",
@@ -1047,7 +1616,27 @@
         "No, not computer-controlled"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A robot vacuum cleaner",
+         "context": "Computer-controlled or not? More machines",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "A self-driving car",
+         "context": "Computer-controlled or not? A last set",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C12-4",
@@ -1060,7 +1649,27 @@
         "No, not computer-controlled"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A wooden cart pushed by hand",
+         "context": "Computer-controlled or not? More machines",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "A pestle and mortar",
+         "context": "Computer-controlled or not? A last set",
+         "options": [
+          "Yes, computer-controlled",
+          "No, not computer-controlled"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C12-5",
@@ -1072,6 +1681,29 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Computer-controlled or not?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "A reason for one of your answers",
+        "m": "Automatic door: it has a sensor and instructions. Bicycle: pedals and chain only. Smart traffic light: it senses cars. Hand water pump: it works by arm force."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1186,6 +1818,30 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: no computers for a day",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(a) Two things that would go wrong",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "(b) How the service uses computers to work normally",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "(c) What people would do instead, and why it would be slower",
+        "m": "Model answer for mobile money. (a) Nobody could send or receive money by phone, and shops that depend on payments would sell less. (b) Mobile money uses computers to check the sender’s balance, move the money and send a message to both phones within seconds. (c) People would use cash and queue at banks, or travel to pay. That is slower, because someone must count and carry cash and write records by hand."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1255,6 +1911,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1349,6 +2014,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Why do people say that a computer is only as good as its instructions? Use a self-driving car in your answer",
+        "m": "The car can only follow the steps written by its programmers. If the instructions are wrong or missing, the car will act wrongly."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1398,6 +2086,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What would change?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer to the guiding question",
+        "m": "Life would be slower and have more mistakes in services such as banking, health and transport."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -86,6 +86,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What kind of mistake is 1/2 + 1/5 = 2/7?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -170,6 +179,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is it OK to add the bottom numbers?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why?",
+        "m": "The bottom number tells you the size of the parts. The parts must be the same size before you add them."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -253,6 +276,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: what does it say about mistakes?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Name one thing that helps your brain to grow",
+        "m": "Struggling with hard things, using your brain a lot, or looking again at why you got something wrong."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -359,6 +399,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One mistake of your own: which pile?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The mistake, and why it is that letter",
+        "m": "For example: I wrote 8 + 7 = 14. It is careless, because I know how to add and I rushed."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -422,6 +476,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "34 × 26 is not 864. What is the right answer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Right answer",
+        "m": "884"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -477,6 +542,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which calculation checks 34 × 26 = 884?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -547,6 +621,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "6,000 − 2,458 = 4,458: what went wrong?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The right answer",
+        "m": "3,542, because 3,542 + 2,458 = 6,000"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -624,6 +712,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Add one half and one fifth",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One half = how many tenths?",
+        "m": "5 tenths"
+       },
+       {
+        "k": "text",
+        "l": "One fifth = how many tenths?",
+        "m": "2 tenths"
+       },
+       {
+        "k": "text",
+        "l": "So the sum is",
+        "m": "7/10"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -697,6 +806,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You forgot to carry a 1: which letter?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -821,6 +939,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Label three mistakes: C, M or K",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -899,6 +1032,32 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Work out four answers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "6,000 − 2,458",
+        "m": "3,542"
+       },
+       {
+        "k": "text",
+        "l": "0.7 × 0.3",
+        "m": "0.21"
+       },
+       {
+        "k": "text",
+        "l": "−5 + 9",
+        "m": "4"
+       },
+       {
+        "k": "text",
+        "l": "25% of 60,000",
+        "m": "15,000"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -991,6 +1150,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "35 chairs and a deposit",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Cost of all the chairs, in shillings",
+        "m": "35 × 40,000 = 1,400,000"
+       },
+       {
+        "k": "text",
+        "l": "Money still owed, in shillings",
+        "m": "1,400,000 − 600,000 = 800,000"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1074,6 +1252,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The one thing that will help your Maths most",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My target",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How I know (my evidence)",
+        "m": "For example: I will practise adding fractions, because I added the bottom numbers in my last work."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1203,6 +1397,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Correct 168 ÷ 12 = 13",
+        "m": "14, because 14 × 12 = 168"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Correct 1/3 + 1/5 = 2/8",
+        "m": "5/15 + 3/15 = 8/15"
+       },
+       {
+        "k": "text",
+        "l": "5. My action plan, with my evidence",
+        "m": "For example: I will practise subtraction with regrouping for ten minutes, twice a week, because I often make that mistake."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1262,6 +1483,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How can mistakes help you learn?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "They show me what to learn next: I label them, correct them with working, check them and set a target."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

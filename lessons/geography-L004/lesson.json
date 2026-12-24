@@ -72,6 +72,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which branch studies mountains?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which branch of Geography do you think studies mountains? Write your best guess.",
+        "m": "Physical geography, the branch that studies natural features such as mountains"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -186,7 +197,29 @@
         "Human geography and practical geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to your book, physical geography studies which kind of features of the Earth?",
+         "options": [
+          "Natural features",
+          "Features made by people",
+          "Features found only in cities"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "According to your book, human geography is concerned with which kind of features on the Earth’s surface?",
+         "options": [
+          "Natural features only",
+          "Features found only under the sea",
+          "Features made by people"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-2",
@@ -199,7 +232,29 @@
         "Practical geography"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does Figure 1.1 list under physical geography?",
+         "options": [
+          "How people trade",
+          "Plants and animals",
+          "Where people live and work"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does Figure 1.1 list under human geography?",
+         "options": [
+          "Where people live and work",
+          "Landforms",
+          "Water features"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-3",
@@ -212,10 +267,47 @@
         "Which rocks are the oldest"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to your book, which of these is a skill or technique that geographers use?",
+         "options": [
+          "Fishing",
+          "Building roads",
+          "Surveying"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does your book name as a technique that geographers use?",
+         "options": [
+          "Mining",
+          "Photography",
+          "Farming"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: the branches of Geography",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -415,6 +507,48 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Sort twelve topics into three branches",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -464,7 +598,29 @@
         "Practical geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch of Geography studies fishing?",
+         "options": [
+          "Practical geography",
+          "Physical geography",
+          "Human geography"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch of Geography studies rainfall?",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -477,10 +633,44 @@
         "Mining is an economic activity done by people"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why does fishing belong there?",
+         "options": [
+          "Fish live in water, which is natural",
+          "People catch fish to earn a living",
+          "Fishing is a skill used to read maps"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Why does rainfall belong there?",
+         "options": [
+          "People decide when the rain falls",
+          "Rain is a skill that geographers learn",
+          "Rain is a natural process"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where does mining go?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -723,10 +913,41 @@
         "Physical geography and human geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer wants to know which crops will grow well on a hillside plot, and where to sell them. Which two branches would help most?",
+         "options": [
+          "Physical geography and human geography",
+          "Physical geography and practical geography",
+          "Human geography and practical geography"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Town officials want a map of a village, and the number of people who live in it. Which two branches would they use most?",
+         "options": [
+          "Physical geography and practical geography",
+          "Physical geography and human geography",
+          "Human geography and practical geography"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A borehole in Dodoma",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -785,7 +1006,27 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Human geography is the study of the human body, because the word human is in its name. Is this true or false?",
+         "options": [
+          "False",
+          "True"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Surveying is a skill that helps geographers study both physical and human geography. Is this true or false?",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C6-2",
@@ -798,10 +1039,44 @@
         "Practical geography"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does human geography study?",
+         "options": [
+          "The parts of the body",
+          "People and their activities",
+          "Rocks and soils"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch of Geography does surveying belong to?",
+         "options": [
+          "Practical geography",
+          "Physical geography",
+          "Human geography"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: map reading",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -850,7 +1125,29 @@
         "skills such as map work"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch studies where people live and work?",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Population and settlement are studied in which branch?",
+         "options": [
+          "Practical geography",
+          "Human geography",
+          "Physical geography"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C7-2",
@@ -864,7 +1161,29 @@
         "people and their activities"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch gives the skills of map reading and surveying?",
+         "options": [
+          "Human geography",
+          "Physical geography",
+          "Practical geography"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Climatology and hydrology belong to which branch?",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C7-3",
@@ -878,10 +1197,47 @@
         "the study of towns only"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch studies soils and rivers?",
+         "options": [
+          "Physical geography",
+          "Practical geography",
+          "Human geography"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Cartography, the making of maps, belongs to which branch?",
+         "options": [
+          "Human geography",
+          "Physical geography",
+          "Practical geography"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: the major branches",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -934,7 +1290,29 @@
         "Surveying"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one of these is a sub-branch of physical geography?",
+         "options": [
+          "Biogeography",
+          "Trade",
+          "Fieldwork"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which one of these is a sub-branch of physical geography?",
+         "options": [
+          "Agriculture",
+          "Geomorphology",
+          "Map reading"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C8-2",
@@ -947,10 +1325,44 @@
         "Biogeography"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sub-branch studies weather and climate?",
+         "options": [
+          "Hydrology",
+          "Climatology",
+          "Geomorphology"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which sub-branch studies water, such as rivers and lakes?",
+         "options": [
+          "Pedology",
+          "Biogeography",
+          "Hydrology"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sub-branches of physical geography",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1004,7 +1416,29 @@
         "Practical geography"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mount Kilimanjaro",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Floods after heavy rain",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C9-2",
@@ -1018,7 +1452,29 @@
         "Practical geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Building a railway",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Population growth",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C9-3",
@@ -1032,7 +1488,29 @@
         "Practical geography"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Using a compass to find north",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Making a map of a village",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s13-C9-4",
@@ -1046,7 +1524,29 @@
         "Practical geography"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A thunderstorm",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "River Ruaha",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C9-5",
@@ -1060,7 +1560,29 @@
         "Practical geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Dar es Salaam port",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "A busy bus stand",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C9-6",
@@ -1073,7 +1595,29 @@
         "Practical geography"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Reading an aerial photograph",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Surveying a farm boundary",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s13-C9-7",
@@ -1087,7 +1631,29 @@
         "Practical geography"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Growing coffee",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Hot, dry weather",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C9-8",
@@ -1101,10 +1667,62 @@
         "Practical geography"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The Great Rift Valley",
+         "context": "Round 1: another eight topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Building a bridge",
+         "context": "Round 1: eight more topics",
+         "options": [
+          "Physical geography",
+          "Human geography",
+          "Practical geography"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: eight topics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1178,6 +1796,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: a mini-study of your school",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A physical geography question about your school",
+        "m": "For example: what type of soil is in the school farm?"
+       },
+       {
+        "k": "text",
+        "l": "A human geography question about your school",
+        "m": "For example: where do our learners come from?"
+       },
+       {
+        "k": "text",
+        "l": "A practical geography question about your school",
+        "m": "For example: can we draw a map of the school compound?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1256,6 +1895,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Rufiji floods",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Which branch of Geography would study the river and rain?",
+        "m": "Physical geography"
+       },
+       {
+        "k": "text",
+        "l": "(b) Which branch would study the farms and villages?",
+        "m": "Human geography"
+       },
+       {
+        "k": "text",
+        "l": "(c) Which branch would study the maps of the flood area?",
+        "m": "Practical geography"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1322,6 +1982,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1435,6 +2104,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Name the three branches of Geography.",
+        "m": "Physical, human and practical geography"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. A team is studying floods in the Rufiji valley. Name the branch of Geography that would study (a) the river and rain, (b) the farms and villages, (c) the maps of the flood area.",
+        "m": "(a) physical geography, (b) human geography, (c) practical geography"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1488,6 +2182,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do geographers divide their subject?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Geography has two main branches, physical geography and human geography. Practical geography is a third part: the skills that geographers use."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

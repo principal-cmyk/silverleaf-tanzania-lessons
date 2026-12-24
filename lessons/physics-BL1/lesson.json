@@ -81,10 +81,43 @@
         "Both of them sink"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A pebble and a dry stick go into a bucket of water. What happens?",
+         "options": [
+          "The pebble floats and the stick sinks",
+          "Both of them sink",
+          "Both of them float",
+          "The stick floats and the pebble sinks"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "An iron nail and a dry leaf go into a bowl of water. What happens?",
+         "options": [
+          "Both of them sink",
+          "The nail floats and the leaf sinks",
+          "The leaf floats and the nail sinks",
+          "Both of them float"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Stone and wood in a basin of water",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -199,6 +232,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A rule for a Physics room",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One rule that a Physics room needs",
+        "m": "Any sensible rule, for example: do not touch the apparatus until the teacher says so."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -264,7 +308,29 @@
         "Ask a friend to touch it first"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A plug and a wire are on your desk. You…",
+         "options": [
+          "Plug it in to see what happens",
+          "Leave it alone until the teacher says you may use it",
+          "Give it to a friend"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A lamp and a battery are on your desk. You…",
+         "options": [
+          "Switch them on to test them",
+          "Wait until the teacher says you may touch them",
+          "Take them to another desk"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -278,10 +344,44 @@
         "Tell the teacher at once"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You spill water on the floor. You…",
+         "options": [
+          "Wipe it up and say nothing",
+          "Tell the teacher at once",
+          "Wait to see who slips"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "You see a glass tube with a crack in it. You…",
+         "options": [
+          "Hide the glass in your bag",
+          "Pick it up and throw it away",
+          "Tell the teacher at once"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Apparatus and a broken beaker",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -327,10 +427,41 @@
         "Because we use water, glass, heat and electricity that can hurt us"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which is the best reason for strict safety rules in a Physics room?",
+         "options": [
+          "Hot things, glass and electricity can hurt people",
+          "The teacher likes a quiet room",
+          "Physics books are expensive"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these rooms needs the most safety rules?",
+         "options": [
+          "A library with books only",
+          "A room with water, glass, heat and electricity",
+          "A room with only chairs"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why a Physics room needs more rules",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -390,6 +521,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your Physics book: the chapter list",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The chapter you would like to read first",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Why you chose it",
+        "m": "Any honest reason, for example: I want to know how boats float."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -460,10 +607,41 @@
         "Evaluate and use information"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You roll a ball down a slope and time it three times. Which competence are you building?",
+         "options": [
+          "Evaluate and use information",
+          "Apply Physics in daily life",
+          "Conduct experiments"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "You measure how far a toy car rolls on three kinds of floor. Which competence are you building?",
+         "options": [
+          "Conduct experiments",
+          "Evaluate and use information",
+          "Apply Physics in daily life"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A pendulum, a stopwatch and a ruler",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -508,10 +686,41 @@
         "Evaluate and use information"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You read a graph of the rain each month and say which month was driest. Which competence are you building?",
+         "options": [
+          "Evaluate and use information",
+          "Conduct experiments",
+          "Apply Physics in daily life"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A table shows the times of two toy cars. You use it to decide which car is faster. Which competence are you building?",
+         "options": [
+          "Conduct experiments",
+          "Evaluate and use information",
+          "Apply Physics in daily life"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Numbers and a graph",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -561,10 +770,35 @@
        "kind": "text",
        "a": "^\\s*(30|thirty)\\s*(periods?)?\\s*$",
        "eg": "30: three periods a week for ten weeks",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "There are 3 Physics periods every week. How many periods is that in 5 weeks?",
+         "a": "^\\s*(15|fifteen)\\s*(periods?)?\\s*$",
+         "eg": "15: three periods a week for five weeks",
+         "context": ""
+        },
+        {
+         "prompt": "From Week 12 to Week 19 is 8 weeks, with 3 Physics periods every week. How many periods is that?",
+         "a": "^\\s*(24|twenty[- ]?four)\\s*(periods?)?\\s*$",
+         "eg": "24: three periods a week for eight weeks",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Physics periods in ten weeks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "You have 3 Physics periods every week. How many periods is that in 10 weeks?",
+        "m": "30: three periods a week for ten weeks"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -689,10 +923,40 @@
         "To find out who finishes first"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does the baseline check tell your teacher?",
+         "options": [
+          "What you already know from primary science",
+          "Who can write the longest answers",
+          "Who should sit at the front"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "True or false: your baseline check mark goes into your school report.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the baseline check for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -733,10 +997,41 @@
         "Copy from your neighbour"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You are stuck on one item and time is running out. What is best?",
+         "options": [
+          "Write not sure, and move on to the next item",
+          "Stay on that item until the end",
+          "Put your pen down and stop"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "An item is too hard for you. What is the best thing to write?",
+         "options": [
+          "Nothing, leave the space empty",
+          "A long answer about something else",
+          "Not sure"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "An item you cannot answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -775,10 +1070,41 @@
         "The date"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner measures a book and writes: length = 30. What is missing?",
+         "options": [
+          "The unit, for example cm",
+          "The name of the book",
+          "A drawing of the book"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A learner measures water in a cup and writes: volume = 250. What is missing?",
+         "options": [
+          "The date",
+          "A bigger number",
+          "The unit, for example ml"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A timing result: what is missing?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -818,10 +1144,35 @@
        "kind": "text",
        "a": "^\\s*(5|five)\\s*(minutes?|mins?)?\\s*$",
        "eg": "5 minutes: 15 minus 10",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A test lasts 30 minutes. How many minutes are left after 20 minutes?",
+         "a": "^\\s*(10|ten)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "10 minutes: 30 minus 20",
+         "context": ""
+        },
+        {
+         "prompt": "A lesson lasts 40 minutes. How many minutes are left after 25 minutes?",
+         "a": "^\\s*(15|fifteen)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "15 minutes: 40 minus 25",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Minutes left in the check",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The check lasts 15 minutes. How many minutes are left after 10 minutes?",
+        "m": "5 minutes: 15 minus 10"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -913,6 +1264,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your goal for Physics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "In Physics this year I want to…",
+        "m": "A goal that says what you want to learn or do, for example: understand how electricity reaches my home."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -963,6 +1325,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what Physics is, how you learn it",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is Physics about?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How will you learn it this year?",
+        "m": "Physics explains everyday things such as boats, boda boda motorbikes, solar panels and lightning. I will learn it by applying Physics in daily life, conducting experiments, and evaluating and using information."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1067,6 +1445,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One goal for Physics this year",
+        "m": "Any honest goal, for example: In Physics this year I want to understand how electricity reaches my home."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

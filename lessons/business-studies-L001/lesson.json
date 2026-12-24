@@ -73,6 +73,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why people leave home in the morning",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One reason why people leave home every morning",
+        "m": "To work and earn money, to buy food, to go to school, or to look after the family."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -135,6 +146,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Both women cook: who is doing business?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -182,10 +202,41 @@
         "She cooks for many people"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A tailor sews clothes and sells them to customers. How do you know he is doing business?",
+         "options": [
+          "He owns a sewing machine",
+          "He sews clothes every day",
+          "He sells the clothes to earn money"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A girl bakes a cake for her brother’s birthday. Nobody pays her. Why is this not a business?",
+         "options": [
+          "Baking is too hard",
+          "The cake is for her brother, and nothing is sold",
+          "Cakes are not goods"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How do you know she is doing business?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -250,7 +301,21 @@
        "kind": "text",
        "a": "\\b(5|five)\\b",
        "eg": "5: vegetables, tailor, lorry, stationery shop and private clinic",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Selling fish at the market, washing your own clothes, cutting hair for customers, praying at church, carrying passengers by boda boda for money, helping a friend with homework. How many of these six are businesses?",
+         "a": "\\b(3|three)\\b",
+         "eg": "3: selling fish, cutting hair for customers and carrying passengers for money",
+         "context": ""
+        },
+        {
+         "prompt": "Running a duka, sweeping your own yard, selling phone airtime, playing draughts with friends, repairing shoes for customers, making chapati to sell at the bus stand. How many of these six are businesses?",
+         "a": "\\b(4|four)\\b",
+         "eg": "4: the duka, phone airtime, repairing shoes and the chapati sold at the bus stand",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -263,10 +328,46 @@
         "Running a stationery shop"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is NOT a business?",
+         "options": [
+          "Helping a friend with homework",
+          "Cutting hair for customers",
+          "Selling fish at the market"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is NOT a business?",
+         "options": [
+          "Repairing shoes for customers",
+          "Selling phone airtime",
+          "Sweeping your own yard"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the eight cards",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How many of the eight cards show a business?",
+        "m": "5: vegetables, tailor, lorry, stationery shop and private clinic"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -330,6 +431,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One sentence about the two cooks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which cook is running a business? Write one sentence, using the words sell and profit",
+        "m": "Mama Asha is running a business, because she sells food to customers to earn profit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -385,10 +497,35 @@
        "kind": "text",
        "a": "\\b10[,. ]?000\\b",
        "eg": "10,000 shillings (25,000 − 15,000)",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A tailor earned 50,000 shillings from sewing. He spent 20,000 shillings on cloth and thread. What was his profit, in shillings?",
+         "a": "\\b30[,. ]?000\\b",
+         "eg": "30,000 shillings (50,000 − 20,000)",
+         "context": ""
+        },
+        {
+         "prompt": "A woman sold tomatoes for 18,000 shillings. She paid 11,000 shillings for the tomatoes and the transport. What was her profit, in shillings?",
+         "a": "\\b7[,. ]?000\\b",
+         "eg": "7,000 shillings (18,000 − 11,000)",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mama Asha: sales and costs",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Mama Asha sold food for 25,000 shillings. Her costs were 15,000 shillings. What was her profit, in shillings?",
+        "m": "10,000 shillings (25,000 − 15,000)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -456,7 +593,29 @@
         "A hairdresser at a salon"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Look at Figure 1.1 on page 2. What does picture (b) show?",
+         "options": [
+          "A small retail shop",
+          "A fruits vendor",
+          "A carpenter making furniture"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "How many pictures are there in Figure 1.1?",
+         "options": [
+          "Two",
+          "Three",
+          "Four"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -469,7 +628,29 @@
         "Photography"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does your book name as a small business?",
+         "options": [
+          "Supermarkets",
+          "Mobile phone companies",
+          "Carpentry"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does your book call a large business?",
+         "options": [
+          "Selling fresh fruits",
+          "Carpentry",
+          "Mobile phone companies"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-3",
@@ -482,10 +663,47 @@
         "Small retail shops"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does your book give as a service business?",
+         "options": [
+          "Translating",
+          "Textile making",
+          "Selling items on the street"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does your book name as a service business?",
+         "options": [
+          "Supermarkets",
+          "Content video creation",
+          "Carpentry"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: the concept of a business",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -571,7 +789,27 @@
         "A service"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. A bus ride to Arusha",
+         "context": "Goods or services? Three more",
+         "options": [
+          "A good",
+          "A service"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "1. Washing clothes for customers",
+         "options": [
+          "A service",
+          "A good"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C8-2",
@@ -583,7 +821,27 @@
         "A service"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A bar of soap",
+         "context": "Goods or services? Three more",
+         "options": [
+          "A service",
+          "A good"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "2. A mobile phone charger",
+         "context": "Goods or services? Another three",
+         "options": [
+          "A good",
+          "A service"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s08-C8-3",
@@ -596,10 +854,45 @@
         "A good"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. A pair of trousers",
+         "context": "Goods or services? Three more",
+         "options": [
+          "A good",
+          "A service"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "3. Teaching a class at a private school",
+         "options": [
+          "A good",
+          "A service"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Goods or services?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -766,10 +1059,41 @@
         "Yes, because maize is a useful crop"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A girl bakes maandazi only for her own family. Is she running a business?",
+         "options": [
+          "No, because she does not sell them",
+          "Yes, because baking takes skill",
+          "Yes, because she bakes every day"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A fisherman catches fish and sells all of them at the market. Is he running a business?",
+         "options": [
+          "No, because fishing is hard work",
+          "No, because he lives near a lake",
+          "Yes, because he sells the fish to earn money"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A farmer and her maize",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -870,10 +1194,41 @@
         "True: teaching is a service"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "“A police officer is paid a salary by the government, so he is running a business.” Is this true or false?",
+         "options": [
+          "True: he is paid money, so he runs a business",
+          "True: police work is a service",
+          "False: he works for a salary and does not sell to earn profit"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "“A man owns a duka. He buys sugar and sells it for more than he paid, so he is running a business.” Is this true or false?",
+         "options": [
+          "False: a duka is too small to be a business",
+          "True: he sells goods to earn profit",
+          "False: he only buys sugar"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A teacher at a government school",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -926,6 +1281,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Define the term business",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Define the term business (2 marks)",
+        "m": "A business is an economic activity that produces, or buys and sells, goods and services to earn profit by satisfying customers’ needs."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -979,7 +1345,27 @@
         "Not a business"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. A boy washes his own bicycle.",
+         "options": [
+          "A business",
+          "Not a business"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "1. A tailor sews dresses for customers.",
+         "options": [
+          "A business",
+          "Not a business"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C12-2",
@@ -991,7 +1377,27 @@
         "Not a business"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A man repairs shoes for customers at a market.",
+         "options": [
+          "A business",
+          "Not a business"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "2. A man digs his own garden to grow food for his family.",
+         "options": [
+          "A business",
+          "Not a business"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C12-3",
@@ -1003,7 +1409,27 @@
         "A business"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Neighbours clean the village well together.",
+         "options": [
+          "Not a business",
+          "A business"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "3. Pupils plant trees at their school.",
+         "options": [
+          "Not a business",
+          "A business"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C12-4",
@@ -1015,10 +1441,48 @@
         "A business"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. A woman sells maandazi at the bus stand.",
+         "options": [
+          "Not a business",
+          "A business"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "4. A girl sells vegetables at the roadside.",
+         "options": [
+          "Not a business",
+          "A business"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: business or not?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1072,6 +1536,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Five businesses near you",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "List five businesses in your street or village, and say what each one sells",
+        "m": "For example: a duka sells sugar and soap; a mama lishe sells cooked food; a salon gives hair services; a tailor makes clothes; a boda boda rider sells transport."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1162,6 +1637,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: two cooks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(b) Explain your answer in two sentences.",
+        "m": "Mama Asha is running a business. She cooks and sells food at the bus stand, and customers pay her, so she earns profit. Mama Neema cooks for her family. Nobody pays her, so there is no sale and no profit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1227,6 +1716,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1348,6 +1846,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Give two examples of businesses in your community.",
+        "m": "Any two real businesses, for example a duka and a salon."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1402,6 +1923,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What makes an activity a business?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What makes an activity a business?",
+        "m": "A business is an economic activity that produces, or buys and sells, goods and services to earn profit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

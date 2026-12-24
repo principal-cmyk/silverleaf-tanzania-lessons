@@ -74,10 +74,41 @@
         "Its snow falls on the plain and covers the grass"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mount Meru stands above farms near Arusha. How might the mountain help the farmers on the plain below?",
+         "options": [
+          "Rain and streams from the mountain bring water for the crops",
+          "The snow of the mountain covers the farms all year",
+          "There is no link, because the farms are on flat land"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Rivers flow down from the Uluguru Mountains to the town of Morogoro. How might the mountains help the people of the town?",
+         "options": [
+          "The mountains make the town hotter and drier",
+          "There is no link, because mountains are far away",
+          "The rivers bring water for drinking and farming"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The mountain and the elephants",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -190,7 +221,29 @@
         "The names of the oceans of the world"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The middle part of Figure 1.1 shows how the environment affects, and is affected by, which group?",
+         "options": [
+          "People",
+          "Animals only",
+          "Machines only"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Activity 1.4 asks you to search for information on the two main branches of Geography. Which two?",
+         "options": [
+          "Physical geography and human geography",
+          "Old geography and new geography",
+          "Map geography and school geography"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-2",
@@ -203,7 +256,29 @@
         "The Physical circle"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which circle talks about the processes that shape the physical environment?",
+         "options": [
+          "The Human circle",
+          "The Physical circle",
+          "Neither circle"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A heading near the bottom of the page is about the … of studying Geography.",
+         "options": [
+          "history",
+          "cost",
+          "importance"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-3",
@@ -216,10 +291,47 @@
         "Both circles are about this"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which circle talks about how people make and trade the things they need?",
+         "options": [
+          "The Physical circle",
+          "Neither circle",
+          "The Human circle"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "The text under that heading says that Geography helps to develop skills. Which of these skills does it name?",
+         "options": [
+          "Painting",
+          "Observation",
+          "Translation"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does page 3 show?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -278,6 +390,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your chain of seven words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write your chain, using all seven words: rain, river, forest, soil, farm, market, town. Put an arrow or a dash between the words.",
+        "m": "For example: rain → river → forest and fertile soil → farm → market → town. Other chains are good if each arrow can be explained."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -320,10 +443,41 @@
         "rain → river"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Here is a chain about a hill. Which arrow is the wrong way round?",
+         "options": [
+          "rain → forest",
+          "river → irrigation",
+          "erosion → cutting trees"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Here is a chain about a mountain. Which arrow points the wrong way?",
+         "options": [
+          "cool slopes → high mountain",
+          "high mountain → cool slopes",
+          "forest → water for rivers"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which arrow points the wrong way?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -444,10 +598,41 @@
         "Heavy rain fills a river, and farmers use the water"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one of these shows interrelationship?",
+         "options": [
+          "A hill is two thousand metres high",
+          "Cutting trees on a hill leads to soil being washed away",
+          "A river is four hundred kilometres long"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these facts about Lake Victoria shows interrelationship?",
+         "options": [
+          "Lake Victoria is a very large lake",
+          "Lake Victoria is shared by three countries",
+          "Water from the lake rises, and falls as rain on farms nearby"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which shows interrelationship?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -544,10 +729,41 @@
         "It is exactly the same"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mount Meru is much higher than the plain around Arusha. Which sentence is true about its upper slopes?",
+         "options": [
+          "They are cooler, and often get more rain",
+          "They are hotter, and get no rain at all",
+          "They are the same as the plain below"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these places is likely to be the coolest?",
+         "options": [
+          "A village on the coast",
+          "A town on a hot, flat plain",
+          "A village high in the Southern Highlands"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "High land and climate",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -596,10 +812,41 @@
         "It washes the soil away"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer clears every plant from a steep field. Heavy rain then falls. What happens to the soil?",
+         "options": [
+          "Much of it is carried away down the slope",
+          "It stays exactly where it was",
+          "It becomes thicker and richer"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What is the name for rain washing the soil away from bare land?",
+         "options": [
+          "Irrigation",
+          "Soil erosion",
+          "Settlement"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Rain on a bare hill",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -659,7 +906,27 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Plants and soil cannot be changed by what people do. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "People have no effect on rivers. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -672,10 +939,44 @@
         "Physical features never change, whatever people do to them"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "Farming, building and mining all change the soil and plants",
+          "Soil and plants are always the same everywhere",
+          "Only animals can change soil and plants"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "Rivers always flow the same way, whatever people do",
+          "Only rain can change a river",
+          "Dams and irrigation change how rivers flow"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: people and nature",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -734,7 +1035,29 @@
         "only a few scattered homes"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which place is most likely to have many people?",
+         "options": [
+          "A cool, rainy, fertile highland",
+          "A dry, rocky desert",
+          "A steep, bare cliff"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) A highland has cool weather, reliable rain and fertile soil. What settlement will it probably have?",
+         "options": [
+          "Dense settlement",
+          "No settlement",
+          "Only a few huts"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-2",
@@ -747,7 +1070,29 @@
         "large towns and big markets"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which place is most likely to have very few people?",
+         "options": [
+          "A flat plain with good roads",
+          "A very steep, rocky mountainside",
+          "A fertile valley with a river"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(b) A mountainside is so steep that houses and farms are hard to build. What settlement will it probably have?",
+         "options": [
+          "Dense settlement",
+          "Few settlements",
+          "Many big towns"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-3",
@@ -760,10 +1105,47 @@
         "They are easy for building houses and roads"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(c) Which land is easiest for building roads and houses?",
+         "options": [
+          "A steep slope",
+          "A rocky mountain top",
+          "A flat plain"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(c) A wide, flat plain has no steep slopes. What does this make easy?",
+         "options": [
+          "Making rain fall",
+          "Growing glaciers",
+          "Building houses and roads"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: relief and settlement",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -815,10 +1197,41 @@
         "Building a dam"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is done by people, and changes a river?",
+         "options": [
+          "Taking water from it to irrigate farms",
+          "Snow melting on a mountain top",
+          "Heavy rain in the wet season"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which human activity could pollute a river?",
+         "options": [
+          "Heavy rain in the wet season",
+          "Throwing waste into it",
+          "Sunshine warming the water"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "People and a river",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -869,10 +1282,41 @@
         "cutting trees → more rain → thicker forest → fertile soil → more farms"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which chain is in the right order when people build a dam on a river?",
+         "options": [
+          "building a dam → the river grows longer → the mountain gets higher",
+          "more crops → water for irrigation → water stored → building a dam",
+          "building a dam → water stored behind it → water for irrigation → more crops"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which chain is in the right order when a farmer clears a forest on a steep hill?",
+         "options": [
+          "poor harvests → soil washed away → bare soil → clearing the forest",
+          "clearing the forest → bare soil → heavy rain washes soil away → poor harvests",
+          "clearing the forest → more rain → deeper soil → better harvests"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: cutting trees",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -937,6 +1381,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: the Lake Victoria web",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "First link: choose one of fish, transport, rain or towns, and say how it is linked to Lake Victoria.",
+        "m": "For example, fish: people fish in the lake, so Mwanza has a fishing industry."
+       },
+       {
+        "k": "text",
+        "l": "Second link: choose a different one, and say how it is linked to Lake Victoria.",
+        "m": "For example, transport: ferries cross the lake, for example between Mwanza and Bukoba. Rain: water from the lake rises and falls as rain, which helps farming nearby. Towns: all of these help towns such as Mwanza and Musoma to grow."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1035,6 +1495,37 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Kilimanjaro flow chart",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Using Kilimanjaro as an example, show how relief affects climate, vegetation and human activities. Box 1: the relief where your flow chart starts",
+        "m": "A high mountain (Kilimanjaro)"
+       },
+       {
+        "k": "text",
+        "l": "Box 2: what this does to the climate",
+        "m": "Cool, wet slopes, with a lot of rain"
+       },
+       {
+        "k": "text",
+        "l": "Box 3: what this does to the plants and the soil",
+        "m": "Forest and fertile soil"
+       },
+       {
+        "k": "text",
+        "l": "Box 4: what people do on the land",
+        "m": "Coffee and banana farming"
+       },
+       {
+        "k": "text",
+        "l": "Box 5: what this does to where people live",
+        "m": "Many people settle there: dense settlement"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1101,6 +1592,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1199,6 +1699,37 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. What is interrelationship?",
+        "m": "The way geographical phenomena affect each other."
+       },
+       {
+        "k": "text",
+        "l": "2. How does relief affect climate?",
+        "m": "Higher areas are cooler and often wetter."
+       },
+       {
+        "k": "text",
+        "l": "3. Give one effect of deforestation.",
+        "m": "Soil erosion, rivers drying, less rain or loss of habitat"
+       },
+       {
+        "k": "text",
+        "l": "4. Why are the slopes of Kilimanjaro densely settled?",
+        "m": "Fertile volcanic soil and reliable rain for farming."
+       },
+       {
+        "k": "text",
+        "l": "5. Using Kilimanjaro as an example, show with a flow chart how relief affects climate, vegetation and human activities.",
+        "m": "High mountain → cool, wet slopes → forest and fertile soil → coffee and banana farming → dense settlement."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1250,6 +1781,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do geographical phenomena depend on each other?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Geographical phenomena depend on each other, because a change in one causes changes in others. For example, a high mountain makes cool, wet slopes, which give forest and fertile soil, so farmers grow coffee and bananas and many people settle."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

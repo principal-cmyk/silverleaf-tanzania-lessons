@@ -73,10 +73,41 @@
         "Old things and new things"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A village scene shows a hill, a river, some huts and a market. Which two kinds of things does it show?",
+         "options": [
+          "Things that move and things that stay still",
+          "Things that are wet and things that are dry",
+          "Things nature made and things people made"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Beside a lake you can see water, rocks, a fishing boat and a jetty. Which two kinds of things are these?",
+         "options": [
+          "Things nature made and things people made",
+          "Things that are heavy and things that are light",
+          "Things that are loud and things that are quiet"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two kinds of things in the picture",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -190,7 +221,29 @@
         "Archimedes"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In which year was the term geography first used, according to your book?",
+         "options": [
+          "1240 B.C.",
+          "240 A.D.",
+          "240 B.C."
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "According to your book, Geography has long been understood as the study of people and their …",
+         "options": [
+          "tools",
+          "surroundings",
+          "ancestors"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-2",
@@ -203,7 +256,29 @@
         "Writing about the Earth"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to your book, the term was first used by a Greek …",
+         "options": [
+          "farmer",
+          "philosopher",
+          "sailor"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Your book calls Geography a science. What does this science describe?",
+         "options": [
+          "The Moon",
+          "The Earth",
+          "The sea only"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-3",
@@ -216,10 +291,47 @@
         "How much money they make"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the introduction, the Earth is described as the … of all living things.",
+         "options": [
+          "farm",
+          "home",
+          "market"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Activity 1.1 asks you to search for the meanings of Geography. What do you do next?",
+         "options": [
+          "Write your own definition of Geography",
+          "Draw a map of Africa",
+          "Copy the whole page"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does page 1 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -265,6 +377,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your own definition of Geography",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write a one-line definition of Geography, in your own words.",
+        "m": "Geography is the study of the Earth, its people and how they interact."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -301,7 +424,21 @@
        "kind": "text",
        "a": "^\\D*\\b(5|five)\\b\\D*$",
        "eg": "5: the mountain, the lake, the rain, the natural forest and the river",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A waterfall, a railway, a cloud, an airport, a volcano, a dam, a sandy beach, a factory. How many of these eight things were made by nature?",
+         "a": "^\\D*\\b(4|four)\\b\\D*$",
+         "eg": "4: the waterfall, the cloud, the volcano and the sandy beach",
+         "context": ""
+        },
+        {
+         "prompt": "A swamp, a bridge, snow on a mountain, a hotel, a desert, a stadium. How many of these six things were made by nature?",
+         "a": "^\\D*\\b(3|three)\\b\\D*$",
+         "eg": "3: the swamp, the snow on the mountain and the desert",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -314,10 +451,46 @@
         "The mine"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one of these was made by nature?",
+         "options": [
+          "An airport",
+          "A railway",
+          "A volcano"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which one of these was made by people?",
+         "options": [
+          "A swamp",
+          "A desert",
+          "A stadium"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort ten things: nature or people?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Mountain, lake, rain, maize farm, road, mine, natural forest, town, river, market. How many of these ten things were made by nature?",
+        "m": "5: the mountain, the lake, the rain, the natural forest and the river"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -363,10 +536,41 @@
         "Physical, because it grows in the soil"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Where do you put a fish pond that a farmer dug, and why?",
+         "options": [
+          "Physical, because it holds water",
+          "Human, because a person dug it",
+          "Physical, because fish live in it"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Where do you put a cave in the side of a hill, and why?",
+         "options": [
+          "Human, because people shelter in it",
+          "Human, because people explore it",
+          "Physical, because nature made it"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The maize farm",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -441,10 +645,41 @@
         "Its people, and how they and the land affect each other"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence best describes Geography?",
+         "options": [
+          "It is only about drawing maps of countries",
+          "It is the study of the Earth, its people and how they affect each other",
+          "It is only about rocks, soil and minerals"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is Geography about?",
+         "options": [
+          "The names of capital cities only",
+          "The stars in the night sky only",
+          "How people and the land affect each other"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What Geography studies",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -556,7 +791,29 @@
         "human phenomenon, because people measure it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A thunderstorm is a …",
+         "context": "Physical or human? Two more",
+         "options": [
+          "physical phenomenon, because nature makes it",
+          "human phenomenon, because it frightens people",
+          "human phenomenon, because people watch it"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "A waterfall is a …",
+         "context": "Physical or human? A third pair",
+         "options": [
+          "human phenomenon, because tourists visit it",
+          "physical phenomenon, because nature made it",
+          "human phenomenon, because it can make electricity"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -570,10 +827,44 @@
         "physical phenomenon, because it is in the ground"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A railway line is a …",
+         "context": "Physical or human? Two more",
+         "options": [
+          "physical phenomenon, because it runs on the ground",
+          "physical phenomenon, because it is long",
+          "human phenomenon, because people built it"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "A sugar factory is a …",
+         "context": "Physical or human? A third pair",
+         "options": [
+          "human phenomenon, because people built it",
+          "physical phenomenon, because sugar comes from plants",
+          "physical phenomenon, because it uses water"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Physical or human?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -647,7 +938,27 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A tarmac road through a national park is a physical phenomenon. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A cloud over Mount Meru is a physical phenomenon. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-2",
@@ -660,10 +971,44 @@
         "People planted it, so it is a human phenomenon"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "Trees grow beside it, so it is physical",
+          "It is long, so it is physical",
+          "People built it, so it is a human phenomenon"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "Nature makes clouds without any help from people",
+          "People make clouds when they cook",
+          "Clouds are high, so people cannot see them"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: a planted forest",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -738,7 +1083,29 @@
         "The study of the Earth’s surface, its features and its people"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which sentence is the best definition of Geography?",
+         "options": [
+          "The study of the Earth, its people and how they affect each other",
+          "The study of animals, birds and insects only",
+          "The study of numbers and shapes only"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Which choice completes the definition? Geography is the study of the Earth’s surface and …",
+         "options": [
+          "the stars that shine above it",
+          "its people, and how they and the surface affect each other",
+          "the kings who once ruled it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-2",
@@ -747,10 +1114,38 @@
        "kind": "text",
        "a": "^(?=[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b)[\\s\\S]*$",
        "eg": "Mountains and rivers (lakes, rainfall, valleys and wind are also correct)",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Name two things that nature made, which Geography calls physical phenomena.",
+         "a": "^(?=[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b)[\\s\\S]*$",
+         "eg": "For example: lakes and hills",
+         "context": ""
+        },
+        {
+         "prompt": "(b) Write two examples of natural features of the Earth’s surface.",
+         "a": "^(?=[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b)[\\s\\S]*$",
+         "eg": "For example: valleys and rivers",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: 3 marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(b) Give two examples of physical phenomena.",
+        "m": "Mountains and rivers (lakes, rainfall, valleys and wind are also correct)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -802,10 +1197,41 @@
         "How does it affect people?"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of the three geographer’s questions is: Where is Mount Meru?",
+         "options": [
+          "Where is it?",
+          "Why is it there?",
+          "How does it affect people?"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of the three geographer’s questions is: How does the new road help farmers to sell their maize?",
+         "options": [
+          "Where is it?",
+          "Why is it there?",
+          "How does it affect people?"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which geography question is it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -855,7 +1281,21 @@
        "kind": "text",
        "a": "^\\D*\\b(6|six)\\b\\D*$",
        "eg": "6 physical (hill, river, rain, valley, wind, natural forest) and 6 human",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Cliff, railway, island, airport, thunderstorm, dam, plain, sunshine, waterfall, hotel, swamp, desert. How many of these twelve words are physical?",
+         "a": "^\\D*\\b(8|eight)\\b\\D*$",
+         "eg": "8 physical (cliff, island, thunderstorm, plain, sunshine, waterfall, swamp, desert) and 4 human",
+         "context": ""
+        },
+        {
+         "prompt": "Cave, stadium, glacier, tarmac road, ocean, sugar estate, gorge, power line, coral reef, harbour, hotel, fish market. How many of these twelve words are physical?",
+         "a": "^\\D*\\b(5|five)\\b\\D*$",
+         "eg": "5 physical (cave, glacier, ocean, gorge, coral reef) and 7 human",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C11-2",
@@ -868,7 +1308,29 @@
         "Rain, school, market"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which group has only physical phenomena?",
+         "options": [
+          "Dam, island, plain",
+          "Hotel, cliff, sunshine",
+          "Cliff, island, plain"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which group has only physical phenomena?",
+         "options": [
+          "Gorge, hotel, glacier",
+          "Cave, glacier, ocean",
+          "Cave, harbour, ocean"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C11-3",
@@ -881,10 +1343,49 @@
         "Bus stand, school, bridge"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which group has only human phenomena?",
+         "options": [
+          "Railway, airport, hotel",
+          "Dam, desert, hotel",
+          "Airport, swamp, railway"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which group has only human phenomena?",
+         "options": [
+          "Stadium, gorge, hotel",
+          "Stadium, power line, harbour",
+          "Fish market, ocean, harbour"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: twelve words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Hill, bus stand, river, borehole, rain, school, valley, rice farm, wind, bridge, natural forest, market. How many of these twelve words are physical?",
+        "m": "6 physical (hill, river, rain, valley, wind, natural forest) and 6 human"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -949,6 +1450,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: your own phenomena web",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The physical feature at the centre of your web (near your home or school)",
+        "m": "For example: River Ruvu, Mount Meru, Lake Victoria, or a hill near home."
+       },
+       {
+        "k": "text",
+        "l": "Three human activities that use it, and how the feature helps each one",
+        "m": "For example, for the River Ruvu: irrigating vegetables (it gives water), fishing (fish live in it), brick making (clay on its banks)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1027,6 +1544,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): the Uluguru picture",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Using the Uluguru picture from the start of the lesson, name one physical phenomenon.",
+        "m": "The Uluguru Mountains (or the forest, the rain or the rivers)"
+       },
+       {
+        "k": "text",
+        "l": "Name one human phenomenon in the picture.",
+        "m": "Sisal farming (or the fields, the road or the houses)"
+       },
+       {
+        "k": "text",
+        "l": "Explain how the physical one affects the human one.",
+        "m": "The slopes and the rain from the mountains decide where crops can be grown, so the mountains affect the sisal farms."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1093,6 +1631,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1199,6 +1746,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. What does geo mean?",
+        "m": "The Earth"
+       },
+       {
+        "k": "text",
+        "l": "2. Define Geography.",
+        "m": "The study of the Earth’s surface, its features, people and their interaction."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Using the Uluguru picture, name one physical and one human phenomenon, and explain how the physical one affects the human one.",
+        "m": "For example: physical, the Uluguru Mountains; human, sisal farming; the slopes and rain from the mountains decide where crops can be grown."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1253,6 +1827,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is Geography, and what does a geographer study?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Geography is the study of the Earth, its people and how they interact. A geographer asks where things are, why they are there, and how they affect people."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

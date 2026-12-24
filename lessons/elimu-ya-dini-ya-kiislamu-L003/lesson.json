@@ -74,6 +74,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mchoro unaonyesha nini kuhusu dini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Mchoro huu unaonyesha nini kuhusu dini ya Kiislamu? Je, unaona swala tu, au kuna zaidi?",
+        "m": "Majibu yanatofautiana. Mchoro unaonyesha nguzo tano za Uislamu: shahada, swala, zaka, saumu na hijja. Kwa hiyo dini si swala tu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -160,7 +171,29 @@
         "Elimu ya shuleni tu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neno dini limetokana na lugha gani, kwa mujibu wa kitabu?",
+         "options": [
+          "Kiarabu",
+          "Kiingereza",
+          "Kilatini"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa mujibu wa kitabu, dini ya Mwenyezi Mungu ilifundishwa na nani?",
+         "options": [
+          "Mitume wote",
+          "Wafalme tu",
+          "Walimu wa shule tu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -173,7 +206,29 @@
         "Maisha yote ya mtu na ya jamii"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa kitabu, ni nani anayefuata mfumo fulani wa maisha?",
+         "options": [
+          "Waislamu tu",
+          "Kila mtu",
+          "Wazee tu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema aina ya pili ya dini ni dini za nani?",
+         "options": [
+          "Zilizoteremshwa na Allaah",
+          "Zilizobuniwa na watu",
+          "Zilizoletwa na malaika"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-3",
@@ -186,10 +241,47 @@
         "Utawa"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinasema kuna aina ngapi za dini?",
+         "options": [
+          "Aina tano",
+          "Aina moja",
+          "Aina mbili"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni dini ipi kati ya hizi ni dini iliyobuniwa na watu, kwa mujibu wa kitabu?",
+         "options": [
+          "Uislamu",
+          "Dini ya Mwenyezi Mungu",
+          "Ushirikina"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: maana ya dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -267,7 +359,29 @@
         "Kuamini siku ya mwisho"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa kitabu, mambo ya imani ni mangapi?",
+         "options": [
+          "Matano",
+          "Sita",
+          "Saba"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema Ihsani inatukumbusha kuwa Allaah anatuona wapi?",
+         "options": [
+          "Msikitini tu",
+          "Popote tulipo",
+          "Mchana tu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -280,10 +394,44 @@
         "Kumwabudu Allaah kana kwamba unamwona"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni jambo lipi kati ya haya ni miongoni mwa mambo ya imani?",
+         "options": [
+          "Kutoa zaka",
+          "Kufunga saumu",
+          "Kuamini Mitume"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Neno imani lina maana gani kwa Kiarabu, kwa mujibu wa kitabu?",
+         "options": [
+          "Shaka",
+          "Hofu",
+          "Uhakika"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: Imani na Ihsani",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -347,7 +495,29 @@
         "Kumwabudu Allaah kana kwamba unamwona"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sehemu ipi ya dini inahusu ibada na nguzo?",
+         "options": [
+          "Imani",
+          "Uislamu",
+          "Ihsani"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kutoa zaka ni mfano wa sehemu ipi ya dini?",
+         "options": [
+          "Ihsani",
+          "Uislamu",
+          "Imani"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -360,7 +530,29 @@
         "Kuamini kwa moyo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sehemu ipi ya dini inahusu kuamini kwa moyo?",
+         "options": [
+          "Ihsani",
+          "Uislamu",
+          "Imani"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kuamini malaika ni mfano wa sehemu ipi ya dini?",
+         "options": [
+          "Imani",
+          "Ihsani",
+          "Uislamu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -373,10 +565,47 @@
         "Ibada na nguzo za Uislamu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sehemu ipi ya dini inahusu kumwabudu Allaah kana kwamba unamwona?",
+         "options": [
+          "Ihsani",
+          "Imani",
+          "Uislamu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kuswali kwa makini ni mfano wa sehemu ipi ya dini?",
+         "options": [
+          "Uislamu",
+          "Imani",
+          "Ihsani"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sehemu tatu za dini na maana yake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -534,7 +763,29 @@
         "Ni Ihsani"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa somo, sababu ya kuwa hakuna kulazimishwa katika dini ni ipi?",
+         "options": [
+          "Imani hutoka moyoni",
+          "Dini ni ya watu wachache",
+          "Mwalimu amesema hivyo"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Aya ya 256 ya sura ya pili inasema nini kuhusu kuingia katika dini?",
+         "options": [
+          "Kila mtu analazimishwa",
+          "Hakuna kulazimishwa",
+          "Wengine tu wanalazimishwa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-2",
@@ -547,10 +798,44 @@
         "Hakuna kulazimishwa katika dini"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Aya ya Qur’an, sura ya tatu, aya ya 19, inasema nini kuhusu dini mbele ya Allaah?",
+         "options": [
+          "Dini mbele ya Allaah ni michezo tu",
+          "Dini mbele ya Allaah ni Uislamu",
+          "Dini mbele ya Allaah ni biashara tu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kauli ya Qur’an kuwa dini mbele ya Allaah ni Uislamu inatoka sura gani?",
+         "options": [
+          "Sura ya pili",
+          "Sura ya tatu",
+          "Sura ya nne"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Aya mbili kuhusu dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -603,6 +888,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Dini na maisha ya kila siku",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Taja maeneo mawili ya maisha ya kila siku ambayo dini inayaongoza, mbali na swala",
+        "m": "Majibu yanatofautiana. Maeneo ya somo hili ni maisha ya mtu binafsi, familia, uchumi na jamii."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -668,10 +964,39 @@
         "Si kweli, dini inahusu pia tabia, uchumi, familia na jamii"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kweli au si kweli? Dini inahusu ibada za msikitini tu.",
+         "options": [
+          "Kweli, dini inahusu ibada za msikitini tu",
+          "Si kweli, dini inaongoza maisha yote"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kweli au si kweli? Mtu analazimishwa kuwa Muislamu.",
+         "options": [
+          "Si kweli, hakuna kulazimishwa katika dini",
+          "Kweli, mtu analazimishwa kuwa Muislamu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kweli au si kweli kuhusu dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -737,7 +1062,29 @@
         "Orodha ya sikukuu za mwaka"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Dini ni nini kwa mtazamo wa Uislamu?",
+         "options": [
+          "Jina la msikiti",
+          "Njia ya maisha iliyoteremshwa na Allaah",
+          "Aina ya chakula"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Dini ya Kiislamu inahusu mambo gani matatu?",
+         "options": [
+          "Imani, ibada na tabia",
+          "Michezo, safari na biashara",
+          "Mashamba, mifugo na uvuvi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-2",
@@ -750,10 +1097,44 @@
         "Uislamu, Imani na Ihsani"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Hadithi ya Jibriil inataja sehemu tatu. Ni zipi?",
+         "options": [
+          "Uislamu, Imani na Ihsani",
+          "Dini, elimu na biashara",
+          "Qur’an, Sunnah na Hadithi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Ni jambo lipi kati ya haya si sehemu ya dini kwa mujibu wa Hadithi ya Jibriil?",
+         "options": [
+          "Imani",
+          "Uislamu",
+          "Biashara"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Swali la mtindo wa mtihani: maana na sehemu tatu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -816,6 +1197,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mifano mitatu ya dini katika maisha yako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika mfano mmoja wa nyumbani wa jinsi dini inavyoongoza maisha",
+        "m": "Majibu yanatofautiana. Mfano wa somo: malezi na haki katika familia."
+       },
+       {
+        "k": "text",
+        "l": "Andika mfano mmoja wa shuleni",
+        "m": "Majibu yanatofautiana. Mfano wa somo: kusoma mtihani kwa uaminifu."
+       },
+       {
+        "k": "text",
+        "l": "Andika mfano mmoja wa sokoni",
+        "m": "Majibu yanatofautiana. Mfano wa somo: kutofautisha halali na haramu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -870,7 +1272,29 @@
         "Ni Ihsani"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kutoa zaka ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Uislamu",
+          "Ni Imani",
+          "Ni Ihsani"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kufunga saumu ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Imani",
+          "Ni Uislamu",
+          "Ni Ihsani"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -883,7 +1307,29 @@
         "Ni Imani"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kuamini malaika ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Ihsani",
+          "Ni Imani",
+          "Ni Uislamu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kuamini siku ya mwisho ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Imani",
+          "Ni Ihsani",
+          "Ni Uislamu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-3",
@@ -896,10 +1342,47 @@
         "Ni Uislamu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kuswali kwa makini ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Imani",
+          "Ni Uislamu",
+          "Ni Ihsani"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kuabudu kwa ubora ni mfano wa sehemu gani ya dini?",
+         "options": [
+          "Ni Uislamu",
+          "Ni Imani",
+          "Ni Ihsani"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mfano na sehemu ya dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -967,6 +1450,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la leo: maana ya dini na sehemu zake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Eleza maana ya dini kwa mtazamo wa Uislamu",
+        "m": "Dini ni njia kamili ya maisha ya mwanadamu iliyoteremshwa na Allaah (S.W), inayohusu imani, ibada na tabia."
+       },
+       {
+        "k": "text",
+        "l": "Taja sehemu tatu za dini kwa mujibu wa Hadithi ya Jibriil",
+        "m": "Uislamu, Imani na Ihsani (Muslim 8)."
+       },
+       {
+        "k": "text",
+        "l": "Toa mfano mmoja wa kila sehemu",
+        "m": "Uislamu: kuswali kwa wakati. Imani: kusadiki kuwa Allaah anaona. Ihsani: kusoma mtihani kwa uaminifu hata mwalimu hayupo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1032,6 +1536,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jipe alama ya jibu lako la swali kuu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1089,7 +1602,32 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Matendo ya nje kama swala na saumu",
+         "options": [
+          "Ihsani",
+          "Qur’an 3:19",
+          "Qur’an 2:256",
+          "Hadithi ya Jibriil",
+          "Uislamu",
+          "Imani"
+         ],
+         "a": 4,
+         "context": ""
+        },
+        {
+         "prompt": "Kusadiki kuwa Allaah anaona ni mfano wa nini?",
+         "options": [
+          "Uislamu",
+          "Imani",
+          "Ihsani"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-2",
@@ -1106,7 +1644,32 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kuamini kwa moyo",
+         "context": "Oanisha maelezo na neno",
+         "options": [
+          "Qur’an 2:256",
+          "Hadithi ya Jibriil",
+          "Uislamu",
+          "Imani",
+          "Ihsani",
+          "Qur’an 3:19"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "Qur’an 3:19 inasema nini?",
+         "options": [
+          "Hakuna kulazimishwa katika dini",
+          "Dini mbele ya Allaah ni Uislamu",
+          "Dini ni swala tu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-3",
@@ -1123,7 +1686,32 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kumwabudu Allaah kana kwamba unamwona",
+         "options": [
+          "Imani",
+          "Ihsani",
+          "Qur’an 3:19",
+          "Qur’an 2:256",
+          "Hadithi ya Jibriil",
+          "Uislamu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Qur’an 2:256 inasema nini?",
+         "options": [
+          "Hakuna kulazimishwa katika dini",
+          "Dini mbele ya Allaah ni Uislamu",
+          "Dini ni biashara"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-4",
@@ -1140,7 +1728,32 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Dini mbele ya Allaah ni Uislamu",
+         "options": [
+          "Qur’an 3:19",
+          "Qur’an 2:256",
+          "Hadithi ya Jibriil",
+          "Uislamu",
+          "Imani",
+          "Ihsani"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Hadithi ya Jibriil inapatikana wapi?",
+         "options": [
+          "Qur’an 3:19",
+          "Muslim 8",
+          "Qur’an 2:256"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-5",
@@ -1157,7 +1770,32 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 5,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hakuna kulazimishwa katika dini",
+         "options": [
+          "Hadithi ya Jibriil",
+          "Uislamu",
+          "Imani",
+          "Ihsani",
+          "Qur’an 3:19",
+          "Qur’an 2:256"
+         ],
+         "a": 5,
+         "context": ""
+        },
+        {
+         "prompt": "Kuamini kwa moyo ni sehemu gani ya dini?",
+         "options": [
+          "Ihsani",
+          "Uislamu",
+          "Imani"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-6",
@@ -1174,10 +1812,59 @@
         "F, hakuna kulazimishwa katika dini"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Muslim 8",
+         "context": "Oanisha maelezo na neno",
+         "options": [
+          "Uislamu",
+          "Imani",
+          "Ihsani",
+          "Qur’an 3:19",
+          "Qur’an 2:256",
+          "Hadithi ya Jibriil"
+         ],
+         "a": 5
+        },
+        {
+         "prompt": "Kumwabudu Allaah kana kwamba unamwona ni sehemu gani ya dini?",
+         "options": [
+          "Ihsani",
+          "Imani",
+          "Uislamu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Oanisha Safu A na Safu B",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1289,6 +1976,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Eleza maana ya dini, taja sehemu zake tatu, na toa mfano mmoja wa kila sehemu",
+        "m": "Dini ni njia kamili ya maisha iliyoteremshwa na Allaah (S.W), inayohusu imani, ibada na tabia. Sehemu tatu ni Uislamu, Imani na Ihsani. Mfano: kuswali kwa wakati (Uislamu), kusadiki kuwa Allaah anaona (Imani), kusoma mtihani kwa uaminifu hata mwalimu hayupo (Ihsani)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1372,6 +2082,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali letu elekezi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini dini inagusa maisha yote ya mtu, si swala tu? Jibu kwa sentensi moja",
+        "m": "Dini inagusa maisha yote kwa sababu ina imani, ibada na tabia, na inaongoza maisha ya mtu binafsi, ya familia, ya uchumi na ya jamii."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -74,6 +74,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your classroom",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What might be slow, hard or costly for the people in your classroom? Write one idea.",
+        "m": "Any real idea, for example crowded desks, a dark corner, a board that is hard to see, or a long wait for something."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -127,6 +138,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Wasted time",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Name one thing at your school that wastes people’s time.",
+        "m": "Any real example, for example a queue for water, lunch or the printer, a slow register, or searching for books."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -199,10 +221,43 @@
         "The evidence"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A student writes this note at a stop. Problem: a long queue at the printer. Where: the computer room. How often: every Monday. Evidence: a count. Which part is missing?",
+         "options": [
+          "The problem",
+          "Who has it",
+          "Where it happens",
+          "How often it happens"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Here is another stop note. Problem: a broken tap. Who has it: Form One learners. Where: behind the dining area. Evidence: a sketch. Which part is missing?",
+         "options": [
+          "Who has the problem",
+          "Where it happens",
+          "The evidence",
+          "How often it happens"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A missing part",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -270,10 +325,43 @@
         "Ask a friend to come out with you"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "While you walk, you slip and hurt your ankle, and nobody is near. What is the right thing to do?",
+         "options": [
+          "Keep walking, so that you are back on time",
+          "Hide the injury, so that nobody worries",
+          "Wait where you are and tell nobody",
+          "Look for the nearest adult and tell them"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "You want a picture of the water queue. What is the safest choice?",
+         "options": [
+          "Photograph each person’s face, to make it clear",
+          "Photograph only things, and only if your school allows it",
+          "Post the photo online straight away",
+          "Ask people to pose for the photo"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "An open gate",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -325,10 +413,41 @@
         "I do not like the water."
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Three students write about litter. Which note is best?",
+         "options": [
+          "The school is dirty.",
+          "Litter is bad.",
+          "Form One learners walk past rubbish at the playground gate, every morning."
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Three students write about the library. Which note is best?",
+         "options": [
+          "The library is not good.",
+          "About 15 learners search for 10 minutes to find one book in the library, every Friday.",
+          "I do not like the library."
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which note is best?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -394,10 +513,43 @@
         "About 40 learners queue for 10 minutes at the only water tap, every break"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these problems passes the three tests: many people, often, and a cost?",
+         "options": [
+          "A student does not like a notebook cover",
+          "A tap was broken for one hour, last year",
+          "Thirty students wait 15 minutes for the school bus, most mornings",
+          "A student prefers football to netball"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which problem is shared by many people, happens often, and costs something?",
+         "options": [
+          "A girl is sad because her pen broke today",
+          "Dust makes many students cough, on most dry days",
+          "One boy does not like his seat",
+          "A visitor once got lost, one afternoon"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Pass the three tests",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -452,10 +604,41 @@
         "Lost time"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Forty students stand in a line for lunch for fifteen minutes. Which kind of campus problem is this?",
+         "options": [
+          "Waste",
+          "Waiting",
+          "Lost time"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A teacher spends ten minutes finding the register before every lesson. Which kind of campus problem is this?",
+         "options": [
+          "Waste",
+          "Waiting",
+          "Lost time"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What kind of problem?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -532,10 +715,43 @@
         "Write it in capital letters"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is evidence about litter on the playground?",
+         "options": [
+          "I feel sad about the litter",
+          "A photo of the litter, with a caption",
+          "Everybody knows it is dirty",
+          "The litter is the worst in the world"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which sentence is evidence about the printer?",
+         "options": [
+          "The printer is always annoying",
+          "People say the printer is bad",
+          "I think the printer is old",
+          "At 10:05 I counted 9 learners waiting at the printer"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Opinion or evidence",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -614,10 +830,39 @@
         "False: it is not a business problem"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "True or false? A small, real problem that you can see and test can become a business.",
+         "options": [
+          "True: it can become a business",
+          "False: it cannot become a business"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "True or false? A problem that only one person has, once, is a good business problem.",
+         "options": [
+          "True: it is a good business problem",
+          "False: it is not a good business problem"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -678,10 +923,43 @@
         "Guess, without looking or asking"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "An entrepreneur wants a business idea in a village. What is the best way to start?",
+         "options": [
+          "Stay at home and think",
+          "Copy the biggest shop in town",
+          "Wait for someone to give an idea",
+          "Walk around, look for problems, and ask people what they need"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Which pair of actions helps an entrepreneur find an opportunity?",
+         "options": [
+          "Watching what people struggle with, and asking what they need",
+          "Ignoring complaints, and doing nothing",
+          "Closing the shop early, and hiding the prices",
+          "Waiting for customers to ask for a business"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Finding an opportunity",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -745,6 +1023,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One problem note",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Who has the problem?",
+        "m": "Form One learners"
+       },
+       {
+        "k": "text",
+        "l": "Where does it happen?",
+        "m": "At the dining-area tap"
+       },
+       {
+        "k": "text",
+        "l": "How often does it happen?",
+        "m": "Every break"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -806,10 +1105,42 @@
         "It means the problem is common, so many customers have it"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the Problem Bank, ten notes describe the same dusty classroom floor. What does this tell you?",
+         "options": [
+          "Only one person has this problem",
+          "The problem is common, so a business could help many people",
+          "The notes are all wrong",
+          "The floor will clean itself"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Five different students record the same broken water tap. Why is this useful?",
+         "options": [
+          "It shows that many people share the problem",
+          "It shows that the students wasted time",
+          "It shows the tap is not important"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Many notes, one problem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -861,6 +1192,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your best two problems",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Problem one, and one reason",
+        "m": "For example: the queue at the tap, because many learners have it every break and it wastes time."
+       },
+       {
+        "k": "text",
+        "l": "Problem two, and one reason",
+        "m": "For example: rubbish at the gate, because it happens every day and many people walk past it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -913,6 +1260,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a campus problem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Choose one problem at a place you know at school. Say who has it, where it is, and how often it happens.",
+        "m": "A queue at the tap: Form One learners have it, at the dining-area tap, every break."
+       },
+       {
+        "k": "text",
+        "l": "Name one piece of evidence you could collect there.",
+        "m": "A count: for example, 12 learners waiting at the tap at 10:05. A photo or a sketch with a caption is also good."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -976,6 +1339,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1084,6 +1456,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1145,6 +1538,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What problems do people around us have that a business could solve?",
+        "m": "People around us have problems such as long queues, litter, wasted food and lost time. A business could solve a problem that many people have, that happens often, and that costs them something."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

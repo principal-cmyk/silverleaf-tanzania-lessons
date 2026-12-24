@@ -119,15 +119,21 @@
     if (focus) { const t = $('#subjects [aria-selected=true]'); if (t) t.focus(); }
   }
 
+  /* The results service speaks the old Tanzanian pages' protocol (legacy.js). Its answer lists the finished lessons by their old names ("Geography L001"): those are
+     turned into the lessons of this site. Results waiting on this device are sent first, so that the list the service gives back is up to date. */
+  const doneHere = answer => Legacy.doneSlugs(lessons, answer.done);
   async function sync() {
-    if (TEST) return;
-    K.flush(CFG.service, me.code);
+    if (TEST || !me) return;
+    const code = me.code;
     try {
-      const answer = await K.call(CFG.service, { action: 'me', code: me.code }, 12000);
-      if (answer && answer.ok) { Object.assign(me, { name: answer.name, cls: answer.cls, done: answer.done || [] }); keep(); show(); notice(''); }
+      await Legacy.flush(CFG.service, code);
+      const answer = await K.call(CFG.service, { action: 'me', code }, 20000);
+      if (!me || me.code !== code) return;                       // signed out while waiting
+      if (answer && answer.ok) { Object.assign(me, { name: answer.name, cls: answer.cls, done: doneHere(answer) }); keep(); show(); notice(''); }
       else if (answer && answer.error === 'unknown code') signOut('Your code was not recognised. Ask your teacher for a new code.');
-    } catch (e) { notice('You are offline. Your lessons are saved on this device and your results will be sent when you are back online.'); }
+    } catch (e) { if (me) notice('You are offline. Your lessons are saved on this device and your results will be sent when you are back online.'); }
   }
+  addEventListener('online', sync);
 
   function signOut(text) { me = null; drop(sessionStorage, K.WHO); drop(localStorage, K.WHO); showSignIn(text); }
   $('#out').addEventListener('click', () => signOut(''));
@@ -136,7 +142,7 @@
 
   $('#signin').addEventListener('submit', async ev => {
     ev.preventDefault();
-    const code = $('#code').value.trim().toUpperCase();
+    const code = $('#code').value.replace(/\s/g, '').toUpperCase();
     if (!/^[A-Z0-9]{6}$/.test(code)) return message('Type your code: six letters and numbers.');
     $('#go').disabled = true; message('Checking your code ...', true);
     try {
@@ -144,9 +150,9 @@
       else {
         const answer = await K.call(CFG.service, { action: 'me', code }, 20000);
         if (!answer || !answer.ok) { message(answer && answer.error === 'unknown code' ? 'That code is not on the class list. Check it and try again, or ask your teacher for help.' : 'Could not check your code. Try again.'); return; }
-        me = { code, name: answer.name, cls: answer.cls, done: answer.done || [] };
+        me = { code, name: answer.name, cls: answer.cls, done: doneHere(answer) };
       }
-      remember = $('#remember').checked; keep(); message(''); show();
+      remember = $('#remember').checked; keep(); message(''); show(); sync();
     } catch (e) { message('No connection. Check your internet and try again.'); }
     finally { $('#go').disabled = false; }
   });

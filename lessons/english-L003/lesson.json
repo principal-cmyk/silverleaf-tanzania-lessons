@@ -75,6 +75,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What would you do first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What I would do first",
+        "m": "For example: switch off flight mode, then call or send a message."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -131,6 +142,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing you would do",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I would do with a phone in an emergency",
+        "m": "For example: switch off flight mode, call, send a message, or share my location."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -223,6 +245,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: Lost in the wild",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -286,6 +323,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The problem in one sentence",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The problem, in one sentence",
+        "m": "Lwaga survived a plane crash and was alone, injured and lost."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -382,6 +430,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The video: how a message travels",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -456,6 +519,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your story map",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -586,6 +658,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Three of the six words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -695,6 +782,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -823,6 +919,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two actions that helped",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Now write both sentences in full",
+        "m": "The SOS told people he needed help; sharing his location pinpointed where he was."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -878,6 +991,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Retell the story",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My five sentences",
+        "m": "First, Lwaga woke up after a plane crash. Then, he switched his phone to normal mode and sent an SOS. After that, he found a strong signal. Next, he used Google Maps. Finally, he shared his location and rescuers found him."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -945,6 +1069,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "More ways the internet helps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Three ways the internet can improve a person’s life",
+        "m": "For example: learning online, mobile money, finding jobs, health information, talking to family."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1011,6 +1146,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What facilitated Lwaga’s rescue? List the steps he took with his phone, in order",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How did those steps lead to his rescue?",
+        "m": "He switched to normal mode, sent an SOS to his emergency contacts, found a strong signal, used Google Maps and shared his location. Rescuers used the messages and the location to find him."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1087,6 +1238,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1211,6 +1371,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Answer the Ultimate Assessment Question in order",
+        "m": "Switched to normal mode → sent an SOS to emergency contacts → found a strong signal → used Google Maps → shared his location; rescuers used the messages and the location. A good answer gives at least three steps in order."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1260,6 +1443,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A phone and the internet in danger",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": ""
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

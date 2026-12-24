@@ -81,6 +81,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kiswahili kilianzia wapi?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kiswahili kilianzia…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kilisafiri hadi Kigoma na Kongo kwa njia ya…",
+        "m": "Pwani ya Afrika Mashariki (Tanzania na Kenya). Kilisafiri kupitia biashara ya misafara kwenda bara hadi Kigoma na Kongo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -150,6 +166,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kundi la lugha ya Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -213,6 +238,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Maneno ya Kibantu na ya kuazimwa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Maneno: mtu, maji, nyumba, mkono, tatu, mti, kitabu, shule, meza, basi, chapati, dini. Yapi ni ya asili ya Kibantu?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Yapi yameazimwa? Andika pia lugha chanzi ya kila neno.",
+        "m": "Asili ya Kibantu: mtu, maji, nyumba, mkono, tatu, mti. Yaliyoazimwa: kitabu (Kiarabu), shule (Kijerumani), meza (Kireno), basi (Kiingereza), chapati (Kihindi), dini (Kiarabu)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -280,7 +321,29 @@
         "Vyuo vikuu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwenye ukurasa wa kumi, Kiswahili hufundishwa kama somo katika elimu ya ngazi gani?",
+         "options": [
+          "Sekondari, vyuo vya kati na vyuo vikuu",
+          "Shule za msingi pekee",
+          "Shule za chekechea pekee"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Masomo yote hufundishwa kwa Kiswahili katika shule za msingi na katika vyuo vya aina gani?",
+         "options": [
+          "Vyuo vya ualimu",
+          "Vyuo vya udaktari",
+          "Vyuo vya michezo"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -293,7 +356,29 @@
         "Mahakama na bunge"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kama lugha ya taifa, Kiswahili hutumika kama nini?",
+         "options": [
+          "Lugha ya kigeni",
+          "Lugha ya ibada tu",
+          "Utambulisho wa taifa letu"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kiswahili ndiyo lugha pekee ya Kiafrika iliyotambuliwa na shirika gani la Umoja wa Mataifa?",
+         "options": [
+          "Shirika la Afya Duniani",
+          "Shirika la Elimu, Sayansi na Utamaduni (UNESCO)",
+          "Benki ya Dunia"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -306,10 +391,47 @@
         "Kuandika sheria za kikoloni"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kiswahili kinachangia kukuza nini nchini Tanzania na katika nchi za jirani?",
+         "options": [
+          "Ukame na njaa",
+          "Uchumi, amani na utulivu",
+          "Mgawanyo wa makabila"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kiswahili kilipendekezwa kutumika katika vikao vya shirika gani?",
+         "options": [
+          "Umoja wa Ulaya",
+          "Jumuiya ya Madola",
+          "Umoja wa Afrika"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu: ukurasa wa kumi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -385,10 +507,41 @@
         "Yanafanana sana, ingawa ni ya lugha tatu tofauti"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Maneno mtu, munhu na mndu yanafanana kwa sababu gani?",
+         "options": [
+          "Kwa sababu zote tatu ni lugha za Kibantu",
+          "Kwa sababu zote zimeazima kutoka Kiingereza",
+          "Kwa bahati tu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni jambo lipi ni ushahidi kwamba Kiswahili ni lugha ya Kibantu?",
+         "options": [
+          "Kina maneno mengi ya kuazimwa",
+          "Kina maneno ya msingi yanayofanana na ya lugha nyingine za Kibantu",
+          "Kinazungumzwa pwani tu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maneno matatu ya mtu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -626,10 +779,41 @@
         "Yote mawili ni ya kuazimwa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Shule na nyumba: lipi ni la asili ya Kibantu?",
+         "options": [
+          "Shule ni la asili ya Kibantu",
+          "Yote mawili ni ya kuazimwa",
+          "Nyumba ni la asili ya Kibantu; shule limeazimwa"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Basi na mkono: lipi limeazimwa kutoka lugha nyingine?",
+         "options": [
+          "Basi limeazimwa; mkono ni la asili ya Kibantu",
+          "Mkono limeazimwa",
+          "Yote mawili ni ya Kibantu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Neno la asili ya Kibantu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -705,10 +889,41 @@
         "Si kweli, kuazima maneno hakubadilishi asili ya lugha"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kauli: Kiswahili ni lugha ya Kireno kwa sababu kimeazima neno meza kutoka Kireno. Jibu lipi ni sahihi?",
+         "options": [
+          "Si kweli, kuazima neno hakubadilishi asili ya lugha",
+          "Kweli, neno moja la Kireno linakifanya kiwe Kireno",
+          "Kweli, lugha huchukua asili ya kila neno lililoazimwa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kauli: Kiswahili ni lugha ya Kiingereza kwa sababu kimeazima neno basi kutoka Kiingereza. Jibu lipi ni sahihi?",
+         "options": [
+          "Kweli, kila neno la kuazimwa hubadilisha asili ya lugha",
+          "Si kweli, kwa sababu Kiswahili hakina neno la Kiingereza",
+          "Si kweli, maneno ya msingi na sarufi ya Kiswahili ni ya Kibantu"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kauli kuhusu Kiarabu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -773,6 +988,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mambo matatu ya kuenea kwa Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jambo la kwanza",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Jambo la pili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Jambo la tatu",
+        "m": "Mfano: biashara ya misafara ya pwani na bara; matumizi katika utawala wa kikoloni; TANU na harakati za uhuru (au elimu, dini, vyombo vya habari)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -827,7 +1063,31 @@
         "TANU"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Matukio: ukoloni, TANU, dini, biashara ya pwani. Lipi lilitokea kwanza?",
+         "options": [
+          "Ukoloni",
+          "TANU",
+          "Dini",
+          "Biashara ya pwani"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Matukio: redio na magazeti, dini, TANU, misafara ya bara. Lipi lilitokea kwanza?",
+         "options": [
+          "Redio na magazeti",
+          "Dini",
+          "TANU",
+          "Misafara ya bara"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-2",
@@ -839,7 +1099,27 @@
         "Ukoloni"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kati ya dini na ukoloni, lipi lilitokea kwanza?",
+         "options": [
+          "Ukoloni",
+          "Dini"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kati ya TANU na dini, lipi lilitokea kwanza?",
+         "options": [
+          "TANU",
+          "Dini"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-3",
@@ -852,10 +1132,46 @@
         "Misafara ya bara"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kati ya TANU na redio na magazeti, lipi lilitokea baadaye?",
+         "options": [
+          "TANU",
+          "Redio na magazeti"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Lipi lilitokea mwisho kati ya misafara ya bara, ukoloni na redio na magazeti?",
+         "options": [
+          "Misafara ya bara",
+          "Ukoloni",
+          "Redio na magazeti"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Panga matukio ya kuenea kwa Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -930,6 +1246,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Hadhi nne za Kiswahili na mifano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Lugha ya taifa: mfano wangu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Lugha ya Bunge na mahakama za mwanzo: mfano wangu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Lugha ya kufundishia shule za msingi: mfano wangu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Lugha ya Jumuiya ya Afrika Mashariki na Umoja wa Afrika: mfano wangu ni…",
+        "m": "Mfano: Kinatuunganisha Watanzania wote. Sheria hujadiliwa Bungeni kwa Kiswahili. Masomo ya shule za msingi hufundishwa kwa Kiswahili. Kitabu kinasema ni lugha rasmi katika Jumuiya ya Afrika Mashariki, na kilipendekezwa kutumika katika vikao vya Umoja wa Afrika."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1047,6 +1389,37 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la tathmini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sababu ya kwanza iliyosaidia kuenea kwa Kiswahili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sababu ya pili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sababu ya tatu",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hadhi ya kwanza ya Kiswahili leo",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hadhi ya pili ya Kiswahili leo",
+        "m": "Mfano wa jibu. Sababu: biashara ya pwani na misafara; dini; TANU na harakati za uhuru (au elimu, vyombo vya habari). Hadhi: lugha ya taifa; lugha ya kufundishia katika shule za msingi (au lugha rasmi, lugha ya Bunge)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1104,6 +1477,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tukio moja na mchango wake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Tukio nililochagua ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Lilisaidia Kiswahili kwa sababu…",
+        "m": "Mfano: TANU ilitumia Kiswahili kuunganisha watu (1954 hadi 1961). Kitabu kinasema Kiswahili kilikuwa chombo muhimu cha umoja wakati wa kupigania uhuru."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1218,6 +1607,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Kiswahili Sanifu kinatokana na lahaja gani?",
+        "m": "Kiunguja"
+       },
+       {
+        "k": "text",
+        "l": "5. Kiswahili kimetoka wapi, kimeeneaje, na kina hadhi gani leo?",
+        "m": "Kiswahili ni lugha ya Kibantu iliyozaliwa pwani ya Afrika Mashariki. Kilienea kupitia biashara ya pwani na misafara, dini, utawala wa kikoloni, TANU na harakati za uhuru, elimu na vyombo vya habari. Leo ni lugha ya taifa, lugha rasmi, lugha ya kufundishia shule za msingi na lugha ya Bunge."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1276,6 +1690,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jibu langu",
+        "m": "Kiswahili kilitoka pwani ya Afrika Mashariki. Ni lugha ya Kibantu iliyoazima maneno kutoka lugha nyingine. Kilienea kupitia biashara ya pwani na misafara, dini, utawala wa kikoloni, TANU na harakati za uhuru, na vyombo vya habari. Leo ni lugha ya taifa, lugha ya Bunge na lugha ya kufundishia shule za msingi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

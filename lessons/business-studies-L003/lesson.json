@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The life story of ugali",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What happens to the maize between the farm and your plate? Write the steps in order.",
+        "m": "For example: the maize is grown on a farm, a lorry carries it to the market or shop, my mother buys the flour with money, and we cook and eat the ugali."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -125,10 +136,41 @@
         "Exchange"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A trader pays a farmer money for a sack of rice at the market. Which process is this?",
+         "options": [
+          "Exchange",
+          "Production",
+          "Distribution"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A girl pays 500 shillings for a pencil at the school shop. Which process is this?",
+         "options": [
+          "Distribution",
+          "Production",
+          "Exchange"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Paying for the flour",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -244,7 +286,31 @@
         "Using it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A baker mixes the flour and bakes the bread",
+         "options": [
+          "Selling it",
+          "Making it",
+          "Using it",
+          "Moving it"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A dairy cools the milk and puts it in packets",
+         "options": [
+          "Using it",
+          "Selling it",
+          "Moving it",
+          "Making it"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -258,7 +324,31 @@
         "Making it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A lorry carries the bread to a shop",
+         "options": [
+          "Using it",
+          "Making it",
+          "Selling it",
+          "Moving it"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "A van takes the packets of milk to a market",
+         "options": [
+          "Moving it",
+          "Making it",
+          "Using it",
+          "Selling it"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -272,7 +362,31 @@
         "Moving it"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The shopkeeper sells a loaf to a customer",
+         "options": [
+          "Selling it",
+          "Moving it",
+          "Making it",
+          "Using it"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A trader sells a packet of milk to a mother",
+         "options": [
+          "Making it",
+          "Using it",
+          "Moving it",
+          "Selling it"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-4",
@@ -286,10 +400,52 @@
         "Using it"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A child eats the bread for breakfast",
+         "options": [
+          "Moving it",
+          "Using it",
+          "Selling it",
+          "Making it"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The family drinks the milk with their porridge",
+         "options": [
+          "Selling it",
+          "Using it",
+          "Making it",
+          "Moving it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The journey of tea",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -341,6 +497,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Activity 1.1: products and reasons",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Three products that you commonly consume",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Why do people make (manufacture) these products?",
+        "m": "Because people need them, and the makers earn money by selling them."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -394,6 +566,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your journey chart",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The product you chose",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Two activities from your chart, and who does each one",
+        "m": "For example, with fish: a fisherman catches it; a lorry driver carries it to the market; a trader sells it; a family cooks and eats it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -455,7 +643,20 @@
         "The student wears the uniform to school"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the school uniform example, what happens in the consumption phase?",
+         "options": [
+          "A factory makes the uniform",
+          "The student wears the uniform to school",
+          "Someone buys the uniform with money",
+          "The uniform is moved to the market"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -468,7 +669,19 @@
         "use things that they do not make themselves"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, exchange is about…",
+         "options": [
+          "carrying goods to the places where they are needed",
+          "buying and selling goods and services between two or more parties",
+          "turning raw materials into finished goods"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-3",
@@ -480,6 +693,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: business processes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "One service that the book says people consume",
+        "m": "For example: the work of doctors, teachers or taxi drivers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -611,7 +841,29 @@
         "Bi Neema forgot to carry maize to the lake"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer has beans and wants a hoe. The blacksmith who makes hoes does not want beans. Why can the farmer not get a hoe by barter?",
+         "options": [
+          "Beans are too heavy to carry",
+          "The blacksmith does not want what the farmer has",
+          "The blacksmith has no hoes to make"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A tailor has made a shirt and wants some rice. The rice farmer does not want a shirt. Why can the tailor not get rice by barter?",
+         "options": [
+          "Shirts cost too much money",
+          "The rice farmer does not want a shirt",
+          "Rice grows only in Mbeya"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C7-2",
@@ -624,10 +876,44 @@
         "With money, nobody needs to want anything"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "How could money help the farmer?",
+         "options": [
+          "He could keep the beans and take the hoe",
+          "He could ask the blacksmith for more beans",
+          "He could sell the beans for money, then use the money to buy the hoe"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "How could money help the tailor?",
+         "options": [
+          "He could sell the shirt to someone for money, then buy the rice",
+          "He could grow the rice in his house",
+          "He could keep the shirt for himself"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Barter: the second time",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -688,10 +974,41 @@
         "Yes, because she owns the shop"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A father buys a school bag for his daughter, who uses it every day. Who is the consumer of the bag?",
+         "options": [
+          "The father, because he paid for it",
+          "The shopkeeper, because he sold it",
+          "The daughter, because she uses it"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A trader buys a sack of rice from a farmer and sells some at the market. A family buys it and eats it. Who is the final consumer?",
+         "options": [
+          "The family that cooks and eats the rice",
+          "The trader who sells the rice",
+          "The farmer who grew the rice"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who is the consumer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -756,10 +1073,41 @@
         "People need more rice, so farmers produce more"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Pupils have used all the exercise books in the shop. What happens next in the circle?",
+         "options": [
+          "Nothing happens: the shop closes for ever",
+          "The shop orders more, so makers produce more exercise books",
+          "The pupils make new exercise books in class"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Everyone in the village has drunk all the milk from the dairy. What happens next in the circle?",
+         "options": [
+          "People want more milk, so dairy farmers produce more",
+          "Nothing happens, because the milk is finished",
+          "People stop needing food"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The rice has been eaten",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -839,10 +1187,39 @@
         "That is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Swapping a bag of rice for a goat is not exchange, because no money is used.",
+         "options": [
+          "That is true",
+          "That is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Exchange can happen with money, or without money.",
+         "options": [
+          "That is false",
+          "That is true"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false: exchange and money",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -920,6 +1297,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The four processes with rice",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Using an example of rice, explain the four business processes",
+        "m": "Production: the farmer grows rice in Mbeya. Distribution: a lorry takes it to a wholesaler and a duka. Exchange: the family buys it with money. Consumption: the family cooks and eats it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -978,7 +1366,31 @@
         "The consumption box"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer in Kagera grows and cuts the bananas",
+         "options": [
+          "The distribution box",
+          "The production box",
+          "The exchange box",
+          "The consumption box"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer in Iringa grows and picks the tomatoes",
+         "options": [
+          "The consumption box",
+          "The distribution box",
+          "The exchange box",
+          "The production box"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-2",
@@ -992,7 +1404,31 @@
         "The production box"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A truck carries the bananas to a market in Dar es Salaam",
+         "options": [
+          "The production box",
+          "The exchange box",
+          "The distribution box",
+          "The consumption box"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A pick-up carries the tomatoes to a market in Dodoma",
+         "options": [
+          "The distribution box",
+          "The consumption box",
+          "The production box",
+          "The exchange box"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-3",
@@ -1006,7 +1442,31 @@
         "The distribution box"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A trader sells the bananas to a customer for money",
+         "options": [
+          "The exchange box",
+          "The consumption box",
+          "The production box",
+          "The distribution box"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A vendor sells the tomatoes to a customer for money",
+         "options": [
+          "The exchange box",
+          "The production box",
+          "The consumption box",
+          "The distribution box"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-4",
@@ -1020,10 +1480,52 @@
         "The consumption box"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A boy eats the bananas after school",
+         "options": [
+          "The production box",
+          "The distribution box",
+          "The exchange box",
+          "The consumption box"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "A family eats the tomatoes in a stew",
+         "options": [
+          "The exchange box",
+          "The consumption box",
+          "The distribution box",
+          "The production box"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Fish from Lake Victoria: the four boxes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1086,10 +1588,43 @@
         "The product is spoiled"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which problem breaks the circle at the distribution step?",
+         "options": [
+          "A drought, so nothing grows",
+          "Floods wash away the bridge, so no lorry can pass",
+          "Shoppers have no money",
+          "Goods go bad on the shelf"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which problem breaks the circle at the production step?",
+         "options": [
+          "A lorry breaks down",
+          "Shoppers have no money",
+          "A long drought, so the crops die",
+          "The product is spoiled"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where can the circle break?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1136,6 +1671,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: rice from Mbeya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your explanation: one sentence for each of the four processes",
+        "m": "Production: the farmer grows the rice in Mbeya. Distribution: a lorry takes it to a wholesaler and the duka. Exchange: the family buys it with money. Consumption: the family cooks and eats it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1192,6 +1738,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1332,6 +1887,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. One example of barter in your community",
+        "m": "For example: maize for fish, or labour for food."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1378,6 +1956,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What happens to a product?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What happens to a product between the farm and our table?",
+        "m": "It is produced, distributed, exchanged and consumed: production, distribution, exchange, consumption."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

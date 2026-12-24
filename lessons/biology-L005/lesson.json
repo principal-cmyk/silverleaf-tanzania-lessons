@@ -71,6 +71,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The farmer and Biology",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What the farmer still needs to know from Biology",
+        "m": "How much water and food the crops need, and how to control pests and diseases."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -199,6 +210,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your key points",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Three key points for Expert A: agriculture",
+        "m": "Improved varieties; pest and disease control; livestock health and breeding; soil organisms and fertility."
+       },
+       {
+        "k": "text",
+        "l": "Three key points for Expert B: medicine and pharmacy",
+        "m": "How the body works; how disease is caused and spreads; vaccines; medicines from plants and fungi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -256,10 +283,29 @@
        "kind": "text",
        "a": "seed|pest|disease|insect|worm|soil|bacteri|animal|livestock|cattle|cow|crop|plant|variet|breed|weed|fertili|nutrient|water|food|caterpillar",
        "eg": "Seeds, pests, diseases, soil organisms or animal health.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One thing a doctor or pharmacist must know about living things to help sick people",
+         "a": "body|germ|bacteri|virus|parasite|plasmodium|disease|infect|spread|vaccin|medicine|drug|antibiotic|penicillin|artemis|malaria|cholera|immun|blood|cure|treat|plant|fung",
+         "eg": "How the body works, how germs cause disease and spread, or where medicines come from.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A good harvest",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing a farmer must know about living things",
+        "m": "Seeds, pests, diseases, soil organisms or animal health."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -302,10 +348,31 @@
         "the bark of a willow tree"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Artemisinin, a medicine for malaria, comes from",
+         "options": [
+          "a plant called Artemisia",
+          "a germ called Plasmodium",
+          "a fungus called Penicillium"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where penicillin came from",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -352,10 +419,31 @@
         "It is tested for safety and to see if it works"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Scientists find that a new medicine from a plant helps sick mice. Is it ready to give to people?",
+         "options": [
+          "Yes, because it helped the mice",
+          "No, it must first be shown to be safe for people",
+          "Yes, because it came from a plant"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Before a new medicine is used",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -416,7 +504,19 @@
         "Tests new medicines on animals"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. What is pharmacology the study of?",
+         "options": [
+          "How farmers breed better cattle",
+          "How medicines act on the body and on germs",
+          "How plants grow in different soils"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -429,7 +529,19 @@
         "The fungus Penicillium"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. What was aspirin first made from?",
+         "options": [
+          "Willow bark",
+          "The fungus Penicillium",
+          "The plant Artemisia"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-3",
@@ -442,10 +554,37 @@
         "To change their colour"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. How are new medicines tested, according to the passage?",
+         "options": [
+          "On people first, then on animals",
+          "On cells only",
+          "On cells, then animals, then people"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading check: pharmacology",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -496,7 +635,19 @@
         "At eight months"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "At about what age do local chickens start laying eggs?",
+         "options": [
+          "At about two months",
+          "At about five months",
+          "At about eight months"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -509,7 +660,19 @@
         "Immunology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which study helps doctors to learn the structure of the body and how it works?",
+         "options": [
+          "Nutrition",
+          "Anatomy",
+          "Immunology"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-3",
@@ -521,6 +684,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: farming and medicine",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "In your own words, what is agriculture?",
+        "m": "Growing crops and keeping animals, for food or to earn money."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -634,10 +814,30 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Aspirin was first made from the bark of a willow tree.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Medicines and living things",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -703,6 +903,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Biology and agriculture: three points",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your three points",
+        "m": "Improves crop varieties and breeding; controls pests and diseases; improves livestock health and feeding; soil fertility management."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -750,10 +961,31 @@
         "Medicine and pharmacy"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which field uses Biology to breed better seeds and healthier cattle?",
+         "options": [
+          "Agriculture",
+          "Mining",
+          "Medicine and pharmacy"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Making vaccines",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -811,6 +1043,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Examples for each circle",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Three examples for the Agriculture circle",
+        "m": "Seeds, pests, livestock."
+       },
+       {
+        "k": "text",
+        "l": "Three examples for the Medicine circle",
+        "m": "Diseases, vaccines, medicines from plants and fungi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -869,6 +1117,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One discovery, two sentences",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Penicillin or improved maize: how does it link Biology to its field?",
+        "m": "Penicillin: a fungus was found to kill bacteria, so it is used as a medicine. Improved maize: breeding plants with useful traits gives higher yields."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -938,6 +1197,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: farmer and pharmacist",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Part a: how Biology helps a maize farmer in Iringa",
+        "m": "The farmer uses Biology to choose improved seed, control pests like stalk borers and diseases like maize streak, and keep the soil fertile."
+       },
+       {
+        "k": "text",
+        "l": "Part b: how Biology helps a pharmacist in Dodoma",
+        "m": "The pharmacist uses Biology to understand how medicines act on the body and germs, and that many medicines come from living things, for example penicillin from a fungus."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1016,6 +1291,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1124,6 +1408,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Give one way Biology helps agriculture",
+        "m": "Improved seed, pest control or animal breeding."
+       },
+       {
+        "k": "text",
+        "l": "2. Give one way Biology helps medicine",
+        "m": "Knowing the causes and treatment of diseases."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1176,6 +1485,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How do farmers and doctors use Biology?",
+        "m": "Farmers use Biology for seeds, pests and livestock. Doctors and pharmacists use it for vaccines and medicines."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

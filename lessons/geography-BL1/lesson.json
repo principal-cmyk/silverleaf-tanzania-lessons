@@ -115,6 +115,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A place you know in Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One place in Tanzania that you know well",
+        "m": "Any real place, for example your home town, a market or a park."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -163,10 +174,35 @@
        "kind": "text",
        "a": "^(?!.*\\b(north|south|west)\\b).*\\beast(ern)?\\b",
        "eg": "East: the coast of Tanzania is on the east side of the country.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "On a map, north is at the top. A village is drawn on the left-hand side of the map. In which direction is the village from the middle of the map?",
+         "a": "^(?!.*\\b(north|south|east)\\b).*\\bwest(ern)?\\b",
+         "eg": "West: the left-hand side of a map is west.",
+         "context": ""
+        },
+        {
+         "prompt": "On a map, north is at the top. A lake is drawn at the bottom of the map. In which direction is the lake from the middle of the map?",
+         "a": "^(?!.*\\b(north|east|west)\\b).*\\bsouth(ern)?\\b",
+         "eg": "South: the bottom of a map is south.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Dodoma and the Indian Ocean",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "In which direction is the Indian Ocean from Dodoma?",
+        "m": "East: the coast of Tanzania is on the east side of the country."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -210,10 +246,35 @@
        "kind": "text",
        "a": "^(?!.*\\b(north|east|west)\\b).*\\bsouth(ern)?\\b",
        "eg": "South: north and south are opposites.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A river is west of a village. In which direction is the village from the river?",
+         "a": "^(?!.*\\b(north|south|west)\\b).*\\beast(ern)?\\b",
+         "eg": "East: east is the opposite of west.",
+         "context": ""
+        },
+        {
+         "prompt": "A hospital is south of a church. In which direction is the church from the hospital?",
+         "a": "^(?!.*\\b(south|east|west)\\b).*\\bnorth(ern)?\\b",
+         "eg": "North: north is the opposite of south.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A school and a market",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A school is north of a market. In which direction is the market from the school?",
+        "m": "South: north and south are opposites."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -272,10 +333,43 @@
         "The Earth, its features and how people use them"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is about Geography?",
+         "options": [
+          "A recipe for a cake",
+          "The rules of English grammar",
+          "How people use a lake, and why the lake is where it is",
+          "A story about a famous king"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which sentence about Geography is true?",
+         "options": [
+          "Geography is only about memorising maps",
+          "Geography only studies rocks",
+          "Geography is only about drawing",
+          "Geography asks why features are where they are"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What Geography studies",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -319,10 +413,43 @@
         "A forest has many trees"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these shows people using a feature of the Earth?",
+         "options": [
+          "A hill is covered with grass",
+          "A herder takes cows to graze on grassland",
+          "A beach is covered with sand",
+          "A valley is low and narrow"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these shows people using a feature of the Earth?",
+         "options": [
+          "Tourists climb a mountain to enjoy the view",
+          "A mountain is cold at the top",
+          "A river is long and wide",
+          "A desert is dry and hot"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A feature and its use",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -377,10 +504,43 @@
         "To decide where you sit"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the baseline check is true?",
+         "options": [
+          "Your baseline mark goes into your school report",
+          "You do the baseline check with a friend",
+          "The baseline check shows what to teach first",
+          "Only the best learners do the baseline check"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "What does the baseline check tell your teacher?",
+         "options": [
+          "How fast you can run",
+          "Who is the tallest",
+          "Who is late for school",
+          "What you already know"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What the baseline check is for",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -446,10 +606,43 @@
         "Write a long answer about something else"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One question is too hard for you, and time is passing. What is best?",
+         "options": [
+          "Ask a friend for the answer",
+          "Spend all your time on that one question",
+          "Leave it blank and go on to the next question",
+          "Put your pen down and stop"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "You are not sure of an answer in the baseline check. What can you do without losing anything?",
+         "options": [
+          "Look at a friend’s paper",
+          "Rub out your whole paper",
+          "Shout for the answer",
+          "Leave it blank and move on"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A question you cannot answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -506,10 +699,43 @@
         "Keep working alone and in silence"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A friend leans over to look at your answers. What do you do?",
+         "options": [
+          "Slide your paper to your friend",
+          "Read your answers aloud",
+          "Stop working and talk",
+          "Keep your paper to yourself and keep working"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "You finish the paper early, and other learners are still writing. What do you do?",
+         "options": [
+          "Talk quietly to your friend",
+          "Stay silent until the paper is over",
+          "Walk around the room",
+          "Read your answers aloud"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A whisper during the paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -554,10 +780,35 @@
        "kind": "text",
        "a": "^\\s*(section\\s*)?b\\s*\\.?\\s*$",
        "eg": "Section B has seven short questions.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which section has two maps? Write A, B or C.",
+         "a": "^\\s*(section\\s*)?a\\s*\\.?\\s*$",
+         "eg": "Section A has two maps.",
+         "context": ""
+        },
+        {
+         "prompt": "Which section is about your home region? Write A, B or C.",
+         "a": "^\\s*(section\\s*)?c\\s*\\.?\\s*$",
+         "eg": "Section C is about your home region.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which section has seven short questions?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which section has seven short questions? Write A, B or C.",
+        "m": "Section B has seven short questions."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -600,10 +851,35 @@
        "kind": "text",
        "a": "^\\s*(10|ten)\\s*(minutes?|mins?)?\\s*$",
        "eg": "10 minutes: 25 minus 15",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The paper lasts 25 minutes. After 20 minutes have passed, how many minutes are left?",
+         "a": "^\\s*(5|five)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "5 minutes: 25 minus 20",
+         "context": ""
+        },
+        {
+         "prompt": "A paper lasts 25 minutes. After 5 minutes have passed, how many minutes are left?",
+         "a": "^\\s*(20|twenty)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "20 minutes: 25 minus 5",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Minutes left in the paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The paper lasts 25 minutes. After 15 minutes have passed, how many minutes are left?",
+        "m": "10 minutes: 25 minus 15"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -651,10 +927,43 @@
         "That the teacher is watching you"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "At 15 minutes, your teacher says, ten minutes left. What should you make sure of?",
+         "options": [
+          "That you have tried Section C",
+          "That you have only done Section A",
+          "That you have put your pencil away",
+          "That you have swapped papers"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Your teacher says, pens down. What do you do?",
+         "options": [
+          "Write faster to finish",
+          "Start a new answer",
+          "Stop writing and check your name",
+          "Talk to a friend"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The last minute of the paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -725,7 +1034,31 @@
         "lengo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Kiswahili, a baseline check is",
+         "options": [
+          "mwelekeo wa dira",
+          "ramani",
+          "Jiografia",
+          "tathmini ya awali"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "In Kiswahili, a compass direction is",
+         "options": [
+          "Jiografia",
+          "ramani",
+          "lengo",
+          "mwelekeo wa dira"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C12-2",
@@ -740,10 +1073,46 @@
         "Jiografia"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Kiswahili, a compass direction is",
+         "options": [
+          "ramani",
+          "mwelekeo wa dira",
+          "tathmini ya awali",
+          "lengo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "In Kiswahili, a map is",
+         "context": "Compass direction and map",
+         "options": [
+          "ramani",
+          "tathmini ya awali",
+          "mwelekeo wa dira",
+          "Jiografia"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -789,6 +1158,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your goal for Geography",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "By the end of Form One I want to be able to … in Geography",
+        "m": "A goal that says what you want to be able to do, for example: read a map of Tanzania."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -843,6 +1223,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: our Earth and our country",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What does Geography study?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How do the four main directions help us to say where a place is?",
+        "m": "Geography studies the Earth, its features and how people use them. North, south, east and west help us to say where one place is from another."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -944,6 +1340,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One goal for Geography this year",
+        "m": "Any honest goal, for example: By the end of Form One I want to be able to read a map of Tanzania."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

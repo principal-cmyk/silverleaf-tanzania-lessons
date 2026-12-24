@@ -89,6 +89,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which page will get the marks?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why? Give one reason",
+        "m": "It has the date, code and heading, shows every step and ends with a check."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -266,6 +280,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where do the date and the lesson code go?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Width of the working margin, in centimetres",
+        "m": "3 cm"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -316,6 +344,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which calculation checks 125 + 375 = 500?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -385,6 +422,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your teacher says “Show me”. What do you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -438,6 +484,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Show me: 7 × 8",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your answer",
+        "m": "56"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -541,6 +598,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Check yourself: the stages and the codes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -664,6 +733,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Show me: 9 × 6",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your answer",
+        "m": "54"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -714,6 +794,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Thumbs up or down: 90 − 37 = 53",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -758,6 +847,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Silent working: 25 × 4",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your answer",
+        "m": "100"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -805,6 +905,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is it ever OK to write only the answer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -865,6 +974,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: your desk, your book, your working",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do you need on your desk and on your book page?",
+        "m": "On my desk: exercise book, pen or pencil, ruler and slate. On my page: date, code, heading and margin."
+       },
+       {
+        "k": "text",
+        "l": "Why does the working matter as much as the answer?",
+        "m": "Working earns method marks, and it shows where a mistake started."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -923,6 +1048,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1006,6 +1140,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which calculation checks 7 × 12 = 84?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1063,6 +1206,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mama Neema sells 24 mandazi at TZS 200 each",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Money she takes, in shillings",
+        "m": "24 × 200 = 4,800 shillings"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1166,6 +1323,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One Maths goal for this term, with your evidence",
+        "m": "For example: I will practise adding fractions, because I often got fraction questions wrong in primary school."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1225,6 +1405,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How will you work so that you can show what you know?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "I follow the five stages and the routines, show my full working and check it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

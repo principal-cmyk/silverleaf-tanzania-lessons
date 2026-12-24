@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A machine and a face",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Can a machine learn to recognise a face? How?",
+        "m": "Yes. A machine can learn from many examples of faces. This is artificial intelligence."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -134,10 +145,41 @@
         "No: a machine can only add numbers"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Can a machine learn to understand a spoken command? Choose the best answer.",
+         "options": [
+          "Yes: an AI system can learn from many recordings of voices",
+          "No: machines cannot hear anything",
+          "No: only a person can understand words"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Can a machine learn to spot a sick maize plant from a photo? Choose the best answer.",
+         "options": [
+          "No: only a farmer can spot a sick plant",
+          "No: a machine can never look at a photo",
+          "Yes: an AI system can learn from many photos of healthy and sick plants"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Learning to recognise a face",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -209,7 +251,29 @@
         "A, B, C"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A camera app tells a person’s age from a photo of their face. Which branch is this?",
+         "options": [
+          "Data science",
+          "Artificial intelligence",
+          "Software engineering"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A smart speaker understands your spoken question and answers it. Which branch is this?",
+         "options": [
+          "Software engineering",
+          "Data science",
+          "Artificial intelligence"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -223,7 +287,29 @@
         "B, E, H"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Studying a year of electricity bills to find the busiest month. Which branch is this?",
+         "options": [
+          "Software engineering",
+          "Artificial intelligence",
+          "Data science"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Collecting and cleaning a district’s weekly rainfall numbers to find the driest month. Which branch is this?",
+         "options": [
+          "Data science",
+          "Software engineering",
+          "Artificial intelligence"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -237,10 +323,47 @@
         "B, E, H"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Testing a new game for mistakes before people play it. Which branch is this?",
+         "options": [
+          "Software engineering",
+          "Data science",
+          "Artificial intelligence"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Designing the buttons and screens of a school timetable app. Which branch is this?",
+         "options": [
+          "Artificial intelligence",
+          "Software engineering",
+          "Data science"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the nine task cards",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -314,10 +437,41 @@
         "Because computers cannot read numbers"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A shop owner has twelve months of sales numbers. Why would a chart help?",
+         "options": [
+          "It shows at once which months are high or low",
+          "It makes the sales numbers bigger",
+          "It hides the mistakes in the numbers"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Why is it wise to draw a graph of data before you study it?",
+         "options": [
+          "Because numbers are never correct",
+          "Because data science has no other tools",
+          "Because a graph can show patterns and odd values that are hard to see in a list of numbers"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why draw a graph?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -378,7 +532,30 @@
         "Quantum Computing"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch is about how the parts of a computer are designed and put together?",
+         "options": [
+          "Computer Architecture",
+          "Cyber Security",
+          "Quantum Computing",
+          "Computer Networking"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "How many branches of Computer Science does the list on page 3 show?",
+         "options": [
+          "Three",
+          "Five",
+          "Seven"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -391,7 +568,29 @@
         "Computer Architecture"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch uses the rules of a theory from physics to make computers work better and faster?",
+         "options": [
+          "Computer Networking",
+          "Cyber Security",
+          "Quantum Computing"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch is about planning, building, checking and looking after software?",
+         "options": [
+          "Software Engineering",
+          "Computer Networking",
+          "Data Science"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -404,10 +603,47 @@
         "typing the same data again and again"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch is about making machines clever enough to solve problems the way people do?",
+         "options": [
+          "Artificial Intelligence",
+          "Cyber Security",
+          "Computer Architecture"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The book says one aspect of computers is how to make a computer understand…",
+         "options": [
+          "the weather",
+          "human language",
+          "a football match"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: Branches of Computer Science",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -467,10 +703,41 @@
         "Nobody checks it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A phone app tells farmers which crops are sick. Who must still check that it gives the right answers?",
+         "options": [
+          "Nobody, because AI is never wrong",
+          "The people who build and use the app",
+          "Only the phone itself"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "An AI system helps doctors in a hospital. Who writes its instructions and checks its results?",
+         "options": [
+          "The AI system, all by itself",
+          "Nobody: AI cannot make mistakes",
+          "People, such as engineers and doctors"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who checks the AI?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -685,10 +952,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "AI is software that can learn or reason",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Artificial intelligence only works inside robots with arms and legs",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -762,7 +1058,31 @@
         "Software engineering, spreadsheets, cooking"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which list names three branches of Computer Science?",
+         "options": [
+          "Computer networking, drawing, singing",
+          "Cyber security, farming, typing",
+          "Quantum computing, painting, printing",
+          "Computer networking, cyber security, computer architecture"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Which list names three branches of Computer Science?",
+         "options": [
+          "Software engineering, artificial intelligence, quantum computing",
+          "Software engineering, painting, singing",
+          "Data science, cooking, typing",
+          "Artificial intelligence, printing, farming"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -775,10 +1095,44 @@
         "Building a robot with eyes and ears"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which one is a task done in data science?",
+         "options": [
+          "Designing the screens of a bus ticket app",
+          "Teaching a machine to recognise voices",
+          "Studying rainfall records to find the driest month"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which one is a task done in data science?",
+         "options": [
+          "Counting mobile money users each month and drawing a chart",
+          "Fixing errors found in an app after people use it",
+          "A phone that obeys a voice command"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Branches and a data science task",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -829,10 +1183,41 @@
         "Software engineering"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A team plans, designs, writes and tests a school fees app. Which branch is this?",
+         "options": [
+          "Artificial intelligence",
+          "Software engineering",
+          "Data science"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Errors are found in an app after people start using it. Which branch fixes them?",
+         "options": [
+          "Software engineering",
+          "Data science",
+          "Artificial intelligence"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who builds the app?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -898,6 +1283,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One sentence for each branch",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Artificial intelligence: what it does, and one Tanzanian example",
+        "m": "AI learns from examples, for example recognising crop disease from a photo."
+       },
+       {
+        "k": "text",
+        "l": "Data science: what it does, and one Tanzanian example",
+        "m": "Data science studies data, for example mobile money records."
+       },
+       {
+        "k": "text",
+        "l": "Software engineering: what it does, and one Tanzanian example",
+        "m": "Software engineering builds and tests software, for example a school fees app."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -960,6 +1366,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A problem near you",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your problem, the branch that would help, and how",
+        "m": "For example: predicting maize prices is data science; an app for farmers to see the prices is software engineering; a system that learns to spot crop disease is artificial intelligence."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1045,6 +1462,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a hospital app",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) The three branches you would use, and the job of each",
+        "m": "Software engineering plans, writes and tests the malaria app. Data science studies the hospital’s records to find patterns, such as which months have more cases. Artificial intelligence uses those patterns to predict when cases will rise."
+       },
+       {
+        "k": "text",
+        "l": "(b) Which branch builds the app itself, and why?",
+        "m": "Software engineering builds the app, because it designs and writes the software."
+       },
+       {
+        "k": "text",
+        "l": "(c) Why is one branch alone not enough?",
+        "m": "One branch alone is not enough: the app needs to be built (software engineering), needs its data studied (data science) and needs a prediction method (AI)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1106,6 +1544,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1210,6 +1657,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Explain why a hospital app for predicting malaria needs more than one branch",
+        "m": "It needs software engineering to build it, data science to study the records and AI to predict cases."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1259,6 +1729,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Back to the guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Different branches do different jobs and work together on one real problem. Software engineering builds the app, data science studies its data, and artificial intelligence learns from examples to recognise or predict."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

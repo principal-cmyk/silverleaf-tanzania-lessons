@@ -79,6 +79,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Makabila yote yalitoka mahali pamoja?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Kwa nini unadhani hivyo?",
+        "m": "Hapana. Tanzania ina makundi manne ya asili: Wabantu, Wakichembe, Wakushito na Wanilo, na yalitoka sehemu tofauti."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -150,7 +164,29 @@
         "Zaidi ya 300"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinataja makundi makuu mangapi ya jamii za Kitanzania?",
+         "options": [
+          "Matatu",
+          "Manne",
+          "Matano"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Tanzania inaundwa na makabila mangapi, kulingana na kitabu?",
+         "options": [
+          "Chini ya 100",
+          "Zaidi ya 150",
+          "Zaidi ya 1,000"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -163,7 +199,28 @@
         "Asilimia 50"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni kundi lipi linakadiriwa kufikia asilimia 75 ya Watanzania wote?",
+         "options": [
+          "Wanilo",
+          "Wakushito",
+          "Wabantu"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Wabantu wanaishi sehemu gani ya Tanzania?",
+         "options": [
+          "Sehemu ndogo tu",
+          "Sehemu kubwa ya nchi"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-3",
@@ -176,10 +233,47 @@
         "Wavuvi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wakichembe wanajishughulisha na nini kwa asili?",
+         "options": [
+          "Ufugaji",
+          "Uvuvi",
+          "Uwindaji"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Wakushito wanajishughulisha na nini, kulingana na kitabu?",
+         "options": [
+          "Uwindaji tu",
+          "Uvuvi tu",
+          "Kilimo na ufugaji"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: Sura ya Pili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -268,7 +362,30 @@
         "Wakichembe"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wasukuma ni wa kundi gani?",
+         "options": [
+          "Wanilo",
+          "Wabantu",
+          "Wakichembe",
+          "Wakushito"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kabila lipi ni la Wabantu?",
+         "options": [
+          "Wamasai",
+          "Wahehe",
+          "Wairaki"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -282,7 +399,30 @@
         "Wakushito"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wasandawe ni wa kundi gani?",
+         "options": [
+          "Wakushito",
+          "Wabantu",
+          "Wanilo",
+          "Wakichembe"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Kabila lipi ni la Wakichembe?",
+         "options": [
+          "Wasandawe",
+          "Wadatoga",
+          "Wanyamwezi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -296,7 +436,30 @@
         "Wabantu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wagorowa ni wa kundi gani?",
+         "options": [
+          "Wakushito",
+          "Wakichembe",
+          "Wanilo",
+          "Wabantu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kabila lipi ni la Wakushito?",
+         "options": [
+          "Waluo",
+          "Wamakonde",
+          "Waalawa"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-4",
@@ -310,10 +473,51 @@
         "Wakushito"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wadatoga ni wa kundi gani?",
+         "options": [
+          "Wabantu",
+          "Wanilo",
+          "Wakushito",
+          "Wakichembe"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kabila lipi ni la Wanilo?",
+         "options": [
+          "Wadatoga",
+          "Wachaga",
+          "Wagorowa"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Makabila na makundi yao",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -357,10 +561,35 @@
        "kind": "text",
        "a": "pembe\\s+(ya\\s+)?afrika|ethiopia|etiopia|eritrea|eritria|somalia",
        "eg": "Pembe ya Afrika: Ethiopia, Eritrea na Somalia.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wanilo walitoka wapi? Andika mahali au nchi.",
+         "a": "sudani|sudan|naili|nile",
+         "eg": "Kusini mwa Sudani, Bonde la Mto Naili.",
+         "context": ""
+        },
+        {
+         "prompt": "Chimbuko la Wabantu wa Tanzania ni eneo gani? Andika nchi au eneo.",
+         "a": "kameruni|cameroon|nijeria|naijeria|nigeria|afrika\\s+magharibi",
+         "eg": "Afrika Magharibi, kati ya Kameruni na Nijeria.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Wakushito walitoka wapi?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Wakushito walitoka wapi? Andika mahali au nchi.",
+        "m": "Pembe ya Afrika: Ethiopia, Eritrea na Somalia."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -446,7 +675,29 @@
         "Jamii"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mzee Masanja ni kiongozi wa familia nyingi zenye babu mmoja. Familia hizo huunda kundi gani?",
+         "options": [
+          "Ukoo",
+          "Kabila",
+          "Jamii"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Baba, mama na watoto wao ni watu wa damu moja au ndoa. Wanaitwaje?",
+         "options": [
+          "Familia",
+          "Ukoo",
+          "Kabila"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -460,10 +711,44 @@
         "Jamii"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wasukuma wana koo nyingi, na wote huzungumza Kisukuma. Kundi hilo kubwa linaitwaje?",
+         "options": [
+          "Familia",
+          "Kabila",
+          "Ukoo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kundi la koo nyingi zinazozungumza lugha moja linaitwaje?",
+         "options": [
+          "Familia",
+          "Jamii",
+          "Kabila"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kutoka familia hadi kundi kubwa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -553,6 +838,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kwa nini watu wanaishi pamoja?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini watu wanaishi pamoja katika jamii? Andika sababu moja au mbili.",
+        "m": "Kusaidiana kazi (kulima, kuwinda, kufuga), kubadilishana bidhaa, na kujilinda dhidi ya maadui."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -621,7 +917,27 @@
         "Hapana, ni makundi tofauti"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wahadzabe na Wairaki wote wanaishi Manyara. Je, ni wa kundi moja la asili?",
+         "options": [
+          "Hapana, ni makundi tofauti",
+          "Ndiyo, ni kundi moja"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Wamasai na Wasukuma wote wanaishi Tanzania. Je, ni wa kundi moja la asili?",
+         "options": [
+          "Ndiyo, ni kundi moja",
+          "Hapana, ni makundi tofauti"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -634,10 +950,44 @@
         "Idadi ya watu wake"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mgeni anasema Wamasai ni Wabantu kwa sababu wanaishi Tanzania. Anapaswa kuangalia nini ili kujua kundi lao?",
+         "options": [
+          "Walikotoka na lugha yao",
+          "Mahali walipo leo",
+          "Mavazi yao"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ili kujua kundi la asili la kabila, tunaangalia nini?",
+         "options": [
+          "Idadi ya mifugo",
+          "Mahali walipo leo",
+          "Walikotoka na lugha yao"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Wote wanaishi kaskazini: kundi moja?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -710,7 +1060,27 @@
         "Si sahihi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Dai: Wasukuma ni Wakushito kwa sababu wanaishi kaskazini mwa Tanzania.",
+         "options": [
+          "Si sahihi",
+          "Ni sahihi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Dai: Wahadzabe ni Wabantu kwa sababu wanaishi Tanzania.",
+         "options": [
+          "Ni sahihi",
+          "Si sahihi"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C8-2",
@@ -723,10 +1093,44 @@
         "Wamasai hawana lugha yao"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wasukuma ni wa kundi gani la asili?",
+         "options": [
+          "Wabantu",
+          "Wanilo",
+          "Wakushito"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Wahadzabe ni wa kundi gani la asili?",
+         "options": [
+          "Wanilo",
+          "Wakichembe",
+          "Wabantu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Dai kuhusu Wamasai",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -794,7 +1198,31 @@
         "D, Ziwa Eyasi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(i) Wasukuma",
+         "context": "Oanisha makabila na makundi yao",
+         "options": [
+          "A, Wabantu",
+          "B, Wakichembe",
+          "C, Wakushito",
+          "D, Wanilo"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "(i) Pembe ya Afrika",
+         "context": "Oanisha asili na makundi",
+         "options": [
+          "A, Wabantu",
+          "B, Wakushito",
+          "C, Wakichembe",
+          "D, Wanilo"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s09-C9-2",
@@ -809,7 +1237,31 @@
         "D, Ziwa Eyasi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(ii) Wairaki",
+         "context": "Oanisha makabila na makundi yao",
+         "options": [
+          "A, Wabantu",
+          "B, Wakichembe",
+          "C, Wakushito",
+          "D, Wanilo"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "(ii) Kati ya Kameruni na Nijeria",
+         "options": [
+          "A, Wabantu",
+          "B, Wakushito",
+          "C, Wakichembe",
+          "D, Wanilo"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C9-3",
@@ -824,7 +1276,31 @@
         "D, Ziwa Eyasi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iii) Wamasai",
+         "context": "Oanisha makabila na makundi yao",
+         "options": [
+          "A, Wabantu",
+          "B, Wakichembe",
+          "C, Wakushito",
+          "D, Wanilo"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "(iii) Kusini mwa Sudani",
+         "context": "Oanisha asili na makundi",
+         "options": [
+          "A, Wabantu",
+          "B, Wakushito",
+          "C, Wakichembe",
+          "D, Wanilo"
+         ],
+         "a": 3
+        }
+       ]
       },
       {
        "id": "s09-C9-4",
@@ -839,10 +1315,52 @@
         "D, Ziwa Eyasi"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iv) Wahadzabe",
+         "context": "Oanisha makabila na makundi yao",
+         "options": [
+          "A, Wabantu",
+          "B, Wakichembe",
+          "C, Wakushito",
+          "D, Wanilo"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "(iv) Wenyeji wa kwanza",
+         "context": "Oanisha asili na makundi",
+         "options": [
+          "A, Wabantu",
+          "B, Wakushito",
+          "C, Wakichembe",
+          "D, Wanilo"
+         ],
+         "a": 2
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Oanisha makundi na maeneo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -898,7 +1416,28 @@
         "Mashariki"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mshale unaotoka magharibi ni wa kundi gani?",
+         "options": [
+          "Wanilo",
+          "Wabantu",
+          "Wakushito"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Wabantu waliingia kutoka kaskazini au magharibi?",
+         "options": [
+          "Kaskazini",
+          "Magharibi"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-2",
@@ -911,7 +1450,28 @@
         "Magharibi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mshale unaotoka kaskazini-mashariki ni wa kundi gani?",
+         "options": [
+          "Wakushito",
+          "Wabantu",
+          "Wanilo"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Wakushito waliingia kutoka kaskazini-mashariki au kusini-magharibi?",
+         "options": [
+          "Kusini-magharibi",
+          "Kaskazini-mashariki"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-3",
@@ -924,7 +1484,28 @@
         "Mashariki"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mshale unaotoka kaskazini ni wa kundi gani?",
+         "options": [
+          "Wabantu",
+          "Wakushito",
+          "Wanilo"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Wanilo waliingia kutoka kaskazini au kusini?",
+         "options": [
+          "Kaskazini",
+          "Kusini"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-4",
@@ -937,10 +1518,50 @@
         "Ziwa Eyasi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni kundi lipi linawekewa nukta, si mshale?",
+         "options": [
+          "Wakichembe",
+          "Wabantu",
+          "Wakushito"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Nukta ya Wakichembe iko karibu na ziwa gani?",
+         "options": [
+          "Ziwa Eyasi",
+          "Ziwa Viktoria",
+          "Ziwa Nyasa"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mishale ya makundi kwenye ramani",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1008,6 +1629,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Familia, ukoo na kabila langu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Familia yangu (taja watu wake)",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Ukoo wangu (jina la ukoo au la babu wa ukoo)",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kabila langu na kundi lake la asili",
+        "m": "Mfano: Kabila ni Wasukuma, na kundi lao la asili ni Wabantu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1090,6 +1732,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: mgeni wa soko la Babati",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini dai la mgeni si kweli? Andika kundi la asili la Wairaki, Wamasai na Wasukuma, na walikotoka.",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sababu mbili zinazofanya jamii za asili tofauti kuishi pamoja",
+        "m": "Dai si kweli kwa sababu kundi la asili linategemea walikotoka na lugha, si mahali wanapoishi leo. Wairaki ni Wakushito (Pembe ya Afrika: Ethiopia, Eritrea, Somalia); Wamasai ni Wanilo (kusini mwa Sudani, Bonde la Mto Naili); Wasukuma ni Wabantu (kati ya Kameruni na Nijeria). Jamii hizi zinaishi pamoja ili kuendeleza maisha na uzalishaji kwa kubadilishana bidhaa, na ili kujilinda na kusaidiana."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1152,6 +1810,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Linganisha jibu lako na la mfano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1282,6 +1949,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Waluo (Wanilo) na Wasuba (Wabantu) wa Mara wanaishi pamoja kwa amani. Eleza sababu moja iliyowafanya waishi pamoja.",
+        "m": "Sababu yoyote yenye maelezo: kusaidiana katika uzalishaji na kubadilishana bidhaa; kujilinda pamoja; kuoana na kuwa ndugu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1337,6 +2027,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Watanzania wa leo walitoka wapi, na kwa nini waliishi pamoja? Andika sentensi moja.",
+        "m": "Watanzania wa leo walitoka maeneo manne: Afrika Magharibi (Wabantu), Pembe ya Afrika (Wakushito), Bonde la Mto Naili (Wanilo), na wenyeji wa kwanza (Wakichembe). Waliishi pamoja ili kusaidiana, kujilinda na kubadilishana bidhaa."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

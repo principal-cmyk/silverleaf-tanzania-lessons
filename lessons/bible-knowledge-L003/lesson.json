@@ -79,6 +79,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How old is the scroll?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -136,6 +145,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your first guess about Isaiah",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -189,10 +207,41 @@
         "The New Testament, because it is more than 2,000 years old"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The Book of Psalms was written in Hebrew, long before Jesus was born. Which Testament is it in, and why?",
+         "options": [
+          "The Old Testament, because it was written before Jesus was born",
+          "The New Testament, because it is a book of songs for the church",
+          "The New Testament, because it was written after Jesus"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Paul wrote a letter to the Romans in Greek, for Christians in the early church. Which Testament is it in, and why?",
+         "options": [
+          "The Old Testament, because it is a very old letter",
+          "The Old Testament, because it is a letter",
+          "The New Testament, because it was written in Greek, for the early church, after Jesus"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Isaiah and the Testaments",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -286,7 +335,27 @@
         "The New Testament (NT)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Joseph is sold by his brothers.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "1. The story of the Good Samaritan.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -298,7 +367,27 @@
         "The New Testament (NT)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. God gives the Ten Commandments to Moses.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "2. Moses and the burning bush.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -311,7 +400,27 @@
         "The New Testament (NT)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Jesus is baptised in the River Jordan.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "3. Jonah and the big fish.",
+         "context": "Sort another ten cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s05-C4-4",
@@ -323,7 +432,27 @@
         "The New Testament (NT)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. The Gospel of John.",
+         "context": "Sort ten more cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "4. The first letter to the Corinthians.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-5",
@@ -335,7 +464,27 @@
         "The New Testament (NT)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. David and Goliath.",
+         "context": "Sort ten more cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "5. The death and resurrection of Jesus.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-6",
@@ -347,7 +496,27 @@
         "The New Testament (NT)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "6. Paul travels to tell people about Jesus.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "6. Elijah on Mount Carmel.",
+         "context": "Sort another ten cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s05-C4-7",
@@ -360,7 +529,27 @@
         "The New Testament (NT)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "7. The Book of Proverbs.",
+         "context": "Sort ten more cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "7. Jesus calls his first disciples.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-8",
@@ -373,7 +562,27 @@
         "The New Testament (NT)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "8. Jesus feeds five thousand people.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "8. Esther becomes queen.",
+         "context": "Sort another ten cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s05-C4-9",
@@ -386,7 +595,27 @@
         "The New Testament (NT)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "9. The letter of James.",
+         "context": "Sort ten more cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "9. The Gospel of Luke.",
+         "context": "Sort another ten cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s05-C4-10",
@@ -399,7 +628,27 @@
         "The New Testament (NT)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "10. Daniel in the lions’ den.",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "10. The Book of Ruth.",
+         "context": "Sort another ten cards",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s05-C4-11",
@@ -411,6 +660,47 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the ten cards",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Give a reason for two of the cards.",
+        "m": "For example: Abraham lived long before Jesus, so card 3 is Old Testament. Pentecost is part of the early church, after Jesus, so card 6 is New Testament."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -459,10 +749,41 @@
         "Both Testaments"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament are the Psalms of David in?",
+         "options": [
+          "The Old Testament",
+          "The New Testament",
+          "Both Testaments"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which Testament are the letters of Paul in?",
+         "options": [
+          "Both Testaments",
+          "The Old Testament",
+          "The New Testament"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The Book of Acts",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -523,7 +844,29 @@
         "46"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "How many books does the Old Testament have in the Catholic Bible, according to page 4?",
+         "options": [
+          "39",
+          "46",
+          "73"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "How many books does the New Testament have, in both the Catholic and the Protestant Bible, according to page 4?",
+         "options": [
+          "27",
+          "39",
+          "46"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -536,7 +879,29 @@
         "Latin"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 4 says the Old Testament was written before the birth of whom?",
+         "options": [
+          "Moses",
+          "Abraham",
+          "Jesus Christ"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "About how long did it take to write the whole Bible, according to page 4?",
+         "options": [
+          "About 150 years",
+          "About 1,500 years",
+          "About 15 years"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-3",
@@ -549,10 +914,47 @@
         "Hebrew and Aramaic"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which language was the Old Testament translated into later, according to page 4?",
+         "options": [
+          "Swahili",
+          "Greek",
+          "English"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The Old Testament tells the history of salvation through the history of which people, according to page 4?",
+         "options": [
+          "The Egyptians",
+          "The Romans",
+          "The Israelites"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: page 4",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -744,10 +1146,41 @@
         "False: they have the same number of books"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "True or false: the Old Testament was written after the birth of Jesus Christ. Which answer is right?",
+         "options": [
+          "False: it was written before the birth of Jesus Christ",
+          "True",
+          "False: it was written at the same time as the New Testament"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "True or false: the New Testament was written in Hebrew. Which answer is right?",
+         "options": [
+          "True",
+          "False: it was written in Latin",
+          "False: it was written in Greek"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -819,7 +1252,29 @@
         "Genesis and Revelation"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which two parts is the Christian Bible divided into? (2 marks)",
+         "options": [
+          "The Old Testament and the New Testament",
+          "The Gospels and the Letters",
+          "The Torah and the Psalms"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Name the two main parts of the Bible. (2 marks)",
+         "options": [
+          "Genesis and Matthew",
+          "Moses and Paul",
+          "The Old Testament and the New Testament"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C8-2",
@@ -832,7 +1287,29 @@
         "The Old Testament has 39 books and the New Testament has 27"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) One difference: the language each was written in (1 mark)",
+         "options": [
+          "Both were written in English",
+          "The Old Testament was written in Greek and the New Testament in Hebrew",
+          "The Old Testament was written mostly in Hebrew and the New Testament in Greek"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) One difference: when each was written (1 mark)",
+         "options": [
+          "The Old Testament was written after Christ and the New Testament before Christ",
+          "The Old Testament was written before Christ and the New Testament after Christ",
+          "Both were written before Christ"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C8-3",
@@ -845,10 +1322,47 @@
         "Both were written in the same century"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Another difference: what each tells of (1 mark)",
+         "options": [
+          "The Old Testament tells of Jesus and the early church; the New Testament tells of creation and Israel",
+          "The Old Testament tells of creation, Israel and the prophets; the New Testament tells of Jesus and the early church",
+          "Both tell only of the early church"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Another difference: the number of books (1 mark)",
+         "options": [
+          "The Old Testament has 39 books and the New Testament has 27",
+          "Each has 66 books",
+          "The Old Testament has 27 books and the New Testament has 39"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: four marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -901,10 +1415,41 @@
         "A list of the books of the Bible"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A Testament is an agreement between ___ and ___.",
+         "options": [
+          "two kings",
+          "a teacher and a class",
+          "God and people"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which word means the same as Testament in the Bible?",
+         "options": [
+          "Covenant",
+          "Prophet",
+          "Scroll"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The word Testament",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -957,7 +1502,28 @@
         "66"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament has 27 books?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The New Testament has ___ books.",
+         "options": [
+          "39",
+          "27",
+          "66"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-2",
@@ -970,7 +1536,28 @@
         "Hebrew"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament was written mostly in Hebrew?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Most of the Old Testament was written in ___.",
+         "options": [
+          "Hebrew",
+          "Greek",
+          "Latin"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-3",
@@ -983,7 +1570,28 @@
         "Matthew"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament begins with the Book of Genesis?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The first book of the New Testament is ___.",
+         "options": [
+          "Genesis",
+          "Acts",
+          "Matthew"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-4",
@@ -996,7 +1604,28 @@
         "27"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament was written in Greek?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The Old Testament has ___ books.",
+         "options": [
+          "27",
+          "66",
+          "39"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-5",
@@ -1009,7 +1638,28 @@
         "Swahili"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament has 39 books?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The New Testament was written in ___.",
+         "options": [
+          "Hebrew",
+          "Greek",
+          "English"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-6",
@@ -1022,10 +1672,55 @@
         "Matthew"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Testament begins with the Gospel of Matthew?",
+         "options": [
+          "The Old Testament (OT)",
+          "The New Testament (NT)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The first book of the Old Testament is ___.",
+         "options": [
+          "Exodus",
+          "Genesis",
+          "Matthew"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: the table",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1082,6 +1777,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round two: explain your thinking",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why does a Hebrew scroll such as Isaiah belong to the Old Testament?",
+        "m": "It was written in Hebrew, long before Jesus was born."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1170,6 +1876,37 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: compare the two Testaments",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Number of books: Old Testament and New Testament",
+        "m": "Old Testament 39, New Testament 27."
+       },
+       {
+        "k": "text",
+        "l": "Language: Old Testament and New Testament",
+        "m": "Old Testament mostly Hebrew (some Aramaic); New Testament Greek."
+       },
+       {
+        "k": "text",
+        "l": "Main message: Old Testament and New Testament",
+        "m": "Old Testament: creation, the law, Israel and the prophets. New Testament: the life and teaching of Jesus, the early church and the letters."
+       },
+       {
+        "k": "text",
+        "l": "The first book of each Testament",
+        "m": "Genesis and Matthew."
+       },
+       {
+        "k": "text",
+        "l": "One sentence: what does Testament mean?",
+        "m": "Testament means covenant, an agreement between God and people."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1227,6 +1964,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1336,6 +2082,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Write two sentences comparing the main message of the two Testaments.",
+        "m": "The Old Testament tells of creation, the law, Israel and the prophets. The New Testament tells of Jesus, the early church and the letters."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1390,6 +2159,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What are the two Testaments?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What are the two Testaments, and how are they different?",
+        "m": "The two Testaments are the Old Testament and the New Testament. The Old Testament has 39 books, mostly in Hebrew, written before Jesus; it tells of creation, Israel, the law and the prophets. The New Testament has 27 books, in Greek, written after Jesus; it tells of Jesus, the early church and the letters."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

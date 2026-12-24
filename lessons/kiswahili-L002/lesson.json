@@ -71,6 +71,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kwa nini ujumbe ulibadilika?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sababu moja ya ujumbe kubadilika ni…",
+        "m": "Kelele, kunong’ona vibaya, kusikia vibaya, au kukosa kuuliza tena."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -136,6 +147,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Vipengele vya mawasiliano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Vipengele ninavyovikumbuka ni…",
+        "m": "Mtumaji, ujumbe, njia, mpokeaji na mrejesho."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -193,7 +215,29 @@
         "Usafiri"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kisanduku kinasema lugha ndiyo nyenzo kuu ya mawasiliano katika jamii ya aina gani?",
+         "options": [
+          "Isiyo na watu wengi",
+          "Yenye lugha tatu",
+          "Yenye utamaduni mmoja"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kulingana na kisanduku, lugha hufa lini?",
+         "options": [
+          "Inapotumiwa kila siku",
+          "Inapoandikwa",
+          "Isipotumiwa"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -206,7 +250,29 @@
         "Kutambua rangi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni jambo gani kati ya haya ambalo lugha huwawezesha wanajamii kulifanya, kulingana na kisanduku?",
+         "options": [
+          "Kubadilishana mawazo",
+          "Kuruka juu",
+          "Kuona gizani"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kisanduku kinasema lugha huwawezesha wanajamii kushirikiana katika shughuli za aina gani?",
+         "options": [
+          "Za kiuchumi, kiutamaduni, kisiasa na kijamii",
+          "Za michezo tu",
+          "Za kidini tu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -218,6 +284,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: ukurasa wa 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Andika jambo moja unalofanya kwa lugha kila siku.",
+        "m": "Mfano: ninamsalimia rafiki yangu, ninamweleza mwalimu jambo, au ninaomba msaada."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -298,7 +381,29 @@
         "Redio"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mtangazaji wa televisheni anasoma habari. Njia ni ipi?",
+         "options": [
+          "Barua",
+          "Ubao",
+          "Televisheni"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kocha anamwonyesha mchezaji ishara kwa mkono. Njia ni ipi?",
+         "options": [
+          "Ishara",
+          "Redio",
+          "Barua"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -311,10 +416,44 @@
         "Wewe, unayepokea barua"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mkuu wa shule anawaandikia wazazi barua ya tangazo. Mpokeaji ni nani?",
+         "options": [
+          "Mkuu wa shule",
+          "Wazazi",
+          "Karatasi"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Dada anampigia mama simu na kumweleza habari za shule. Mpokeaji ni nani?",
+         "options": [
+          "Dada",
+          "Habari za shule",
+          "Mama"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Njia na mpokeaji katika matukio mawili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -372,7 +511,29 @@
         "Anayeandika kitabu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mtumaji ni nani?",
+         "options": [
+          "Anayepokea ujumbe",
+          "Jibu linalorudi",
+          "Anayetuma ujumbe"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ujumbe ni nini?",
+         "options": [
+          "Anayetuma habari",
+          "Habari inayotumwa",
+          "Jibu la mpokeaji"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -385,10 +546,44 @@
         "Jibu, swali au kitendo kinachorudi kwa mtumaji"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Njia ni nini?",
+         "options": [
+          "Namna ujumbe unavyosafirishwa",
+          "Habari inayotumwa",
+          "Anayepokea ujumbe"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mawasiliano ni nini?",
+         "options": [
+          "Kuandika kitabu tu",
+          "Kusikiliza redio tu",
+          "Kupashana habari kwa njia mbalimbali"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maana ya maneno mapya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -490,10 +685,41 @@
         "Mrejesho haukuwepo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Asha alimwandikia shangazi barua, lakini shangazi hakujibu. Hii inamaanisha nini kuhusu mrejesho?",
+         "options": [
+          "Mrejesho haukupatikana",
+          "Barua ilikuwa mrejesho",
+          "Shangazi alielewa na kujibu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Juma alimtumia rafiki ujumbe wa simu, naye akajibu: Nimeelewa. Jibu hilo ni kipengele kipi?",
+         "options": [
+          "Njia",
+          "Mtumaji",
+          "Mrejesho"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mama hakujibu ujumbe wa Baraka",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -602,7 +828,29 @@
         "Mtandao ulikuwa dhaifu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mgeni anazungumza lugha ambayo wanafunzi hawaifahamu. Kwa nini mawasiliano yameshindwa?",
+         "options": [
+          "Wanafunzi hawaifahamu lugha hiyo",
+          "Simu ilikatika",
+          "Hakuna aliyeuliza"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mtandao wa simu ni dhaifu, na sauti inakatika wakati wa mazungumzo. Kwa nini mawasiliano yameshindwa?",
+         "options": [
+          "Mpokeaji hakujibu",
+          "Njia iliyotumika ilikuwa dhaifu",
+          "Maneno yalikuwa magumu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -615,10 +863,44 @@
         "Hakupata jibu wala swali kutoka kwa mtoto"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anaeleza, lakini hakuna mwanafunzi anayeuliza wala kujibu. Mwalimu anakosa nini?",
+         "options": [
+          "Kelele",
+          "Mrejesho",
+          "Mtandao"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Wanafunzi wengi wanapiga kelele darasani, na wa nyuma hawamsikii mwalimu. Kwa nini mawasiliano yameshindwa?",
+         "options": [
+          "Ujumbe ulikuwa mfupi",
+          "Mrejesho ulikuwa mwingi",
+          "Kulikuwa na kelele"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kwa nini mawasiliano yameshindwa?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -699,10 +981,41 @@
         "Ishara za mkono"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mkuu wa shule anawatangazia wazazi wote kupitia redio ya jamii. Njia ni ipi?",
+         "options": [
+          "Ubao wa matangazo",
+          "Barua",
+          "Redio ya jamii"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kiongozi wa skauti anawapa wenzake ishara kwa mikono ili wanyamaze. Njia ni ipi?",
+         "options": [
+          "Simu",
+          "Ishara",
+          "Gazeti"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Njia ya tangazo la mkuu wa shule",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -745,10 +1058,39 @@
         "Si kweli: mpokeaji lazima aelewe na kutoa mrejesho"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kweli au si kweli: Mawasiliano ni kuongea tu.",
+         "options": [
+          "Si kweli: maandishi na ishara pia ni njia za mawasiliano",
+          "Kweli: mawasiliano ni kuongea tu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kweli au si kweli: Njia na ujumbe ni kitu kimoja.",
+         "options": [
+          "Kweli: njia na ujumbe ni kitu kimoja",
+          "Si kweli: ujumbe ni kinachosemwa, na njia ni namna kinavyosafirishwa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kutuma ujumbe kunatosha?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -828,6 +1170,37 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mfano wa simu kati ya mzazi na mwalimu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Mtumaji",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Ujumbe",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Njia",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Mpokeaji",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Mrejesho",
+        "m": "Mtumaji: mzazi. Ujumbe: kuuliza maendeleo. Njia: simu. Mpokeaji: mwalimu. Mrejesho: jibu la mwalimu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -886,7 +1259,29 @@
         "Mkutano"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mkulima anamtumia mnunuzi ujumbe mfupi wa simu kuhusu bei ya mahindi. Njia ni ipi?",
+         "options": [
+          "Gazeti",
+          "Ujumbe mfupi wa simu",
+          "Redio"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mama anamwandikia mtoto barua kwenye bweni la shule. Njia ni ipi?",
+         "options": [
+          "Barua",
+          "Redio",
+          "Gazeti"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -899,7 +1294,29 @@
         "Mgonjwa anarudia maelekezo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anaeleza somo, na mwanafunzi anauliza swali ili aelewe zaidi. Mrejesho ni upi?",
+         "options": [
+          "Somo lenyewe",
+          "Ubao wa darasani",
+          "Swali la mwanafunzi"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kocha anapuliza filimbi, na wachezaji wanasimama mara moja. Mrejesho ni upi?",
+         "options": [
+          "Filimbi",
+          "Wachezaji kusimama",
+          "Kocha kupiga kelele"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-3",
@@ -912,10 +1329,47 @@
         "Mwandishi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mtangazaji wa redio anasoma tangazo la chanjo. Mpokeaji ni nani?",
+         "options": [
+          "Wasikilizaji",
+          "Redio",
+          "Mtangazaji"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Muuza duka anabandika bei kwenye ubao, na wateja wanasoma. Mpokeaji ni nani?",
+         "options": [
+          "Ubao",
+          "Muuza duka",
+          "Wateja"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Matukio manne mapya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -973,6 +1427,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Hatua mbili za kurekebisha tangazo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Hatua ya kwanza, na kwa nini itafanya kazi",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hatua ya pili, na kwa nini itafanya kazi",
+        "m": "Mfano: kutangaza kwenye redio ya jamii, ili ujumbe uwafikie wengi; kuwapa wanafunzi barua kwa wazazi na kuomba sahihi kama mrejesho."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1065,6 +1535,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: kisa cha Baraka na mama",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Vipengele vitano: mtumaji, ujumbe, njia, mpokeaji na mrejesho",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kipengele kilichoshindwa, na kwa nini",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hatua ya kwanza ya kurekebisha, na kwa nini itafanya kazi",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hatua ya pili ya kurekebisha, na kwa nini itafanya kazi",
+        "m": "Mtumaji: Baraka. Ujumbe: Ninakuja kesho. Njia: ujumbe mfupi wa simu. Mpokeaji: mama. Mrejesho: haukuwepo. Kilichoshindwa: mrejesho, kwa sababu mama hakujibu; huenda pia ujumbe haukutaja saa wala kituo. Hatua ya kwanza: kumpigia mama simu au kumwomba ajibu Nimepata, ili Baraka apate mrejesho. Hatua ya pili: kutaja saa na kituo cha kufika kwenye ujumbe, ili ujumbe uwe kamili."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1121,7 +1617,29 @@
         "Kitendo"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mtoto anamwandikia baba barua, na baba anamtumia pesa. Mrejesho ni upi?",
+         "options": [
+          "Jibu",
+          "Swali",
+          "Kitendo"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kengele inapigwa, na wanafunzi wanaingia darasani. Mrejesho ni upi?",
+         "options": [
+          "Jibu",
+          "Swali",
+          "Kitendo"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C14-2",
@@ -1134,7 +1652,29 @@
         "Kitendo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anauliza: Mmeelewa? Wanafunzi wanajibu: Ndiyo, mwalimu. Mrejesho ni upi?",
+         "options": [
+          "Swali",
+          "Jibu",
+          "Kitendo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mgonjwa anaeleza anachohisi, na daktari anauliza: Umeanza lini kuumwa? Mrejesho ni upi?",
+         "options": [
+          "Swali",
+          "Kitendo",
+          "Jibu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C14-3",
@@ -1147,10 +1687,47 @@
         "Kitendo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Fundi anaeleza kazi, na msaidizi anauliza: Nianze wapi? Mrejesho ni upi?",
+         "options": [
+          "Kitendo",
+          "Swali",
+          "Jibu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Bibi anamtumia mjukuu ujumbe, na mjukuu anajibu: Nimepata, bibi. Mrejesho ni upi?",
+         "options": [
+          "Kitendo",
+          "Jibu",
+          "Swali"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mrejesho ni jibu, swali au kitendo?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1265,6 +1842,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Kisa cha Baraka: ni kipengele kipi kilichoshindwa, na ungerekebisha vipi?",
+        "m": "Kilichoshindwa ni mrejesho, kwa sababu mama hakujibu. Hatua mbili: kumpigia mama simu au kumwomba ajibu, na kutaja saa na kituo cha kufika kwenye ujumbe."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1314,6 +1914,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mawasiliano hufanikiwa lini na hushindwa lini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jibu langu",
+        "m": "Mawasiliano hufanikiwa pale mpokeaji anapoelewa ujumbe na kutoa mrejesho. Hushindwa pale kunapokuwa na kelele, lugha isiyoeleweka, njia mbovu, au kukosa mrejesho."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

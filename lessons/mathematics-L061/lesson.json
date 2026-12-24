@@ -120,6 +120,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Where do you sit?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "pair"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -193,6 +202,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How do you get from zero to the point (4, 1)?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -341,6 +359,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Find each point. Which quadrant is it in?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -413,6 +443,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In a quadrant, or on an axis?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -484,6 +526,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which way do you go? Where are you?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -542,6 +596,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which quadrant is (−2, −3)?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -611,6 +674,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Write the coordinates of D and F.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -729,6 +804,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Write the coordinates of the other six points.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       },
+       {
+        "k": "coord"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -839,6 +938,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What are the coordinates of the origin?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "coord"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -905,6 +1013,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In which quadrant is (−2, 4)?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -981,6 +1098,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is (2, 0) on the x-axis or the y-axis?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1073,6 +1199,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Complete the sentence for (−3, 5).",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1155,6 +1296,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In which quadrant is (5, −1)?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1200,6 +1350,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“(0, −4) is in quadrant IV.” True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1291,6 +1450,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "State the quadrant or axis for each point.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1381,6 +1555,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Three quick questions.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "coord"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1461,6 +1650,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Are (1, 4) and (4, 1) the same place?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why? Explain in your own words.",
+        "m": "No. (1, 4) is 1 across and 4 up; (4, 1) is 4 across and 1 up. The order of the numbers matters."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1604,6 +1807,35 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ)",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Explain why (2, 5) and (5, 2) are different points.",
+        "m": "(2, 5) is 2 across and 5 up; (5, 2) is 5 across and 2 up. The first number is always across, so they are different points."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1682,6 +1914,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own work",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1792,6 +2033,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Question 5: the market",
+      "exit": false,
+      "fields": [
+       {
+        "k": "coord"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1944,6 +2197,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Name the point where the axes meet.",
+        "m": "The origin, (0, 0)."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Explain why (2, 5) and (5, 2) are different points.",
+        "m": "The first number is across (x) and the second is up (y), so swapping them moves the point."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1995,6 +2273,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do we describe exact positions on a flat surface?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "With an ordered pair (x, y): across first, then up or down."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

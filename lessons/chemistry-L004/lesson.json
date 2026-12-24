@@ -79,6 +79,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A farm and a river: two chemists",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The chemist who helps the farm, and the chemist who protects the river",
+        "m": "Any sensible idea is fine for now. The real names are agricultural chemistry (the farm) and environmental chemistry (the river)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -154,10 +165,41 @@
         "The number of fertiliser bags"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why does a farmer add fertiliser to poor soil?",
+         "options": [
+          "To get more maize from each acre",
+          "To make the river water cleaner",
+          "To make cement in a factory"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A fertiliser chemist helps a farm to give more of what?",
+         "options": [
+          "Smoke into the air",
+          "Dirty water",
+          "Harvest from the same land"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does the fertiliser chemist want to increase?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -223,7 +265,31 @@
         "An environmental chemist"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Farmers in Mbeya want to know which fertiliser suits their soil.",
+         "options": [
+          "A biochemist",
+          "An environmental chemist",
+          "An industrial chemist",
+          "An agricultural chemist"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "A company wants to make sugar in large amounts for shops across the country.",
+         "options": [
+          "An environmental chemist",
+          "An industrial chemist",
+          "A biochemist",
+          "An agricultural chemist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -237,7 +303,31 @@
         "An industrial chemist"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Smoke from burning rubbish makes the air near a school smell bad.",
+         "options": [
+          "An agricultural chemist",
+          "An environmental chemist",
+          "A biochemist",
+          "An industrial chemist"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Maize plants grow slowly in tired, worn-out soil.",
+         "options": [
+          "An industrial chemist",
+          "A biochemist",
+          "An agricultural chemist",
+          "An environmental chemist"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -251,10 +341,49 @@
         "An environmental chemist"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A factory wants to make thousands of bottles of soft drink every day.",
+         "options": [
+          "An industrial chemist",
+          "A biochemist",
+          "An environmental chemist",
+          "An agricultural chemist"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The water in a village well smells bad after a chemical spill.",
+         "options": [
+          "A biochemist",
+          "An environmental chemist",
+          "An industrial chemist",
+          "An agricultural chemist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which chemist do we call? Problems 1 to 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -313,7 +442,31 @@
         "An environmental chemist"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A lake in Mwanza has dead fish and dirty green water.",
+         "options": [
+          "A biochemist",
+          "An industrial chemist",
+          "An environmental chemist",
+          "An agricultural chemist"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A company wants to make cooking oil in large amounts.",
+         "options": [
+          "A biochemist",
+          "An industrial chemist",
+          "An agricultural chemist",
+          "An environmental chemist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -327,7 +480,31 @@
         "A biochemist"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A company wants to make plastic buckets in large numbers.",
+         "options": [
+          "An environmental chemist",
+          "An agricultural chemist",
+          "A biochemist",
+          "An industrial chemist"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "How does a medicine work inside the blood of a patient?",
+         "options": [
+          "A biochemist",
+          "An industrial chemist",
+          "An environmental chemist",
+          "An agricultural chemist"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -341,10 +518,49 @@
         "An agricultural chemist"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "How does the body use the food we eat to make energy?",
+         "options": [
+          "An agricultural chemist",
+          "A biochemist",
+          "An industrial chemist",
+          "An environmental chemist"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Rubbish in a river upstream makes the water unsafe to drink.",
+         "options": [
+          "An industrial chemist",
+          "A biochemist",
+          "An agricultural chemist",
+          "An environmental chemist"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which chemist do we call? Problems 4 to 6",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -401,10 +617,41 @@
         "Industrial chemistry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch did you choose for the low maize yield?",
+         "options": [
+          "Agricultural chemistry",
+          "Environmental chemistry",
+          "Biochemistry"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch did you choose for making soap in bulk?",
+         "options": [
+          "Biochemistry",
+          "Agricultural chemistry",
+          "Industrial chemistry"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch did you choose for factory smoke?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -474,7 +721,19 @@
         "the chemical processes in cars and engines"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The book says agro-chemistry also helps to make sure that there is…",
+         "options": [
+          "enough electricity for towns",
+          "enough food, with good farming practices",
+          "clean air in factories"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -487,7 +746,19 @@
         "Environmental chemistry and atmospheric chemistry"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Environmental chemistry and atmospheric chemistry study chemicals in the environment, including…",
+         "options": [
+          "pollution and its effects",
+          "digestion in the body",
+          "soap making"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-3",
@@ -500,10 +771,37 @@
         "help animals to grow bigger"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, fertilisers are used to improve the quality and ___ of crops.",
+         "options": [
+          "colour",
+          "quantity",
+          "price"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In your book: farms and the environment",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -588,10 +886,41 @@
         "Environmental chemistry helps by studying air, water and soil."
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A river in Mwanza is full of waste and the fish are dying.",
+         "options": [
+          "Agricultural chemistry helps by testing the soil for the right fertiliser.",
+          "Environmental chemistry helps by finding the pollution and reducing it.",
+          "Industrial chemistry helps by making goods on a large scale."
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A hospital studies how a malaria drug works in the blood.",
+         "options": [
+          "Biochemistry helps by studying chemical processes in living things.",
+          "Industrial chemistry helps by making products on a large scale.",
+          "Agricultural chemistry helps by testing soils and fertilisers."
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which sentence matches the cement problem?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -667,10 +996,39 @@
         "False, they are different"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Biochemistry is only a biology subject.",
+         "options": [
+          "No, it is the chemistry of living things",
+          "Yes, only biology"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Pesticides are always good for farms.",
+         "options": [
+          "Yes, they are always good",
+          "No, used wrongly they poison water and people"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Are industrial and inorganic chemistry the same?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -728,6 +1086,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How each branch helps Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Part a: how agricultural chemistry helps Tanzania",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Part b: how environmental chemistry helps Tanzania",
+        "m": "(a) It tests the soil, recommends the right fertiliser and helps to control pests, so there is more food. (b) It detects and reduces pollution of water, air and soil."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -821,6 +1195,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Problems from your village or town",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Problem 1 and the branch that would help",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Problem 2 and the branch that would help",
+        "m": "Any two sensible pairs, for example: pests on crops, agricultural chemistry; a dirty river, environmental chemistry."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -859,10 +1249,43 @@
         "Industrial chemistry"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch studies a river that has been polluted?",
+         "options": [
+          "Biochemistry",
+          "Industrial chemistry",
+          "Environmental chemistry",
+          "Agricultural chemistry"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch studies how fertiliser helps soil?",
+         "options": [
+          "Agricultural chemistry",
+          "Biochemistry",
+          "Industrial chemistry",
+          "Environmental chemistry"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch studies a malaria parasite and glucose?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -913,6 +1336,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which chemist do we call? A role play",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What the villager says: the problem",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What the chemist answers: the branch and one action",
+        "m": "The villager states a real problem. The chemist names the branch and one action, for example: an agricultural chemist tests the soil and recommends a fertiliser."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -965,6 +1404,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A Tanzanian industry and its product",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A Tanzanian industry",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A product it makes using chemistry",
+        "m": "For example: Tanga Cement makes cement; Kilombero Sugar makes sugar; breweries make beer; Bakhresa makes food products."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1026,6 +1481,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: the gold mine",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The first branch of chemistry, and how it helps",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The second branch of chemistry, and how it helps",
+        "m": "Environmental chemistry, to test the river water and soil for poisons such as mercury from the mine and advise how to stop the pollution; and agricultural chemistry, to test the soil and crops and recommend how to restore the soil so the crops can grow again."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1091,6 +1562,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1204,6 +1684,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Name one product of industrial chemistry in Tanzania",
+        "m": "Cement, sugar, beer, soap or steel are all correct."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1250,6 +1753,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Where else does chemistry work for us?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your answer. Use the frame: ___ chemistry helps by ___.",
+        "m": "Biochemistry, environmental, industrial and agricultural chemistry apply chemistry to living things, pollution, factories and farms."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

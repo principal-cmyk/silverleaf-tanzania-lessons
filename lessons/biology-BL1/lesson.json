@@ -80,7 +80,19 @@
         "Both of them"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cow walks across a field. A football rolls across the same field. Which one is alive?",
+         "options": [
+          "The football",
+          "The cow",
+          "The field"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s01-C1-2",
@@ -93,10 +105,34 @@
         "It is small"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What shows that it is alive?",
+         "options": [
+          "It moves from place to place",
+          "It is large and strong",
+          "It takes in food, gets bigger, makes young ones and reacts to what is around it"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which one is alive?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -161,10 +197,31 @@
         "To show your teacher what you already know from primary Science"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the baseline check is true?",
+         "options": [
+          "It decides your grade in the school report",
+          "It is not graded, so you only show what you know",
+          "It is only for the learners who write fastest"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is a baseline check used for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -215,10 +272,31 @@
         "Start with the last section"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your teacher says: turn over. How do you work on the baseline paper?",
+         "options": [
+          "With my friend, so we can share the answers",
+          "Quickly, without reading the instructions",
+          "Alone and in silence, and I read every instruction"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The paper is face down: what do you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -277,10 +355,31 @@
         "Learning the chapter titles by heart"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is practical work in Biology?",
+         "options": [
+          "Copying notes from a friend’s book",
+          "Observing plants in the school compound and writing what you notice",
+          "Sitting and listening to the whole lesson"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which is practical work in Biology?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -380,6 +479,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: the chapter list",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The chapter you would like to read first",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One question you hope it will answer",
+        "m": "Any honest question, for example: How do plants make their food?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -440,10 +555,31 @@
         "No eating or drinking in the laboratory"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "At break time, a friend wants to go into the laboratory alone, to look at the equipment. What do you tell your friend?",
+         "options": [
+          "Go in quickly before anyone sees",
+          "We can enter the laboratory only with the teacher",
+          "It is fine if the door is open"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A friend brings a drink to the laboratory",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -488,10 +624,31 @@
         "Leave it and say nothing"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the laboratory, you spill a little liquid on the floor. What must you do?",
+         "options": [
+          "Wipe it with your sleeve and say nothing",
+          "Wait and see if anyone slips",
+          "Tell the teacher at once, even if the spill is small"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A beaker breaks: what must you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -544,10 +701,31 @@
         "Once-living"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Section A, you write L, O or N for each object. Which letter do you write for something that was never alive?",
+         "options": [
+          "O",
+          "N",
+          "L"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does the letter O stand for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -619,6 +797,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your goal for Biology",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My goal for Biology this year is…",
+        "m": "A goal that says what you want to learn, for example: I want to learn how a microscope shows cells."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -673,6 +862,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A living thing you want to learn about",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One living thing I want to learn more about",
+        "m": "Any living thing, for example a chameleon, a baobab, a malaria parasite or mushrooms."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -731,7 +931,19 @@
         "Sampuli"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means observation?",
+         "options": [
+          "Maabara",
+          "Uchunguzi",
+          "Kiumbe hai"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -745,10 +957,34 @@
         "Sampuli"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means specimen?",
+         "options": [
+          "Sampuli",
+          "Kiumbe hai",
+          "Maabara"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -806,6 +1042,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what you know and how you learn",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do you already know about living things?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How will you learn Biology this year?",
+        "m": "Living things feed, grow, reproduce and respond. I will learn Biology through practical work: laboratory activities, field visits, experiments and reports."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -905,6 +1157,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One question you hope Biology will answer",
+        "m": "Any honest question, for example: How do plants make their food?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

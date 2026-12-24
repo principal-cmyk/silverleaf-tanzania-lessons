@@ -73,6 +73,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which of −7, 28 and 0 is a counting number?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -251,6 +260,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where do 0, −8 and 2.5 go in the circles?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -365,6 +389,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the biggest natural number?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -509,6 +542,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what do pages 22 and 23 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -638,6 +689,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which sets does −2 belong to?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -735,6 +795,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“0 is a natural number.” True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -815,6 +884,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "From −4, 0, 3, 2½, 17, −1: make three lists",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) the natural numbers",
+        "m": "3, 17"
+       },
+       {
+        "k": "text",
+        "l": "(b) the whole numbers",
+        "m": "0, 3, 17"
+       },
+       {
+        "k": "text",
+        "l": "(c) the integers",
+        "m": "−4, −1, 0, 3, 17"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -937,6 +1027,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the smallest set for each card?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1017,6 +1128,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is 2.5 an integer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "How do you know?",
+        "m": "An integer has no fraction or decimal part. 2.5 lies between the integers 2 and 3."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1129,6 +1254,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: what are 1/3, 7 and −15?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "A number that cannot be written as a fraction of two integers is called",
+        "m": "an irrational number"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1206,6 +1351,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): all three sets",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which of −4, 0, 7, 15, −1 are in all three sets?",
+        "m": "7 and 15"
+       },
+       {
+        "k": "text",
+        "l": "Why are the others not in all three?",
+        "m": "0 is a whole number and an integer, but not a natural number. −4 and −1 are only integers, because natural and whole numbers are never negative."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1279,6 +1440,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1345,6 +1515,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 1 and 2: list the numbers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. The whole numbers less than 4",
+        "m": "0, 1, 2, 3"
+       },
+       {
+        "k": "text",
+        "l": "2. The integers between −3 and 2",
+        "m": "−2, −1, 0, 1"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1421,6 +1607,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 3: classify 14, −14 and 0",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1476,6 +1677,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 5: the borehole and the water tower",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The bottom of the borehole, as an integer",
+        "m": "−45"
+       },
+       {
+        "k": "text",
+        "l": "The top of the tower, as an integer",
+        "m": "+12"
+       },
+       {
+        "k": "text",
+        "l": "The distance from the bottom to the top, in metres",
+        "m": "57 m, because 45 + 12 = 57"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1570,6 +1792,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Write the first five natural numbers",
+        "m": "1, 2, 3, 4, 5"
+       },
+       {
+        "k": "text",
+        "l": "2. Which whole number is not a natural number?",
+        "m": "0"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Give a real-life situation for −5",
+        "m": "For example: 5 degrees below zero, owing 5 shillings, or 5 m below sea level."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1621,6 +1870,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Are all numbers the same kind of number?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "No. Natural numbers are inside the whole numbers, which are inside the integers. Some numbers, such as 2.5, are in none of these three sets."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

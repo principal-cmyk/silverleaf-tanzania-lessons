@@ -68,10 +68,29 @@
        "kind": "text",
        "a": "lake|river|pond|water|dam|stream|swamp|sea|ocean|victoria|tanganyika|nyasa",
        "eg": "In lakes and rivers, such as Lake Victoria, and in fish ponds.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Where in Tanzania could a goat live?",
+         "a": "farm|village|home|house|compound|grass|field|pasture|shed|boma|kraal|bush|savann|hill|yard|ranch|garden|plain|forest|mountain|town|dodoma|arusha",
+         "eg": "On a farm or in a village, on grassland where it can eat grass.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where could this tilapia live?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Where in Tanzania could this tilapia live?",
+        "m": "In lakes and rivers, such as Lake Victoria, and in fish ponds."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -131,6 +150,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What lives with it? What is it made of?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One other living thing that lives with a tilapia",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What is the body of a tilapia made of?",
+        "m": "Any sensible answer. In biology, its body is made of tiny cells."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -225,7 +260,19 @@
         "the basic unit of structure and function of living things"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The place in nature where an organism lives",
+         "options": [
+          "Species",
+          "Habitat",
+          "Cell"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -239,7 +286,19 @@
         "the basic unit of structure and function of living things"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One single living thing, such as one goat or one tree",
+         "options": [
+          "Organism",
+          "Environment",
+          "Habitat"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -253,7 +312,19 @@
         "any individual living thing"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Everything around an organism, both living and non-living",
+         "options": [
+          "Cell",
+          "Organism",
+          "Environment"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-4",
@@ -267,7 +338,19 @@
         "the natural place where an organism lives"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The basic building block of all living things",
+         "options": [
+          "Species",
+          "Organism",
+          "Cell"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-5",
@@ -281,10 +364,43 @@
         "the basic unit of structure and function of living things"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A group of organisms that look alike and can breed together to give young that can also breed",
+         "options": [
+          "Habitat",
+          "Species",
+          "Cell"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match each word to its meaning",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -343,7 +459,19 @@
         "Birds and the fishermen"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. What does a tilapia find to eat in the water?",
+         "options": [
+          "Meat and bones",
+          "Tiny algae and plants from the water",
+          "Maize and groundnuts"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -355,6 +483,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading check: tilapia",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Name one lake where tilapia live",
+        "m": "Lake Victoria or Lake Tanganyika."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Name two parts of a tilapia’s environment",
+        "m": "Any two of: water, temperature, oxygen, plants, other fish, birds or fishermen."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -488,7 +635,19 @@
         "Bacteria"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to page 1, what is special about micro-organisms?",
+         "options": [
+          "They are bigger than a whale",
+          "They live only in the sea",
+          "They are too small to see with the naked eye"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C5-2",
@@ -501,7 +660,19 @@
         "With a ruler"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to page 2, a microscope helps us to see…",
+         "options": [
+          "the stars at night",
+          "cells, which are too small to see with the naked eye",
+          "the bones inside the body"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C5-3",
@@ -513,6 +684,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: pages 1 and 2",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write two signs of life that page 2 lists",
+        "m": "Any two signs of life from page 2, for example nutrition, movement or reproduction."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -579,7 +767,18 @@
         "Yes, the same species"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cow and a goat live on the same farm in Dodoma. Are they the same species?",
+         "options": [
+          "Yes, the same species",
+          "No, different species"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C6-2",
@@ -592,10 +791,34 @@
         "They can breed, and their young can also breed"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why?",
+         "options": [
+          "They live on the same farm",
+          "They each have four legs",
+          "They cannot breed together to give young that can also breed"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Are the two goats one species?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -684,10 +907,31 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A chameleon lives on a branch of a tree. The branch, the leaves, the insects, the sun and the rain around it are together called its…",
+         "options": [
+          "species",
+          "environment",
+          "habitat"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -758,7 +1002,19 @@
         "the place where it lives"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) A cell is",
+         "context": "Three more definitions",
+         "options": [
+          "a group of organisms that look alike",
+          "the natural place where an organism lives",
+          "the basic unit of structure and function of living things"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -772,7 +1028,19 @@
         "all the organisms in one habitat"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) The environment of an organism is",
+         "options": [
+          "only the place where it lives",
+          "all the living and non-living surroundings of the organism",
+          "the smallest part of the organism"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-3",
@@ -786,10 +1054,37 @@
         "the natural place where an organism lives"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(c) A micro-organism is",
+         "context": "Three more definitions",
+         "options": [
+          "a living thing that is too small to see with the naked eye",
+          "a tool for looking at cells",
+          "a very large animal"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Three definitions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -841,10 +1136,32 @@
         "The fishermen"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is a non-living part of the environment of a bird in a baobab tree?",
+         "options": [
+          "Insects",
+          "Other birds",
+          "Sunlight",
+          "The baobab tree"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A non-living part of the environment",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -908,7 +1225,19 @@
         "The farm"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The organism is",
+         "context": "Round one: a baobab tree in Dodoma",
+         "options": [
+          "A leaf cell",
+          "The dry grassland",
+          "One baobab tree"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s12-C10-2",
@@ -922,7 +1251,19 @@
         "The farm grassland"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One of its cells is",
+         "context": "Round one: a baobab tree in Dodoma",
+         "options": [
+          "One baobab tree",
+          "A cell from its leaf or bark",
+          "The dry grassland"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s12-C10-3",
@@ -936,7 +1277,19 @@
         "The domestic goat (Capra hircus)"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Its species is",
+         "context": "Round one: a baobab tree in Dodoma",
+         "options": [
+          "All African baobab trees (Adansonia digitata)",
+          "The dry grassland",
+          "One baobab tree"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s12-C10-4",
@@ -950,7 +1303,19 @@
         "Farm grassland"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Its habitat is",
+         "context": "Round one: a baobab tree in Dodoma",
+         "options": [
+          "Soil, rain, sun, insects, birds and people",
+          "One baobab tree",
+          "The dry grassland where it grows"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s12-C10-5",
@@ -962,6 +1327,29 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: a goat in Dodoma",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Environment: write one living and one non-living part",
+        "m": "Living: grass, other goats or the farmer. Non-living: water or heat."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1022,7 +1410,19 @@
         "Mangifera indica → one mango tree → leaf cell → soil, rain, sun, insects, people → farm or compound"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which chain is in the right order, from small to big?",
+         "options": [
+          "one maize plant → a leaf cell → a maize field → maize (the species) → soil, rain, sun, insects, people",
+          "a leaf cell → one maize plant → maize (the species) → a maize field → soil, rain, sun, insects, people",
+          "a leaf cell → one maize plant → a maize field → maize (the species) → soil, rain, sun, insects, people"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C11-2",
@@ -1035,7 +1435,19 @@
         "a farm or compound"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The habitat of the maize plant is",
+         "options": [
+          "a leaf cell",
+          "soil, rain, sun, insects and people",
+          "a maize field"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C11-3",
@@ -1047,6 +1459,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round two: a mango tree in Tanga",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write one living and one non-living part of its environment",
+        "m": "Living: insects or people. Non-living: soil, rain or sun."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1117,6 +1546,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: the tilapia at Musoma",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your four sentences about the tilapia, using organism, species, habitat and environment",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The difference between its habitat and its environment, in your own words",
+        "m": "(a) The tilapia is an organism because it is one individual living fish. (b) It belongs to the species Oreochromis niloticus: Nile tilapia breed with other Nile tilapia to give young that can also breed. (c) Its habitat is the shallow water of Lake Victoria, the place where it lives. (d) Its environment is everything around it: water, temperature, oxygen, water plants, other fish and fishermen. Habitat is only the place; environment is all the surroundings."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1192,6 +1637,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1303,6 +1757,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. A farmer in Kilimanjaro crosses a cow with a zebu bull, and the calves later have their own calves. Explain what this shows about the parents’ species.",
+        "m": "They are the same species, because their offspring are fertile."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1352,6 +1829,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which words describe living things?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "A cell, an organism, a species, a habitat and an environment."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

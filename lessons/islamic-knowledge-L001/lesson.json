@@ -75,6 +75,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A child reciting the Qur’an",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A child is reciting the Qur’an. Why is this so valuable?",
+        "m": "Because knowledge is the way to know Allah (S.W) and to guide life (Qur’an 96:1–5)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -218,6 +229,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your table: key words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Qur’an 96:1–5: a key word, and what it teaches us",
+        "m": "Key words: Read, pen. Knowledge begins with reading and is a gift from Allah (S.W)."
+       },
+       {
+        "k": "text",
+        "l": "Qur’an 35:28: a key word, and what it teaches us",
+        "m": "Key words: those with knowledge fear. Knowledge leads us to fear Allah (S.W)."
+       },
+       {
+        "k": "text",
+        "l": "Qur’an 58:11: a key word, and what it teaches us",
+        "m": "Key words: raises in rank. Knowledge has honour and standing with Allah (S.W)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -270,7 +302,29 @@
         "Waiting until you are older"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Qur’an 96:1–5 begins with which command?",
+         "options": [
+          "Count",
+          "Read",
+          "Wait"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "In Qur’an 96:1–5, we are told to read in the name of…",
+         "options": [
+          "Your Lord",
+          "Your teacher",
+          "Your parents"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -283,10 +337,44 @@
         "Those who have knowledge"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Qur’an 35:28 says that only some of His servants truly fear Allah (S.W). Which servants?",
+         "options": [
+          "Those who have the most money",
+          "Those who have knowledge",
+          "Those who live far away"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "According to Qur’an 35:28, what do those with knowledge truly do?",
+         "options": [
+          "Forget their lessons",
+          "Avoid their friends",
+          "Fear Allah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Knowledge and fear of Allah",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -351,7 +439,29 @@
         "Our parents"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "All knowledge comes from…",
+         "context": "Where knowledge comes from",
+         "options": [
+          "Allah (S.W)",
+          "Schools",
+          "Libraries"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Who taught man what he did not know?",
+         "options": [
+          "Friends",
+          "Allah (S.W)",
+          "Neighbours"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -364,10 +474,44 @@
         "Qur’an 35:28"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which verse tells us that man was taught what he did not know?",
+         "options": [
+          "Qur’an 20:114",
+          "Qur’an 35:28",
+          "Qur’an 96:5"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which verse says so?",
+         "options": [
+          "Qur’an 96:5",
+          "Qur’an 58:11",
+          "Qur’an 20:114"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The source of knowledge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -450,6 +594,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One quality of a knowledgeable person",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One quality of a knowledgeable person",
+        "m": "For example: fears Allah (S.W), acts on his knowledge, is humble, or is raised in rank."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -618,7 +773,29 @@
         "Speak"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The first command revealed to the Prophet (S.A.W) was…",
+         "options": [
+          "Read (Iqra’)",
+          "Write",
+          "Count"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which was the very first word of the first verse revealed?",
+         "options": [
+          "Fear",
+          "Rank",
+          "Read"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C6-2",
@@ -631,10 +808,44 @@
         "My Lord, increase me in knowledge"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which words does the Qur’an teach us to say when we ask for more knowledge?",
+         "options": [
+          "Allah raises in rank those who were given knowledge",
+          "My Lord, increase me in knowledge",
+          "Read, and your Lord is the Most Generous"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What does the dua in Qur’an 20:114 ask for?",
+         "options": [
+          "A high rank",
+          "More knowledge",
+          "A long life"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The first word and the dua",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -700,10 +911,39 @@
         "No, that is not true"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "True or false: ‘Only sheikhs must seek knowledge.’",
+         "options": [
+          "Yes, that is true",
+          "No, that is not true"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "True or false: ‘Seeking knowledge is an obligation (fard) on every Muslim.’",
+         "options": [
+          "Yes, that is true",
+          "No, that is not true"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Religious knowledge and elders",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -753,7 +993,29 @@
         "Having many certificates"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which is the best meaning of knowledge from the Islamic point of view?",
+         "options": [
+          "Understanding the truth of a matter that guides a person to know Allah (S.W) and to do good",
+          "Passing every test at school",
+          "Reading very quickly"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Knowledge from the Islamic point of view is…",
+         "options": [
+          "Knowing many facts without using them",
+          "Learning only what the teacher asks",
+          "Understanding the truth of a matter; good knowledge guides to Allah (S.W) and a good life"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C8-2",
@@ -766,10 +1028,44 @@
         "He fears Allah (S.W) and acts on his knowledge"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which two qualities does the Qur’an give to a person with knowledge?",
+         "options": [
+          "He is proud and has many certificates",
+          "He keeps quiet and never learns more",
+          "He is humble and is raised in rank"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which two qualities of a knowledgeable person are in Qur’an 35:28 and 58:11?",
+         "options": [
+          "He is proud and is raised in rank",
+          "He fears Allah (S.W) and is raised in rank",
+          "He fears Allah (S.W) and shows off"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: meaning and qualities",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -867,7 +1163,27 @@
         "Saying that knowledge is only for the exam"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neema learned in class that seeking knowledge is an obligation on every Muslim. She studied hard for her test and was honest in the exam. Later she told a friend, ‘Religious knowledge is only for elders.’ (a) Which action of Neema matches Islamic knowledge?",
+         "options": [
+          "Studying hard and being honest in the exam",
+          "Saying that religious knowledge is only for elders"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Baraka learned in class that a knowledgeable person acts on what he knows. At home she respected her parents and revised her notes. In a test at school she copied answers from the girl next to her. (a) Which action of Baraka matches Islamic knowledge?",
+         "options": [
+          "Respecting her parents and revising her notes",
+          "Copying answers in the test"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C9-2",
@@ -880,7 +1196,29 @@
         "Copying homework and saying knowledge is only for the exam"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which action does not match Islamic knowledge?",
+         "options": [
+          "Studying hard for her test",
+          "Being honest in the exam",
+          "Saying that religious knowledge is only for elders"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which action does not match Islamic knowledge?",
+         "options": [
+          "Respecting her parents",
+          "Copying answers in the test",
+          "Revising her notes"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C9-3",
@@ -893,7 +1231,29 @@
         "Qur’an 20:114"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(c) Which Hadith explains why?",
+         "options": [
+          "Qur’an 96:1",
+          "Ibn Majah 224",
+          "Qur’an 58:11"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(c) Which verse explains why knowledge must show in behaviour?",
+         "options": [
+          "Qur’an 35:28",
+          "Qur’an 96:1",
+          "Qur’an 20:114"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C9-4",
@@ -905,6 +1265,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Zawadi’s story",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(d) What advice would you give Zawadi?",
+        "m": "Do your own work, be honest, and apologise to the teacher."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -960,6 +1340,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Home, school and mosque",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "At home: how will a student with Islamic knowledge act?",
+        "m": "Respects his parents and helps with chores."
+       },
+       {
+        "k": "text",
+        "l": "At school: how will this student act?",
+        "m": "Studies hard and is honest in exams."
+       },
+       {
+        "k": "text",
+        "l": "At the mosque: how will this student act?",
+        "m": "Is humble, prays and keeps learning."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1002,7 +1403,29 @@
         "Qur’an 20:114"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Quality: is raised in rank. Which verse is it from?",
+         "options": [
+          "Qur’an 58:11",
+          "Qur’an 96:5",
+          "Qur’an 20:114"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Qur’an 35:28 is about which quality?",
+         "options": [
+          "Is humble",
+          "Fears Allah (S.W)",
+          "Is raised in rank"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C11-2",
@@ -1015,7 +1438,29 @@
         "Qur’an 58:11"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Quality: fears Allah (S.W). Which verse is it from?",
+         "options": [
+          "Qur’an 96:5",
+          "Qur’an 20:114",
+          "Qur’an 35:28"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Qur’an 58:11 is about which quality?",
+         "options": [
+          "Is raised in rank",
+          "Fears Allah (S.W)",
+          "Is humble"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C11-3",
@@ -1027,6 +1472,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Quality, verse and action",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write one example action for either quality",
+        "m": "Fears Allah: avoids wrongdoing even when nobody sees. Raised in rank: studies and shares what he knows."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1112,6 +1574,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ)",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. The meaning of knowledge from the Islamic point of view",
+        "m": "Knowledge is understanding the truth of a matter that guides to Allah (S.W) and good deeds. Islam encourages it from the first verse, ‘Read’ (96:1–5)."
+       },
+       {
+        "k": "text",
+        "l": "2. The source of knowledge",
+        "m": "Allah (S.W), who taught man what he did not know (96:5; 2:31)."
+       },
+       {
+        "k": "text",
+        "l": "3. Two qualities of a knowledgeable person",
+        "m": "He fears Allah (S.W) and he acts on his knowledge (35:28). He is also humble, and raised in rank (58:11)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1175,6 +1658,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1304,6 +1796,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Answer the Ultimate Assessment Question",
+        "m": "Knowledge is understanding the truth of a matter that guides to Allah (S.W) and good deeds. Its source is Allah (S.W). Two qualities: he fears Allah (S.W) and acts on his knowledge, and one action that matches knowledge."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1369,6 +1884,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our big question and my plan",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why was the first verse revealed ‘Read’? Answer in one sentence",
+        "m": "Because knowledge is the way to know Allah (S.W) and to guide life (Qur’an 96:1–5)."
+       },
+       {
+        "k": "text",
+        "l": "One thing I will do this week to seek knowledge",
+        "m": "Any sensible plan, for example revising my notes or asking my teacher a question."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

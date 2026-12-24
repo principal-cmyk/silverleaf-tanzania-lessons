@@ -77,6 +77,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How many programs?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -212,6 +221,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Browser or search engine?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -269,6 +290,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where do you type?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -361,6 +394,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The video: pages and browsers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -445,6 +493,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: task f",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Browsers I use",
+        "m": "For example: Chrome, Firefox, Edge, Safari or Opera Mini."
+       },
+       {
+        "k": "text",
+        "l": "Search engines I use",
+        "m": "For example: Google, Bing, Yahoo or DuckDuckGo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -538,6 +602,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Steps three and four",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -665,6 +741,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -770,6 +855,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The four steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -868,6 +962,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -976,6 +1088,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round two: the parts of the window",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1050,6 +1180,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your four steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The four steps to find the TIE Online Library",
+        "m": "Open a browser; go to a search engine; type keywords; choose a result."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1134,6 +1275,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Explain your answer",
+        "m": "No, Asha is not correct. Chrome is a browser: the program that opens websites (the window). Google is a search engine: the website we open inside the browser to find information."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1206,6 +1361,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1320,6 +1484,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Answer Asha’s claim with a reason",
+        "m": "No; Chrome is a browser (the program), Google is a search engine (used inside the browser). A good answer gives both roles."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1371,6 +1558,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Browser or search engine: the difference",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": ""
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

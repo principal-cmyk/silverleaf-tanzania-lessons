@@ -80,6 +80,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mbeya and Njombe: which town is colder?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Njombe is warmer by how many degrees?",
+        "m": "5 degrees: count the steps from −3 to 2"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -222,6 +236,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Seven numbers: smallest, greatest and the steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The smallest of −9, −5, −2, 0, 3, 6, 8",
+        "m": "−9"
+       },
+       {
+        "k": "text",
+        "l": "The greatest",
+        "m": "8"
+       },
+       {
+        "k": "text",
+        "l": "Number of steps from the smallest to the greatest",
+        "m": "17 steps: 9 up to 0, then 8 more"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -352,6 +387,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what do pages 8 and 25 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Page 8: zero on a number line is also called the … (one word)",
+        "m": "origin"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -445,6 +500,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Order 4, −5, 0, −2 and find a distance",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "From least to greatest",
+        "m": "−5, −2, 0, 4"
+       },
+       {
+        "k": "text",
+        "l": "Number of steps from −5 to 4",
+        "m": "9 steps: 5 up to 0, then 4 more"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -566,6 +637,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: what did Math Antics show?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The number for an island 5 metres below sea level",
+        "m": "−5 (metres)"
+       },
+       {
+        "k": "text",
+        "l": "The number for a brother who owes his dad 20 dollars",
+        "m": "−20 (dollars)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -658,6 +751,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "−1 and −9: which sign goes between them?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -704,6 +806,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“−8 > −3 because 8 > 3.” Is the student right?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -759,6 +870,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Arrange 3, −7, 0, −2, 5, −10 in ascending order",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "From the smallest to the biggest",
+        "m": "−10, −7, −2, 0, 3, 5"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -842,6 +964,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: left or right, then < or >",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -917,6 +1054,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two debts: −2,000 and −20,000",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -993,6 +1142,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): four night temperatures",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The temperatures, coldest first (°C)",
+        "m": "−8, −3, 0, 2"
+       },
+       {
+        "k": "text",
+        "l": "Explain your order, using a number line",
+        "m": "On a number line, the further left a number is, the smaller (colder) it is. From left to right: −8 (Kilimanjaro), −3 (Mbeya), 0, 2 (Njombe)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1078,6 +1243,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1167,6 +1341,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 2 and 3: signs and order",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. From greatest to least: −12, 4, −3, 0, 9",
+        "m": "9, 4, 0, −3, −12"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1230,6 +1421,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 4 and 5: counting steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "4. Steps from −8 to −1",
+        "m": "7 steps"
+       },
+       {
+        "k": "text",
+        "l": "4. Steps from −4 to 6",
+        "m": "10 steps"
+       },
+       {
+        "k": "text",
+        "l": "5. By how many degrees did Kilimanjaro warm up, from −8 °C to 5 °C?",
+        "m": "13 degrees: 8 up to 0, then 5 more"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1327,6 +1539,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Draw a number line from −5 to 5. Which number is in the middle?",
+        "m": "0, with equal steps on each side"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Order from least to greatest: 3, −7, 0, −1, 5",
+        "m": "−7, −1, 0, 3, 5"
+       },
+       {
+        "k": "text",
+        "l": "4. How many steps from −3 to 4?",
+        "m": "7 steps"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1375,6 +1614,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How does a number line help us compare numbers?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "It puts numbers in order: a number to the right is greater and a number to the left is smaller. So −8 is less than −3, although 8 is more than 3."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

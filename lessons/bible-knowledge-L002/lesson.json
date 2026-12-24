@@ -75,6 +75,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The book in the picture",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -138,10 +147,41 @@
         "Copying by hand was the quickest way to make a book"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What do months of careful copying show?",
+         "options": [
+          "The scribes thought the book was not important",
+          "The scribes did it only to pass the time",
+          "The scribes thought its message was precious"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Why would a community guard an old Bible?",
+         "options": [
+          "They wanted its message to last for people in the future",
+          "They wanted to hide it from everyone",
+          "They had run out of other books to read"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why copy a book by hand?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -205,7 +245,31 @@
         "(d) Living peacefully with others"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner reads a story from Genesis and tells a friend what it says.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A school club plants grass to protect a river bank.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -219,7 +283,31 @@
         "(d) Living peacefully with others"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A trader tells a customer the truth about a damaged item.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A learner hands a lost wallet to the teacher.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -233,10 +321,49 @@
         "(d) Living peacefully with others"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neighbours of different beliefs help each other after a storm.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "A learner can name some books of the Bible and say what they are about.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the first three actions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -299,7 +426,31 @@
         "(d) Living peacefully with others"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner can name three books of the Bible and say what one of them is about.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A learner finds a verse in the Bible and explains what it means.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -308,7 +459,21 @@
        "kind": "text",
        "a": "^\\W*[bd]\\W*(?:(?:[,&/]|and|or)?\\W*[bd]?\\W*)?$",
        "eg": "b or d: sharing builds good values and keeps the peace. Either is accepted.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A village leader shares water in the dry season with every family, whatever their belief or tribe. Write the letter of the purpose: a, b, c or d.",
+         "a": "^\\W*[bd]\\W*(?:(?:[,&/]|and|or)?\\W*[bd]?\\W*)?$",
+         "eg": "b or d: sharing builds good values and keeps the peace. Either is accepted.",
+         "context": ""
+        },
+        {
+         "prompt": "A teacher helps a sick learner of another religion and sits with the family. Write the letter of the purpose: a, b, c or d.",
+         "a": "^\\W*[bd]\\W*(?:(?:[,&/]|and|or)?\\W*[bd]?\\W*)?$",
+         "eg": "b or d: helping others builds good values and keeps the peace. Either is accepted.",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -322,10 +487,51 @@
         "(d) Living peacefully with others"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Learners put out a bush fire and plant young trees on the hill.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A family keeps rubbish out of the river and keeps the water clean.",
+         "options": [
+          "(a) Knowing the Bible",
+          "(b) Building good values",
+          "(c) Caring for creation",
+          "(d) Living peacefully with others"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the last three actions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. A leader shares food after floods without choosing by religion or tribe. Write the letter of the purpose: a, b, c or d.",
+        "m": "b or d: sharing builds good values and keeps the peace. Either is accepted."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -367,6 +573,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The Gutenberg Bible",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How was the Gutenberg Bible made differently from a hand-copied Bible?",
+        "m": "It was printed with movable type, so many copies could be made quickly."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -416,7 +633,29 @@
         "Bus companies and farms"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is named in the reading as a church in Tanzania?",
+         "options": [
+          "Buddhist",
+          "Lutheran",
+          "Hindu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is named in the reading as a church in Tanzania?",
+         "options": [
+          "Hindu",
+          "Pentecostal",
+          "Buddhist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -429,10 +668,44 @@
         "The price of food"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which religion does the reading name alongside Christianity as a main religion in Tanzania?",
+         "options": [
+          "Islam",
+          "Buddhism",
+          "Hinduism"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "According to the reading, many Tanzanian communities live…",
+         "options": [
+          "side by side with people of different faiths",
+          "far away from people of other faiths",
+          "in towns only"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The reading: Christianity in Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -521,7 +794,29 @@
         "Describing the weather"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 1: Bible Knowledge also deals with studying the Bible’s facts and…",
+         "options": [
+          "hiding them from other people",
+          "using them in our daily lives",
+          "forgetting them after exams"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Page 1: Which of these does Bible Knowledge involve?",
+         "options": [
+          "Measuring land and counting money",
+          "Predicting the rainfall",
+          "Understanding the Bible and using it in daily life"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -534,7 +829,29 @@
         "It helps us to get on well with other people"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 5: Which of these is a benefit of studying Bible Knowledge?",
+         "options": [
+          "It lets learners skip all other lessons",
+          "It teaches how to repair cars",
+          "It helps a learner to think critically and to communicate well"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Page 5: Studying Bible Knowledge gets a learner ready to…",
+         "options": [
+          "drive a car",
+          "study the Bible further",
+          "open a shop"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-3",
@@ -546,6 +863,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: pages 1 and 5",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write one more benefit of studying Bible Knowledge that you found on page 5",
+        "m": "For example: thinking critically and communicating well; understanding the Bible correctly; using what we learn in daily life; knowing God; good relationships and good leadership; being a responsible citizen; getting ready to study the Bible further."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -743,7 +1077,29 @@
         "A subject that you choose to study"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kusudi means…",
+         "context": "Two more of the new words",
+         "options": [
+          "The reason why we do something",
+          "A subject that you choose to study",
+          "A good quality that guides how people live"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Elimu ya Biblia means…",
+         "context": "The new words once more",
+         "options": [
+          "The study of the Bible",
+          "The reason why we do something",
+          "Treating other people with honour"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s11-C8-2",
@@ -757,10 +1113,44 @@
         "A subject that you choose to study"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Heshima means…",
+         "context": "Two more of the new words",
+         "options": [
+          "Treating other people, and what they believe, with honour",
+          "The study of the Bible",
+          "A subject that you choose to study"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "A value is…",
+         "context": "The new words once more",
+         "options": [
+          "A subject that you choose to study",
+          "A good quality that guides how people live",
+          "The reason why we do something"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The new words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -850,10 +1240,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner who is not a Christian may study Bible Knowledge.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A learner must say that they believe in the Bible before joining the class.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who may study it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -901,7 +1320,29 @@
         "The study of the Bible: its books, people, events and teachings"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which sentence defines Bible Knowledge?",
+         "options": [
+          "A subject about the Bible: its books, people, events and what they teach",
+          "A subject about the history of Tanzania only",
+          "A subject about plants and animals"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Which sentence says what Bible Knowledge is?",
+         "options": [
+          "A subject about measuring and drawing maps",
+          "A subject about learning about God, and studying and using the Bible’s facts in daily life",
+          "A subject about the history of old kings"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-2",
@@ -914,10 +1355,44 @@
         "To learn mathematics and to measure land"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which pair gives two purposes of the subject?",
+         "options": [
+          "To become famous and to avoid homework",
+          "To count money and to build houses",
+          "To care for creation and to live peacefully with others"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which pair gives two purposes?",
+         "options": [
+          "To know the Bible and to live peacefully with others",
+          "To buy books and to sell them",
+          "To play football and to dance"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Define it and give two purposes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -967,6 +1442,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One value",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A value that Bible Knowledge teaches",
+        "m": "Honesty, respect, responsibility, love or a similar good quality."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1023,6 +1509,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "An action at home and at school",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "An action at home that shows a good value",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "An action at school that shows a good value",
+        "m": "For example: at home, sharing food shows generosity; at school, not copying in a test shows honesty."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1081,6 +1583,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why respect matters",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One sentence: why respect for other beliefs matters in Tanzania",
+        "m": "Because Christians, Muslims and others live and work together, respect keeps the peace."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1153,6 +1666,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: why study Bible Knowledge?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Define Bible Knowledge.",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "(b) Give three purposes of the subject.",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "(c) Give one example from Tanzanian life.",
+        "m": "(a) Bible Knowledge is the study of the Bible: its books, people, events and teachings. (b) It helps us to know the Bible, to build good values such as honesty and respect, and to care for creation and live peacefully with others. (c) A farmer who plants trees is caring for creation; a shopkeeper who returns extra change shows honesty."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1207,6 +1741,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1312,6 +1855,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. In two sentences, explain how Bible Knowledge can help your community",
+        "m": "It teaches values such as honesty and respect, so people live peacefully. It also teaches care for creation, so the environment is protected."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1364,6 +1930,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why we study Bible Knowledge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer to the guiding question",
+        "m": "We study Bible Knowledge to know the Bible, to build good values, to care for creation and to live peacefully with others. It helps us to be honest, respectful and responsible in daily life."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

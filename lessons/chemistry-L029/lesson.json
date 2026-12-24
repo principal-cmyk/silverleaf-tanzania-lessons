@@ -83,6 +83,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is a candle flame luminous or non-luminous?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -139,6 +148,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why do you think a flame changes colour?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My first idea",
+        "m": "It depends on the air supply."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -199,6 +219,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What should you do first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -259,6 +288,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The air hole is closed. What comes next?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -324,6 +362,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How do you put the flame out safely?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -386,6 +433,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Predict: with the air hole closed, the flame is …",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -439,6 +495,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which flame is hotter?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -497,6 +562,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What did you see on the dish held in the yellow flame?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -570,6 +644,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which part lets more or less air in when you turn it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -638,6 +721,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why does the blue flame leave no soot?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -745,6 +837,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“The yellow flame is the hottest because it is the brightest.” True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -828,6 +929,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Give three differences between the two flames. (3 marks)",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Difference 1",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Difference 2",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Difference 3",
+        "m": "Any three of: colour, soot, heat, noise, air supply."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -970,6 +1092,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Name the numbered parts 1 to 6.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1031,6 +1177,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why light the match before turning on the gas?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1115,6 +1270,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Compare the two flames.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1167,6 +1340,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why do cooking pots turn black over a kerosene lamp flame?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1221,6 +1403,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: why do chemists heat with the non-luminous flame? Give two reasons.",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Reason 1",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Reason 2",
+        "m": "(1) It is hotter, so it heats faster. (2) It burns completely and gives no soot, so the apparatus stays clean and results are not spoilt."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1274,6 +1472,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own work",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1402,6 +1609,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. What is a flame?",
+        "m": "A zone of burning gases producing heat and light."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1453,6 +1683,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why does a flame change colour?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "It changes with the air supply: little air gives a yellow flame, plenty of air a blue one."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

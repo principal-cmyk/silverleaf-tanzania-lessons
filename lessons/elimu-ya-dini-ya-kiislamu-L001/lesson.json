@@ -69,6 +69,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Neno la kwanza la aya ya kwanza",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Neno hili, Soma, linatuambia tufanye nini, na kwa nini jambo hili lina thamani kubwa?",
+        "m": "Mfano: Linatuambia tusome na tutafute elimu. Elimu ndiyo njia ya kumjua Allaah (S.W) na kuongoza maisha."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -133,7 +144,29 @@
         "Vitabu vingi alivyosoma"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa ujumla, kitabu kinasema elimu huenda pamoja na nini?",
+         "options": [
+          "Kukariri bila kutenda",
+          "Kutenda kwa vitendo",
+          "Kupata vyeti vingi"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema elimu inatarajiwa kumwezesha mwanadamu kufanya nini?",
+         "options": [
+          "Kupata mali nyingi tu",
+          "Kumtambua Mola wake na kumwabudu ipasavyo",
+          "Kuwa maarufu kuliko wengine"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -146,7 +179,29 @@
         "Nyumba kubwa ya kuishi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wahyi wa kwanza kumshukia Mtume Muhammad (S.A.W) ulihusu nini?",
+         "options": [
+          "Elimu na kusoma",
+          "Biashara na mali",
+          "Safari na usafiri"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinataja kwamba aya za kwanza kushuka kwa Mtume Muhammad (S.A.W) ni za sura gani?",
+         "options": [
+          "Al-Baqarah",
+          "Az-Zumar",
+          "Al-Alaq"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-3",
@@ -158,6 +213,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu: elimu na matendo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Kwa maneno yako, andika kwa nini elimu ni muhimu, kwa mujibu wa kitabu.",
+        "m": "Mfano: elimu inamsaidia mwanadamu kumjua Allaah (S.W) na kumwabudu kwa usahihi, na kufanya kazi zake zote vizuri."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -241,7 +313,29 @@
         "Elimu ina heshima na hadhi kwa Allaah (S.W)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Aya inasema: Wanaomwogopa Allaah miongoni mwa waja wake ni wanachuoni tu. Funzo lake ni lipi?",
+         "options": [
+          "Kusoma ndiyo mwanzo wa elimu, na elimu ni zawadi kutoka kwa Allaah (S.W)",
+          "Elimu humwongoza mtu kumwogopa Allaah (S.W)",
+          "Elimu humpa mtu heshima na hadhi mbele ya Allaah (S.W)"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Aya inasema: Allaah huwainua daraja wale walioamini na waliopewa elimu. Funzo lake ni lipi?",
+         "options": [
+          "Kuwa na elimu kunamfanya mtu amwogope Allaah (S.W)",
+          "Wenye elimu wana nafasi ya heshima kwa Allaah (S.W)",
+          "Elimu huanza kwa kusoma, na ni neema anayopewa mwanadamu na Allaah (S.W)"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -254,10 +348,44 @@
         "Elimu hutuongoza kumwogopa Allaah (S.W)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Aya inasema: Mola wako ni Mkarimu kuliko wote, aliyefundisha kwa kalamu. Funzo lake ni lipi?",
+         "options": [
+          "Kusoma ndiyo mwanzo wa elimu, na elimu ni zawadi kutoka kwa Allaah (S.W)",
+          "Elimu humpa mtu heshima na hadhi mbele ya Allaah (S.W)",
+          "Elimu humwongoza mtu kumwogopa Allaah (S.W)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Aya inasema: Soma kwa jina la Mola wako aliyeumba. Funzo lake ni lipi?",
+         "options": [
+          "Wenye elimu wana nafasi ya heshima kwa Allaah (S.W)",
+          "Kuwa na elimu kunamfanya mtu amwogope Allaah (S.W)",
+          "Elimu huanza kwa kusoma, na ni neema anayopewa mwanadamu na Allaah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Funzo la aya mbili za elimu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -309,10 +437,41 @@
         "Elimu huanza na kusoma, na wanaomwogopa Allaah kwa kweli ni wenye elimu"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa maana ya Qur'an 96:1–5, elimu huanza na nini?",
+         "options": [
+          "Kupata mali nyingi",
+          "Kusoma kwa jina la Mola wako",
+          "Kusafiri mbali"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa mujibu wa maana ya Qur'an 35:28, ni watu gani wanaomwogopa Allaah kwa kweli?",
+         "options": [
+          "Wenye mali nyingi",
+          "Wakaaji wa mjini",
+          "Wanachuoni, yaani wenye elimu"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Aya za elimu: swali la haraka",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -398,7 +557,29 @@
         "Jambo lisilo na maana"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Adabu ni nini?",
+         "options": [
+          "Mali nyingi",
+          "Kasi ya kutembea",
+          "Tabia njema"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Elimu ni nini kwa maneno rahisi?",
+         "options": [
+          "Maarifa",
+          "Mali",
+          "Kasi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -411,10 +592,44 @@
         "Kuandika vitabu vingi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwenye elimu ni nani?",
+         "options": [
+          "Mtu aliyeelimika",
+          "Mtu asiyesoma",
+          "Mtu mwenye nguvu nyingi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Neno linalomaanisha mahali ambapo jambo linaanzia ni lipi?",
+         "options": [
+          "Adabu",
+          "Chanzo",
+          "Elimu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maneno mapya: chanzo na kutenda",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -492,10 +707,41 @@
         "Mola wetu, Allaah (S.W)"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa Qur'an, ni nani aliyemfundisha mwanadamu asiyoyajua?",
+         "options": [
+          "Walimu wa shule",
+          "Mola wako, Mkarimu kuliko wote",
+          "Wanachuoni wa zamani"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Nabii Adam (A.S) alifundishwa majina ya vitu vyote na nani?",
+         "options": [
+          "Mtume Muhammad (S.A.W)",
+          "Wazazi wake",
+          "Allaah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Chanzo cha elimu zote",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -564,10 +810,41 @@
         "Jambo la kufanya wakati wa likizo tu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kutafuta elimu ni jambo la lazima kwa nani?",
+         "options": [
+          "Kwa wanaume tu",
+          "Kwa walimu tu",
+          "Kwa kila Muislamu, mwanamume na mwanamke"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema elimu ni faradhi ya aina gani katika Uislamu?",
+         "options": [
+          "Jambo la hiari",
+          "Faradhi ya kwanza",
+          "Faradhi ya mwisho"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kutafuta elimu kwa Muislamu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -647,10 +924,39 @@
         "Uongo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kutafuta elimu ni faradhi kwa kila Muislamu.",
+         "options": [
+          "Uongo",
+          "Kweli"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kutafuta elimu ni kwa wanaume tu.",
+         "options": [
+          "Uongo",
+          "Kweli"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kweli au uongo: elimu ya dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -701,7 +1007,29 @@
         "Kupata vyeti ili kupata kazi tu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Elimu kwa mtazamo wa Uislamu ni nini?",
+         "options": [
+          "Kupata mali nyingi tu",
+          "Kujua mambo mengi bila kutenda",
+          "Ufahamu wa ukweli wa jambo unaomwongoza mtu kwa Allaah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni maelezo yapi sahihi kuhusu elimu?",
+         "options": [
+          "Elimu bora huongoza kwa Allaah (S.W) na maisha mema",
+          "Elimu huisha mtu akipata cheti",
+          "Elimu haihusiani na matendo"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C9-2",
@@ -714,10 +1042,44 @@
         "Huacha kujifunza na hana adabu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sifa mbili zipi za mtu aliyeelimika?",
+         "options": [
+          "Hujivuna na hapendi kusoma",
+          "Hunyenyekea na huinuliwa daraja na Allaah (S.W)",
+          "Hajali wengine na hasaidii mtu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Taja sifa mbili za mtu aliyeelimika.",
+         "options": [
+          "Hujisifu na huacha kusoma",
+          "Haheshimu wengine na ana kiburi",
+          "Hana kiburi na hutenda kwa elimu yake"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Swali la mtindo wa mtihani wa taifa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -770,7 +1132,29 @@
         "Kujisifu mbele ya wenzake"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kisa: Amina huwaheshimu walimu wake. Lakini akipata alama nzuri, huwadharau wenzake. Ni kitendo kipi cha Amina kinaendana na elimu?",
+         "options": [
+          "Kuwadharau wenzake",
+          "Kuwaheshimu walimu wake",
+          "Kujivunia alama zake"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kisa: Juma husema ukweli kwenye mtihani. Lakini akikasirika, huwatukana wenzake. Ni kitendo kipi cha Juma kinaendana na elimu?",
+         "options": [
+          "Kuwatukana wenzake",
+          "Kukasirika haraka",
+          "Kusema ukweli kwenye mtihani"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-2",
@@ -783,10 +1167,44 @@
         "Kumcheka mwenzake na kujisifu"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Katika kisa cha Amina, ni kitendo kipi hakiendani na elimu?",
+         "options": [
+          "Kuwadharau wenzake akipata alama nzuri",
+          "Kuwaheshimu walimu wake",
+          "Kuhudhuria darasani"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Katika kisa cha Juma, ni kitendo kipi hakiendani na elimu?",
+         "options": [
+          "Kusema ukweli kwenye mtihani",
+          "Kuwatukana wenzake akikasirika",
+          "Kuhudhuria darasani"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kisa cha Hamisi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -848,6 +1266,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mzunguko wa kwanza: matendo ya elimu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Nyumbani, mwanafunzi mwenye elimu atatenda…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Shuleni, mwanafunzi mwenye elimu atatenda…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Msikitini, mwanafunzi mwenye elimu atatenda…",
+        "m": "Jibu lolote la kufikiri linakubalika. Mifano: nyumbani, kuwaheshimu wazazi na kusaidia kazi; shuleni, kusoma kwa bidii na kuwa mkweli katika mtihani."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -919,6 +1358,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la tathmini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Maana ya elimu kwa mtazamo wa Uislamu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Chanzo cha elimu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sifa mbili za mtu aliyeelimika ni…",
+        "m": "Elimu ni ufahamu wa ukweli wa jambo. Chanzo chake ni Allaah (S.W), aliyemfundisha mwanadamu asiyoyajua. Sifa mbili: humwogopa Allaah (S.W) na hutenda kwa elimu yake."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1044,6 +1504,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Jibu Swali Kuu la Tathmini: maana ya elimu, chanzo chake, sifa mbili za mtu aliyeelimika, na kitendo kimoja kinacholingana na elimu.",
+        "m": "Elimu ni ufahamu wa ukweli wa jambo unaomwongoza mtu kumjua Allaah (S.W) na kutenda mema. Chanzo chake ni Allaah (S.W). Sifa mbili: humwogopa Allaah (S.W) na hutenda kwa elimu yake. Kitendo kimoja: kuwaheshimu wazazi nyumbani."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1109,6 +1592,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini aya ya kwanza kuteremshwa ilikuwa Soma? Jibu kwa sentensi moja.",
+        "m": "Jibu lolote la kufikiri, kwa maneno ya mwanafunzi mwenyewe. Mfano: elimu ndiyo njia ya kumjua Allaah (S.W) na kuongoza maisha."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

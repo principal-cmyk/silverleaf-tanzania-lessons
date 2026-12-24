@@ -81,6 +81,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A bad side of phones",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -143,6 +152,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your family and the phone",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing my family does with a phone",
+        "m": "Any sensible answer: call, mobile money, news, learning, music."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -239,6 +259,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: the ICT poem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write one line from the poem that you marked, in quotation marks",
+        "m": "Any line that the student marked from the poem."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -365,6 +402,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The video: the web and the internet",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -444,6 +496,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The topic of the poem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -542,6 +603,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two of the five words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -634,6 +707,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -698,6 +780,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "More benefits or more risks?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your answer in two sentences, with one quoted line",
+        "m": "A clear opinion, a line from the poem in quotation marks, and an explanation."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -757,6 +850,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A benefit and a risk near you",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A benefit of ICT in my community",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A risk of ICT in my community",
+        "m": "For example: people receive fake messages asking for money."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -831,6 +940,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Using the words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Your own sentence with the word “woe”",
+        "m": "Losing his phone brought him woe."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -893,6 +1016,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: good, bad or both?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Does the poet think ICT is good, bad or both? Say why.",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The line from the poem that you used, in quotation marks",
+        "m": "The poet thinks ICT is both good and bad. A quoted line, such as one about quick knowledge or loss of privacy, with an explanation in your own words."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -942,6 +1081,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1057,6 +1205,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Good, bad or both? Use one line from the poem",
+        "m": "A clear view, such as both, and a line from the poem in quotation marks."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1104,6 +1275,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What good and bad things does ICT bring?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": ""
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

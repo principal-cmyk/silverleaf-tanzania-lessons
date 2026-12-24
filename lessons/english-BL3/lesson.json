@@ -137,6 +137,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Strength and challenge of the example class",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -203,6 +215,18 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your own strength and challenge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -259,6 +283,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How is your page going?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -337,6 +370,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why did one error happen?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -444,6 +486,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Label the first line of the paragraph",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -526,6 +577,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "After you find the error, what is the next step?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -621,6 +681,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which English word means mrejesho?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The English word",
+        "m": "Feedback"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -708,6 +779,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which label fits this sentence?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -764,6 +844,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How many errors are in red?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Number of errors",
+        "m": "7 errors"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -834,6 +925,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How did Round two go?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -902,6 +1002,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which target is a good target?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -972,6 +1081,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: your error type and your target",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "My Term One target, with evidence",
+        "m": "For example: My target is to use the correct verb form after he, she and it, because I wrote He have two brothers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1085,6 +1208,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Your Term One target, with evidence",
+        "m": "For example: My target is to use capital letters correctly, because I lost marks for capitals in Section D."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1153,6 +1299,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Is your target on a card?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1236,6 +1391,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What do your results tell you?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "For example: My results show my strength and my challenge. I will improve by correcting my errors, labelling them C, G or V, and working on my target."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

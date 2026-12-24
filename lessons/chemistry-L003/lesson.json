@@ -69,6 +69,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Four items, four chemists",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why would four different chemists study a plastic bottle, an iron nail, a pressure cooker and a blood test form?",
+        "m": "Each one is a different part of chemistry: the bottle is made of carbon compounds, the nail is a metal, the pressure cooker is about speed and energy, and a blood test finds out what is in a sample and how much."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -136,10 +147,41 @@
         "The pressure cooker"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one is made of carbon compounds?",
+         "options": [
+          "A steel pot",
+          "A gold ring",
+          "A plastic bucket"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these contains carbon compounds?",
+         "options": [
+          "Cooking oil",
+          "Table salt",
+          "An iron sheet"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which item is made of carbon compounds?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -335,6 +377,36 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Sort the eight activity cards",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -394,7 +466,31 @@
         "Inorganic chemistry"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch does refining gold from Geita ore belong to?",
+         "options": [
+          "Analytical chemistry",
+          "Inorganic chemistry",
+          "Organic chemistry",
+          "Physical chemistry"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch does making plastic buckets belong to?",
+         "options": [
+          "Physical chemistry",
+          "Analytical chemistry",
+          "Inorganic chemistry",
+          "Organic chemistry"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -406,6 +502,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where does the borehole test belong?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why?",
+        "m": "It finds out what is in the water, and how much."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -488,7 +598,20 @@
         "Seven"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Besides organic, inorganic, physical and analytical chemistry, how many other areas does the list on page 2 name?",
+         "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -501,7 +624,19 @@
         "Chemical engineering"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, biochemistry is about",
+         "options": [
+          "Improving production",
+          "The chemical processes in living things",
+          "Instruments for measuring"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -514,7 +649,19 @@
         "Biochemistry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, chemical engineering is about",
+         "options": [
+          "Carbon compounds",
+          "Living things",
+          "Designing and improving how products are made"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-4",
@@ -526,6 +673,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: the areas of chemistry",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "In your own words: what does the book say that one of today’s four branches deals with?",
+        "m": "Any one branch, briefly. For example: analytical chemistry is about the instruments and methods used to find out what a sample contains and how much; organic chemistry is about organic compounds; inorganic chemistry is about inorganic compounds."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -603,10 +770,41 @@
         "The higher pressure raises the temperature"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Pressure goes up: what happens to temperature?",
+         "options": [
+          "The temperature goes up",
+          "The temperature goes down",
+          "The temperature stays the same"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Why do cooks use a pressure cooker?",
+         "options": [
+          "It makes the water heavier",
+          "It cooks food in less time",
+          "It keeps the food cold"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why does food cook faster in a pressure cooker?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -704,7 +902,31 @@
         "Analytical chemistry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Making fertiliser salts, such as ammonium sulfate, belongs to",
+         "options": [
+          "Analytical chemistry",
+          "Organic chemistry",
+          "Physical chemistry",
+          "Inorganic chemistry"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Measuring the amount of fluoride in toothpaste belongs to",
+         "options": [
+          "Inorganic chemistry",
+          "Analytical chemistry",
+          "Physical chemistry",
+          "Organic chemistry"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -717,6 +939,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Use the sentence frame",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "because",
+        "m": "it is about the speed of a change."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -785,10 +1021,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Plastics are made from carbon compounds, so they belong to organic chemistry.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Physical chemistry is just another name for physics.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Does organic mean no fertiliser?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -836,7 +1101,20 @@
         "Analytical chemistry"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(i) Making cooking oil from sunflower seeds",
+         "options": [
+          "Organic chemistry",
+          "Inorganic chemistry",
+          "Physical chemistry",
+          "Analytical chemistry"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C9-2",
@@ -851,7 +1129,20 @@
         "Analytical chemistry"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(ii) Making iron sheets from iron ore",
+         "options": [
+          "Organic chemistry",
+          "Inorganic chemistry",
+          "Physical chemistry",
+          "Analytical chemistry"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C9-3",
@@ -865,7 +1156,20 @@
         "Analytical chemistry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iii) Measuring how much lead is in a sample of paint",
+         "options": [
+          "Organic chemistry",
+          "Inorganic chemistry",
+          "Physical chemistry",
+          "Analytical chemistry"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C9-4",
@@ -879,10 +1183,41 @@
         "Analytical chemistry"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iv) Studying how heat changes the speed of a reaction",
+         "options": [
+          "Organic chemistry",
+          "Inorganic chemistry",
+          "Physical chemistry",
+          "Analytical chemistry"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Name the branch for each job",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -954,10 +1289,42 @@
         "Inorganic chemistry"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Which branch studies what is in your tap water, and how much?",
+         "options": [
+          "Physical chemistry",
+          "Inorganic chemistry",
+          "Analytical chemistry",
+          "Organic chemistry"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: three questions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. One example from your home of organic chemistry",
+        "m": "Any carbon-based product, for example cooking oil, kerosene, sugar, plastic or soap."
+       },
+       {
+        "k": "text",
+        "l": "2. One example from your home of inorganic chemistry",
+        "m": "For example salt, iron sheets, cement or an aluminium pot."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1030,6 +1397,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Analytical chemistry box",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Meaning of analytical chemistry",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One example",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One career that uses it",
+        "m": "It finds out what is in a sample and how much. For example, testing borehole water or blood. A career: laboratory technician or quality-control chemist."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1092,7 +1480,20 @@
         "Organic chemistry"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch would a chemist refining gold from its ore use most?",
+         "options": [
+          "Organic chemistry",
+          "Inorganic chemistry",
+          "Analytical chemistry",
+          "Physical chemistry"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C12-2",
@@ -1104,6 +1505,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch for the malaria medicine?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why?",
+        "m": "Medicines are carbon compounds. (Analytical chemistry helps too, to test that the medicine is pure.)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1167,6 +1582,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: Lake Victoria",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Explain your choice",
+        "m": "Analytical chemistry, because the laboratory is finding out whether lead is present in the lake water and how much of it there is, using instruments and methods to identify and measure substances."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1224,6 +1653,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1356,6 +1794,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1401,6 +1860,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do chemists divide chemistry?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How do chemists divide their huge subject into smaller parts?",
+        "m": "Chemists divide chemistry into organic, inorganic, physical and analytical chemistry. Each one studies a different part of matter."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -93,6 +93,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Check the shop receipt",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Correct total, in shillings",
+        "m": "17,500 shillings (6,000 + 7,500 + 3,000 + 1,000)"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "By how many shillings is his total too high?",
+        "m": "500 shillings"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -199,6 +218,32 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two family budgets",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Card 1: income 120,000; food 60,000, transport 20,000, rent 17,500. Savings each week?",
+        "m": "TZS 22,500 (120,000 − 97,500)"
+       },
+       {
+        "k": "text",
+        "l": "Card 1: weeks to save the school fee of 90,000",
+        "m": "4 weeks (90,000 ÷ 22,500)"
+       },
+       {
+        "k": "text",
+        "l": "Card 2: income 80,000; food 45,000, transport 15,000, other 12,000. Savings each week?",
+        "m": "TZS 8,000 (80,000 − 72,000)"
+       },
+       {
+        "k": "text",
+        "l": "Card 2: weeks to save for the bicycle of 160,000",
+        "m": "20 weeks (160,000 ÷ 8,000)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -360,6 +405,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: why is Mathematics important?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Using Mathematics in daily life improves problem solving, … thinking and time management",
+        "m": "critical"
+       },
+       {
+        "k": "text",
+        "l": "A budget is checked so that it matches the … collected",
+        "m": "funds"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Time management is a key to success for …",
+        "m": "everyone"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -558,6 +627,31 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: a man who loves Maths",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "You earn £9 an hour and get a 5% pay rise. What is your new pay, in pounds?",
+        "m": "£9.45"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Name one job he did before he became a maths teacher",
+        "m": "financial markets trader, or chartered accountant"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -648,6 +742,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "3 soaps for TZS 2,400, or 1 soap for TZS 850?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Price of one soap in the 3-soap offer, in shillings",
+        "m": "TZS 800 (2,400 ÷ 3)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -722,6 +830,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The dose for a 40 kg patient",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The dose in ml (5 ml for every 10 kg)",
+        "m": "20 ml (40 ÷ 10 = 4, then 4 × 5)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -792,6 +911,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“2 kg for TZS 6,400 is cheaper than 1 kg for TZS 3,100”",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Price of 1 kg in the 2 kg pack, in shillings",
+        "m": "TZS 3,200 (6,400 ÷ 2)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -869,6 +1002,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A family earns TZS 350,000 and spends TZS 287,500",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Savings, in shillings",
+        "m": "TZS 62,500"
+       },
+       {
+        "k": "text",
+        "l": "Percentage of income saved (one decimal place)",
+        "m": "17.9% (62,500 ÷ 350,000 × 100)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -976,6 +1125,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: a career for each skill",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1060,6 +1227,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is the cheapest item always the best buy?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1143,6 +1322,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Mama Zawadi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "She earns TZS 150,000 a week. How does Mathematics help her decide whether she can save TZS 600,000?",
+        "m": "She compares income, spending and saving. 600,000 ÷ 150,000 = 4 weeks of all her earnings, but she cannot save everything."
+       },
+       {
+        "k": "text",
+        "l": "Choose an amount she could save each week. How many weeks would she need? Show your working.",
+        "m": "For example, if she saves TZS 50,000 a week: 600,000 ÷ 50,000 = 12 weeks."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1234,6 +1429,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1322,6 +1526,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 1 to 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Two ways you used Mathematics this morning",
+        "m": "Two real ones, such as telling the time and counting the bus fare."
+       },
+       {
+        "k": "text",
+        "l": "2. Savings, in shillings",
+        "m": "TZS 12,200"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Price of 1 litre in the 2 L offer, in shillings",
+        "m": "TZS 1,800"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1384,6 +1612,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 4 and 5: cloth and a bicycle",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "4. Metres of cloth for 8 shirts",
+        "m": "20 m (2.5 × 8)"
+       },
+       {
+        "k": "text",
+        "l": "5. Weeks Juma needs to save for the bicycle",
+        "m": "24 weeks (180,000 ÷ 7,500)"
+       },
+       {
+        "k": "text",
+        "l": "5. Weeks saved if he saves TZS 1,500 more each week",
+        "m": "4 weeks (20 instead of 24)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1481,6 +1730,38 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. State three daily-life uses of Mathematics.",
+        "m": "For example, buying food, telling the time and measuring cloth."
+       },
+       {
+        "k": "text",
+        "l": "2. Income TZS 80,000; expenditure TZS 65,500. Savings, in shillings",
+        "m": "TZS 14,500"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Name a career and one maths task it uses.",
+        "m": "For example, a nurse works out a dose; a tailor measures cloth."
+       },
+       {
+        "k": "text",
+        "l": "5. Mama Zawadi saves TZS 45,000 a week. How much will she have after 12 weeks?",
+        "m": "TZS 540,000 (12 × 45,000)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1532,6 +1813,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How would your family’s day be different without Mathematics?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "For example, we could not check our change, plan our savings or choose the better buy."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

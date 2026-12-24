@@ -72,6 +72,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which subject is the weather report part of?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -125,6 +134,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Total rainfall for the three days",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Total rainfall in millimetres",
+        "m": "20 mm, because 12 + 0 + 8 = 20"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -218,6 +238,37 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Five tasks from five subjects",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Geography: length of the real road, in km",
+        "m": "20 km (4 × 5)"
+       },
+       {
+        "k": "text",
+        "l": "Physics: speed, in km/h",
+        "m": "20 km/h (30 ÷ 1.5)"
+       },
+       {
+        "k": "text",
+        "l": "Business: profit, in shillings",
+        "m": "TZS 2,000 (12,000 − 10,000)"
+       },
+       {
+        "k": "text",
+        "l": "Biology: mean number of leaves",
+        "m": "8 leaves (24 ÷ 3)"
+       },
+       {
+        "k": "text",
+        "l": "Agriculture: area of the seed bed, in square metres",
+        "m": "4.5 m² (3 × 1.5)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -388,6 +439,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what do pages 3 and 4 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "If the buying price is higher than the selling price, the business makes a",
+        "m": "loss"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The book calls a sentence of how many words average?",
+        "m": "20 words"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -534,6 +607,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: why do bees use this shape?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do bees make their cells from? (one word)",
+        "m": "wax"
+       },
+       {
+        "k": "text",
+        "l": "How many ounces of honey must a bee eat to make 1 ounce of it?",
+        "m": "8 ounces"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -656,6 +751,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The real distance for 7 cm",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Real distance, in km (1 cm : 5 km)",
+        "m": "35 km"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -743,6 +849,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“A 6 cm road on this map is 6 km long.”",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The real length of the road, in km",
+        "m": "30 km (6 × 5)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -819,6 +939,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A bus covers 180 km in 3 hours",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Average speed (number)",
+        "m": "60"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -929,6 +1063,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: name the subject",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1012,6 +1164,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Does History use Mathematics?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How many years are there from 1961 to 1964?",
+        "m": "3 years"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1101,6 +1267,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): three subjects",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Name three other subjects. How does Mathematics help in each?",
+        "m": "For example, Physics: speed = distance ÷ time. Geography: map scales and graphs of rainfall. Biology and Chemistry: percentages, measuring and recording data."
+       },
+       {
+        "k": "text",
+        "l": "One example calculation, with its unit",
+        "m": "For example, 100 m in 20 s gives a speed of 5 m/s."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1175,6 +1357,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1254,6 +1445,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 1 to 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Speed for 200 km in 4 hours, in km/h",
+        "m": "50 km/h"
+       },
+       {
+        "k": "text",
+        "l": "3. Real length for 6.5 cm at 1 cm : 2 km, in km",
+        "m": "13 km"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1331,6 +1541,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 4 and 5: profit and maize",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "4. Profit, in shillings",
+        "m": "TZS 2,000"
+       },
+       {
+        "k": "text",
+        "l": "4. Profit as a percentage of the cost",
+        "m": "25%, because 2,000 out of 8,000 is one quarter"
+       },
+       {
+        "k": "text",
+        "l": "5. How many cobs?",
+        "m": "200 cobs (4 × 25 × 2)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1437,6 +1671,36 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. List three subjects that use Mathematics.",
+        "m": "any three, for example Physics, Geography and Business Studies"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Speed of a cyclist: 30 km in 2 hours (number)",
+        "m": "15"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Another subject: two pieces of evidence that it uses Mathematics (with page or topic)",
+        "m": "Two real examples, each with its page or topic, such as Geography, page 15: map scale (multiplication)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1485,6 +1749,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why do other subjects need Mathematics?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Mathematics is the tool every subject shares: it helps to measure, calculate and compare, and every answer needs its unit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

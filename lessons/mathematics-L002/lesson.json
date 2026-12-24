@@ -236,6 +236,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the cards: which branch?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -370,6 +388,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does page 2 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The symbols or letters used in algebra are called",
+        "m": "variables"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -459,6 +494,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Work out three sums",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "345 × 12",
+        "m": "4,140"
+       },
+       {
+        "k": "text",
+        "l": "1,250 + 3,780",
+        "m": "5,030"
+       },
+       {
+        "k": "text",
+        "l": "9,000 ÷ 6",
+        "m": "1,500"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -508,6 +564,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Find x in x + 9 = 20",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "x is",
+        "m": "x = 11"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -609,6 +676,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: what did Rob say about algebra?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "A statement that two things are equal is called (one word)",
+        "m": "an equation"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -665,6 +752,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The perimeter of the floor",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Perimeter in metres",
+        "m": "32 m"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -731,6 +829,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Before the mean: total and count",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The total of 12, 15, 18 and 15",
+        "m": "60"
+       },
+       {
+        "k": "text",
+        "l": "Divide the total by",
+        "m": "4, because there are four numbers"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -821,6 +935,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch: the mean height?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -929,6 +1052,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“Any problem with numbers is arithmetic.”",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1028,6 +1160,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The garden fence: cost and branches",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Perimeter of the garden, in metres",
+        "m": "48 m"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Cost of the fence, in shillings",
+        "m": "TZS 120,000, because 48 × 2,500 = 120,000"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1151,6 +1305,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: name the branch",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1235,6 +1410,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A square with perimeter 36 cm",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Length of one side, in cm",
+        "m": "9 cm, because 36 ÷ 4 = 9"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1321,6 +1510,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Baraka’s shamba",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which branches does he need, and for which steps? Show every step.",
+        "m": "Geometry for the perimeter: 2 × (20 + 15) = 70 m. Arithmetic for the cost: 70 × 1,500 = TZS 105,000."
+       },
+       {
+        "k": "text",
+        "l": "The total cost of the wire, in shillings",
+        "m": "TZS 105,000"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1399,6 +1604,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1500,6 +1714,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 1 to 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. The value of m",
+        "m": "m = 9"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1589,6 +1823,33 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 4 and 5: marks and tiles",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. The mean mark",
+        "m": "15, because 60 ÷ 4 = 15"
+       },
+       {
+        "k": "text",
+        "l": "5. Area of the floor, in square metres",
+        "m": "63 m² (geometry)"
+       },
+       {
+        "k": "text",
+        "l": "5. Cost of the tiles, in shillings",
+        "m": "TZS 1,575,000 (arithmetic)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1685,6 +1946,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Name four branches of Mathematics.",
+        "m": "any four of arithmetic, algebra, geometry, statistics, trigonometry, calculus"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Your own example of a problem about shape or size, at home or school",
+        "m": "Any problem about shape, size, angle or position, such as the area of a classroom floor."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1729,6 +2015,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why does Mathematics have branches?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why is Mathematics divided into branches, and how do they work together?",
+        "m": "Each branch studies its own kind of problem. Real problems often need more than one branch, such as geometry for a perimeter and then arithmetic for a cost."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

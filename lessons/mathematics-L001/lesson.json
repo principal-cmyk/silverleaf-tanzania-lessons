@@ -74,6 +74,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What do a kanga and a bus timetable have in common?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -134,6 +143,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What time does the next bus leave, after 6:45?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Next time",
+        "m": "7:00, because 6:45 + 15 minutes = 7:00"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -229,6 +249,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Bottle tops: 3, 5, 7. What comes next, and what is the rule?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Tops in the next two rows (two numbers)",
+        "m": "9 and 11"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -285,6 +319,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "1 kg of rice costs 2,800 shillings. How much do 5 kg cost?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Price in shillings",
+        "m": "14,000 shillings, because 2,800 × 5 = 14,000"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -332,6 +377,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does the sign < mean?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -468,6 +522,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does page 1 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Name one device on the page that is made using Mathematics",
+        "m": "mobile phones, computers, television sets or satellites"
+       },
+       {
+        "k": "text",
+        "l": "Why is Mathematics called a language of science?",
+        "m": "Its reasoning helps us understand and predict nature."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -578,6 +654,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Say the symbols in words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -704,6 +792,28 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: what did Eddie Woo show you?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "What do mathematicians call these shapes? (one word)",
+        "m": "fractals"
+       },
+       {
+        "k": "text",
+        "l": "Name one more place where you can see these shapes",
+        "m": "lightning, blood vessels, broccoli, fern leaves or clouds"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -790,6 +900,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the next term of 2, 6, 18, 54?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Next term",
+        "m": "162"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -869,6 +993,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "“A pattern must always add the same number.” True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -957,6 +1090,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Write the next two terms and the rule: 3, 6, 12, 24",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The next two terms",
+        "m": "48 and 96"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1066,6 +1213,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Read the symbols in words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why is Mathematics a language? Use two symbols.",
+        "m": "Its symbols stand for ideas, like words in a language. For example, + means add, and < means is less than."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1166,6 +1333,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "1, 1, 2, 3, 5, 8: what comes next?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Next number",
+        "m": "13, because 5 + 8 = 13"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1249,6 +1430,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): the daladala from Mwenge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is the pattern, and how does Mathematics help a passenger?",
+        "m": "The daladalas leave at 6:00, 6:15, 6:30, 6:45 and so on: add 15 minutes each time. Mathematics finds the pattern and uses it to predict and plan."
+       },
+       {
+        "k": "text",
+        "l": "You arrive at 6:20. How many minutes do you wait?",
+        "m": "10 minutes, for the 6:30 daladala"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1354,6 +1551,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1439,6 +1645,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 1 and 2: continue the patterns",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. 10, 20, 30, … (the next two terms)",
+        "m": "40 and 50"
+       },
+       {
+        "k": "text",
+        "l": "2. 1, 4, 9, 16, … (the next term)",
+        "m": "25"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1494,6 +1719,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 3 and 4: words and symbols",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "3. In symbols: seven more than a number is fifteen",
+        "m": "n + 7 = 15"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1542,6 +1781,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Practice 5: Neema arrives at 7:10. How long does she wait?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "When does the next daladala leave?",
+        "m": "7:15 a.m."
+       },
+       {
+        "k": "text",
+        "l": "How many minutes does she wait?",
+        "m": "5 minutes"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1645,6 +1900,38 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Define Mathematics in one sentence.",
+        "m": "Mathematics is the science of numbers, quantity, shape, pattern and the relations between them."
+       },
+       {
+        "k": "text",
+        "l": "2. Continue 3, 7, 11, 15, … (the next two terms)",
+        "m": "19 and 23"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. In symbols: a number doubled is twenty",
+        "m": "2n = 20 (any letter)"
+       },
+       {
+        "k": "text",
+        "l": "5. “Mathematics is only about numbers.” Agree or disagree? Give two pieces of evidence.",
+        "m": "Disagree. It also studies shapes (such as a triangle on a roof), patterns (such as 3, 7, 11, 15) and relations (such as more than and less than)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1707,6 +1994,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is Mathematics, and where do we see it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Mathematics helps us see patterns and relationships, and symbols are its language. We see it in a kanga, a timetable, the market and the classroom."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

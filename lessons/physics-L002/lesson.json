@@ -71,6 +71,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One scientist or three?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Would one scientist study a solar panel, a telescope and a crane in the same way? Say why, or why not.",
+        "m": "Probably not. Each one is about something different: the solar panel is about electricity, the telescope is about light, and the crane is about forces."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -139,6 +150,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The solar panel",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A solar panel belongs to the branch of ...",
+        "m": "Electricity and magnetism (with light)."
+       },
+       {
+        "k": "text",
+        "l": "... because it ...",
+        "m": "it makes a current from sunlight."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -283,6 +310,30 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Match the six examples",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -356,7 +407,35 @@
         "Light (optics)"
        ],
        "a": 5,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which branch studies forces?",
+         "options": [
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound",
+          "Atomic (nuclear) physics",
+          "Mechanics",
+          "Heat"
+         ],
+         "a": 4,
+         "context": ""
+        },
+        {
+         "prompt": "1. Which branch studies the tiny particles inside atoms?",
+         "options": [
+          "Atomic (nuclear) physics",
+          "Waves and sound",
+          "Mechanics",
+          "Light (optics)",
+          "Heat",
+          "Electricity and magnetism"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -372,7 +451,35 @@
         "Electricity and magnetism"
        ],
        "a": 5,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Which branch studies temperature?",
+         "options": [
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Heat",
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "2. Which branch studies magnets?",
+         "options": [
+          "Light (optics)",
+          "Atomic (nuclear) physics",
+          "Electricity and magnetism",
+          "Heat",
+          "Waves and sound",
+          "Mechanics"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -388,10 +495,53 @@
         "Mechanics"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Which branch studies vibrations?",
+         "options": [
+          "Heat",
+          "Mechanics",
+          "Light (optics)",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Atomic (nuclear) physics"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "3. Which branch studies mirrors?",
+         "options": [
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound",
+          "Atomic (nuclear) physics",
+          "Mechanics",
+          "Heat"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch studies each one?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -472,7 +622,31 @@
         "Nine"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, how many types of light source are there?",
+         "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "According to the book, what is the main natural source of light?",
+         "options": [
+          "The Moon",
+          "A candle",
+          "Lightning",
+          "The Sun"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -486,7 +660,31 @@
         "Mechanics"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch does the book connect with television, mobile phones and computers?",
+         "options": [
+          "Mechanics",
+          "Electronics",
+          "Heat",
+          "Astronomy"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which branch does the book say studies the Earth and its surroundings, inside and out?",
+         "options": [
+          "Geophysics",
+          "Astronomy",
+          "Electronics",
+          "Light"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -499,10 +697,47 @@
         "circuits made of diodes, transistors and similar parts"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, electromagnetism deals with ...",
+         "options": [
+          "the particles that make up the atom",
+          "the physical properties of the Earth",
+          "how electric and magnetic fields act on each other"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "According to the book, heat can be transferred by ...",
+         "options": [
+          "reflection, refraction or dispersion",
+          "vibration, pressure or friction",
+          "conduction, convection or radiation"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: the branches of Physics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -712,7 +947,35 @@
         "Mechanics"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A school bell belongs to the branch of ...",
+         "options": [
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Heat",
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound"
+         ],
+         "a": 5,
+         "context": ""
+        },
+        {
+         "prompt": "A wheelbarrow belongs to the branch of ...",
+         "options": [
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Light (optics)"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C6-2",
@@ -726,10 +989,44 @@
         "pushes and pulls things with a strong force"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "... because it ...",
+         "context": "A school bell",
+         "options": [
+          "gives out radiation that we cannot see",
+          "vibrates, and the vibrations make sound",
+          "bends light so that we can see better"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "... because it ...",
+         "context": "A wheelbarrow",
+         "options": [
+          "makes an electric current in a long wire",
+          "gives out heat to keep the load warm",
+          "moves a load when we push it with a force"
+         ],
+         "a": 2
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "X-rays in hospital",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -804,7 +1101,27 @@
         "I disagree"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Do you agree? An electric fan uses only one branch of Physics.",
+         "options": [
+          "I agree",
+          "I disagree"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Do you agree? A mobile phone uses more than one branch of Physics.",
+         "options": [
+          "I agree",
+          "I disagree"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C7-2",
@@ -817,10 +1134,44 @@
         "Branches of Physics cannot be mixed in one device"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why?",
+         "options": [
+          "It uses electricity in the motor, and mechanics to turn the blades",
+          "It only makes a sound, so it uses waves and sound alone",
+          "It only keeps us cool, so it uses the branch of heat alone"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Why?",
+         "options": [
+          "It uses electricity, light from its screen, and sound from its speaker",
+          "It only gives out heat, so it uses the branch of heat alone",
+          "It only stores information, so it does not use any Physics"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "One branch only?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -874,7 +1225,31 @@
         "An X-ray machine"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(i) Choose an application of waves and sound",
+         "options": [
+          "A mirror",
+          "A crane",
+          "A guitar",
+          "A thermometer"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(i) Choose an application of light (optics)",
+         "options": [
+          "A football",
+          "A fridge magnet",
+          "A camera",
+          "A thermos flask"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -888,7 +1263,31 @@
         "A compass"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(ii) Choose an application of atomic (nuclear) physics",
+         "options": [
+          "A drum",
+          "A nuclear power station",
+          "A seesaw",
+          "A charcoal stove"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(ii) Choose an application of electricity and magnetism",
+         "options": [
+          "A drum",
+          "A thermometer",
+          "A fridge magnet",
+          "A bicycle"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-3",
@@ -902,7 +1301,31 @@
         "A thermos flask"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iii) Choose an application of mechanics",
+         "options": [
+          "A guitar",
+          "A magnifying glass",
+          "A thermometer",
+          "A wheelbarrow"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "(iii) Choose an application of heat",
+         "options": [
+          "A school bell",
+          "A thermometer",
+          "A camera",
+          "A crane"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-4",
@@ -916,10 +1339,52 @@
         "A crane"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iv) Choose an application of heat",
+         "options": [
+          "A charcoal stove",
+          "A mirror",
+          "A seesaw",
+          "A fridge magnet"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(iv) Choose an application of mechanics",
+         "options": [
+          "A mirror",
+          "A school bell",
+          "A thermos flask",
+          "A crane"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Branches and applications",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1017,7 +1482,35 @@
         "Light (optics)"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. A seesaw",
+         "context": "Round one: five more devices",
+         "options": [
+          "Heat",
+          "Mechanics",
+          "Light (optics)",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Atomic (nuclear) physics"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "1. Kicking a football",
+         "context": "Round one: five different devices",
+         "options": [
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Heat",
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s12-C9-2",
@@ -1034,7 +1527,35 @@
         "Electricity and magnetism"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A magnifying glass",
+         "context": "Round one: five more devices",
+         "options": [
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Light (optics)"
+         ],
+         "a": 5
+        },
+        {
+         "prompt": "2. A rainbow",
+         "context": "Round one: five different devices",
+         "options": [
+          "Heat",
+          "Mechanics",
+          "Light (optics)",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Atomic (nuclear) physics"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s12-C9-3",
@@ -1051,7 +1572,35 @@
         "Mechanics"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. A charcoal stove",
+         "context": "Round one: five more devices",
+         "options": [
+          "Atomic (nuclear) physics",
+          "Waves and sound",
+          "Mechanics",
+          "Light (optics)",
+          "Heat",
+          "Electricity and magnetism"
+         ],
+         "a": 4
+        },
+        {
+         "prompt": "3. Ice melting in the sun",
+         "context": "Round one: five different devices",
+         "options": [
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Light (optics)"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s12-C9-4",
@@ -1068,7 +1617,35 @@
         "Heat"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. A fridge magnet",
+         "context": "Round one: five more devices",
+         "options": [
+          "Light (optics)",
+          "Atomic (nuclear) physics",
+          "Electricity and magnetism",
+          "Heat",
+          "Waves and sound",
+          "Mechanics"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "4. Lightning in a storm",
+         "context": "Round one: five different devices",
+         "options": [
+          "Atomic (nuclear) physics",
+          "Waves and sound",
+          "Mechanics",
+          "Light (optics)",
+          "Heat",
+          "Electricity and magnetism"
+         ],
+         "a": 5
+        }
+       ]
       },
       {
        "id": "s12-C9-5",
@@ -1085,10 +1662,59 @@
         "Waves and sound"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. A nuclear power station",
+         "context": "Round one: five more devices",
+         "options": [
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound",
+          "Atomic (nuclear) physics",
+          "Mechanics",
+          "Heat"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "5. Radiation from a radioactive material",
+         "options": [
+          "Light (optics)",
+          "Atomic (nuclear) physics",
+          "Electricity and magnetism",
+          "Heat",
+          "Waves and sound",
+          "Mechanics"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: the first five devices",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1135,7 +1761,35 @@
         "Electricity and magnetism"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. A guitar string",
+         "context": "Round one: five more devices",
+         "options": [
+          "Light (optics)",
+          "Atomic (nuclear) physics",
+          "Electricity and magnetism",
+          "Heat",
+          "Waves and sound",
+          "Mechanics"
+         ],
+         "a": 4
+        },
+        {
+         "prompt": "1. A whistle",
+         "context": "Round one: five different devices",
+         "options": [
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound",
+          "Atomic (nuclear) physics",
+          "Mechanics",
+          "Heat"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s13-C10-2",
@@ -1152,7 +1806,35 @@
         "Mechanics"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A camera",
+         "context": "Round one: five more devices",
+         "options": [
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound",
+          "Atomic (nuclear) physics",
+          "Mechanics",
+          "Heat"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "2. A periscope",
+         "context": "Round one: five different devices",
+         "options": [
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Heat",
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound"
+         ],
+         "a": 4
+        }
+       ]
       },
       {
        "id": "s13-C10-3",
@@ -1169,7 +1851,35 @@
         "Heat"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. A wheelbarrow",
+         "context": "Round one: five more devices",
+         "options": [
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Heat",
+          "Electricity and magnetism",
+          "Light (optics)",
+          "Waves and sound"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "3. A bus braking",
+         "context": "Round one: five different devices",
+         "options": [
+          "Heat",
+          "Mechanics",
+          "Light (optics)",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Atomic (nuclear) physics"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C10-4",
@@ -1185,7 +1895,35 @@
         "Waves and sound"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. A hair dryer uses electricity. Which other branch explains the hot air it blows?",
+         "options": [
+          "Heat",
+          "Mechanics",
+          "Light (optics)",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Atomic (nuclear) physics"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "4. An electric cooker plate uses electricity. Which other branch explains why it gets hot?",
+         "options": [
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Light (optics)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-5",
@@ -1201,10 +1939,59 @@
         "Atomic (nuclear) physics"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. A car headlamp uses electricity. Which other branch explains the beam it gives?",
+         "options": [
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Mechanics",
+          "Atomic (nuclear) physics",
+          "Light (optics)"
+         ],
+         "a": 5,
+         "context": ""
+        },
+        {
+         "prompt": "5. A street lamp uses electricity. Which other branch explains the brightness it gives?",
+         "options": [
+          "Atomic (nuclear) physics",
+          "Waves and sound",
+          "Mechanics",
+          "Light (optics)",
+          "Heat",
+          "Electricity and magnetism"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: the other five devices",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1250,7 +2037,31 @@
         "Electricity and light"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which two branches does an electric iron use?",
+         "options": [
+          "Heat and mechanics",
+          "Electricity and heat",
+          "Light and sound",
+          "Electricity and light"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "1. Which two branches does an electric fan use?",
+         "options": [
+          "Electricity and mechanics",
+          "Mechanics and sound",
+          "Electricity and sound",
+          "Heat and light"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C11-2",
@@ -1264,7 +2075,31 @@
         "Heat and mechanics"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Which two branches does a solar panel use?",
+         "options": [
+          "Light and sound",
+          "Electricity and light",
+          "Heat and mechanics",
+          "Electricity and heat"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "2. Which two branches does a loudspeaker use?",
+         "options": [
+          "Heat and light",
+          "Electricity and mechanics",
+          "Electricity and sound",
+          "Mechanics and sound"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C11-3",
@@ -1278,10 +2113,49 @@
         "Heat and mechanics"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Which two branches does a car engine use?",
+         "options": [
+          "Electricity and light",
+          "Electricity and heat",
+          "Heat and mechanics",
+          "Light and sound"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "3. Which two branches does a candle flame use?",
+         "options": [
+          "Mechanics and sound",
+          "Electricity and sound",
+          "Electricity and mechanics",
+          "Heat and light"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round two: two branches",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1348,6 +2222,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: solar water heater",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Name every branch involved, and explain the part each one plays.",
+        "m": "I disagree. Light: sunlight falls on the dark panel and is absorbed. Heat: the absorbed energy heats the water, hot water rises to the tank by convection, and the tank is insulated to keep it hot. So the heater uses at least two branches."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1405,6 +2293,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1526,6 +2423,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1575,6 +2493,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Dividing Physics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Into which parts is Physics divided, and what does each part study?",
+        "m": "Physics is divided into branches: mechanics (forces and motion), heat (temperature and heat transfer), light (how light travels), waves and sound (vibrations and sound), electricity and magnetism (charges, currents and magnets), and atomic physics (atoms and radiation)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

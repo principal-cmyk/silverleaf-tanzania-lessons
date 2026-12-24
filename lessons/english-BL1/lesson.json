@@ -83,6 +83,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In which subjects will you use English?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -149,6 +158,17 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How many subjects on the timetable use English?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Subjects that use English",
+        "m": "6 subjects"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -236,6 +256,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does Show me tell you to do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -336,6 +365,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: the chapter list",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The title of Chapter One",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The chapter you would like to read first",
+        "m": "Any chapter title from the contents page."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -421,6 +466,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "In which stage do you answer the exit ticket?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -480,6 +534,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where do the date and the code go?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -567,6 +630,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which skill do you find hardest?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -663,6 +735,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which sentence is a good goal?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -737,6 +818,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which English word means ushahidi?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -807,6 +897,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Show me: write the word English",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your slate",
+        "m": "English"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -866,6 +967,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Thumbs up or thumbs down?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -914,6 +1024,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Introduce yourself in English",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your name, your primary school and an easy skill",
+        "m": "For example: I am Juma. I went to Uhuru Primary School. Reading is easy for me."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -978,6 +1099,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How is page one going?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1062,6 +1192,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: your tools, and why English matters",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do you need at the start of every English lesson?",
+        "m": "An exercise book, a pen or pencil, a vocabulary notebook, and a dictionary if I have one."
+       },
+       {
+        "k": "text",
+        "l": "Why does English matter in all your Form One subjects?",
+        "m": "English is the medium of instruction in every subject except Kiswahili."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1113,6 +1259,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1230,6 +1385,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One English goal for Term One, with evidence",
+        "m": "For example: My goal is to read English stories every week, because I found reading slow in Standard VII."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1282,6 +1460,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How will you work in Form One English?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "For example: I will follow the five stages, speak English every day and bring my tools to every lesson."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

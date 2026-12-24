@@ -137,6 +137,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "An old mosque in Zanzibar",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Where do we see this old mosque, and what does it remind us about Islam in East Africa?",
+        "m": "Kizimkazi, in Zanzibar. It reminds us that Islam reached the East African coast long ago, and that mosques are places of worship and learning."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -270,7 +281,31 @@
         "Da`wah"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the list of seven topics, which is topic number two?",
+         "options": [
+          "Fiqh",
+          "The Qur’an",
+          "Da`wah",
+          "Sunnah and Hadith"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which topic comes just before Fiqh in the list?",
+         "options": [
+          "Da`wah",
+          "Islam, Shahadah, Salah and the deceased",
+          "Sunnah and Hadith",
+          "The Qur’an"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C2-2",
@@ -284,10 +319,46 @@
         "The history of mankind and the Prophets"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which is topic number three?",
+         "options": [
+          "Knowledge, religion, faith and Tawhid",
+          "Islam, Shahadah, Salah and the deceased",
+          "Sunnah and Hadith",
+          "Fiqh"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which topic comes just after Fiqh?",
+         "options": [
+          "Da`wah",
+          "The Qur’an",
+          "The history of mankind and the Prophets",
+          "Sunnah and Hadith"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The first and the last topic",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -339,7 +410,31 @@
         "Da`wah"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is a Surah we will read?",
+         "options": [
+          "Sunnah",
+          "An-Nas",
+          "Fiqh",
+          "Salah"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Pick the Surah that we will read.",
+         "options": [
+          "Al-Fatihah",
+          "Shahadah",
+          "Hadith",
+          "Salah"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C3-2",
@@ -353,10 +448,46 @@
         "Salah"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hadiths in this subject come from which book?",
+         "options": [
+          "Da`wah",
+          "Al-Fatihah",
+          "Tawhid",
+          "Riyad as-Salihin"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Which book will we read for Hadiths?",
+         "options": [
+          "Al-Ikhlas",
+          "Riyad as-Salihin",
+          "An-Nas",
+          "Tawhid"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A Surah and the Hadith book",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -414,6 +545,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A topic you look forward to",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -471,10 +611,43 @@
         "Turn away and start talking"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A classmate makes a mistake while answering. Which response shows respect?",
+         "options": [
+          "Whisper about the mistake to a neighbour",
+          "Copy the mistake on purpose",
+          "Shout the right answer over the classmate",
+          "Listen kindly, and do not laugh"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is NOT respectful in our class?",
+         "options": [
+          "Listening to the person speaking",
+          "Laughing at a classmate’s answer",
+          "Raising your hand before speaking",
+          "Greeting one another"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A classmate gives a wrong answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -553,6 +726,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The routine to focus on",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -602,10 +784,43 @@
         "Honesty gives you more marks than the other learners"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about cheating in an assessment is true?",
+         "options": [
+          "It is only wrong if the teacher sees it",
+          "It is a moral wrong, and it stops your teacher from helping you",
+          "It is fine when the paper is not for the report",
+          "It shows your teacher what you have really learned"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What does an honest paper show your teacher?",
+         "options": [
+          "How fast you can write",
+          "What your neighbour knows",
+          "How many pens you have",
+          "What you have really learned"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why honesty matters",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -652,10 +867,43 @@
         "To show your teacher what you already know, so that they can plan the teaching"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the pre-assessment is true?",
+         "options": [
+          "It is graded, and the mark goes in your report",
+          "It is not for the report: it helps your teacher plan",
+          "It is only for the learners who write fastest",
+          "It decides where you sit in class"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Who learns something from your pre-assessment?",
+         "options": [
+          "Your teacher, who sees what you already know",
+          "The learners in other schools",
+          "Only the headteacher",
+          "Nobody"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the pre-assessment for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -708,10 +956,35 @@
        "kind": "text",
        "a": "^\\s*(8|eight)\\s*(minutes?|mins?)?\\s*$",
        "eg": "8 minutes: 35 − 27 = 8",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A paper starts at minute 27. Your teacher says 2 minutes remaining at minute 33. How many minutes have gone by then?",
+         "a": "^\\s*(6|six)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "6 minutes: 33 − 27 = 6",
+         "context": ""
+        },
+        {
+         "prompt": "Another paper starts at minute 20 and pens go down at minute 27. How many minutes is that?",
+         "a": "^\\s*(7|seven)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "7 minutes: 27 − 20 = 7",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How long is the paper?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The paper starts at minute 27 and pens go down at minute 35. How many minutes is that?",
+        "m": "8 minutes: 35 − 27 = 8"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -788,10 +1061,35 @@
        "kind": "text",
        "a": "^\\s*(10|ten)\\s*(marks?)?\\s*$",
        "eg": "10 marks: 8 + 2 = 10",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The whole paper is 10 marks. Section A is 8 marks. How many marks is Section B?",
+         "a": "^\\s*(2|two)\\s*(marks?)?\\s*$",
+         "eg": "2 marks: 10 − 8 = 2",
+         "context": ""
+        },
+        {
+         "prompt": "Another paper has Section A with 6 marks and Section B with 3 marks. How many marks is the whole paper?",
+         "a": "^\\s*(9|nine)\\s*(marks?)?\\s*$",
+         "eg": "9 marks: 6 + 3 = 9",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Marks in the paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Section A is 8 marks and Section B is 2 marks. How many marks is the whole paper?",
+        "m": "10 marks: 8 + 2 = 10"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -905,6 +1203,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -969,6 +1288,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what you know and ask",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I already know about the Islamic religion",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One question I would like this subject to answer for me",
+        "m": "Any true answer that gives something you already know, and a real question."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1031,6 +1366,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why do we study Islamic Religious Knowledge? Answer in one sentence.",
+        "m": "Any thoughtful answer, in your own words."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

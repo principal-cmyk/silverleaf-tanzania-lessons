@@ -74,6 +74,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What did the soap do that water could not?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write what you think the soap did",
+        "m": "The soap lifted the oil off the plate. It grips the grease and mixes it with the water, so the oil can be washed away."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -145,10 +156,41 @@
         "The soap made the oil heavier, so it sank into the plate"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why does soapy water clean a greasy plate?",
+         "options": [
+          "Soap makes the water so hot that the grease burns away",
+          "Soap changes the grease into more soap",
+          "Soap grips the grease and mixes it with the water, so the grease can be rinsed off"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A greasy pot: why add soap to the water?",
+         "options": [
+          "Soap makes the pot lighter, so the grease falls out",
+          "Water alone cannot lift grease, but soap helps the grease to mix with water",
+          "Soap cools the pot so that the grease freezes"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What happened to the oil when soap was added?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -215,7 +257,30 @@
         "a cleaning product"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Salt is",
+         "context": "Match each product to its group",
+         "options": [
+          "a cosmetic",
+          "a food",
+          "a medicine",
+          "a cleaning product"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "A food:",
+         "context": "Pick the product that belongs to each group",
+         "options": [
+          "Bleach",
+          "Salt",
+          "Paracetamol tablets"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -230,7 +295,30 @@
         "a medicine"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Bar soap is",
+         "context": "Match each product to its group",
+         "options": [
+          "a cleaning product",
+          "a medicine",
+          "a food",
+          "a cosmetic"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "A cleaning product:",
+         "context": "Pick the product that belongs to each group",
+         "options": [
+          "Bar soap",
+          "Sugar",
+          "Body lotion"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -245,7 +333,30 @@
         "a medicine"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Paracetamol tablets are",
+         "context": "Match each product to its group",
+         "options": [
+          "a food",
+          "a cleaning product",
+          "a medicine",
+          "a cosmetic"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "A medicine:",
+         "context": "Pick the product that belongs to each group",
+         "options": [
+          "Sugar",
+          "Bleach",
+          "Paracetamol tablets"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s03-C3-4",
@@ -260,10 +371,51 @@
         "a cleaning product"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Body lotion is",
+         "context": "Match each product to its group",
+         "options": [
+          "a medicine",
+          "a cleaning product",
+          "a food",
+          "a cosmetic"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "A cosmetic:",
+         "context": "Pick the product that belongs to each group",
+         "options": [
+          "Salt",
+          "Body lotion",
+          "Bleach"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which group does each product belong to?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -347,10 +499,43 @@
         "Bleach and sugar"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which label says: do not mix with other cleaners?",
+         "options": [
+          "Salt",
+          "Body lotion",
+          "Bleach",
+          "Toothpaste"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which label says: for external use only?",
+         "options": [
+          "Paracetamol",
+          "Body lotion",
+          "Sugar",
+          "Bleach"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which two labels say: keep out of reach of children?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -434,7 +619,29 @@
         "fertilisers"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 7: where the book says medicines are found",
+         "options": [
+          "in medical stores and pharmacies",
+          "in food markets",
+          "in hardware shops"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Page 8: food preserved with chemicals lasts",
+         "options": [
+          "a shorter time than other food",
+          "a longer time than food that is not preserved",
+          "the same time as food that is not preserved"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -447,7 +654,29 @@
         "detergent powder"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 8: another chemical named as a food preservative",
+         "options": [
+          "bleach",
+          "sodium benzoate",
+          "polish"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Page 10: home care products are used to",
+         "options": [
+          "treat diseases",
+          "clean the home and its surroundings",
+          "improve the way we look"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -460,10 +689,47 @@
         "lipsticks"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Page 10: a home care product named in the book",
+         "options": [
+          "deodorants",
+          "lipsticks",
+          "disinfectants"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Page 11: cosmetics are used to improve",
+         "options": [
+          "how we look or smell",
+          "how food tastes",
+          "how medicines work"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what do pages 7, 8, 10 and 11 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -539,10 +805,41 @@
         "It makes the fish taste better"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why does jam last longer than fresh fruit?",
+         "options": [
+          "It has lots of sugar, so germs have too little water",
+          "It has more water than fresh fruit",
+          "It is kept in the sun all day"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Why can dried meat be kept for a long time?",
+         "options": [
+          "Dried meat is full of fresh water",
+          "Dried meat is kept warm and wet",
+          "Dried meat has little water, so germs cannot grow"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why does drying keep fish from spoiling?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -614,10 +911,41 @@
         "One end holds the oil and the other end holds the water"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What do the two ends of a soap particle do?",
+         "options": [
+          "One end likes water and the other end grips grease",
+          "Each end likes only grease",
+          "Each end likes only water"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Why can soapy water lift grease off a cloth?",
+         "options": [
+          "Soap makes the grease lighter than air",
+          "Soap grips the grease and the water at the same time",
+          "Soap makes the cloth hot enough to melt the grease"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How does a soap particle help oil and water mix?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -668,10 +996,41 @@
         "Mixed with other cleaners in a bucket"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "How should we store a packet of paracetamol?",
+         "options": [
+          "In a locked box, out of reach of children",
+          "In a school bag with the sweets",
+          "On the floor of the kitchen"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Where is the safest place for household cleaners?",
+         "options": [
+          "In a soda bottle beside the drinking water",
+          "On the floor, near the children",
+          "On a high shelf, in their original bottles"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How should we store a bottle of bleach?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -727,10 +1086,39 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You can mix bleach with other cleaners to make it stronger.",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A label that says keep out of reach of children is a warning that we should follow.",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: natural herbal products",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -793,10 +1181,41 @@
         "Food: sugar. Cleaning: bleach. Medicine: lotion. Cosmetics: salt."
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Four home uses of chemistry, each with an example",
+         "options": [
+          "Food: vinegar. Cleaning: detergent. Medicine: vaccines. Cosmetics: deodorant.",
+          "Food: deodorant. Cleaning: vinegar. Medicine: detergent. Cosmetics: vaccines.",
+          "Food: vinegar. Cleaning: vaccines. Medicine: deodorant. Cosmetics: detergent."
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Four ways chemistry helps at home, each with an example",
+         "options": [
+          "Food: lipstick. Cleaning: sugar. Medicine: bleach. Cosmetics: paracetamol.",
+          "Food: bleach. Cleaning: paracetamol. Medicine: lipstick. Cosmetics: sugar.",
+          "Food: sugar. Cleaning: bleach. Medicine: paracetamol. Cosmetics: lipstick."
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which answer would get four marks?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -850,7 +1269,29 @@
         "Cleaning; burns skin and eyes; keep it in its own bottle, up high"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Bleach: choose the correct row for use, danger and storage",
+         "options": [
+          "Whitening and cleaning; poisonous if swallowed; store it high, in its original bottle",
+          "Whitening and cleaning; safe to swallow; store it in an old cup on the table",
+          "Treating fever; burns the skin; store it with the food"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which is the best safety rule for bleach?",
+         "options": [
+          "Mix it with other cleaners to make it stronger",
+          "Keep it away from children, and never mix it with other cleaners",
+          "Share it with neighbours in a drink bottle"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -863,7 +1304,29 @@
         "Cooks food; burns the skin; keep it in the sun"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Paracetamol: choose the correct row for use, danger and storage",
+         "options": [
+          "Treating pain; harmless in any amount; store it in a school bag",
+          "Cleaning floors; harmless; store it in the bathroom bucket",
+          "Treating pain; an overdose harms the liver; store it in a locked box"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which is the best safety rule for paracetamol?",
+         "options": [
+          "Take only the stated dose, and keep the packet out of reach of children",
+          "Take extra tablets if the pain is bad",
+          "Give your tablets to a friend with the same pain"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-3",
@@ -876,10 +1339,47 @@
         "Mixing it with bleach"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Another way to keep food from spoiling",
+         "options": [
+          "Leaving it open in the sun",
+          "Rubbing soap on it",
+          "Canning it"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "One way chemistry keeps food fresh",
+         "options": [
+          "Leaving it uncovered",
+          "Adding more water",
+          "Adding salt"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: bleach, paracetamol and food",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -941,7 +1441,29 @@
         "Keep chemicals in labelled, original containers; store them high, away from food and children; never use drink bottles"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which rule belongs on a home safety poster?",
+         "options": [
+          "Put chemicals in drink bottles so that nobody sees them",
+          "Keep chemicals in their original containers, with the labels",
+          "Keep chemicals next to the drinking water"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which poster rule is correct?",
+         "options": [
+          "Store chemicals high or locked away from food and children",
+          "Store chemicals low, where children can reach them",
+          "Store chemicals in the fridge with the food"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C12-2",
@@ -954,7 +1476,29 @@
         "Shared medicines lose their label"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A friend has the same cough. Why should you not give her your medicine?",
+         "options": [
+          "The dose or the medicine may be wrong for her, and that can harm her",
+          "Medicines do not work on friends",
+          "She will not need a label"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What can happen if you take someone else’s medicine?",
+         "options": [
+          "It always works better for you",
+          "Nothing: all medicines are the same",
+          "It may be the wrong medicine or the wrong dose"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C12-3",
@@ -967,10 +1511,47 @@
         "It becomes stronger every day"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A medicine is past its expiry date. What should we do?",
+         "options": [
+          "Take double the dose to make up for it",
+          "Not use it, because it may not work or may harm us",
+          "Give it to a child, because children need less"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Why do medicines have an expiry date?",
+         "options": [
+          "It tells us the price of the medicine",
+          "After that date it may not work or may be harmful",
+          "It tells us where the medicine was made"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 2: a poster, sharing and expiry dates",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1059,6 +1640,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: Mama Neema and the kerosene",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The danger of kerosene in a soda bottle next to the drinking water",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A first safer way to store it",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A second safer way to store it",
+        "m": "Kerosene in a soda bottle can be mistaken for a drink and swallowed, especially by children, and that causes poisoning. Next to the drinking water it can also contaminate it, and it is flammable. Safer: keep it in its original, labelled container with a tight lid; store it high or locked away from food, water, children and flames."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1131,6 +1733,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1239,6 +1850,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Name one cosmetic",
+        "m": "For example body lotion, toothpaste, a deodorant, lipstick or hair oil."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Why is a soda bottle a bad container for kerosene?",
+        "m": "Someone may drink it by mistake. Kerosene is poisonous, and it can also catch fire or spoil the drinking water."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1287,6 +1923,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How does chemistry work for us at home?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Finish the sentence: At home, chemistry helps me to ...",
+        "m": "Chemistry keeps us fed, clean and healthy at home, and household chemicals must be stored safely."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

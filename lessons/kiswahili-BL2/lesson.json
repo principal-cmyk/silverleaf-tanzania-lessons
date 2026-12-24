@@ -69,10 +69,41 @@
         "Kuamua nani atakaa mbele darasani"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu atatumiaje matokeo ya upimaji wa awali?",
+         "options": [
+          "Kukuadhibu kwa makosa uliyofanya",
+          "Kuchagua nani asome kwa sauti",
+          "Kupanga masomo yanayokufaa"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa nini upimaji wa awali unafanyika mwanzoni mwa mwaka?",
+         "options": [
+          "Ili mwalimu ajue pa kuanzia kukufundisha",
+          "Ili ujulikane kama mwanafunzi bora",
+          "Ili uandike jina lako kwenye orodha"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Upimaji wa awali ni wa nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -128,10 +159,41 @@
         "Ninaandika jina langu, kisha ninasoma maelekezo yote"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Umeandika jina lako. Unafanya nini baadaye?",
+         "options": [
+          "Ninasoma maelekezo yote kwa makini",
+          "Ninarudisha karatasi kwa mwalimu",
+          "Ninaanza kuzungumza na wenzangu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anatoa maelekezo ya upimaji. Unafanya nini?",
+         "options": [
+          "Ninaendelea kuandika kwenye daftari",
+          "Ninamwuliza mwenzangu mambo mengine",
+          "Ninasikiliza kimya na kwa makini"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Karatasi iko mezani kwako. Unafanya nini kwanza?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -191,10 +253,41 @@
         "Dakika kumi na tano"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Maelekezo: kuanzia dakika sifuri hadi tano. Ni muda gani?",
+         "options": [
+          "Dakika kumi",
+          "Dakika tano",
+          "Dakika arobaini"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni dakika ngapi kwa jumla?",
+         "options": [
+          "Dakika kumi",
+          "Dakika thelathini",
+          "Dakika ishirini"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Una dakika ngapi za kuandika katika Sehemu C?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -290,6 +383,21 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Unajisikiaje kuhusu kila stadi?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -342,10 +450,41 @@
         "Ninaanza kujibu maswali mara moja"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anasoma habari mara ya pili. Unafanya nini?",
+         "options": [
+          "Ninafunga macho na kulala",
+          "Ninasoma kitabu changu",
+          "Ninaandika maneno muhimu"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa nini unasikiliza tu mara ya kwanza?",
+         "options": [
+          "Ili nielewe habari yote kabla ya kuandika",
+          "Ili nichoke mapema",
+          "Ili niandike majibu ya mwisho"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwalimu anaposoma mara ya kwanza, unafanya nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -395,10 +534,41 @@
         "Baraka, basi, Mbeya, Arusha"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sentensi: Neema alinunua mkate na maziwa dukani jana.",
+         "options": [
+          "Neema, mkate, maziwa, dukani, jana",
+          "na, la, ya",
+          "alinunua tu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Sentensi: Saidi na Amina walisafiri kwa treni hadi Kigoma Jumapili.",
+         "options": [
+          "na, kwa, hadi",
+          "walisafiri tu",
+          "Saidi, Amina, treni, Kigoma, Jumapili"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maneno gani ni muhimu kuandika?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -445,10 +615,41 @@
         "Ninaacha kusikiliza kabisa"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Umesahau jambo ulilosikia mara ya kwanza. Nini kinasaidia?",
+         "options": [
+          "Mara ya pili ya kusomwa habari",
+          "Kumwomba mwenzangu daftari lake",
+          "Kuacha swali bila jibu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Umekosa neno moja la habari. Unafanya nini?",
+         "options": [
+          "Ninapiga kelele kumwita mwalimu",
+          "Ninaendelea kusikiliza na kuandika maneno mengine muhimu",
+          "Ninaacha kusikiliza"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Umekosa kusikia sehemu ya habari. Unafanya nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -490,10 +691,41 @@
         "Ninasoma matini yote kwanza, kisha ninajibu maswali"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Una matini na maswali matano. Unaanza na nini?",
+         "options": [
+          "Kuandika majibu ya kubahatisha",
+          "Kusoma matini yote kwa utulivu",
+          "Kuhesabu maneno ya matini"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Umemaliza kusoma matini. Unafanya nini baadaye?",
+         "options": [
+          "Ninaandika jibu lolote kwa haraka",
+          "Ninasubiri mwalimu aseme jibu",
+          "Ninasoma swali, kisha ninatafuta jibu kwenye matini"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Unaanzia wapi katika sehemu ya kusoma?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -546,10 +778,41 @@
         "Baada ya mvua kubwa, mto ulifurika na kubomoa daraja la kijiji."
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Matini: Neema ana kaka wawili. Wanapenda kucheza mpira jioni. Swali: Neema ana kaka wangapi?",
+         "options": [
+          "Wanapenda kucheza mpira jioni.",
+          "Wawili.",
+          "Neema ana kaka wawili."
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Matini: Juma ana mbwa mdogo. Mbwa huyo hupenda kucheza uwanjani. Swali: Mbwa wa Juma hupenda kufanya nini?",
+         "options": [
+          "Mbwa wa Juma hupenda kucheza uwanjani.",
+          "Kucheza.",
+          "Juma ana mbwa mdogo."
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Jibu lipi ni sentensi kamili inayojibu swali?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -602,10 +865,41 @@
         "Ninamwomba mwenzangu aniambie maana"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hujui maana ya neno kwenye swali. Unafanya nini?",
+         "options": [
+          "Ninajaribu kujibu kwa nilichokielewa",
+          "Ninaacha karatasi tupu",
+          "Ninamwomba mwenzangu aniambie"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Neno moja ni gumu, mengine yanaeleweka. Unafanya nini?",
+         "options": [
+          "Ninafuta jibu langu lote",
+          "Ninatumia maneno ninayoyaelewa kukisia maana",
+          "Ninamsubiri mwalimu anieleze"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kuna neno gumu kwenye matini. Unafanya nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -645,7 +939,21 @@
        "kind": "text",
        "a": "herufi\\s*(kubwa|kuu)|\\b(kubwa|kuu)\\b|capital",
        "eg": "herufi kubwa",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Alama inayoonekana mwishoni mwa swali ni",
+         "a": "kuuliza|swali|question|^\\s*\\?\\s*$",
+         "eg": "alama ya kuuliza",
+         "context": ""
+        },
+        {
+         "prompt": "Majina ya watu na ya miji huanza na",
+         "a": "herufi\\s*(kubwa|kuu)|\\b(kubwa|kuu)\\b|capital",
+         "eg": "herufi kubwa",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -655,10 +963,40 @@
        "kind": "text",
        "a": "nuk{1,2}ta|nuta|nuqta|kituo|full\\s*stop|\\bdot\\b|^\\s*\\.\\s*$",
        "eg": "nukta",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Alama inayotenganisha vitu kwenye orodha ni",
+         "a": "mkato|koma|comma|^\\s*,\\s*$",
+         "eg": "mkato",
+         "context": ""
+        },
+        {
+         "prompt": "Alama inayomaliza sentensi ya kawaida ni",
+         "a": "nuk{1,2}ta|nuta|nuqta|kituo|full\\s*stop|\\bdot\\b|^\\s*\\.\\s*$",
+         "eg": "nukta",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwanzo na mwisho wa kila sentensi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kila sentensi huanza na",
+        "m": "herufi kubwa"
+       },
+       {
+        "k": "text",
+        "l": "Kila sentensi humalizika na",
+        "m": "nukta"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -710,10 +1048,41 @@
         "Mchezo huu unaniburudisha na kunipa afya."
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Aya hii ina sentensi tatu.",
+         "context": "Ni ipi sentensi kuu ya aya hii?",
+         "options": [
+          "Shamba la shule yetu lina mazao mengi.",
+          "Tunalima mahindi na maharage.",
+          "Wanafunzi wote hushiriki kumwagilia mimea."
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Aya hii ina sentensi tatu.",
+         "context": "Chagua sentensi kuu ya aya hii",
+         "options": [
+          "Kila wiki tunakwenda maktaba ya shule.",
+          "Wengine husoma hadithi za kuchekesha.",
+          "Wanafunzi wa darasa letu hupenda kusoma vitabu."
+         ],
+         "a": 2
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Ni sentensi gani ni sentensi kuu ya aya hii?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -767,10 +1136,41 @@
         "Alama ya kuuliza"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sentensi ipi imeandikwa kwa usahihi?",
+         "options": [
+          "nilinunua nyanya, vitunguu na karoti",
+          "Nilinunua nyanya, vitunguu na karoti.",
+          "Nilinunua nyanya vitunguu na karoti"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni sentensi ipi yenye herufi kubwa na nukta mahali pake?",
+         "options": [
+          "Juma alisafiri hadi Dodoma jana.",
+          "juma alisafiri hadi dodoma jana.",
+          "Juma alisafiri hadi dodoma jana"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Alama ya kutenganisha vitu kwenye orodha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -811,10 +1211,41 @@
         "Ninasoma aya yangu na kuangalia herufi kubwa na nukta"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Umebakiwa na dakika mbili. Nini kinafaa?",
+         "options": [
+          "Kufuta aya yote",
+          "Kuacha karatasi tupu",
+          "Kusoma upya na kurekebisha makosa"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kabla ya kukabidhi karatasi, unafanya nini?",
+         "options": [
+          "Ninarudisha karatasi bila kuangalia",
+          "Ninaangalia kazi yangu yote kwa makini",
+          "Ninabadilishana karatasi na mwenzangu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Umemaliza aya mapema. Unafanya nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -867,6 +1298,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Aya ya mazoezi: chakula ninachokipenda",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika aya ya sentensi tano",
+        "m": "Chakula ninachokipenda ni wali na maharage. Mama yangu hupika chakula hicho vizuri kila Jumapili. Wali huwa laini, na maharage yana harufu nzuri. Mimi hula pamoja na ndugu zangu, tukicheka na kuzungumza. Chakula hiki kinanipa nguvu ya kusoma na kucheza."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -994,6 +1436,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jipime: uko tayari?",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

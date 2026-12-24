@@ -113,6 +113,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing you know about the Bible",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I know about the Bible",
+        "m": "Any true fact, for example: the Bible has two main parts, the Old Testament and the New Testament."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -172,10 +183,43 @@
         "To show your teacher what you already know, so that they can plan"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the baseline check is true?",
+         "options": [
+          "It decides your place in the class",
+          "It is not graded, so you only show what you know",
+          "It is only for the learners who write fastest",
+          "It is a test that you must pass"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Who learns something from your baseline check?",
+         "options": [
+          "Your teacher, who sees what you already know",
+          "Your classmates, who copy your answers",
+          "Nobody, because the papers are thrown away",
+          "Your neighbour, who sees your mistakes"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the baseline check for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -230,10 +274,43 @@
         "Pass it to your neighbour"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You have written your name. The paper is still face down. What do you do?",
+         "options": [
+          "Peek at the first question",
+          "Ask a friend what is on the paper",
+          "Wait until your teacher gives the signal",
+          "Turn it over slowly"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "When may you turn the baseline paper over?",
+         "options": [
+          "When your teacher gives the signal",
+          "As soon as you sit down",
+          "When your friend turns theirs over",
+          "When you have counted to ten"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The paper is face down: what do you do first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -305,6 +382,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: the contents page",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "The chapter you would like to read first",
+        "m": "Any chapter, with a reason, for example: Chapter Two, because I want to read about creation."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -421,10 +512,43 @@
         "Learners of other faiths must sit apart"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner in the class belongs to a different faith. What is true in Bible Knowledge?",
+         "options": [
+          "That learner must leave the lesson",
+          "That learner must say what they believe",
+          "That learner’s belief is respected, and nobody is asked to say what they believe",
+          "That learner must change to another faith"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "In Bible Knowledge, we study the Bible as a text. What does that mean for each learner?",
+         "options": [
+          "Each learner must give up their own faith",
+          "Each learner must say their belief aloud",
+          "Each learner reads and learns, and nobody is asked to say what they believe",
+          "Each learner must follow the same faith"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A classmate follows a different faith",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -470,10 +594,43 @@
         "Finish your own work"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A classmate says something that you do not agree with. What does our class rule ask you to do?",
+         "options": [
+          "Interrupt and say they are wrong",
+          "Listen politely, then speak when it is your turn",
+          "Turn your back on them",
+          "Laugh at the idea"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these shows that you follow our class rule?",
+         "options": [
+          "You listen when others speak",
+          "You finish your own work while others speak",
+          "You speak at the same time as others",
+          "You walk around the room"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A classmate is sharing an idea",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -523,10 +680,43 @@
         "Leave it open outside in the rain"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You have finished reading a Bible in class. Where do you put it?",
+         "options": [
+          "On the floor beside your bag",
+          "On a desk, with care",
+          "On a wet window sill",
+          "Anywhere, it does not matter"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these shows respect for a Bible in the classroom?",
+         "options": [
+          "Dropping it when you are tired",
+          "Leaving it on the ground",
+          "Handling it carefully",
+          "Sitting on it"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A Bible in the classroom",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -587,10 +777,43 @@
         "In pairs, talking quietly"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "During the baseline paper, a friend whispers to you. What do you do?",
+         "options": [
+          "Whisper back, to help",
+          "Stay silent and keep working on your own",
+          "Show your friend your page",
+          "Pass a note"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "At the top of a section there is an instruction. What do you do?",
+         "options": [
+          "Skip it and start writing",
+          "Ask a friend what it says",
+          "Read it before you write",
+          "Wait for your neighbour to start"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Working on the baseline paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -678,10 +901,35 @@
        "kind": "text",
        "a": "^\\s*(8|eight)\\s*(minutes?|mins?)?\\s*$",
        "eg": "8 minutes: 18 − 10 = 8",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The paper is 18 minutes long. Your teacher says that 3 minutes are left. How many minutes have gone?",
+         "a": "^\\s*(15|fifteen)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "15 minutes: 18 − 3 = 15",
+         "context": ""
+        },
+        {
+         "prompt": "A paper is 18 minutes long. After 5 minutes have gone, how many minutes are left?",
+         "a": "^\\s*(13|thirteen)\\s*(minutes?|mins?)?\\s*$",
+         "eg": "13 minutes: 18 − 5 = 13",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Minutes left in the paper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The paper is 18 minutes long. After 10 minutes have gone, how many minutes are left?",
+        "m": "8 minutes: 18 − 10 = 8"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -744,6 +992,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your goal for Bible Knowledge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My goal for Bible Knowledge this year is…",
+        "m": "A goal that says what you want to learn, for example: I want to learn about creation."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -793,6 +1052,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing you want to learn about",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing in the Bible I want to learn about",
+        "m": "Any answer, for example: creation, Adam and Eve, Abraham or Joseph."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -853,7 +1123,31 @@
         "Biblia"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Kiswahili, Scripture is",
+         "context": "Two more Kiswahili words",
+         "options": [
+          "Kifungu",
+          "Maandiko",
+          "Agano",
+          "Biblia"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "In Kiswahili, Bible is",
+         "context": "Bible and baseline in Kiswahili",
+         "options": [
+          "Biblia",
+          "Agano",
+          "Kifungu",
+          "Maandiko"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C12-2",
@@ -868,10 +1162,46 @@
         "Kifungu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Kiswahili, Passage is",
+         "context": "Two more Kiswahili words",
+         "options": [
+          "Biblia",
+          "Maandiko",
+          "Kifungu",
+          "Tathmini ya awali"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "In Kiswahili, baseline is",
+         "context": "Bible and baseline in Kiswahili",
+         "options": [
+          "Maandiko",
+          "Biblia",
+          "Agano",
+          "Tathmini ya awali"
+         ],
+         "a": 3
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -947,6 +1277,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what you know and how you learn",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do you already know about the Bible?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How will you learn Bible Knowledge this year?",
+        "m": "I will study the Bible as a text, with my Student’s Book, listening with respect when others speak, and I will work on my goal."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1047,6 +1393,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One thing in the Bible you want to learn about",
+        "m": "Any honest answer, for example: creation or Abraham."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

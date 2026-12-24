@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How did the tea get here?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How did this tea get from a hill in Mufindi to a duka near you? Name the people it passed through.",
+        "m": "A picker picked the green leaves on the hill, workers at a factory dried and packed the tea, a lorry driver carried it to town, and a shopkeeper sold it in a duka."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -137,10 +148,41 @@
         "A bank manager"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sugar is made from sugarcane and sold in a duka. Which of these people handled the sugar on its way to the duka?",
+         "options": [
+          "A worker at the sugar factory",
+          "A pilot",
+          "A football coach"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Fish caught in Lake Victoria are sold in a duka in town. Which of these people handled the fish on their way to the duka?",
+         "options": [
+          "A hospital nurse",
+          "A bank cashier",
+          "A fisherman on the lake"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who handled the tea?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -214,10 +256,35 @@
        "kind": "text",
        "a": "^\\s*k[^a-z]*t[^a-z]*m[^a-z]*d[^a-z]*w[^a-z]*r\\s*$",
        "eg": "K, T, M, D, W, R",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Rice from Mbeya reaches a duka in Dar es Salaam. Type the six letters in the right order, first step to last step. A: A wholesaler stores the sacks and sells 20 sacks at a time to shops. B: A farmer in Mbeya plants rice in the rainy season. C: A lorry carries 100 sacks of rice to Dar es Salaam. D: Mama Zawadi’s duka sells rice by the kilogram to families. E: The rice is harvested and dried in the sun. F: The dry rice is taken to a mill and cleaned, ready to cook.",
+         "a": "^\\s*b[^a-z]*e[^a-z]*f[^a-z]*c[^a-z]*a[^a-z]*d\\s*$",
+         "eg": "B, E, F, C, A, D",
+         "context": ""
+        },
+        {
+         "prompt": "Tea from Mufindi reaches a duka in town. Type the five letters in the right order, first step to last step. A: A shopkeeper sells packets of tea. B: Workers pick the green leaves on a hill. C: A lorry carries the packed tea to a town. D: A factory dries the leaves and packs the tea. E: A wholesaler buys many cartons of tea.",
+         "a": "^\\s*b[^a-z]*d[^a-z]*c[^a-z]*e[^a-z]*a\\s*$",
+         "eg": "B, D, C, E, A",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Order the six maize cards",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Type the six card letters in the right order, from the first thing to the last thing.",
+        "m": "K, T, M, D, W, R"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -268,10 +335,41 @@
         "M, the mill"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer keeps hens and collects the eggs. A lorry carries the eggs to town. A wholesaler sells trays of eggs to dukas. A duka sells the eggs one by one. Which is the last step where the eggs are being MADE?",
+         "options": [
+          "A lorry carries the eggs to town",
+          "The farmer keeps hens and collects the eggs",
+          "A duka sells the eggs one by one"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Workers pick tea leaves. A factory dries and packs the tea. A lorry carries the tea to a town. A shopkeeper sells it. Which is the last step where the tea is being MADE?",
+         "options": [
+          "A lorry carries the tea to a town",
+          "A shopkeeper sells the tea",
+          "A factory dries and packs the tea"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where does the making stop?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -318,10 +416,41 @@
         "Selling the tea to families"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Workers load sacks of picked tea leaves on a lorry that goes to the factory. What are they doing?",
+         "options": [
+          "Making the tea",
+          "Moving the tea",
+          "Growing the tea"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Workers in a factory dry the tea leaves and pack them in boxes. What are they doing?",
+         "options": [
+          "Moving the tea to a duka",
+          "Selling the tea",
+          "Making the tea"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Picking tea leaves",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -387,7 +516,29 @@
         "The big shop and the duka"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer in Arusha keeps cows. A dairy plant packs the milk. A lorry driver takes it to Dodoma, and a duka sells it to families. Which people PRODUCE the packed milk?",
+         "options": [
+          "The farmer and the dairy plant",
+          "The lorry driver and the duka",
+          "The dairy plant and the duka"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer in Kagera grows bananas. A lorry driver carries them to Mwanza. A wholesaler sells whole bunches to traders, and a trader sells them to families. Which person PRODUCES the bananas?",
+         "options": [
+          "The lorry driver",
+          "The farmer",
+          "The trader"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -400,10 +551,44 @@
         "Bi Amina, the big shop and the duka"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the same story, which people MOVE the milk to families?",
+         "options": [
+          "The farmer and the dairy plant",
+          "The farmer and the lorry driver",
+          "The lorry driver and the duka"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "In the same story, which people MOVE the bananas to families?",
+         "options": [
+          "The farmer only",
+          "The wholesaler only",
+          "The lorry driver, the wholesaler and the trader"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sunflower oil: who does what?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -452,7 +637,29 @@
         "Kagera Sugar Company"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In which region is the sugar company in the book’s distribution example?",
+         "options": [
+          "Morogoro Region",
+          "Singida Region",
+          "Iringa Region"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Where does the book say the manufactured sugar goes?",
+         "options": [
+          "Only back to the farmers",
+          "To wholesalers, retailers or consumers",
+          "Only to the factory shop"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -465,7 +672,29 @@
         "Sugarcane"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does the book list as something a tailor makes?",
+         "options": [
+          "A school desk",
+          "A dress",
+          "A bag of sugar"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does the book give as a finished product made from fabric?",
+         "options": [
+          "Curtains",
+          "Flour",
+          "Cooking oil"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-3",
@@ -478,7 +707,29 @@
         "A fruits vendor"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these businesses is shown in Figure 1.1?",
+         "options": [
+          "A carpenter making furniture",
+          "A tailor sewing a dress",
+          "A farmer harvesting maize"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Figure 1.1 shows a small retail shop, a fruits vendor and a third business. Which one is the third?",
+         "options": [
+          "A bank",
+          "A bus",
+          "A carpenter making furniture"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-4",
@@ -490,6 +741,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: production and distribution",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "In your own words: what does the book say that distribution is?",
+        "m": "Moving goods and services from where they are produced to where they are needed for consumption."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -568,10 +839,41 @@
         "No: production is only done in factories"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Is a nurse treating patients at a clinic doing production?",
+         "options": [
+          "No: nurses do not make anything",
+          "No: production is only done in factories",
+          "Yes: the nurse produces a service, health care"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Is a photographer taking photos at a wedding doing production?",
+         "options": [
+          "Yes: the photographer produces a service",
+          "No: photographers do not make anything",
+          "No: production is only farming"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is teaching production?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -655,10 +957,41 @@
         "A boda boda rider who carries onions to a market"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is a wholesaler?",
+         "options": [
+          "A woman who sells fried fish by the piece at the lakeside",
+          "A man who buys 200 boxes of fish and sells 20 boxes at a time to dukas",
+          "A lorry driver who carries fish to town"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is a transporter?",
+         "options": [
+          "A shopkeeper who sells bread to children",
+          "A trader who buys 300 bags of beans and sells them to shops",
+          "A driver who carries bags of beans from the farm to the town"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who is the retailer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -719,6 +1052,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why do we need distribution?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write two sentences: why do we need distribution? Give an example from Tanzania.",
+        "m": "Producers and buyers are often far apart. For example, a farmer in Songea cannot sell one kilogram of maize to every family in Dar es Salaam. Distribution brings goods to people on time and in small amounts. Without it, goods spoil or stay where people cannot buy them."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -787,7 +1131,29 @@
         "It would stay the same"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Fishermen on Lake Victoria sell their fish to traders whose lorries take it to Dodoma. Suppose no lorries could reach the lake for a month. What would happen to the price of fish in the dukas in Dodoma?",
+         "options": [
+          "It would rise, because fish would run out",
+          "It would fall, because there would be too much fish",
+          "It would stay the same"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A mill in Singida sells cooking oil to dukas in Dodoma by lorry. Suppose no lorries could reach the mill for a month. What would happen to the price of oil in the dukas in Dodoma?",
+         "options": [
+          "It would rise, because oil would run out",
+          "It would fall, because there would be too much oil",
+          "It would stay the same"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -800,10 +1166,44 @@
         "The sugar would reach the dukas by another way at once"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the same story, what would happen to the fish at the lake?",
+         "options": [
+          "The fishermen could sell more fish than before",
+          "The fish would pile up and the fishermen would lose money",
+          "The fish would reach Dodoma another way at once"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "In the same story, what would happen to the oil at the mill?",
+         "options": [
+          "The mill would sell more oil than before",
+          "The oil would pile up and the mill would lose money",
+          "The oil would reach Dodoma another way at once"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "No lorries for a month",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -923,10 +1323,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Production means only work done in factories.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer who grows maize and a lorry driver who carries the flour are both part of business processes.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The bread shop: true or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -985,6 +1414,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Explain production and distribution",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Production is...",
+        "m": "Transforming raw materials into finished products to satisfy human needs and wants."
+       },
+       {
+        "k": "text",
+        "l": "Distribution is...",
+        "m": "Moving goods and services from where they are produced to where they are needed for consumption."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1075,7 +1520,29 @@
         "Trader Bi Amina, with her lorry to Dodoma"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Rice: a farmer in Mbeya grows it, a mill cleans it, a trader’s lorry carries it to Mwanza, a wholesaler sells it to dukas, and a duka sells it to families. Which box comes right after the mill?",
+         "options": [
+          "The wholesaler in Mwanza",
+          "The trader with a lorry",
+          "The duka"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Tea: workers pick it in Mufindi, a factory dries and packs it, a lorry carries it to Dar es Salaam, a wholesaler sells cartons to dukas, and a duka sells packets to families. Which box comes right after the factory?",
+         "options": [
+          "The lorry",
+          "The wholesaler",
+          "The duka"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C14-2",
@@ -1088,7 +1555,29 @@
         "The big shop and the duka"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the same rice chain, which boxes are PRODUCTION?",
+         "options": [
+          "The farmer and the mill",
+          "The mill and the trader",
+          "The wholesaler and the duka"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "In the same tea chain, which boxes are PRODUCTION?",
+         "options": [
+          "The lorry and the wholesaler",
+          "The pickers and the factory",
+          "The wholesaler and the duka"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C14-3",
@@ -1101,10 +1590,47 @@
         "Only the trader"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the same rice chain, which boxes are DISTRIBUTION?",
+         "options": [
+          "The farmer, the mill and the trader",
+          "Only the duka",
+          "The trader, the wholesaler and the duka"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "In the same tea chain, which boxes are DISTRIBUTION?",
+         "options": [
+          "The lorry, the wholesaler and the duka",
+          "The pickers and the factory",
+          "Only the lorry"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: the sunflower chain",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1147,6 +1673,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ways to move goods",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "List three ways goods are transported in Tanzania, and say where each one is used.",
+        "m": "For example: a lorry on the roads between regions; a train on the SGR or TAZARA railway for long distances; a boat or ship on Lake Victoria or to Zanzibar; a boda boda or bicycle in villages and for short distances."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1228,6 +1765,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: sugar from Kilombero",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write the chain that brings sugar from a farm in Kilombero to a shop near your school, from the first box to the last. Use arrows.",
+        "m": "Farmer in Kilombero (sugarcane) → sugar factory → transporter (lorry) → wholesaler → retailer (shop near school). The consumer, your family, uses the sugar."
+       },
+       {
+        "k": "text",
+        "l": "Which boxes are production, and which are distribution?",
+        "m": "Production: the farmer grows sugarcane and the factory makes sugar. Distribution: the lorry carries it, a wholesaler stores it, and a retailer sells it near the school."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1290,6 +1843,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1442,6 +2004,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1486,6 +2069,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "From the maker to the buyer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How does a product get from where it is made to where we buy it?",
+        "m": "Production makes the product; distribution moves it through transporters, wholesalers and retailers to the people who need it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

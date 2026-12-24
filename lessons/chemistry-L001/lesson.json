@@ -74,6 +74,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which of the ten things did Chemistry help to make?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The things that you think Chemistry helped to make",
+        "m": "Eight of the ten: soap, salt, chalk, a plastic bottle, cooking oil, paper, sugar and cement. The mango and the stone come straight from nature."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -134,10 +145,29 @@
        "kind": "text",
        "a": "soap|salt|chalk|plastic|bottle|oil|paper|sugar|cement",
        "eg": "Soap, salt, chalk, a plastic bottle, cooking oil, paper, sugar or cement.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "On the table: soap, salt, chalk, a plastic bottle, cooking oil, paper, a mango, sugar, cement and a stone. Name one that comes straight from nature",
+         "a": "mango|stone",
+         "eg": "The mango or the stone.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Name one thing that Chemistry helped to make",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing from the table",
+        "m": "Soap, salt, chalk, a plastic bottle, cooking oil, paper, sugar or cement."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -207,7 +237,19 @@
         "sugarcane"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Salt is taken from",
+         "context": "Raw materials: match three more products",
+         "options": [
+          "wood from trees",
+          "crude oil",
+          "sea water"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -221,7 +263,19 @@
         "wood from trees"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Chalk comes from",
+         "context": "Raw materials: match three more products",
+         "options": [
+          "limestone or gypsum",
+          "sugarcane",
+          "sunflower seeds"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -235,10 +289,37 @@
         "sunflower seeds"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Soap is made from",
+         "context": "Raw materials: match three more products",
+         "options": [
+          "limestone and clay",
+          "oil and an alkali",
+          "wood from trees"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Raw materials: match each product",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -304,10 +385,29 @@
        "kind": "text",
        "a": "(oil|fat).*(alkali|caustic|soda|lye|hydroxide|potash)|(alkali|caustic|soda|lye|hydroxide|potash).*(oil|fat)",
        "eg": "Oil or fat, and an alkali such as caustic soda.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Cement is made from",
+         "context": "Which raw materials make cement?",
+         "a": "lime.*clay|clay.*lime",
+         "eg": "Limestone and clay, heated in a kiln."
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which raw materials make soap?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Soap is made from",
+        "m": "Oil or fat, and an alkali such as caustic soda."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -389,7 +489,19 @@
         "anything that can be seen"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "On page 1, Chemistry is a branch of science that deals with",
+         "options": [
+          "only the stars and planets",
+          "the structure and properties of matter, and the changes it goes through",
+          "only the animals and plants on a farm"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -402,7 +514,19 @@
         "stones"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does page 8 name as a product made from raw materials?",
+         "options": [
+          "Fabrics",
+          "Wild fruits",
+          "River sand"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -415,10 +539,37 @@
         "common salt"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does page 8 say about food that is preserved with chemicals?",
+         "options": [
+          "It always tastes sweet",
+          "It spoils faster than other food",
+          "It lasts longer than food that is not preserved"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what do pages 1 and 8 say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -489,6 +640,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "From sugarcane to sugar",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What happens to sugarcane before it becomes sugar?",
+        "m": "The cane is crushed to get its juice. The juice is boiled, and the sugar forms crystals."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -534,7 +696,19 @@
         "soap"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sugarcane becomes",
+         "context": "Raw materials: what do these become?",
+         "options": [
+          "cement",
+          "glass",
+          "sugar"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -548,7 +722,19 @@
         "glass"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sea water becomes",
+         "context": "Raw materials: what do these become?",
+         "options": [
+          "soap",
+          "salt",
+          "paper"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s07-C7-3",
@@ -562,10 +748,37 @@
         "salt"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Crude oil becomes",
+         "context": "Raw materials: what do these become?",
+         "options": [
+          "plastic",
+          "chalk",
+          "cooking oil"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does each raw material become?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -640,10 +853,30 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Cement is a chemical product made in a factory.",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false: the mango",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -744,6 +977,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two products and their raw materials",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "First product and its raw material",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Second product and its raw material",
+        "m": "For example: sugar from sugarcane, and cement from limestone. Also right: cooking oil from sunflower seeds, or soap from oil and an alkali."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -797,7 +1046,19 @@
         "sea water, for flavouring food"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Salt is taken from, and used for",
+         "options": [
+          "crude oil, for making bottles",
+          "sea water, for flavouring and preserving food",
+          "limestone, for building"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-2",
@@ -810,7 +1071,19 @@
         "crude oil, for making bottles"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sugar is made from, and used for",
+         "options": [
+          "sunflower seeds, for cooking",
+          "wood, for making furniture",
+          "sugarcane, for sweetening tea and drinks"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-3",
@@ -823,10 +1096,37 @@
         "sunflower seeds, for cooking"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A plastic bottle is made from, and used for",
+         "options": [
+          "crude oil, for holding drinks",
+          "sea water, for flavouring food",
+          "sand, for making windows"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: raw material and use",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -912,6 +1212,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your own chain from Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Raw material",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Process",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Product",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Use",
+        "m": "For example: sea water; drying in the sun in salt pans at Bagamoyo; salt; food, and preserving food."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -965,10 +1291,29 @@
        "kind": "text",
        "a": "salt|\\bdr(y|ied|ying)\\b|smok|\\bcan(s|ned|ning)?\\b|\\btins?\\b|preserv",
        "eg": "Salting, drying, smoking, canning or adding preservatives.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One way that Chemistry stops timber (wood for building) from rotting or being eaten by insects",
+         "a": "preserv|treat|chemical|paint|varnish|coat|creosote|spray|soak",
+         "eg": "Treat the timber with a preservative, so that rot and insects cannot spoil it.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "One way to keep food fresh",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One way that Chemistry helps food last longer",
+        "m": "Salting, drying, smoking, canning or adding preservatives."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1049,6 +1394,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a product made in Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A product made in Tanzania",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Its raw material",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The change it goes through",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Why people need it",
+        "m": "For example, sugar from Kilombero: its raw material is sugarcane; the cane is crushed, and the juice is boiled and crystallised to give sugar; people need it for energy, and for drinks and sweets."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1122,6 +1493,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1230,6 +1610,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. The raw material for sugar",
+        "m": "Sugarcane"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Why is Chemistry everywhere? Give three examples from Tanzania",
+        "m": "All things are made of matter, and Chemistry makes, changes or preserves many of them. For example: sugar from sugarcane at Kilombero, cement from limestone at Tanga, dried fish from Lake Victoria, and salt from sea water at Bagamoyo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1280,6 +1685,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is Chemistry, and where do we see it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is Chemistry, and where do we see it around us?",
+        "m": "Chemistry is the science of what materials are made of and how they change. We see it in soap, sugar, cement and preserved food."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

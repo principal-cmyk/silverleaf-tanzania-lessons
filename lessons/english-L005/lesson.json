@@ -117,6 +117,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How many do you know?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -238,6 +247,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the browsers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -337,6 +364,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The video: books and links",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -427,6 +469,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: page five",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The browsers the book names on this page",
+        "m": "The book names Firefox and Opera Mini."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -545,6 +598,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Parts of a browser",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -679,6 +747,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -797,6 +874,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A browser for Juma",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -914,6 +1003,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Chrome or Opera Mini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1055,6 +1162,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A browser for three users",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Write one full sentence: I recommend … because …",
+        "m": "For example: I recommend Edge because it is usual on Windows computers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1131,6 +1258,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which browser would you recommend for Juma?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Because…",
+        "m": "Opera Mini, because its data-saving mode uses less data, and Juma buys only small data bundles."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1195,6 +1338,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1305,6 +1457,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Write one difference between Chrome and Opera",
+        "m": "For example: Opera Mini has a data-saving mode; Chrome is the default on most Android phones."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1355,6 +1530,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which browser for which user?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": ""
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

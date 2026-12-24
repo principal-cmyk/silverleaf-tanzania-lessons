@@ -76,6 +76,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which of these can bring you news about the road?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -133,6 +142,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Name one tool you use at home for information",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "I can find information using a …",
+        "m": "A radio, a TV, a phone or a newspaper: any tool you really use."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -212,6 +232,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sorting the ten devices",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -345,6 +377,30 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Video: how the internet works",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -467,6 +523,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: Chapter One, page 1",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Choose one Think about question. Write your answer.",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Write one idea from the Introduction in your own words.",
+        "m": "Answers will differ. Look for one idea from the page, in the student’s own words."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -697,6 +769,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A radio can search the internet. True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -784,6 +865,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which tool for today’s bus times?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -894,6 +987,27 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: does it search or only receive?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -962,6 +1076,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: choose the best tool",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "3. NECTA results: I would use a … because …",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "4. A football score happening now: I would use a … because …",
+        "m": "For NECTA results: a smartphone or a computer, because you can search for the results. For a score happening now: a radio or a TV, because they bring it live, or a phone, because you can search for it. Many answers are right if the reason is good."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1055,6 +1185,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which tools can search?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1120,6 +1262,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Neema’s bus times",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Why? Use the frame: Neema should use a … because …",
+        "m": "Neema should use a smartphone or a computer with internet, because she can search the bus company website for today’s times."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1174,6 +1330,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1304,6 +1469,34 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Name three ICT tools in your school.",
+        "m": "Any three ICT tools, such as a computer, a phone, a radio, a TV or a projector."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Write one sentence saying how a radio gives information.",
+        "m": "For example: A radio gives news and announcements by sound."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1355,6 +1548,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What ICT tools do we use to find information?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Some tools only receive information, such as the radio and the TV. Others can search the internet, such as the computer, the smartphone and the tablet. The best tool depends on what you need to know."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -71,10 +71,31 @@
         "Mends the clinic’s water pipe"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A nurse at a clinic does one of these jobs using Biology. Which one?",
+         "options": [
+          "Treats a child who has malaria",
+          "Sweeps the floor of the waiting room",
+          "Paints the name of the clinic on the door"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A nurse at work",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -130,6 +151,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What a nurse must know",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing a nurse must know about living things",
+        "m": "For example: how the body works, which germs cause disease, or how medicines act."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -238,6 +270,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your brainstorm",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One use of Biology from my brainstorm",
+        "m": ""
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -285,6 +331,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Home and farm",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "At home, when someone has diarrhoea, we…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A farmer whose maize leaves turn yellow can…",
+        "m": "Boil water and give oral rehydration salts (Health). Add manure or fertiliser (Agriculture)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -339,6 +401,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Who works where?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One person for each place: dispensary, veterinary office, forest office",
+        "m": "A nurse, doctor or laboratory technician; a vet; a forest officer."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -395,7 +468,19 @@
         "How to build clinics, and how to buy medicines"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. What is medicine, according to the passage?",
+         "options": [
+          "The science of growing better crops",
+          "The science of keeping people healthy and treating illness",
+          "The science of protecting wild animals"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -408,7 +493,19 @@
         "It makes the body grow taller"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Which two diseases does the passage name as ones that babies are vaccinated against?",
+         "options": [
+          "Malaria and cholera",
+          "Colds and headaches",
+          "Measles and polio"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-3",
@@ -421,10 +518,37 @@
         "It stops mosquitoes that carry malaria from biting"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. What does boiling water do, according to the passage?",
+         "options": [
+          "It kills the germs that cause cholera",
+          "It trains the body to fight a germ",
+          "It stops mosquitoes that carry malaria from biting"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading check: Medicine",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -538,7 +662,19 @@
         "Micro-organisms"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which of these careers does the list name?",
+         "options": [
+          "Flying aeroplanes",
+          "Horticulture",
+          "Building bridges"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C7-2",
@@ -551,7 +687,19 @@
         "Quinine, from the bark of the Cinchona tree"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. What do biologists from all over the world work on together, according to the list?",
+         "options": [
+          "Choosing the names of new countries",
+          "Building the tallest buildings",
+          "Finding cures for diseases such as Ebola"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C7-3",
@@ -563,6 +711,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: Task 1.2",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Write one more reason from the list, in your own words",
+        "m": "Answers will differ. Look for one reason from the list, in the student’s own words, such as learning about our own bodies, improving food production, or preparing for careers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -629,10 +794,30 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "“A farmer and a vet both use Biology in their work.”",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Only for doctors?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -699,6 +884,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Four importances",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Explain four importances of studying Biology",
+        "m": "Any four, each explained: health and disease control; agriculture and food production; conservation; nutrition and hygiene; careers; understanding yourself."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -748,10 +944,31 @@
         "telling the keeper the best market price"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Biology helps a farmer who grows maize by…",
+         "options": [
+          "building a new road to the market",
+          "telling the farmer the price of maize",
+          "giving better seeds and ways to control pests"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A cattle keeper",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -825,6 +1042,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round one: four sentences",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Health: one sentence with a local example",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Agriculture: one sentence with a local example",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Environment: one sentence with a local example",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Careers: one sentence with a local example",
+        "m": "Health: vaccines protect babies from measles. Agriculture: drought-tolerant maize grows well in Dodoma. Environment: tree planting protects the soil on Kilimanjaro. Careers: a vet treats cattle in Arusha."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -908,6 +1151,25 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which matters most to you?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Reason one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Reason two",
+        "m": "Any justified ranking is accepted. For example: Health first, because malaria and cholera are common, and clinics need trained staff."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -990,6 +1252,25 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: one project",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Reason one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Reason two, with a real example",
+        "m": "I choose the malaria-prevention campaign. Reason 1: malaria is common in Kigoma and kills young children; female Anopheles mosquitoes carry the Plasmodium parasite, so treated nets and clearing stagnant water cut the number of bites. Reason 2: healthy people can go to school and farm, so the money also helps food and education. A well-reasoned choice of tree planting or better seed, with two reasons and a real example, also earns full marks."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1066,6 +1347,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1170,6 +1460,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Explain how knowing where mosquitoes breed reduces malaria in a village",
+        "m": "People clear stagnant water, so fewer mosquitoes breed and fewer people are bitten and infected."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1225,6 +1538,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why learn Biology?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Biology matters for health, food, the environment and careers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

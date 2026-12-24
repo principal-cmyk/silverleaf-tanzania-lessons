@@ -73,10 +73,41 @@
         "They each make a loud noise"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What do these two have in common?",
+         "options": [
+          "They are caused by machines",
+          "They happen in nature, without people",
+          "They only happen at night"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What do these two have in common?",
+         "options": [
+          "They happen in nature, without people",
+          "People switch them on",
+          "They need electricity"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Lightning and a falling mango",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -138,10 +169,41 @@
         "Natural, because no person makes it happen"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Choose the best reason.",
+         "context": "Is a rainbow natural or man-made?",
+         "options": [
+          "Natural, because sunlight and raindrops make it",
+          "Man-made, because it has bright colours",
+          "Man-made, because it is high in the sky"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Choose the best reason.",
+         "context": "Is a radio playing natural or man-made?",
+         "options": [
+          "Natural, because it works by itself",
+          "Man-made, because people built it and switch it on",
+          "Natural, because sound travels through the air"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is lightning natural or man-made?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -202,7 +264,21 @@
        "kind": "text",
        "a": "\\b(5|five)\\b",
        "eg": "5 (the rainbow, the rain, the sunrise, the mango and the waves)",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Rain falling, a fan turning, a sunset, a radio playing, a river flowing, a car moving. How many of these six are natural?",
+         "a": "\\b(3|three)\\b",
+         "eg": "3 (the rain, the sunset and the river)",
+         "context": ""
+        },
+        {
+         "prompt": "A bulb lighting, a volcano erupting, wind blowing, a bus moving, an eclipse, a television playing, dew on grass. How many of these seven are natural?",
+         "a": "\\b(4|four)\\b",
+         "eg": "4 (the volcano, the wind, the eclipse and the dew)",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -215,10 +291,46 @@
         "A mobile phone ringing"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one of these is man-made?",
+         "options": [
+          "A river flowing",
+          "A car moving",
+          "A sunset"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which one of these is natural?",
+         "options": [
+          "A television playing",
+          "Wind blowing",
+          "A bulb lighting"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the ten events",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Leave out the windmill. A rainbow after rain, rain falling, the sunrise over Kilimanjaro, a mango falling, waves on Lake Victoria, a boda boda moving, a radio playing, a bulb lighting, a mobile phone ringing. How many of these nine events are natural?",
+        "m": "5 (the rainbow, the rain, the sunrise, the mango and the waves)"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -324,7 +436,29 @@
         "Energy"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Physics is one of three main branches of natural science. Which two are the others?",
+         "options": [
+          "Chemistry and biology",
+          "Geography and history",
+          "Mathematics and English"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Figure 1.2 shows a power generation station. Where is it?",
+         "options": [
+          "Mwanza, on Lake Victoria",
+          "Moshi, near Kilimanjaro",
+          "Kinyerezi, in Dar es Salaam"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -337,7 +471,29 @@
         "A volcanic eruption"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your book says that matter occupies space. What else must matter have?",
+         "options": [
+          "Colour",
+          "Mass",
+          "Sound"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does your book say can be used to generate electricity?",
+         "options": [
+          "Waterfalls",
+          "Mountains",
+          "Clouds"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -346,10 +502,41 @@
        "kind": "text",
        "a": "physicist",
        "eg": "a physicist",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Name one form that energy may take, according to your book.",
+         "a": "heat|light|electric",
+         "eg": "heat, light or electricity",
+         "context": ""
+        },
+        {
+         "prompt": "The universe is a totality of matter, energy, space and … (one word)",
+         "a": "^\\s*(the\\s+)?time\\s*\\.?\\s*$",
+         "eg": "time",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does your book say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "A person who studies physics is called a …",
+        "m": "a physicist"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -408,7 +595,29 @@
         "The sound of a radio"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is matter?",
+         "options": [
+          "Air in a tyre",
+          "The heat of the sun",
+          "The noise of thunder"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these has mass and takes up space?",
+         "options": [
+          "The heat of a fire",
+          "A basket of mangoes",
+          "The light of the moon"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-2",
@@ -421,10 +630,44 @@
         "Water in a bucket"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is energy?",
+         "options": [
+          "A bucket of sand",
+          "A wooden chair",
+          "The light of a candle"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is a form of energy?",
+         "options": [
+          "A brick",
+          "Electricity",
+          "A cup of tea"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Matter and energy",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -485,10 +728,41 @@
         "A volcano erupting"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these is a natural phenomenon?",
+         "options": [
+          "A sunset",
+          "A kettle boiling on a stove",
+          "A generator running"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is a man-made phenomenon?",
+         "options": [
+          "A river flowing",
+          "A bus driving to Arusha",
+          "Dew forming on grass"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Natural or man-made?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -549,10 +823,41 @@
         "They arrive at the same moment"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Light travels about 300,000 kilometres in one second. Sound travels about 340 metres in one second. A flash of lightning and a clap of thunder start together, far away. Which do you notice first?",
+         "options": [
+          "The thunder",
+          "The flash",
+          "They arrive at the same moment"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Light travels about 300,000 kilometres in one second. Sound travels about 340 metres in one second. You watch a drummer hit a drum on a far hill. Which comes first: seeing the hit, or hearing the sound?",
+         "options": [
+          "Hearing the sound",
+          "Seeing the hit",
+          "They come together"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Light and sound at the stadium",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -634,10 +939,41 @@
         "Part natural, part man-made"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Is this natural, man-made, or both?",
+         "options": [
+          "Man-made",
+          "Part natural, part man-made",
+          "Natural"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Is this natural, man-made, or both?",
+         "options": [
+          "Natural",
+          "Part natural, part man-made",
+          "Man-made"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Wind turning a windmill",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -723,10 +1059,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Physics can explain natural events, such as a rainbow.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Physics only explains things that people have made.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false: explaining lightning",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -776,7 +1141,21 @@
        "kind": "text",
        "a": "^(?=[\\s\\S]*matter)(?=[\\s\\S]*energ)[\\s\\S]*$",
        "eg": "Physics is the branch of science that deals with matter and energy and how they interact.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) In one sentence, say what Physics is about.",
+         "a": "^(?=[\\s\\S]*matter)(?=[\\s\\S]*energ)[\\s\\S]*$",
+         "eg": "Physics is the branch of science that deals with matter and energy and how they interact.",
+         "context": ""
+        },
+        {
+         "prompt": "(a) Finish the sentence: Physics is the branch of science that deals with …",
+         "a": "^(?=[\\s\\S]*matter)(?=[\\s\\S]*energ)[\\s\\S]*$",
+         "eg": "Physics is the branch of science that deals with matter and energy and how they interact.",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -789,10 +1168,46 @@
         "Natural: a car moving, wind. Man-made: a bulb lighting, rain"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which answer gives two natural and two man-made phenomena?",
+         "options": [
+          "Natural: a boda boda moving, wind. Man-made: a rainbow, a radio playing",
+          "Natural: a bulb lighting, rain. Man-made: waves on Lake Victoria, a car moving",
+          "Natural: a rainbow, waves on Lake Victoria. Man-made: a bulb lighting, a mobile phone ringing"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which answer gives two natural and two man-made phenomena?",
+         "options": [
+          "Natural: dew, a volcano erupting. Man-made: a fan turning, a bus moving",
+          "Natural: a fan turning, dew. Man-made: a volcano erupting, a bus moving",
+          "Natural: a bus moving, a volcano erupting. Man-made: dew, a fan turning"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: 4 marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Define Physics.",
+        "m": "Physics is the branch of science that deals with matter and energy and how they interact."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -885,7 +1300,27 @@
         "Man-made: a device that people made causes it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(1) A fan turning",
+         "context": "Round 1: six more events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "(1) A car engine running",
+         "context": "Round 1: another six events",
+         "options": [
+          "Man-made: a device that people made causes it",
+          "Natural: no person causes it"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C11-2",
@@ -898,7 +1333,27 @@
         "Man-made: a device that people made causes it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(2) A sunset",
+         "context": "Round 1: six more events",
+         "options": [
+          "Man-made: a device that people made causes it",
+          "Natural: no person causes it"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "(2) Rain falling",
+         "context": "Round 1: another six events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C11-3",
@@ -911,7 +1366,27 @@
         "Natural: no person causes it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(3) A river flowing",
+         "context": "Round 1: six more events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "(3) A volcano erupting",
+         "context": "Round 1: another six events",
+         "options": [
+          "Man-made: a device that people made causes it",
+          "Natural: no person causes it"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C11-4",
@@ -924,7 +1399,27 @@
         "Man-made: a device that people made causes it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(4) A television playing",
+         "context": "Round 1: six more events",
+         "options": [
+          "Man-made: a device that people made causes it",
+          "Natural: no person causes it"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "(4) A phone ringing",
+         "context": "Round 1: another six events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C11-5",
@@ -936,7 +1431,27 @@
         "Natural: no person causes it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(5) A leaf falling from a tree",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(5) Waves on the sea",
+         "context": "Round 1: another six events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C11-6",
@@ -949,10 +1464,54 @@
         "Natural: no person causes it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(6) A torch shining",
+         "context": "Round 1: six more events",
+         "options": [
+          "Natural: no person causes it",
+          "Man-made: a device that people made causes it"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "(6) A kettle boiling on a stove",
+         "options": [
+          "Man-made: a device that people made causes it",
+          "Natural: no person causes it"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: natural or man-made?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1003,6 +1562,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: examples from your own home or village",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One natural phenomenon from your home or village, and its energy",
+        "m": "For example: rain falling (the energy of falling water), or wind blowing (the energy of moving air)."
+       },
+       {
+        "k": "text",
+        "l": "One man-made phenomenon from your home or village, and its energy",
+        "m": "For example: a grain mill working (electric energy changes to movement), or a charcoal stove cooking (chemical energy changes to heat)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1101,6 +1676,28 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): lightning over Lake Victoria",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(b) Name the matter and the energy involved.",
+        "m": "Matter: the cloud, the air and the drops of water. Energy: electric energy in the cloud, which changes into light and sound (and some heat)."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(d) In two sentences, explain how a physicist would observe, measure and explain this lightning and thunder.",
+        "m": "The physicist observes the flash and hears the thunder. The physicist measures the 4-second gap with a watch. Then the physicist explains the delay: light travels much faster than sound."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1158,6 +1755,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1303,6 +1909,34 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Name the matter involved.",
+        "m": "Water (from the water vapour in the air)"
+       },
+       {
+        "k": "text",
+        "l": "5. At the Mwanza fish market, a puddle of water on the floor dries in the sun. Use the words matter and energy to explain what happens, and say whether it is natural or man-made.",
+        "m": "The water (matter) takes in heat energy from the sun and changes to water vapour. It is natural, because no person makes it dry."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1358,6 +1992,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is Physics, and what does it explain?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Physics is the branch of science that deals with matter and energy and how they interact. It helps us understand natural and man-made events around us, such as lightning, rain, a radio and a boda boda, by observing, measuring and explaining their causes."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

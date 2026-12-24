@@ -74,6 +74,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Are the market sellers entrepreneurs?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -129,10 +138,41 @@
         "Give all her cloth away for free"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these must a boda boda rider do, to earn money?",
+         "options": [
+          "Carry passengers who need a ride and will pay",
+          "Park all day and wait for the government to pay",
+          "Give free rides to everyone"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these must a woman who makes mandazi do, to earn money?",
+         "options": [
+          "Give her mandazi to the neighbours for free",
+          "Stop cooking, and wait for customers to find her",
+          "Make mandazi, and sell them for a price"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What a seller must do to earn money",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -186,10 +226,41 @@
         "Their cows lived in a small space and needed feed"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mama Anna began as a bean farmer. Which need did she notice near her home?",
+         "options": [
+          "Her neighbours’ cows needed feed",
+          "Her neighbours had no beans to eat",
+          "Her neighbours needed a new school"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Where did Mama Anna buy the animal feed that she sold?",
+         "options": [
+          "From her own bean farm",
+          "From wholesalers in Arusha town",
+          "From visitors to Mount Meru"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mama Anna and the cows",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -250,10 +321,41 @@
         "She told her customers to find a tailor"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Where did Hawa first sell vitenge cloth?",
+         "options": [
+          "To other students at the University of Dar es Salaam",
+          "In Tengeru Market, near Arusha",
+          "In a shop that her mother owned"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "How much of her salary did Hawa save, to fund her business?",
+         "options": [
+          "20 per cent",
+          "50 per cent",
+          "80 per cent"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Hawa and her customers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -292,10 +394,35 @@
        "kind": "text",
        "a": "^\\D*(700[ ,.]?000|seven hundred thousand)\\D*$",
        "eg": "700,000 shillings (with a friend and one sewing machine)",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Today, Amon’s business sells up to how many bags a day?",
+         "a": "^\\D*(15|fifteen)\\D*$",
+         "eg": "15 bags a day",
+         "context": ""
+        },
+        {
+         "prompt": "How many young people does Amon’s business employ?",
+         "a": "^\\D*(20|twenty)\\D*$",
+         "eg": "20 young people",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Amon and his money",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How many shillings did Amon start his business with?",
+        "m": "700,000 shillings (with a friend and one sewing machine)"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -334,7 +461,29 @@
         "A brand that employs more than 25 young people"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mama Anna tried…",
+         "context": "What each person tried",
+         "options": [
+          "Learned tailoring and saved most of her salary",
+          "Started with 700,000 shillings, a friend and one sewing machine",
+          "Bought feed in Arusha and sold it to neighbours"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Before her business, Mama Anna was…",
+         "options": [
+          "farming beans",
+          "playing football",
+          "studying at university"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -348,7 +497,29 @@
         "Profits that helped to pay for schools"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hawa Makweta tried…",
+         "context": "What each person tried",
+         "options": [
+          "Bought feed in Arusha and sold it to neighbours",
+          "Learned tailoring and saved most of her salary",
+          "Started with 700,000 shillings, a friend and one sewing machine"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "When her business began, Hawa Makweta was…",
+         "options": [
+          "playing football",
+          "farming beans",
+          "studying at university"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-3",
@@ -362,10 +533,47 @@
         "Sales of up to 15 bags a day"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Amon Philemon tried…",
+         "context": "What each person tried",
+         "options": [
+          "Started with 700,000 shillings, a friend and one sewing machine",
+          "Bought feed in Arusha and sold it to neighbours",
+          "Learned tailoring and saved most of her salary"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Before his business, Amon Philemon was…",
+         "options": [
+          "studying at university",
+          "playing football",
+          "farming beans"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What each person earned",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -449,10 +657,41 @@
         "Each began by studying at university"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In all three stories, what did the person do first?",
+         "options": [
+          "Hired a large number of workers",
+          "Noticed a need and tried to meet it",
+          "Waited for a big loan"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "How did the three businesses begin?",
+         "options": [
+          "As big companies",
+          "As government projects",
+          "As small businesses that grew"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What the three stories share",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -505,7 +744,29 @@
         "risk"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Customers kept asking Hawa who could sew the cloth.",
+         "options": [
+          "risk",
+          "problem",
+          "profit"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Land was scarce, so the cows lived in a small space.",
+         "options": [
+          "problem",
+          "risk",
+          "profit"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-2",
@@ -518,7 +779,29 @@
         "problem"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hawa put her own savings into the business, and it might have failed.",
+         "options": [
+          "profit",
+          "risk",
+          "problem"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The feed that she bought might not sell to her neighbours.",
+         "options": [
+          "problem",
+          "profit",
+          "risk"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-3",
@@ -531,10 +814,47 @@
         "profit"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The business of Hawa earned money and grew into a brand.",
+         "options": [
+          "profit",
+          "problem",
+          "risk"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Money from the dairy work helped to pay for a preschool.",
+         "options": [
+          "risk",
+          "problem",
+          "profit"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Key words in the story of Mama Anna",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -620,10 +940,41 @@
         "Yes, because failure is a risk that entrepreneurs take"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A farmer sold tomatoes by the road. One year the rain spoiled them, and she lost money. Is she still an entrepreneur?",
+         "options": [
+          "Yes, because losing money is a risk that she took",
+          "No, because entrepreneurs never lose money",
+          "No, because farmers cannot be entrepreneurs"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Juma started a phone-charging stall. Few people came, so he closed it. Which sentence is true?",
+         "options": [
+          "He was not an entrepreneur, because the stall closed",
+          "He was an entrepreneur: he took a risk, and he can learn from it",
+          "He was an entrepreneur only while he earned a profit"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A stall that closed",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -729,10 +1080,41 @@
         "True, because she earns only a little money"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A pupil says: a boy who sells phone airtime at a small kiosk cannot be an entrepreneur, because his kiosk is small. Is this true or false, and why?",
+         "options": [
+          "False, because he also meets a need, takes a risk and can earn a profit",
+          "True, because only big companies can earn a profit",
+          "True, because a kiosk is not a real business"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer notices that travellers want fresh food, and sells tomatoes by the road to earn a profit. Is she an entrepreneur? True or false, and why?",
+         "options": [
+          "False, because she has no big company",
+          "False, because farmers cannot take risks",
+          "True, because she meets a need and takes a risk to earn a profit"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A small business: true or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -789,10 +1171,35 @@
        "kind": "text",
        "a": "(?=[\\s\\S]*(opportunit|problem|need))(?=[\\s\\S]*risk)(?=[\\s\\S]*(profit|reward|income|earn))",
        "eg": "A person who identifies a business opportunity, organises resources and takes the risk of producing goods or services in order to earn a profit.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In one sentence, say what an entrepreneur does. Use the words problem, risk and profit.",
+         "a": "(?=[\\s\\S]*problem)(?=[\\s\\S]*risk)(?=[\\s\\S]*profit)",
+         "eg": "An entrepreneur notices a problem, takes a risk and earns a profit.",
+         "context": ""
+        },
+        {
+         "prompt": "A friend asks you what an entrepreneur is. Answer in one sentence that has a need or opportunity, a risk and a reward.",
+         "a": "(?=[\\s\\S]*(opportunit|problem|need))(?=[\\s\\S]*risk)(?=[\\s\\S]*(profit|reward|income|earn))",
+         "eg": "An entrepreneur is a person who notices a need or opportunity, takes a risk and earns a reward.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Define the term entrepreneur",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Define the term entrepreneur.",
+        "m": "A person who identifies a business opportunity, organises resources and takes the risk of producing goods or services in order to earn a profit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -841,6 +1248,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Finish the sentence",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "An entrepreneur is someone who… (use the words problem, risk and profit)",
+        "m": "An entrepreneur is someone who notices a problem, takes a risk and earns a profit."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -895,6 +1313,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: define an entrepreneur",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write one sentence that defines an entrepreneur. Then name one Tanzanian example and say what the person noticed, tried and earned.",
+        "m": "An entrepreneur is a person who notices a problem, takes a risk and earns a profit. For example, Mama Anna noticed that cows needed feed, tried buying feed in Arusha and selling it, and earned money."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -957,6 +1386,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1068,6 +1506,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1117,6 +1576,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Back to the guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What does an entrepreneur do that other people do not?",
+        "m": "An entrepreneur notices a problem or a need that other people have, takes a risk to meet it, and earns a reward if customers value the answer."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

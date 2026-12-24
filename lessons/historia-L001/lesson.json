@@ -71,10 +71,41 @@
         "Kwa sababu tukio hilo litatokea tena mwaka ujao"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa nini matukio ya zamani, kama Mapinduzi ya Zanzibar, bado yanakumbukwa na kusherehekewa?",
+         "options": [
+          "Kwa sababu athari zake bado zinaonekana katika maisha ya watu leo",
+          "Kwa sababu watu hawana jambo lingine la kukumbuka",
+          "Kwa sababu mwalimu anataka tukumbuke tarehe tu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa nini Watanzania huadhimisha kila mwaka siku za matukio makubwa ya zamani?",
+         "options": [
+          "Kwa sababu wanataka kusahau yaliyopita",
+          "Kwa sababu ni lazima kuwa na sikukuu nyingi",
+          "Kwa sababu matukio hayo yaliathiri maisha ya watu na bado yana maana leo"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kwa nini wanasherehekea tukio la zamani?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -150,7 +181,29 @@
         "Uhuru wa kujitawala"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa kitabu, maendeleo ya kiuchumi yalitokana na kilimo na biashara za kijadi hadi uchumi wa aina gani?",
+         "options": [
+          "Uchumi wa vita",
+          "Uchumi wa kisasa",
+          "Uchumi wa uwindaji tu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Somo la Historia ya Tanzania na Maadili linaundwa na dhana kuu mbili. Dhana ya pili ni ipi?",
+         "options": [
+          "Jiografia",
+          "Hesabu",
+          "Maadili"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -163,7 +216,29 @@
         "Mipaka mipya ya vijiji"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinasema tunapaswa kudumisha utamaduni, amani na ushirikiano kati ya makabila na nini?",
+         "options": [
+          "Dini mbalimbali",
+          "Nchi jirani tu",
+          "Mimea ya shambani"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mabadiliko ya kijamii, kisiasa na kiuchumi yanayotajwa na kitabu ni ya mambo gani, mfano?",
+         "options": [
+          "Hali ya hewa na misitu",
+          "Familia, elimu na shughuli za kiuchumi",
+          "Michezo na burudani"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-3",
@@ -176,10 +251,47 @@
         "Tofauti za kikabila na kidini"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinasema ni muhimu kuwa na umoja na ushirikiano kama nini?",
+         "options": [
+          "Kijiji kimoja",
+          "Familia moja",
+          "Taifa"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema ukuaji na mabadiliko ya uchumi yaliathiri nini?",
+         "options": [
+          "Maisha ya jamii za Kitanzania",
+          "Idadi ya nyota angani",
+          "Mipaka ya bahari"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: ukurasa wa kwanza na wa pili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -247,10 +359,41 @@
         "Historia inahusu jamii yoyote duniani; Historia ya Tanzania inahusu matukio ya Tanzania tu"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Historia kwa ujumla inahusu nini?",
+         "options": [
+          "Matukio yaliyopita ya jamii yoyote duniani",
+          "Matukio ya Tanzania tu",
+          "Mambo yatakayotokea kesho"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Historia ya Tanzania inahusu nini hasa?",
+         "options": [
+          "Matukio ya nchi zote za Afrika bila kuangalia Tanzania",
+          "Hadithi zisizo na athari kwa jamii",
+          "Mfululizo wa matukio yaliyotokea Tanzania katika uchumi, siasa na jamii"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Historia na Historia ya Tanzania: tofauti yake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -309,7 +452,29 @@
         "Mahali tukio lilipotokea"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Tukio la kihistoria ni nini?",
+         "options": [
+          "Jambo kubwa lililotokea mahali na wakati fulani, lenye athari kwa jamii",
+          "Jambo dogo la kila siku nyumbani",
+          "Hadithi isiyo na ukweli"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Historia ni nini kwa maneno machache?",
+         "options": [
+          "Majina ya viongozi tu",
+          "Matukio yaliyopita yenye athari kwa jamii",
+          "Mambo yatakayotokea kesho"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -322,10 +487,44 @@
         "Kuhama kutoka kijijini kwenda mjini"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Utambulisho wa kitaifa ni nini?",
+         "options": [
+          "Aina ya chakula cha kienyeji",
+          "Jina la mtu mmoja",
+          "Hisia ya kujiona kuwa sehemu ya taifa moja, yaani Mtanzania"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni mfano upi wa mshikamano?",
+         "options": [
+          "Majirani kusaidiana wakati wa matatizo",
+          "Mtu kukataa kusaidia jirani",
+          "Watu kuvunja amani"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maana ya maneno mapya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -402,10 +601,41 @@
         "Ujenzi wa Mnara wa Eiffel"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni tukio lipi lilitokea Tanzania na ni sehemu ya Historia ya Tanzania?",
+         "options": [
+          "Vita vya Vietnam",
+          "Safari ya binadamu kwenda mwezini",
+          "Ukoloni katika Tanganyika"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni tukio lipi ni sehemu ya Historia ya Tanzania?",
+         "options": [
+          "Uhuru wa Tanganyika",
+          "Kikao cha Umoja wa Mataifa mjini New York",
+          "Mapinduzi ya viwanda nchini Uingereza"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Tukio la Historia ya Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -458,10 +688,41 @@
         "Ili kuelewa tulikotoka, tulipo na tunakokwenda"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Historia inatusaidiaje kuelewa maisha yetu ya leo?",
+         "options": [
+          "Inatuonyesha jinsi matukio ya zamani yanavyoathiri maisha yetu sasa",
+          "Inatuambia bei za mazao ya kesho",
+          "Haitusaidii kwa chochote"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Historia inatusaidiaje kupanga maendeleo yajayo?",
+         "options": [
+          "Inatuambia namba za bahati nasibu",
+          "Tukijua yaliyopita, tunaweza kupanga maendeleo yajayo vizuri",
+          "Haihusiani na maendeleo ya kesho"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kwa nini tunajifunza historia?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -524,6 +785,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jambo muhimu zaidi kwa jamii yako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Kwa nini jambo hilo ni muhimu kwa jamii yako? Andika sababu moja",
+        "m": "Majibu yanatofautiana. Mfano: umoja na ushirikiano, kwa sababu makabila zaidi ya 150 yanaishi pamoja kwa amani."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -588,10 +863,41 @@
         "Athari ya kiutamaduni, kwa sababu inahusu mila na desturi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wananchi walipata haki ya kuchagua viongozi wao. Hii ni athari ya aina gani?",
+         "options": [
+          "Athari ya kiuchumi, kwa sababu inahusu mali na kipato",
+          "Athari ya kiutamaduni, kwa sababu inahusu vyakula vya jadi",
+          "Athari ya kisiasa, kwa sababu inahusu utawala na madaraka"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Watu wengi walipoteza kazi na kipato chao. Hii ni athari ya aina gani?",
+         "options": [
+          "Athari ya kiuchumi, kwa sababu inahusu kazi na kipato",
+          "Athari ya kisiasa, kwa sababu inahusu uchaguzi",
+          "Athari ya kiutamaduni, kwa sababu inahusu lugha"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Athari ya aina gani?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -642,10 +948,39 @@
         "Si kweli, historia ina athari na faida kwa maisha ya leo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kweli au si kweli? Kusoma historia ni kukariri tarehe na majina tu.",
+         "options": [
+          "Kweli, hakuna jambo lingine la kujifunza",
+          "Si kweli, tunajifunza pia athari za matukio kwa jamii"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kweli au si kweli? Kujifunza historia kunatusaidia kuelewa zamani, leo na kesho.",
+         "options": [
+          "Kweli, historia inatusaidia kuelewa zamani, leo na kesho",
+          "Si kweli, historia haihusiani na maisha yetu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kweli au si kweli kuhusu historia",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -701,7 +1036,29 @@
         "Matukio yaliyopita yenye athari za kiuchumi, kisiasa na kiutamaduni katika jamii"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Historia ya Tanzania ni nini?",
+         "options": [
+          "Mfululizo wa matukio yaliyotokea Tanzania katika uchumi, siasa na jamii",
+          "Matukio ya nchi zote za dunia",
+          "Hadithi za mababu zisizo na athari"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Historia ya Tanzania na Maadili inatusaidia kujenga nini?",
+         "options": [
+          "Hofu kati ya makabila",
+          "Utajiri wa haraka",
+          "Utambulisho na umoja wa kitaifa"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-2",
@@ -713,6 +1070,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Swali la mtindo wa NECTA: maana na sababu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "(b) Toa sababu mbili za kujifunza Historia ya Tanzania na Maadili",
+        "m": "Kuelewa tulikotoka, tulipo na tunakokwenda; kujenga utambulisho na umoja wa kitaifa."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -760,7 +1131,21 @@
        "kind": "text",
        "a": "(^|\\D)1[ ,.]?961(\\D|$)|elfu\\s+moja\\s+(na\\s+)?mia\\s+tisa\\s+(na\\s+)?sitini\\s+(na\\s+)?moja",
        "eg": "1961",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ukoloni wa Tanganyika ulianza mwaka gani? Andika mwaka",
+         "a": "(^|\\D)1[ ,.]?885(\\D|$)|elfu\\s+moja\\s+(na\\s+)?mia\\s+nane\\s+(na\\s+)?th[ae]manini\\s+(na\\s+)?tano",
+         "eg": "1885",
+         "context": ""
+        },
+        {
+         "prompt": "Mapinduzi ya Zanzibar yalitokea mwaka gani? Andika mwaka",
+         "a": "(^|\\D)1[ ,.]?964(\\D|$)|elfu\\s+moja\\s+(na\\s+)?mia\\s+tisa\\s+(na\\s+)?sitini\\s+(na\\s+)?nne",
+         "eg": "1964",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C11-2",
@@ -773,10 +1158,46 @@
         "Biashara ya mazao ilipigwa marufuku"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni ipi ilikuwa athari ya kisiasa ya ukoloni?",
+         "options": [
+          "Watanganyika walipoteza uhuru wa kujitawala",
+          "Watanganyika walipata uhuru mkubwa zaidi",
+          "Wakoloni waliondoka baada ya mwaka mmoja"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni ipi ilikuwa athari ya kiuchumi ya biashara ya watumwa?",
+         "options": [
+          "Mashamba yaliongezeka sana",
+          "Nguvukazi ilipotea na kilimo kikashuka",
+          "Wakulima walipata mazao mengi zaidi"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Jedwali la ukoloni: mwaka na athari",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Ukoloni wa Tanganyika ulimalizika mwaka gani? Andika mwaka",
+        "m": "1961"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -828,7 +1249,29 @@
         "Kadi 1, 2 na 3"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kadi 1: wananchi walipata haki ya kuchagua viongozi. Kadi 2: watu walipoteza kazi na kipato. Kadi 3: ardhi ya wananchi ilichukuliwa na wakoloni. Ni kadi ipi ni ya kisiasa?",
+         "options": [
+          "Kadi 1",
+          "Kadi 2",
+          "Kadi 3"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kadi 1: jamii zilivamiana na kudhoofika. Kadi 2: Sultani aliondolewa madarakani. Kadi 3: wakulima walilazimishwa kulima mazao ya biashara. Ni kadi ipi ni ya kiuchumi?",
+         "options": [
+          "Kadi 1",
+          "Kadi 2",
+          "Kadi 3"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C12-2",
@@ -840,6 +1283,20 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Panga kadi za athari",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Andika sababu ya kadi moja uliyopanga",
+        "m": "Mfano: kadi ya pili ni ya kiuchumi kwa sababu inahusu umiliki wa ardhi, yaani mali na kipato cha wananchi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -905,6 +1362,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la leo: mzee wa kijiji cha Mkuranga",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Tukio ulilochagua, athari yake moja ya kisiasa na moja ya kiuchumi",
+        "m": "Mapinduzi ya Zanzibar, tarehe 12 Januari 1964. Athari ya kisiasa: utawala wa Sultani uliondolewa na wananchi wakaanza kujitawala. Athari ya kiuchumi: ardhi iligawiwa kwa wananchi."
+       },
+       {
+        "k": "text",
+        "l": "Mweleze mzee kwa nini athari hizo zinaonyesha kuwa historia ina faida leo",
+        "m": "Kujua athari hizi kunatueleza kwa nini Zanzibar inaongozwa na serikali ya wananchi na kwa nini wakulima wanamiliki ardhi; hivyo historia inatusaidia kujua tulikotoka, tulipo na tunakokwenda."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -974,6 +1447,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jipe alama ya jibu lako la swali kuu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1100,6 +1582,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Rafiki yako anasema hahitaji kujua historia ya ukoloni kwa sababu ilitokea zamani. Mpe hoja moja inayoonyesha kuwa ukoloni bado una athari Tanzania leo",
+        "m": "Hoja yoyote yenye sababu. Mfano: mazao ya biashara yaliyoanzishwa wakati wa ukoloni, kama pamba, kahawa na chai, bado ni sehemu ya uchumi; mipaka ya nchi iliwekwa na wakoloni."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1153,6 +1658,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali letu elekezi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini tunahitaji kujua tulikotoka ili tuelewe tunakokwenda? Jibu kwa sentensi moja",
+        "m": "Tukijua tulikotoka, tunaelewa tulipo na tunaweza kupanga tunakokwenda; historia inatuonyesha athari za matukio ya zamani kwa maisha ya leo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

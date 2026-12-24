@@ -72,10 +72,41 @@
         "Nothing goes wrong: the order does not matter"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cook puts the egg in the pan before the oil, and adds the oil last. What goes wrong?",
+         "options": [
+          "The egg cooks faster and tastes better",
+          "Nothing goes wrong: the order does not matter",
+          "The egg sticks and burns in the dry pan"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A person puts the clothes on the line to dry before washing them. What goes wrong?",
+         "options": [
+          "Nothing goes wrong: the order does not matter",
+          "The clothes are still dirty",
+          "The clothes dry faster and get cleaner"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Flour first, water last",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -139,6 +170,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What could go wrong?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing that could go wrong if the steps of cooking ugali are mixed up",
+        "m": "Raw flour, lumps or burnt ugali: the ugali does not cook properly, so the order of the steps matters."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -214,7 +256,31 @@
         "B, E, D, C, K, A"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Five steps for washing your hands are mixed up. A: Rinse off the soap. B: Dry your hands. C: Put soap on your wet hands. D: Wet your hands. E: Rub your hands together. Which order is correct?",
+         "options": [
+          "D, C, E, A, B",
+          "E, D, C, A, B",
+          "D, C, E, B, A",
+          "D, E, C, A, B"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Four steps for planting maize are mixed up. A: Dig the holes. B: Cover the seeds with soil. C: Put the seeds in the holes. D: Water the field. Which order is correct?",
+         "options": [
+          "A, B, C, D",
+          "A, C, B, D",
+          "C, A, B, D",
+          "D, A, C, B"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -226,10 +292,42 @@
         "No, the ugali is not cooked yet, so it cannot be turned out"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Swap the steps “Rinse off the soap” and “Dry your hands”. Do your hands end up clean and dry?",
+         "options": [
+          "Yes, your hands end up clean and dry",
+          "No, you would rinse after drying, so your hands stay wet"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Swap the steps “Put the seeds in the holes” and “Cover the seeds with soil”. Are the seeds planted well?",
+         "options": [
+          "Yes, the seeds are planted well",
+          "No, the soil goes on before the seeds, so the seeds are not planted"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Put the six cards in order",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -370,7 +468,29 @@
         "how to sell computers"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence matches the book?",
+         "options": [
+          "Computer Science is only about using a computer",
+          "Computer Science is the study of how computers work",
+          "Computer Science is only about buying a computer"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The book says Computer Science involves learning how to… a computer, instead of just using it.",
+         "options": [
+          "build",
+          "buy",
+          "borrow"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -383,7 +503,29 @@
         "a recipe"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, a recipe tells you…",
+         "options": [
+          "what ingredient to use and what steps to take",
+          "how to build a computer",
+          "who invented cooking"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A computer algorithm is a set of instructions that tells a computer…",
+         "options": [
+          "how loud to play music",
+          "what steps to take to solve a problem or perform a task",
+          "which key to press first"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -396,10 +538,47 @@
         "a telephone call"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In the book’s example, the computer needs to know…",
+         "options": [
+          "how to print the cards",
+          "how to move the card to win the game",
+          "how to turn itself off"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "In the card game example, algorithms tell the computer…",
+         "options": [
+          "how to turn off the screen",
+          "how to print the score",
+          "how to move the pieces to win"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: Meaning of Computer Science",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -465,10 +644,41 @@
         "Boil clean water in a sufuria"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which step is clear enough to be part of an algorithm for washing a shirt?",
+         "options": [
+          "Put the shirt in a basin of soapy water",
+          "Make it clean",
+          "Do the washing"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which step is clear enough to be part of an algorithm for sending a text message?",
+         "options": [
+          "Do the message",
+          "Message them",
+          "Press the send button"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A clear step",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -558,10 +768,41 @@
         "It refuses to cook anything"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A phone is told: press send, then type the message. What does it do?",
+         "options": [
+          "It sends the message you meant to type",
+          "It types the message by itself first",
+          "It sends an empty message, because it follows the steps as written"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "A printer is told: print the page, then put the paper in. What does it do?",
+         "options": [
+          "It cannot print the page, because there is no paper yet",
+          "It puts the paper in by itself first",
+          "It prints a perfect page anyway"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does the computer do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -614,10 +855,41 @@
         "Step-by-step methods for solving problems"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The word algorithm comes from the name of a scholar who lived over 1,000 years ago. Which of these could he have written?",
+         "options": [
+          "A clear list of steps for solving a problem",
+          "A story about a cat",
+          "A list of football results"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Where does the word algorithm come from?",
+         "options": [
+          "The name of a phone company",
+          "The name of a scholar from long ago",
+          "The name of a computer game"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What did al-Khwarizmi write about?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -690,10 +962,39 @@
         "That is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Computer Science is the study of how computers work",
+         "options": [
+          "That is true",
+          "That is false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Computer Science means only learning to play games on a phone",
+         "options": [
+          "That is true",
+          "That is false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -782,7 +1083,29 @@
         "The study of how computers work, including how they are built and understood"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Which sentence says what Computer Science is?",
+         "options": [
+          "It is only about typing quickly",
+          "It is the study of how computers work and are built",
+          "It is the study of how to cook"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Computer Science is about building and ___ the computer",
+         "options": [
+          "hiding",
+          "selling",
+          "understanding"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-2",
@@ -795,10 +1118,44 @@
         "A part inside a computer"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which sentence says what an algorithm is?",
+         "options": [
+          "A set of steps that solves a problem",
+          "A kind of computer cable",
+          "A button on a keyboard"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(b) An algorithm is a set of ___ that tells a computer what to do",
+         "options": [
+          "instructions",
+          "games",
+          "screens"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Define the two terms",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -849,6 +1206,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why does the order matter?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why does the order of steps in an algorithm matter?",
+        "m": "A computer follows the steps one by one, exactly as written, so a wrong order gives a wrong result."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -900,6 +1268,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Charging a phone: four steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your four numbered steps for charging a phone",
+        "m": "1 Find the charger and a working socket. 2 Plug the cable into the phone. 3 Plug the charger into the socket and switch on. 4 Unplug when the phone shows 100%."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -974,6 +1353,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swap two steps",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which two steps did you swap, and what goes wrong?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Why does a computer need the steps in the right order?",
+        "m": "For example, switching on before plugging in: nothing charges. A computer cannot guess; it does exactly what the steps say."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1057,6 +1452,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: borrowing a library book",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your algorithm: at least five numbered steps for borrowing a book from the school library",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Which two steps did you swap, and what goes wrong?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How does writing algorithms connect to Computer Science?",
+        "m": "1 Go to the library. 2 Write your name and class in the register. 3 Choose a book from the shelf. 4 Take it to the librarian. 5 The librarian records the book and the return date. Swapping 3 and 4 fails because there is no book to take to the librarian or to record. Computer Science is about writing such clear step-by-step instructions so that a computer can do the task correctly."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1117,6 +1533,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1221,6 +1646,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Write an algorithm of four steps for sending a text message",
+        "m": "1 Open the messages app. 2 Choose the contact. 3 Type the message. 4 Press send."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1273,6 +1721,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is an algorithm?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "An algorithm is a set of steps that solves a problem. The order matters because a computer follows the steps one by one, exactly as written, so a wrong order gives a wrong result."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -78,6 +78,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The same place?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -139,6 +148,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where is the song?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -248,6 +266,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the needs",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -300,6 +336,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your hardest card",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The hardest card, and my reason",
+        "m": "A need placed under the right type, with a reason."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -399,6 +446,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The video: the internet and servers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -491,6 +553,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Four types",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -613,6 +687,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -725,6 +808,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A science article",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -835,6 +930,24 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -925,6 +1038,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Plan a search",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1024,6 +1152,21 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The four-type table",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1104,6 +1247,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which search engine for the picture of the Kilimanjaro glaciers, and why?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Which search engine for the article about why they are shrinking, and why?",
+        "m": "Image search for the picture, because it finds pictures. Google Scholar or a general search engine for the article, because it finds written articles."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1173,6 +1332,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1282,6 +1450,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Answer the Kilimanjaro question with reasons",
+        "m": "Image search for the picture, because it finds pictures; Google Scholar or a general search engine for the article, because it finds written articles."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1334,6 +1525,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which search engine for what?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": ""
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

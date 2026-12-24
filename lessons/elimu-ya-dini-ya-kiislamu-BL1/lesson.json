@@ -181,6 +181,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Msikiti wa kale na Uislamu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Msikiti wa kale wa Kizimkazi unatukumbusha nini kuhusu Uislamu katika Afrika Mashariki?",
+        "m": "Mfano: Uislamu umefika pwani ya Afrika Mashariki tangu zamani; misikiti ni mahali pa ibada na elimu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -317,7 +328,30 @@
         "Sura nane"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ukitaka kujifunza kuhusu Fiqh, ungefungua sura ya ngapi?",
+         "options": [
+          "Ya nne",
+          "Ya tano",
+          "Ya pili",
+          "Ya sita"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Sura ya tatu inahusu nini?",
+         "options": [
+          "Sunnah ya Mtume na Hadith",
+          "Fiqh",
+          "Historia ya manabii"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C2-2",
@@ -330,10 +364,44 @@
         "Ya sita"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sura ya kwanza inaanza na kichwa kidogo kinachohusu nini?",
+         "options": [
+          "Swala",
+          "Historia",
+          "Elimu"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ukitaka kujifunza kuhusu Shahada, ungefungua sura ya ngapi?",
+         "options": [
+          "Ya pili",
+          "Ya nne",
+          "Ya sita"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: Yaliyomo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -388,7 +456,29 @@
         "Uislamu, Shahada, swala na maiti"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mada ya pili kwenye orodha ni ipi?",
+         "options": [
+          "Fiqh",
+          "Qur'an",
+          "Kulingania"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mada ya tatu kwenye orodha ni ipi?",
+         "options": [
+          "Sunnah na Hadithi",
+          "Qur'an",
+          "Kulingania"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C3-2",
@@ -401,10 +491,44 @@
         "Historia ya mwanadamu na manabii"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mada ya sita kwenye orodha ni ipi?",
+         "options": [
+          "Kulingania",
+          "Sunnah na Hadithi",
+          "Fiqh"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mada ya tano kwenye orodha ni ipi?",
+         "options": [
+          "Historia ya mwanadamu na manabii",
+          "Uislamu, Shahada, swala na maiti",
+          "Fiqh"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mada ya kwanza na ya mwisho",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -451,7 +575,29 @@
         "Al-Fat-ha, Al-Ikhlas, Al-Falaq, An-Naas"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sura ipi kati ya hizi ni mojawapo ya sura nne tutakazozisoma?",
+         "options": [
+          "Al-Baqarah",
+          "Al-Falaq",
+          "Al-Muuminuun"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni sura ipi kati ya hizi si mojawapo ya sura nne tutakazozisoma?",
+         "options": [
+          "Al-Ikhlas",
+          "An-Naas",
+          "Al-Baqarah"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C4-2",
@@ -464,10 +610,44 @@
         "Muhtasari wa Taasisi ya Elimu Tanzania"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu cha Hadithi cha muhtasari wa mwaka huu kinaitwaje?",
+         "options": [
+          "Kamusi",
+          "Riyadhus Salihin",
+          "Daftari la somo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu atatumia kitabu kipi kwa kusoma Hadithi?",
+         "options": [
+          "Kitabu cha Mwanafunzi",
+          "Muhtasari wa Taasisi ya Elimu Tanzania",
+          "Riyadhus Salihin"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sura nne na kitabu cha Hadithi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -558,10 +738,41 @@
         "Tunanyoosha mkono kabla ya kuongea"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni jambo lipi halifuati taratibu za darasa letu?",
+         "options": [
+          "Tunakuja na Kitabu cha Mwanafunzi, daftari na kalamu",
+          "Tunaongea wakati wowote tunapotaka",
+          "Tunakuwa waaminifu katika kazi na upimaji"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni tabia ipi haifuati taratibu za darasa letu?",
+         "options": [
+          "Ninakuja darasani bila daftari wala kalamu",
+          "Ninanyoosha mkono kabla ya kuongea",
+          "Ninamsikiliza mwenzangu anapoongea"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Utaratibu usio wa darasa letu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -602,10 +813,41 @@
         "Ninaongea na rafiki yangu pembeni"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu ameuliza swali, na unajua jibu. Unafanya nini kwanza?",
+         "options": [
+          "Ninapiga kelele jibu langu",
+          "Ninasimama na kuongea bila ruhusa",
+          "Ninanyoosha mkono kabla ya kuongea"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Rafiki yako ametoa jibu lisilo sahihi. Unafanya nini?",
+         "options": [
+          "Ninamcheka mbele ya darasa",
+          "Ninamwambia aache kuongea",
+          "Ninamsikiliza hadi amalize, kisha ninatoa jibu langu kwa heshima"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwenzako anaongea darasani",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -645,10 +887,41 @@
         "Ili mwalimu amalize kusahihisha haraka"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi ananakili majibu wakati wa upimaji. Madhara yake ni yapi?",
+         "options": [
+          "Mwalimu anapata picha ya kweli ya ulichojifunza",
+          "Hakuna madhara yoyote",
+          "Mwalimu hapati picha ya kweli, kwa hiyo hawezi kumsaidia"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ukijibu upimaji kwa uaminifu, upimaji unaonyesha nini?",
+         "options": [
+          "Ulichojifunza kweli",
+          "Nani ana kalamu nzuri",
+          "Nani anaandika haraka"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kwa nini uaminifu ni muhimu?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -695,7 +968,29 @@
         "Wiki ya kumi na mbili"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mtihani wa mwisho wa muhula unafanyika wiki ya ngapi?",
+         "options": [
+          "Wiki ya kumi na tano",
+          "Wiki ya ishirini na tano",
+          "Wiki ya ishirini"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Wiki ya kumi na moja ya muhula ina nini?",
+         "options": [
+          "Mtihani wa mwisho wa muhula",
+          "Kazimradi pekee",
+          "Upimaji wa katikati ya muhula"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C8-2",
@@ -708,10 +1003,44 @@
         "Wiki ya ishirini na moja"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Upimaji wa katikati ya muhula unafanyika wiki ya ngapi?",
+         "options": [
+          "Wiki ya tisa",
+          "Wiki ya kumi na moja",
+          "Wiki ya kumi na tatu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Wiki ya ishirini ya muhula ina nini?",
+         "options": [
+          "Upimaji wa katikati ya muhula",
+          "Mtihani wa mwisho wa muhula",
+          "Siku ya kwanza ya muhula"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Wiki za upimaji wa muhula",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -759,10 +1088,41 @@
         "Unamsaidia mwalimu kujua unachokijua tayari ili apange ufundishaji"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anatumia matokeo ya upimaji wa awali kufanya nini?",
+         "options": [
+          "Kuamua nani afaulu",
+          "Kupanga ufundishaji",
+          "Kuandika ripoti ya mwaka"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Je, alama za upimaji wa awali zinaingia kwenye ripoti?",
+         "options": [
+          "Ndiyo, zinaongeza alama za ripoti",
+          "Ndiyo, lakini nusu tu",
+          "Hapana, haziingii kwenye ripoti"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Upimaji wa awali ni wa nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -810,10 +1170,41 @@
         "Ninamwomba anipe karatasi yake yote"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Muda wa upimaji unakwisha, na huna uhakika wa jibu moja. Unafanya nini?",
+         "options": [
+          "Ninachungulia karatasi ya jirani",
+          "Ninaomba mwenzangu aniambie jibu",
+          "Ninaandika ninachojua kwa uaminifu, hata kama ni kidogo"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Katika upimaji, rafiki yako anakuomba umwonyeshe jibu lako. Unafanya nini?",
+         "options": [
+          "Ninaendelea kuandika kwa uaminifu bila kumwonyesha",
+          "Ninamwonyesha jibu langu",
+          "Ninabadilishana karatasi naye"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwenzako anakuonyesha jibu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -855,10 +1246,41 @@
         "Dakika 7"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kazi ina dakika 10, na zimepita dakika 7. Zimebaki dakika ngapi?",
+         "options": [
+          "Dakika 3",
+          "Dakika 2",
+          "Dakika 4"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kazi ina dakika 12, na zimebaki dakika 4. Zimepita dakika ngapi?",
+         "options": [
+          "Dakika 16",
+          "Dakika 6",
+          "Dakika 8"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Dakika zilizopita katika upimaji",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -963,6 +1385,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1030,6 +1473,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jambo moja ninalolijua tayari kuhusu dini ya Kiislamu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Swali moja ningependa somo hili lijibu ni…",
+        "m": "Jibu lolote la kweli lenye jambo moja analolijua mwanafunzi na swali moja halisi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1071,6 +1530,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini tunajifunza Elimu ya Dini ya Kiislamu? Jibu kwa sentensi moja.",
+        "m": "Jibu lolote la kufikiri, kwa maneno ya mwanafunzi mwenyewe."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

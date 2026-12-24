@@ -80,7 +80,29 @@
         "Both do the same jobs"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A small clock only shows the time. A smartphone shows the time, takes photos and plays music. Which one can do more jobs?",
+         "options": [
+          "The smartphone",
+          "The small clock",
+          "Both do exactly the same jobs"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A torch only gives light. A tablet can play videos, take photos and run games. Which one can do more jobs?",
+         "options": [
+          "The torch",
+          "The tablet",
+          "Both do exactly the same jobs"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s01-C1-2",
@@ -93,10 +115,44 @@
         "It can run many different programs"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Why can it do more jobs?",
+         "options": [
+          "It is heavier",
+          "It can run many different programs",
+          "It costs less"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What lets it do more jobs?",
+         "options": [
+          "It can run many different programs",
+          "It has a longer name",
+          "It is a darker colour"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Phone or calculator: which does more jobs?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -202,10 +258,41 @@
         "To find out who writes the fastest"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the baseline check is true?",
+         "options": [
+          "It decides your grade in the school report",
+          "It shows what you already know, so your teacher can plan",
+          "It is only for the learners who finish first"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Why does your teacher give you a baseline check?",
+         "options": [
+          "To plan lessons that fit what you already know",
+          "To choose who sits at the front",
+          "To find out who made mistakes, and punish them"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is a baseline check for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -251,10 +338,41 @@
         "Write your name and group number, then wait until your teacher says turn over"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In class, your teacher gives you the baseline paper face down. What do you do?",
+         "options": [
+          "Write your name, then keep it face down until you are told to turn it over",
+          "Turn it over to see the questions first",
+          "Show the paper to your neighbour"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The class is about to start the baseline paper. What should you do before you turn the paper over?",
+         "options": [
+          "Start answering at once",
+          "Talk quietly to your partner",
+          "Write your name and group number on it"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The paper is face down: what do you do first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -362,10 +480,41 @@
         "Chapter seven"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which chapter would teach you to find out what is wrong with a computer?",
+         "options": [
+          "Chapter two",
+          "Chapter three",
+          "Chapter seven"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which chapter would teach you to use a computer carefully and keep it in good condition?",
+         "options": [
+          "Chapter five",
+          "Chapter one",
+          "Chapter eight"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which chapter is about the programs a computer runs?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -435,6 +584,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: the chapter list",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The chapter you would like to read first",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One question you hope it will answer",
+        "m": "Any honest question, for example: How does a computer store photos?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -495,10 +660,41 @@
         "Keep food and drink away from the computers"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You have a bottle of juice. Where can you drink it?",
+         "options": [
+          "Next to the keyboard",
+          "Anywhere in the computer lab",
+          "Away from the computers"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "At break time, a friend wants to go into the computer lab alone. What do you tell your friend?",
+         "options": [
+          "Go in quickly before anyone sees",
+          "We enter only with the teacher",
+          "It is fine if the door is open"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A friend wants to eat chips at the computers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -556,10 +752,41 @@
         "Wait and see if it stops"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You smell something burning near a computer. What must you do?",
+         "options": [
+          "Keep working and hope it stops",
+          "Tell your teacher at once",
+          "Open the computer to look inside"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A cable behind a computer starts to smoke. What must you do?",
+         "options": [
+          "Stay back and tell your teacher at once",
+          "Pull it out with your bare hand",
+          "Wait until the end of the lesson"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A spark from a socket: what do you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -608,7 +835,29 @@
         "Maelekezo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means instruction?",
+         "options": [
+          "Maelekezo",
+          "Kompyuta",
+          "Kifaa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What does kifaa mean?",
+         "options": [
+          "Baseline",
+          "Instruction",
+          "Device"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -622,10 +871,44 @@
         "Maabara ya kompyuta"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means computer lab?",
+         "options": [
+          "Tathmini ya awali",
+          "Maabara ya kompyuta",
+          "Maelekezo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What does tathmini ya awali mean?",
+         "options": [
+          "Computer lab",
+          "Baseline",
+          "Computer"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -743,10 +1026,35 @@
        "kind": "text",
        "a": "^\\s*(10|ten)(\\s*min(ute)?s?)?\\s*$",
        "eg": "10 minutes: 18 − 8 = 10",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A paper lasts 18 minutes. 15 minutes have gone. How many minutes are left?",
+         "a": "^\\s*(3|three)(\\s*min(ute)?s?)?\\s*$",
+         "eg": "3 minutes: 18 − 15 = 3",
+         "context": ""
+        },
+        {
+         "prompt": "A paper lasts 20 minutes. 5 minutes have gone. How many minutes are left?",
+         "a": "^\\s*(15|fifteen)(\\s*min(ute)?s?)?\\s*$",
+         "eg": "15 minutes: 20 − 5 = 15",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The clock: how many minutes are left?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The paper lasts 18 minutes. Eight minutes have gone. How many minutes are left?",
+        "m": "10 minutes: 18 − 8 = 10"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -793,10 +1101,41 @@
         "Stop writing and put your pen down"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You are in the middle of a sentence when your teacher says pens down. What do you do?",
+         "options": [
+          "Finish the whole page first",
+          "Stop writing at once",
+          "Ask a friend to finish it for you"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "At the end of the paper, your teacher says pens down. What does this mean?",
+         "options": [
+          "Start a new section",
+          "Swap papers with a friend",
+          "Stop writing and wait quietly"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Pens down: what do you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -846,6 +1185,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your goal for Computer Science",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My goal for Computer Science this year is…",
+        "m": "A goal that says what you want to learn, for example: I want to learn how M-Pesa works."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -894,6 +1244,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing a computer does that you want to learn",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing a computer does that I want to learn about",
+        "m": "Any answer, for example: how a phone saves photos, how M-Pesa works, or how to type fast."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -959,6 +1320,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what you know and how you learn",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What do you already know about computers?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "How will you learn Computer Science this year?",
+        "m": "A phone is a computer too, and it runs many different programs. I will learn Computer Science through eight chapters, in the computer lab when it is available, and on paper when it is not."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1063,6 +1440,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One question you hope Computer Science will answer",
+        "m": "Any honest question, for example: How does a phone save photos?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

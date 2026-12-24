@@ -82,6 +82,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Where do soap, salt and water come from?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Soap, salt and clean water: where does each one come from?",
+        "m": "Soap is made from oil and an alkali. Salt is taken from sea water. Clean water has been cleaned by chemists."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -157,6 +168,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Chemistry is in my…",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Chemistry is in my…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Chemistry is also in my…",
+        "m": "Any two things from home, for example: toothpaste and medicine."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -230,6 +257,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing made in a factory",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing around you that was made in a factory",
+        "m": "Any made object, for example a book, a chair, chalk or a school uniform."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -275,6 +313,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What would you like to find out?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "I would like to find out…",
+        "m": "Any honest answer."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -337,10 +386,32 @@
         "Laboratory skills"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which one is not one of our five Chemistry topics?",
+         "options": [
+          "Introduction to Chemistry",
+          "Weather and climate",
+          "Elements, compounds and mixtures",
+          "Laboratory skills"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which one is not a Chemistry topic?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -406,10 +477,33 @@
         "Engage, Explore, Explain, Elaborate, Evaluate"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Every Chemistry lesson has five stages, always in the same order. Which stage comes third?",
+         "options": [
+          "Engage",
+          "Explore",
+          "Explain",
+          "Elaborate",
+          "Evaluate"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Put the five stages in order",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -468,6 +562,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A rule for a laboratory",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One rule that a school laboratory needs",
+        "m": "Any sensible safety rule, for example: do not touch chemicals without permission."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -555,7 +660,19 @@
         "Wash your hands first"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Before you leave the laboratory, you must…",
+         "options": [
+          "Taste a little of each chemical",
+          "Wash your hands",
+          "Take a chemical home to show your family"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C8-2",
@@ -568,10 +685,34 @@
         "Smelling a chemical directly"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these actions breaks the laboratory promise?",
+         "options": [
+          "Touching the apparatus before the teacher allows it",
+          "Asking the teacher before you use a chemical",
+          "Entering the laboratory with your teacher’s permission"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Before touching a chemical",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -695,10 +836,31 @@
         "To show your teacher what you already know"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your teacher reads your baseline check answers. Then your teacher can…",
+         "options": [
+          "write your final mark in your report",
+          "move you to a different class",
+          "help you with the parts you find hard"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is a baseline check for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -743,10 +905,32 @@
         "In a group, sharing answers"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The baseline check has three steps. What do you do in step three?",
+         "options": [
+          "Read each question carefully",
+          "Answer alone and in silence",
+          "Check your answers before time is up",
+          "Pass your paper to the front"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How do you work during the check?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -818,10 +1002,30 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The baseline check will not be shown in your school report.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Does the check go in your report?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -977,6 +1181,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: your Chemistry goal",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "By June I will… in Chemistry",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "I will reach it by…",
+        "m": "A goal that says what you want to achieve and how you will reach it. For example: By June I will explain the five topics of Chemistry. I will reach it by reading my notes every week and asking questions in class."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1019,6 +1239,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own goal",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1066,6 +1295,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Copy and sign the promise",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1113,6 +1351,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is Chemistry?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is Chemistry, and how will you learn it this year?",
+        "m": "Chemistry is the science of the materials around us. You learn it with the five lesson stages, five topics and a safe laboratory promise."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1215,6 +1464,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Two things in your home that were made using chemistry",
+        "m": "Any two things from home, for example: toothpaste and medicine."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

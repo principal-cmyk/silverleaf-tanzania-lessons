@@ -81,6 +81,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Will the baseline go on your school report?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -149,6 +158,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where will you write your working?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -220,6 +238,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which section do you feel most sure about?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -310,6 +337,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You are stuck on a question. What should you do?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -369,6 +405,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The paper: sections and marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sections that have marks",
+        "m": "5 sections, A to E"
+       },
+       {
+        "k": "text",
+        "l": "Marks in all",
+        "m": "40 marks"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -425,6 +477,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You have worked out an answer. What next?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -503,6 +564,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You guessed an answer. Which face do you circle?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -574,6 +644,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What do you check before you hand in?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -631,6 +710,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What are you ready for, and what needs practice?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Parts of primary Maths I feel ready for",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Parts I want to strengthen",
+        "m": "An honest answer names real topics, for example: I am ready for whole numbers, and I want to practise percentages."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -746,6 +841,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ready check",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Time for the paper, in minutes",
+        "m": "25 minutes"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One thing you will do to get ready",
+        "m": "For example: I will sleep well and bring my pencil, pen and ruler."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -154,6 +154,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jitambulishe kwa Kiswahili sanifu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sentensi ya kwanza: Naitwa…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sentensi ya pili: Nilisoma shule ya msingi…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sentensi ya tatu: Neno la Kiswahili ninalolipenda ni…",
+        "m": "Mfano: Naitwa Neema. Nilisoma Shule ya Msingi Uhuru. Neno la Kiswahili ninalolipenda ni upendo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -200,7 +221,30 @@
         "Dakika 60"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kipindi kimoja cha Kiswahili kinadumu kwa muda gani?",
+         "options": [
+          "Nusu saa",
+          "Saa moja",
+          "Dakika 40",
+          "Dakika 50"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Asha ana kipindi cha Kiswahili sasa. Kipindi hicho kina dakika ngapi?",
+         "options": [
+          "Dakika 50",
+          "Dakika 35",
+          "Dakika 40"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C2-2",
@@ -213,10 +257,44 @@
         "Vitano"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa wiki nzima, ni vipindi vingapi vya Kiswahili?",
+         "options": [
+          "Viwili",
+          "Sita",
+          "Vinne"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa wiki, Asha ana vipindi vingapi vya Kiswahili?",
+         "options": [
+          "Vinne",
+          "Vitano",
+          "Vitatu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kipindi kimoja cha Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -330,7 +408,29 @@
         "Sura nane"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sura ya mwisho kwenye Yaliyomo ni ya ngapi?",
+         "options": [
+          "Ya saba",
+          "Ya sita",
+          "Ya nane"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ukihesabu sura zote zilizoorodheshwa, unapata ngapi?",
+         "options": [
+          "Sura sita",
+          "Sura nane",
+          "Sura saba"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C3-2",
@@ -344,10 +444,45 @@
         "Ya tano"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ukitaka kujifunza kusikiliza mazungumzo, ungefungua sura ya ngapi?",
+         "options": [
+          "Ya kwanza",
+          "Ya nne",
+          "Ya tano",
+          "Ya saba"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ukitaka kujifunza sarufi ya Kiswahili, ungefungua sura ya ngapi?",
+         "options": [
+          "Ya tatu",
+          "Ya pili",
+          "Ya sita"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: Yaliyomo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -441,6 +576,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mada ngumu zaidi kwako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Mada ninayodhani itakuwa ngumu zaidi ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kwa sababu…",
+        "m": "Jibu lolote lenye sababu, kwa mfano: sarufi, kwa sababu ina kanuni nyingi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -486,10 +637,41 @@
         "Kusikiliza, jiografia, kamusi na hisabati"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni kundi lipi lina mada nne zote kutoka kwenye muhtasari wa Kiswahili?",
+         "options": [
+          "Mazungumzo, sarufi, kamusi na biolojia",
+          "Kusoma, kemia, maandishi na kusikiliza",
+          "Mazungumzo, maandishi, kusoma na sarufi"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni kundi lipi lina mada nne zote za Kiswahili Kidato cha Kwanza?",
+         "options": [
+          "Utaifa na utambulisho, sarufi, kusikiliza na kusoma",
+          "Utaifa na utambulisho, sarufi, fizikia na kusoma",
+          "Sarufi, kusikiliza, kusoma na kilimo"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mada za Kiswahili Kidato cha Kwanza",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -556,10 +738,43 @@
         "Daftari dogo la msamiati"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni kipi hukuhitaji kukileta kwenye kipindi cha Kiswahili?",
+         "options": [
+          "Kamusi",
+          "Kitabu cha Mwanafunzi",
+          "Seti ya jiometri",
+          "Daftari la Kiswahili"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Chagua kifaa ambacho hakihusiani na kipindi cha Kiswahili.",
+         "options": [
+          "Kalamu",
+          "Darubini",
+          "Daftari la msamiati",
+          "Kamusi"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Vifaa vya Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -629,10 +844,41 @@
         "Kuvutia, Kuchunguza, Kufafanua, Kupanua, Kutathmini"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hatua ipi inakuja kati ya Kuchunguza na Kupanua?",
+         "options": [
+          "Kuvutia",
+          "Kutathmini",
+          "Kufafanua"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Hatua ya mwisho ya kila kipindi ni ipi?",
+         "options": [
+          "Kupanua",
+          "Kutathmini",
+          "Kuvutia"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Hatua tano za kipindi kwa mpangilio",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -702,6 +948,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kanuni tatu za darasa kwa maneno yako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kanuni ya kwanza",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kanuni ya pili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Kanuni ya tatu",
+        "m": "Mfano: Tutazungumza Kiswahili sanifu. Tutasikiliza mwenzetu hadi amalize. Tutafika na daftari na kalamu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -760,10 +1027,41 @@
         "Ninaongea na rafiki yangu pembeni"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Rafiki yako ametoa maoni tofauti na yako. Unafanya nini?",
+         "options": [
+          "Ninacheka maoni yake mbele ya darasa",
+          "Ninakataa kumsikiliza tena",
+          "Ninaheshimu maoni yake, kisha ninaeleza yangu kwa upole"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anakuuliza swali kwa Kiswahili. Unajibu kwa lugha gani?",
+         "options": [
+          "Kiswahili sanifu",
+          "Lugha ya mitaani tu",
+          "Kiingereza tu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwenzako anazungumza darasani",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -855,6 +1153,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: lengo langu na hatua mbili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Lengo langu la Kiswahili mwaka huu ni…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hatua ya kwanza nitakayochukua…",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hatua ya pili nitakayochukua…",
+        "m": "Mfano: Lengo: kusoma kwa ufasaha zaidi. Hatua ya kwanza: nitasoma ukurasa mmoja kwa sauti kila siku. Hatua ya pili: nitaandika maneno mapya kwenye daftari la msamiati."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -903,6 +1222,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Linganisha jibu lako na mfano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1000,6 +1328,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Kipindi kimoja cha Kiswahili kina dakika ngapi?",
+        "m": "Dakika 40"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1043,6 +1394,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tutajifunza nini na tutajifunza vipi?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jibu langu",
+        "m": "Tutajifunza mada saba: utaifa na utambulisho, sarufi, kusikiliza, kusoma, msamiati na kamusi, mazungumzo na maandishi. Tutajifunza kupitia hatua tano za kila kipindi, kwa kusikiliza, kuzungumza, kusoma na kuandika."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

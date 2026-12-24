@@ -77,6 +77,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which problem first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -134,10 +143,41 @@
         "They are the same size, because both are problems for somebody, and every problem matters equally"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A town has two problems. Problem A: the only bridge floods in every rainy season, so 5,000 people cannot reach the market. Problem B: one shop has a door that squeaks. Which sentence best explains which problem is bigger?",
+         "options": [
+          "The flooded bridge: thousands of people are affected, it hurts their work, and they would pay or give time to fix it",
+          "The squeaky door: it happens every day and it annoys the shop owner, so it is the bigger problem",
+          "They are the same size, because both are problems for somebody, and every problem matters equally"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A school has two problems. Problem A: one pupil has an old pencil case. Problem B: 400 pupils share two toilets and queue every day. Which sentence best explains which problem is bigger?",
+         "options": [
+          "The old pencil case: it is old and it may break soon, so it is the bigger problem",
+          "They are the same size, because both are problems for somebody, and every problem matters equally",
+          "The toilet queue: hundreds of pupils are affected, it happens every day, it is hard on them, and the school would pay to fix it"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why is one problem bigger?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -242,6 +282,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your three totals",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Card 1 (the tap queue): my total out of 12",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Card 2 (the forgotten pen): my total out of 12",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Card 3 (the tomatoes): my total out of 12",
+        "m": "Card 1: 10 (3, 3, 2, 2). Card 2: 5 (1, 2, 1, 1). Card 3: 11 (2, 3, 3, 3). Your scores may be one higher or lower on a question, if you have a reason."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -333,10 +394,35 @@
        "kind": "text",
        "a": "^\\s*(?:the (?:highest )?total is |total |= )?(10|ten)(?: out of (?:12|twelve)| ?/ ?12)?\\s*\\.?\\s*$",
        "eg": "3 + 2 + 3 + 2 = 10",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A problem scores 1, 2, 3 and 1. What is its total?",
+         "a": "^\\s*(?:the (?:highest )?total is |total |= )?(7|seven)(?: out of (?:12|twelve)| ?/ ?12)?\\s*\\.?\\s*$",
+         "eg": "7",
+         "context": ""
+        },
+        {
+         "prompt": "A problem scores 3, 3, 2 and 1. What is its total?",
+         "a": "^\\s*(?:the (?:highest )?total is |total |= )?(9|nine)(?: out of (?:12|twelve)| ?/ ?12)?\\s*\\.?\\s*$",
+         "eg": "9",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Add the four scores",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A problem scores 3, 2, 3 and 2. What is its total?",
+        "m": "3 + 2 + 3 + 2 = 10"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -386,6 +472,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why start-ups fail",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -439,10 +534,43 @@
         "Would they pay?"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "At a school, about 300 pupils queue at one tap at every single break. Which of the four questions do the words ‘every single break’ help to answer?",
+         "options": [
+          "How often does it happen?",
+          "Who has the problem?",
+          "Would they pay?",
+          "How painful is it?"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A tomato seller says the rotting tomatoes cost her a whole day of money. Which of the four questions does this help to answer?",
+         "options": [
+          "Would they pay?",
+          "How often does it happen?",
+          "How painful is it?",
+          "Who has the problem?"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which question does it answer?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -502,10 +630,41 @@
         "Totals from 3 to 5"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A problem scores 10 out of 12. What is the best next step?",
+         "options": [
+          "Drop it, because the total is too low",
+          "Wait until the total is exactly 12",
+          "Test it with real customers"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these totals out of 12 counts as weak?",
+         "options": [
+          "A total below 6",
+          "A total of 9 or more",
+          "A total of 11"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which totals are worth testing?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -574,10 +733,41 @@
         "Even a big problem is a weak business if nobody is willing to pay"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Someone says: ‘If I would pay to fix a problem, everyone will.’ Why is that a mistake?",
+         "options": [
+          "Other people may not have the problem or may not pay, so we must check with several people",
+          "Nobody ever pays to fix a problem, so a business can never earn money",
+          "Only the owner of a business ever pays for anything, so other people do not matter"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Someone says: ‘Scoring is only guessing, so it is not useful.’ What is the best reply?",
+         "options": [
+          "Yes, so ignore the scores and choose the problem that you like best",
+          "Scores can use evidence, such as counts, prices and quotes, and change when we learn new facts",
+          "Scores only work when the total is exactly 12, so most scores are useless"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is the biggest problem always best?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -670,10 +860,39 @@
         "False: a low total means a weak problem"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A problem with a total of 11 out of 12 is worth testing. True or false?",
+         "options": [
+          "True: it is worth testing",
+          "False: it is a weak problem"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A problem with a total of 4 out of 12 is a strong start for a business. True or false?",
+         "options": [
+          "True: it is a strong start for a business",
+          "False: it is a weak start for a business"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A low total: first idea?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -735,10 +954,43 @@
         "Running out of capital, and many happy customers"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which pair gives two reasons why a business can fail even when the owner works hard?",
+         "options": [
+          "Many customers, and a strong team",
+          "Enough capital, and a clear market need",
+          "The wrong team, and strong competition",
+          "A loyal team, and strong sales"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which pair gives two reasons why a business can fail even when the owner works hard?",
+         "options": [
+          "A loyal team, and a clear market need",
+          "No market need, and the wrong team",
+          "Plenty of capital, and no competitors",
+          "Many customers, and a growing market"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two reasons a business can fail",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -801,6 +1053,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your top problem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The problem at the top of my list",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Its total out of 12",
+        "m": "Any real problem is fine. For example: pupils queue 15 minutes at one tap every break, total 10 out of 12."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -858,6 +1126,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Challenge one score",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One question that could challenge one of my scores",
+        "m": "For example: How do I know that many people have this problem? I could count them, or ask a few people."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -923,6 +1202,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: score one problem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The problem I chose",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "My four scores and the total, for example 3, 1, 2, 2 = 8",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One sentence: why it is, or is not, worth solving",
+        "m": "For example: Pupils queue 15 minutes at one tap every break. Who 3, often 3, pain 2, pay 2: total 10. It is worth testing, because about 300 pupils have it every day, and the school may pay for more taps."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -982,6 +1282,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1098,6 +1407,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. What is the highest total a problem can score?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "3. A problem scores 3, 3, 2 and 3. What is its total?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "4. Why does ‘would they pay’ matter for a business?",
+        "m": "A business needs customers who will pay money or give time. Without that there is no income."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1149,6 +1485,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Back to the guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer in one sentence",
+        "m": "Score each problem on four questions: who has it, how often, how painful and would they pay. Add the scores. The problem with the highest total is the best one to test first."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

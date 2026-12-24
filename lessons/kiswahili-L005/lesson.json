@@ -86,6 +86,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Salamu ya mzee",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Kwa nini unadhani hivyo?",
+        "m": "Shikamoo, mzee: inaonesha heshima kwa mtu mzima. Mambo ni salamu ya marafiki wa rika moja."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -160,10 +174,43 @@
         "Nzuri"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi anamsalimu mwalimu wake kwa Shikamoo. Mwalimu anajibu nini?",
+         "options": [
+          "Marahaba",
+          "Hujambo",
+          "Sijambo",
+          "Hatujambo"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mdogo amemsalimu mzee kwa Shikamoo. Mzee anaitikia nini?",
+         "options": [
+          "Hatujambo",
+          "Marahaba",
+          "Sijambo",
+          "Nzuri"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Jibu la Shikamoo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -217,7 +264,30 @@
         "Nzuri"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sijambo ni jibu la salamu ipi?",
+         "options": [
+          "Hamjambo?",
+          "Hujambo?",
+          "Shikamoo",
+          "Habari za asubuhi?"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Unamsalimu rafiki yako wa rika lako. Unasema nini?",
+         "options": [
+          "Hamjambo?",
+          "Hujambo?",
+          "Shikamoo"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -231,7 +301,30 @@
         "Marahaba"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hatujambo ni jibu la salamu ipi?",
+         "options": [
+          "Hujambo?",
+          "Habari za asubuhi?",
+          "Hamjambo?",
+          "Shikamoo"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Unawasalimu wanafunzi wengi darasani. Unasema nini?",
+         "options": [
+          "Hujambo?",
+          "Shikamoo",
+          "Hamjambo?"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -245,7 +338,30 @@
         "Hatujambo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Nzuri ni jibu la salamu ipi?",
+         "options": [
+          "Habari za asubuhi?",
+          "Hamjambo?",
+          "Hujambo?",
+          "Shikamoo"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni asubuhi, na unamwuliza mtu habari za wakati huo. Unasema nini?",
+         "options": [
+          "Habari za asubuhi?",
+          "Hamjambo?",
+          "Marahaba"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-4",
@@ -258,10 +374,50 @@
         "Watu wengi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Salamu Hujambo? ni ya kumsalimu nani?",
+         "options": [
+          "Watu wengi",
+          "Mtu wa rika lako",
+          "Mkubwa tu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu amewasalimu wanafunzi wote kwa Hamjambo? Wanajibu nini?",
+         "options": [
+          "Hatujambo",
+          "Sijambo",
+          "Nzuri"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Salamu na majibu yake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -327,7 +483,29 @@
         "Yeyote anayeanza"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kulingana na bibi, wakubwa kwa wadogo wanatakiwa kufanya nini?",
+         "options": [
+          "Kushindana",
+          "Kuheshimiana na kuthaminiana",
+          "Kuepukana"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema salamu hutofautiana kulingana na nini?",
+         "options": [
+          "Rika",
+          "Rangi ya nguo",
+          "Jina la mtu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -341,7 +519,29 @@
         "Pole"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Maneno asante na shukurani hutumika lini?",
+         "options": [
+          "Mtu anapoondoka",
+          "Mtu anapougua",
+          "Mtu anapokupa kitu au msaada"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kulingana na bibi, kusaidiana ni alama ya sifa gani?",
+         "options": [
+          "Uvivu",
+          "Woga",
+          "Ukarimu"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -354,10 +554,47 @@
         "Kumwambia aubebe mwenyewe"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni maneno gani yanayoonesha upole unapoomba kitu au msaada?",
+         "options": [
+          "Pole, karibu, hongera",
+          "Samahani, tafadhali, ninaomba",
+          "Marahaba, hujambo, nzuri"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Bibi anasema mila na desturi za jamii hufanywaje?",
+         "options": [
+          "Hurithishwa kutoka kizazi kimoja kwenda kingine",
+          "Hubadilishwa kila mwaka",
+          "Huachwa zife"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: mazungumzo ya bibi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -431,10 +668,43 @@
         "Wanafunzi wengi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Salamu Pole kwa ugonjwa ni ya kumsalimu nani?",
+         "options": [
+          "Mgeni anayefika",
+          "Mkubwa kwa umri",
+          "Mgonjwa",
+          "Wanafunzi wengi"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Salamu Karibu ni ya kumsalimu nani?",
+         "options": [
+          "Mtu anayefanya kazi",
+          "Mgonjwa",
+          "Mtu anayeondoka",
+          "Mgeni anayefika"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Salamu ya Pole na kazi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -632,7 +902,28 @@
         "Mkono wa kulia"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Unamsalimu mkubwa. Ni kitendo kipi cha mwili kinaonesha heshima?",
+         "options": [
+          "Kuinamisha kichwa",
+          "Kumtazama machoni kwa dharau",
+          "Kusalimia kwa mkono wa kushoto"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni salamu ipi ya mkono inayofaa kwa mkubwa?",
+         "options": [
+          "Kusalimia kwa mkono wa kushoto",
+          "Kupeana mkono wa kulia"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C6-2",
@@ -645,10 +936,44 @@
         "Kutomkatiza mkubwa"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni lipi halifai unapozungumza na mkubwa?",
+         "options": [
+          "Kutomkatiza mkubwa",
+          "Kumkatiza mkubwa",
+          "Kuinamisha kichwa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni jambo lipi la mwili haliheshimu mkubwa?",
+         "options": [
+          "Kuinamisha kichwa",
+          "Kumtazama machoni kwa dharau",
+          "Kupeana mkono wa kulia"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Lugha ya mwili mbele ya mkubwa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -760,6 +1085,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Salamu kwa fundi: sema kwa sauti",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -821,7 +1155,27 @@
         "Si sahihi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Dai: Ni sawa kumsalimu bibi yako kwa Hujambo? kama rafiki yako.",
+         "options": [
+          "Si sahihi",
+          "Ni sahihi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Dai: Ni sawa kuwasalimu wanafunzi wenzako wengi kwa Hamjambo?",
+         "options": [
+          "Ni sahihi",
+          "Si sahihi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -834,10 +1188,44 @@
         "Mwalimu ana hadhi ya heshima, kwa hiyo tunamsalimu kwa Shikamoo au Habari za asubuhi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sababu ni ipi?",
+         "options": [
+          "Bibi ni mkubwa, kwa hiyo tunamsalimu kwa Shikamoo",
+          "Hujambo? ni salamu ya heshima kuliko Shikamoo",
+          "Bibi ni wa rika letu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Sababu ni ipi?",
+         "options": [
+          "Hamjambo? ni salamu ya kuwasalimu watu wengi",
+          "Hamjambo? ni salamu ya kumsalimu mkubwa tu",
+          "Wanafunzi wengi hawasalimiwi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Dai kuhusu mwalimu na salamu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -892,6 +1280,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Salamu na utamaduni wa Mtanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jambo la kwanza linaloonesha kuwa salamu hubeba utamaduni",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Jambo la pili",
+        "m": "Mfano: mdogo humsalimu mkubwa kwanza kwa Shikamoo, kuonesha heshima kwa umri. Pia salamu kama Pole na kazi huonesha kujali wengine."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -939,10 +1343,35 @@
        "kind": "text",
        "a": "^(?=.*maji)(?=.*(tafad|sama?h?an|omb))",
        "eg": "Samahani, naomba maji tafadhali.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Andika upya kwa adabu: Nataka kupita. Ondoka!",
+         "a": "^(?=.*(pita|njia|pish))(?=.*(tafad|sama?h?an|omb))",
+         "eg": "Samahani mzee, naomba kupita tafadhali.",
+         "context": ""
+        },
+        {
+         "prompt": "Andika upya kwa adabu: Nipe kalamu yako!",
+         "a": "^(?=.*kalamu)(?=.*(tafad|sama?h?an|omb))",
+         "eg": "Samahani, naomba kalamu yako tafadhali.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Andika upya kwa adabu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika upya kwa adabu: Wewe! Nipe maji.",
+        "m": "Samahani, naomba maji tafadhali."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1008,6 +1437,18 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mazungumzo ya sekunde thelathini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1068,6 +1509,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: mjomba sokoni",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika mazungumzo yako ya mistari sita",
+        "m": "Mfano: Wewe: Shikamoo, mjomba. Mjomba: Marahaba, mwanangu. Wewe: Habari za asubuhi? Mjomba: Nzuri. Wewe: Pole na mzigo, mjomba. Naomba nikusaidie. Mjomba: Asante sana, mwanangu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1130,7 +1582,31 @@
         "Karibu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Mwalimu wako asubuhi langoni.",
+         "options": [
+          "Hujambo?",
+          "Shikamoo mwalimu",
+          "Karibu",
+          "Pole kwa ugonjwa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "1. Babu yako.",
+         "context": "Salamu kwa watu sita tena",
+         "options": [
+          "Hujambo?",
+          "Karibu",
+          "Shikamoo babu",
+          "Pole kwa ugonjwa"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s15-C13-2",
@@ -1145,7 +1621,31 @@
         "Shikamoo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Mtoto mdogo wa jirani.",
+         "context": "Salamu kwa watu wengine sita",
+         "options": [
+          "Pole na kazi",
+          "Shikamoo",
+          "Hamjambo?",
+          "Hujambo?"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "2. Rafiki yako wa darasani.",
+         "context": "Salamu kwa watu sita tena",
+         "options": [
+          "Hamjambo?",
+          "Hujambo?",
+          "Shikamoo",
+          "Karibu"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s15-C13-3",
@@ -1160,7 +1660,31 @@
         "Pole na kazi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Wanafunzi wenzako wengi uwanjani.",
+         "options": [
+          "Pole kwa ugonjwa",
+          "Hamjambo?",
+          "Hujambo?",
+          "Karibu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "3. Watu wengi sokoni.",
+         "context": "Salamu kwa watu sita tena",
+         "options": [
+          "Hamjambo?",
+          "Hujambo?",
+          "Pole kwa ugonjwa",
+          "Shikamoo"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s15-C13-4",
@@ -1175,7 +1699,31 @@
         "Hamjambo?"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. Mama mgonjwa kitandani.",
+         "context": "Salamu kwa watu wengine sita",
+         "options": [
+          "Pole kwa ugonjwa",
+          "Pole na kazi",
+          "Karibu",
+          "Hamjambo?"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "4. Mjomba mgonjwa hospitalini.",
+         "options": [
+          "Karibu",
+          "Hamjambo?",
+          "Pole kwa ugonjwa",
+          "Hujambo?"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C13-5",
@@ -1190,7 +1738,31 @@
         "Hujambo?"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. Fundi anayejenga ukuta.",
+         "context": "Salamu kwa watu wengine sita",
+         "options": [
+          "Hujambo?",
+          "Karibu",
+          "Pole na kazi",
+          "Shikamoo bibi"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "5. Muuzaji anayepanga bidhaa zake.",
+         "options": [
+          "Pole kwa ugonjwa",
+          "Karibu",
+          "Hujambo?",
+          "Pole na kazi"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s15-C13-6",
@@ -1205,10 +1777,58 @@
         "Karibu"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "6. Mgeni aliyefika kukutembelea.",
+         "options": [
+          "Hamjambo?",
+          "Pole kwa ugonjwa",
+          "Hujambo?",
+          "Karibu"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "6. Rafiki wa mzazi aliyefika kwenu.",
+         "options": [
+          "Pole na kazi",
+          "Karibu",
+          "Hamjambo?",
+          "Pole kwa ugonjwa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Salamu kwa watu sita",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1323,6 +1943,35 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Andika salamu ya kumsalimu mtu anayefanya kazi.",
+        "m": "Pole na kazi (jibu: Asante au Tunashukuru)."
+       },
+       {
+        "k": "text",
+        "l": "3. Taja maneno matatu ya adabu.",
+        "m": "Yoyote matatu kati ya: tafadhali, asante, samahani, naomba, karibu, pole."
+       },
+       {
+        "k": "text",
+        "l": "4. Sahihisha: Wewe mzee, nipe njia!",
+        "m": "Samahani mzee, naomba kupita tafadhali."
+       },
+       {
+        "k": "text",
+        "l": "5. Jibu Swali Kuu: andika mazungumzo mafupi na mjomba wako (mistari minne inatosha).",
+        "m": "Mfano: Shikamoo mjomba. Marahaba. Habari za asubuhi? Pole na mzigo. Naomba nikusaidie. Asante."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1389,6 +2038,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Salamu na maneno ya adabu yanaoneshaje utamaduni wa Mtanzania? Andika sentensi moja.",
+        "m": "Mdogo humsalimu mkubwa kwanza kwa Shikamoo, kuonesha heshima kwa umri, na salamu kama Pole na kazi huonesha kujali wengine."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

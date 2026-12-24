@@ -76,6 +76,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ishara hizi zinamaanisha nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Makisio yako: ujumbe wa ishara hizo ni…",
+        "m": "Una kiu, unaomba maji, kisha utaenda nyumbani."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -156,7 +167,29 @@
         "Ishara zozote zinazotumika kupashana habari"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinasema lugha ni mfumo wa nini?",
+         "options": [
+          "Michoro ya ishara",
+          "Herufi za alfabeti",
+          "Sauti za nasibu"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa mujibu wa kitabu, lugha ndiyo nyenzo kuu ya nini katika jamii yenye utamaduni mmoja?",
+         "options": [
+          "Michezo tu",
+          "Mawasiliano",
+          "Biashara tu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -169,10 +202,44 @@
         "Hubaki vilevile"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa mujibu wa kitabu, lugha hukua kadiri inavyofanywa nini?",
+         "options": [
+          "Inavyotumiwa",
+          "Inavyofichwa",
+          "Inavyosahauliwa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kitabu kinasema kila lugha inajitosheleza kwa sababu inaweza kueleza mambo yapi?",
+         "options": [
+          "Yaliyopo tu",
+          "Yaliyopita tu",
+          "Yaliyopo, yaliyopita, yajayo na yanayofikirika"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: maana ya lugha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -298,6 +365,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Panga kadi tano chini ya sifa zake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -364,10 +452,41 @@
         "Maneno matatu yamepangwa kwa utaratibu maalumu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kwa nini neno “kiti” na neno “chair” ni mfano wa sifa ya nasibu?",
+         "options": [
+          "Hakuna uhusiano wa asili kati ya neno na kitu; kila lugha imechagua neno lake",
+          "Maneno yote mawili yana sauti sawa",
+          "Kiti hukua na kubadilika"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa nini neno “meza” halina uhusiano wa asili na meza yenyewe?",
+         "options": [
+          "Kwa sababu meza huongea",
+          "Kwa sababu neno hilo lina silabi nyingi",
+          "Kwa sababu jamii ndiyo iliyochagua na kukubaliana neno hilo"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kadi ya mbwa, dog na imbwa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -561,10 +680,41 @@
         "Sauti, silabi, neno, sentensi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Silabi huunda kipengele kipi cha lugha?",
+         "options": [
+          "Sauti",
+          "Sentensi",
+          "Neno"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Sentensi hujengwa kwa kipengele kipi?",
+         "options": [
+          "Maneno",
+          "Silabi",
+          "Sauti"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Vipengele vya lugha kwa mpangilio",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -648,10 +798,43 @@
         "Hukua na kubadilika"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neno “barakoa” limeingia katika Kiswahili hivi karibuni. Linaonyesha sifa ipi ya lugha?",
+         "options": [
+          "Hukua na kubadilika",
+          "Ya binadamu",
+          "Ni ya nasibu",
+          "Ina mfumo"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Maneno “simu janja” ni mapya katika Kiswahili. Yanaonyesha sifa gani ya lugha?",
+         "options": [
+          "Ya binadamu",
+          "Ina mfumo",
+          "Hukua na kubadilika",
+          "Ya jamii"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Neno mtandao na sifa ya lugha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -721,10 +904,41 @@
         "Ndiyo, kwa sababu mbwa huelewa maneno ya watu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kasuku anaiga sauti za watu. Je, anatumia lugha kama binadamu?",
+         "options": [
+          "Hapana, kwa sababu hawezi kutunga sentensi mpya",
+          "Ndiyo, kwa sababu anarudia maneno ya watu",
+          "Ndiyo, kwa sababu anapenda kuongea"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "“Taa za barabarani ni lugha kamili.” Je, kauli hii ni kweli?",
+         "options": [
+          "Ndiyo, kwa sababu kila dereva anaelewa rangi zake",
+          "Ndiyo, kwa sababu zina rangi tatu zenye maana",
+          "Hapana, kwa sababu ni alama chache zisizounda ujumbe mpya bila kikomo"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mbwa anapobweka na lugha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -782,6 +996,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Sifa mbili za lugha na mifano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sifa ya kwanza, na mfano wake",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sifa ya pili, na mfano wake",
+        "m": "Mfano: Ina mfumo: maneno hupangwa kwa utaratibu, kama “Juma anacheza mpira”. Ni ya nasibu: “kiti” na “chair” hutaja kitu kimoja."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -835,7 +1065,33 @@
         "Ya jamii"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neno “meza” halina uhusiano wa asili na meza yenyewe.",
+         "options": [
+          "Hukua",
+          "Ni ya nasibu",
+          "Ya jamii",
+          "Ina mfumo",
+          "Ya binadamu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Lugha hujengwa kwa sauti, silabi, maneno na sentensi.",
+         "options": [
+          "Ya jamii",
+          "Ya binadamu",
+          "Hukua",
+          "Ina mfumo",
+          "Ni ya nasibu"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-2",
@@ -850,7 +1106,33 @@
         "Ya jamii"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wanyama hutoa sauti lakini hawaundi sentensi mpya.",
+         "options": [
+          "Hukua",
+          "Ni ya nasibu",
+          "Ya jamii",
+          "Ina mfumo",
+          "Ya binadamu"
+         ],
+         "a": 4,
+         "context": ""
+        },
+        {
+         "prompt": "Watoto hujifunza lugha ya nyumbani.",
+         "options": [
+          "Ya jamii",
+          "Ya binadamu",
+          "Hukua",
+          "Ina mfumo",
+          "Ni ya nasibu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-3",
@@ -865,7 +1147,33 @@
         "Ya jamii"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neno “kompyuta” ni jipya katika Kiswahili.",
+         "options": [
+          "Hukua",
+          "Ni ya nasibu",
+          "Ya jamii",
+          "Ina mfumo",
+          "Ya binadamu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kasuku huiga sauti za watu, lakini hatungi sentensi mpya.",
+         "options": [
+          "Ya jamii",
+          "Ya binadamu",
+          "Hukua",
+          "Ina mfumo",
+          "Ni ya nasibu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-4",
@@ -880,7 +1188,33 @@
         "Ya jamii"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kila kabila lina lugha yake.",
+         "context": "Kauli tano na sifa zake",
+         "options": [
+          "Hukua",
+          "Ni ya nasibu",
+          "Ya jamii",
+          "Ina mfumo",
+          "Ya binadamu"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Mbwa, dog na imbwa ni majina ya mnyama mmoja.",
+         "options": [
+          "Ya jamii",
+          "Ya binadamu",
+          "Hukua",
+          "Ina mfumo",
+          "Ni ya nasibu"
+         ],
+         "a": 4,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C9-5",
@@ -895,10 +1229,57 @@
         "Ya jamii"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "“Anapika chakula mama” si mpangilio wa kawaida wa maneno.",
+         "options": [
+          "Hukua",
+          "Ni ya nasibu",
+          "Ya jamii",
+          "Ina mfumo",
+          "Ya binadamu"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "Neno “mtandao” ni jipya katika Kiswahili.",
+         "options": [
+          "Ya jamii",
+          "Ya binadamu",
+          "Hukua",
+          "Ina mfumo",
+          "Ni ya nasibu"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Oanisha kauli tano na sifa za lugha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -951,7 +1332,27 @@
         "Hapana, si lugha kamili"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kubweka kwa mbwa",
+         "context": "Je, ni lugha kamili? Toleo la pili",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Lugha ya ishara ya viziwi",
+         "context": "Je, ni lugha kamili? Toleo la tatu",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -964,7 +1365,27 @@
         "Hapana, si lugha kamili"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kiswahili",
+         "context": "Je, ni lugha kamili? Toleo la pili",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Kupiga honi",
+         "context": "Je, ni lugha kamili? Toleo la tatu",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s11-C10-3",
@@ -977,10 +1398,45 @@
         "Hapana, si lugha kamili"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kupiga honi",
+         "context": "Je, ni lugha kamili? Toleo la pili",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Taa za barabarani",
+         "context": "Je, ni lugha kamili? Toleo la tatu",
+         "options": [
+          "Ndiyo, ni lugha kamili",
+          "Hapana, si lugha kamili"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Lugha kamili au si lugha kamili?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1030,6 +1486,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Sifa mbili ambazo kubweka hakuna",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sifa ya kwanza ya lugha ambayo haipo",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sifa ya pili ya lugha ambayo haipo",
+        "m": "Mfano: si ya binadamu, na haikui. Pia hakuna mfumo wa sauti unaounda sentensi mpya."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1099,6 +1571,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: Kiswahili ni lugha kamili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sifa ya kwanza, ufafanuzi wake na mfano wa Kiswahili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sifa ya pili, ufafanuzi wake na mfano wa Kiswahili",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Sifa ya tatu, ufafanuzi wake na mfano wa Kiswahili",
+        "m": "Mfano: Kiswahili ni lugha kamili. Kwanza, kina mfumo: maneno hupangwa kwa utaratibu, kama “Juma anasoma kitabu”. Pili, ni ya nasibu: neno “kalamu” halifanani na kalamu yenyewe. Tatu, hukua: tumepata maneno mapya kama “mtandao” na “barakoa”. Kwa hiyo Kiswahili kina sifa zote za lugha."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1154,6 +1647,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jikague: sifa tatu na mifano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1271,6 +1773,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Jibu swali kuu kwa sifa mbili, kila moja ikiwa na mfano.",
+        "m": "Mfano: ina mfumo: “Mtoto anasoma”, si “Anasoma mtoto” kwa kawaida; hukua: “mtandao”."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1331,6 +1856,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Kwa nini Kiswahili ni lugha kamili?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jibu langu kwa sentensi moja",
+        "m": "Kiswahili ni lugha kamili kwa sababu kina sifa zote tano za lugha: ni ya binadamu, ina mfumo, ni ya nasibu, ni mali ya jamii, na hukua na kubadilika."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -75,6 +75,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A shop you know",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What problem do you think the owner of a shop you know noticed? Write one idea.",
+        "m": "Any real idea, for example: people lived far from a market, or could not buy what they needed near their home."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -132,10 +143,40 @@
         "The second one: it asks about the first sale"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which is the open question: ‘Do you sell mandazi?’ or ‘How did you start selling mandazi?’",
+         "options": [
+          "‘Do you sell mandazi?’",
+          "‘How did you start selling mandazi?’"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is an open question for a shop owner?",
+         "options": [
+          "Is your shop open on Sundays?",
+          "Do you have many customers?",
+          "Why did you choose this shop?"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which is open?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -179,7 +220,21 @@
        "kind": "text",
        "a": "^\\W*(what|how|why)\\b",
        "eg": "What problem did you notice first?",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Write an open question for a baker. Start with What, How or Why.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "What did you do when your first batch of bread failed?",
+         "context": ""
+        },
+        {
+         "prompt": "Write an open question for a farmer who sells vegetables. Start with What, How or Why.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "What happened in your first season?",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -188,7 +243,21 @@
        "kind": "text",
        "a": "^\\W*(what|how|why)\\b",
        "eg": "How did you decide on your price?",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Write a second open question for the baker.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "How did you find your first customer?",
+         "context": ""
+        },
+        {
+         "prompt": "Write a second open question for the farmer.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "How much money did you start with?",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -197,10 +266,45 @@
        "kind": "text",
        "a": "^\\W*(what|how|why)\\b",
        "eg": "Why did you choose this product?",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Write a third open question for the baker.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "Why did you choose to bake bread?",
+         "context": ""
+        },
+        {
+         "prompt": "Write a third open question for the farmer.",
+         "a": "^\\W*(what|how|why)\\b",
+         "eg": "Why did you start selling vegetables?",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Three open questions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write an open question for a guest who runs a business. Start with What, How or Why.",
+        "m": "What problem did you notice first?"
+       },
+       {
+        "k": "text",
+        "l": "Write a second open question for the same guest.",
+        "m": "How did you decide on your price?"
+       },
+       {
+        "k": "text",
+        "l": "Write a third open question for the same guest.",
+        "m": "Why did you choose this product?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -309,10 +413,42 @@
         "A question that only needs yes or no"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A guest runs a shop. Which question will get the best answer?",
+         "options": [
+          "Is it good to own a shop?",
+          "Do you think business is difficult?",
+          "What happened on the day your first customer came?"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which question asks about a real event?",
+         "options": [
+          "Do you like your customers?",
+          "Is your work fun?",
+          "Is it hard to be your own boss?",
+          "How did you find your first customer?"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Opinion or real event?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -370,10 +506,41 @@
         "Box 3: what went wrong"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A baker started with 50,000 shillings and one oven. Which box of the note does this go in?",
+         "options": [
+          "Box 1: the problem",
+          "Box 2: the first try",
+          "Box 3: what went wrong"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer saw that many neighbours had to walk far to buy seeds. Which box of the note does this go in?",
+         "options": [
+          "Box 1: the problem",
+          "Box 2: the first try",
+          "Box 3: what went wrong"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which box?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -428,10 +595,41 @@
         "She sold mandazi to people nearby"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which note gives better evidence about a shop?",
+         "options": [
+          "The shop was very busy",
+          "The shop was quite popular",
+          "Twelve customers came in one hour"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which note about the rent can another person check?",
+         "options": [
+          "The rent cost 150,000 shillings a month",
+          "The rent was too high",
+          "Rent was a worry for her"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which note can be checked?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -487,10 +685,40 @@
         "Write nothing and trust your memory"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Two notes about a baker’s first month. Which is the better note?",
+         "options": [
+          "She told us that when she began she did not have much money, and then she sold quite a lot of bread every day",
+          "Started with 50,000 shillings; sold 20 loaves a day"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "You cannot write down everything a guest says. What should you write?",
+         "options": [
+          "Only the guest’s name",
+          "Every word, as fast as you can",
+          "Key words and numbers"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Better notes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -593,10 +821,39 @@
         "False: every entrepreneur makes mistakes, and their story shows what they learned"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "True or false? Mistakes are normal in the first year of a business, and they are a source of learning.",
+         "options": [
+          "True: mistakes help us learn",
+          "False: mistakes mean the business must stop"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "True or false? An entrepreneur who makes a mistake should hide it and not learn from it.",
+         "options": [
+          "True: hide it and move on",
+          "False: look at what went wrong, and learn from it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -656,10 +913,43 @@
         "To copy other businesses, and to save time"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A baker burns a batch of bread and writes down what happened. What is the best reason for the record?",
+         "options": [
+          "So the next batch is better",
+          "So no one can see it",
+          "So she can blame the oven",
+          "So she can stop baking"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A shop lost money in its first month. Why should the owner write down what went wrong?",
+         "options": [
+          "So she can forget it",
+          "So she can feel bad",
+          "So she can learn from it and not repeat it",
+          "So she can close the shop"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why keep records?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -723,6 +1013,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your three-box note",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Box 1: the problem. The story: Amon needed school bags, and he wanted to make them. In 2015 he started MAB Industries with TSh 700,000 and one sewing machine. At first he sold about five bags a week. He struggled with business management, marketing and capital until he joined a training programme in 2017.",
+        "m": "School bags were needed, and Amon wanted to make them."
+       },
+       {
+        "k": "text",
+        "l": "Box 2: the first try, with numbers",
+        "m": "2015: started MAB Industries with 700,000 shillings and one sewing machine; about five bags a week."
+       },
+       {
+        "k": "text",
+        "l": "Box 3: what went wrong",
+        "m": "Struggled with business management, marketing and capital, until he joined a training programme in 2017."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -784,6 +1095,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Is it a real problem?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Think about the problem behind Amon’s bags. Who has it? How often? How painful is it? Would they pay? Write one or two sentences.",
+        "m": "For example: students need school bags every school day, a torn bag is painful, and families would pay for a good one."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -830,6 +1152,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your thank-you note",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sentence 1: thank the guest by name. Write Dear Mr or Mrs, then a name or a blank.",
+        "m": "Dear Mr or Mrs ___, thank you for coming."
+       },
+       {
+        "k": "text",
+        "l": "Sentence 2: say one thing you learned.",
+        "m": "I learned that a good question is open and asks about a real event."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -912,6 +1250,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a true story",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing Amon noticed",
+        "m": "School bags were needed, and he wanted to make them."
+       },
+       {
+        "k": "text",
+        "l": "One thing he tried",
+        "m": "In 2015 he started MAB Industries with 700,000 shillings and one sewing machine, and sold about five bags a week."
+       },
+       {
+        "k": "text",
+        "l": "One thing he got wrong",
+        "m": "He struggled with business management, marketing and capital."
+       },
+       {
+        "k": "text",
+        "l": "One question you still have for him",
+        "m": "For example: How did you find your first customer?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -976,6 +1340,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1087,6 +1460,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Write one open question beginning with ‘How’.",
+        "m": "For example: How did you find your first customer?"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1138,6 +1534,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What can a real entrepreneur teach us about the problem they solved?",
+        "m": "A real entrepreneur can teach us how to notice a problem, what to try first, what can go wrong, and what to learn from it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

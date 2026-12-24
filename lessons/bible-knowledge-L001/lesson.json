@@ -78,6 +78,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One book or many?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -140,6 +149,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One thing you already know",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Write one thing you already know about the Bible.",
+        "m": "Any correct fact is fine, for example: the Bible has an Old Testament and a New Testament; it contains Genesis; Christians read it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -249,7 +269,29 @@
         "bible"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which two languages were used first for the Old Testament, according to page 4?",
+         "options": [
+          "Greek and Latin",
+          "Hebrew and Aramaic",
+          "Swahili and English"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "According to page 4, who inspired the people who wrote the Bible?",
+         "options": [
+          "The Roman emperor",
+          "The Holy Spirit",
+          "The Greek translators"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -262,7 +304,29 @@
         "Sacred Writings"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which language did the writers of the New Testament use, according to page 4?",
+         "options": [
+          "Hebrew",
+          "Latin",
+          "Greek"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "What is the Latin version of the Bible called, according to page 4?",
+         "options": [
+          "Septuagint",
+          "Canon",
+          "Vulgate"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -275,10 +339,47 @@
         "39"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Into how many broad parts does page 4 say the Bible is divided?",
+         "options": [
+          "Three",
+          "Two",
+          "Four"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Page 4 places the Old Testament in the time before whose birth?",
+         "options": [
+          "Moses",
+          "Abraham",
+          "Jesus Christ"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: pages 1 and 4",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -331,7 +432,27 @@
         "F: false"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. The Bible has two main parts, the Old Testament and the New Testament.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "1. The Old Testament comes before the New Testament in the Bible.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -343,7 +464,27 @@
         "F: false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. The New Testament has more books than the Old Testament.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "2. The Bible was written over about 150 years.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -355,7 +496,27 @@
         "F: false"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. The Old Testament and the New Testament together make 66 books in most Bibles.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "3. The word Bible comes from a Greek word that means books.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-4",
@@ -367,7 +528,27 @@
         "F: false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. The Bible was written by one person in one year.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "4. The Bible has been translated into more than 700 languages.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-5",
@@ -379,7 +560,27 @@
         "F: false"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. Christians call the Bible the Word of God.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "5. The Bible has been printed only in English.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-6",
@@ -391,7 +592,27 @@
         "F: false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "6. The Old Testament was first written in Greek.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "6. Inspired means that God guided the people who wrote.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-7",
@@ -403,7 +624,27 @@
         "F: false"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "7. Catholic Bibles have fewer books than most other Bibles.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "7. Most Bibles have 39 books in the Old Testament.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-8",
@@ -415,10 +656,60 @@
         "F: false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "8. In Bible Knowledge we study the Bible as a text, with respect for every learner’s belief.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "8. Only learners who say they believe the Bible may study Bible Knowledge.",
+         "options": [
+          "T: true",
+          "F: false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false: eight statements",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -465,10 +756,41 @@
         "66 and 27"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In most Bibles, how many books are in the New Testament, and how many in the Old Testament? Give the New Testament first.",
+         "options": [
+          "39 and 27",
+          "27 and 39",
+          "27 and 66"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The Old Testament and the New Testament together make how many books in most Bibles?",
+         "options": [
+          "27",
+          "66",
+          "39"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Books in each part of the Bible",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -588,6 +910,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Who wrote the Bible?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Name one kind of person who you think wrote part of the Bible.",
+        "m": "Any real answer is fine. The lesson names shepherds, kings, fishermen, a doctor, a tax collector and prophets."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -676,10 +1009,41 @@
         "False: it is one book by many authors"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "True or false: the New Testament comes first in the Bible, and it has more books. Which answer is right?",
+         "options": [
+          "False: the Old Testament comes first and has more books",
+          "True",
+          "False: the Old Testament comes first and has fewer books"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "True or false: every Bible has exactly 66 books. Which answer is right?",
+         "options": [
+          "False: Catholic Bibles have 39 books",
+          "True: every Bible has the same 66 books",
+          "False: Catholic Bibles have 73 books"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -786,7 +1150,29 @@
         "Songs"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) The word Bible comes from the Greek word biblia. What does biblia mean? (1 mark)",
+         "options": [
+          "Books",
+          "Kings",
+          "Letters"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Choose the best meaning of the word Bible. (1 mark)",
+         "options": [
+          "One book by one author",
+          "A collection of books",
+          "A single long letter"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-2",
@@ -799,7 +1185,29 @@
         "It was written by about 400 authors"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Fact one about how the Bible was written (1 mark)",
+         "options": [
+          "It was written by only one king",
+          "It was first written in Hebrew, Aramaic and Greek",
+          "It was first written in Swahili"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Fact one about how the Bible was written (1 mark)",
+         "options": [
+          "It took about 1,500 years to write",
+          "It took about 15 years to write",
+          "It took about 150 years to write"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C8-3",
@@ -812,10 +1220,47 @@
         "It was written over about 1,500 years"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Fact two about how the Bible was written (1 mark)",
+         "options": [
+          "The writers all lived in the same village",
+          "The writers all lived at the same time",
+          "Christians believe God guided the writers"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Fact two about how the Bible was written (1 mark)",
+         "options": [
+          "It was written by one author called Moses",
+          "It was written by two authors",
+          "It was written by many different authors"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: three marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -867,10 +1312,41 @@
         "Translated into Swahili"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Christians say the Bible is inspired. What do they mean?",
+         "options": [
+          "The Bible is the oldest book",
+          "God guided the writers",
+          "The Bible is the longest book"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Inspired means that God ___ the people who wrote the Bible.",
+         "options": [
+          "followed",
+          "copied",
+          "guided"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The word inspired",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -924,7 +1400,29 @@
         "The Bible has two authors"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which fact goes with the number 27?",
+         "options": [
+          "The Old Testament has 27 books",
+          "The New Testament has 27 books",
+          "The Bible has 27 authors"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which fact goes with the number 73?",
+         "options": [
+          "Most Bibles have 73 books",
+          "The New Testament has 73 books",
+          "Catholic Bibles have 73 books"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C10-2",
@@ -937,7 +1435,29 @@
         "The Bible was written in 39 years"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which fact goes with the number 66?",
+         "options": [
+          "Most Bibles have 66 books",
+          "Most Bibles have 66 parts",
+          "The Bible was written in 66 languages"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which fact goes with the number 7?",
+         "options": [
+          "The Bible has seven parts",
+          "Catholic Bibles have seven more books in the Old Testament",
+          "The New Testament has seven authors"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C10-3",
@@ -950,10 +1470,47 @@
         "The Bible was written by about 40 authors"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which fact goes with the number 1,500?",
+         "options": [
+          "The Bible has 1,500 books",
+          "The Bible was written over about 1,500 years",
+          "The Bible was printed 1,500 years ago"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which fact goes with the number 700?",
+         "options": [
+          "The Bible has been printed in more than 700 languages",
+          "The Bible has more than 700 books",
+          "The Bible was written over 700 years"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Numbers and facts",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1016,10 +1573,41 @@
         "One author wrote all of it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence best explains why the Bible is like a library?",
+         "options": [
+          "It tells one long story written by one person",
+          "It has history, poetry and letters, written by different people",
+          "It has only the writings of one king"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A library has many books. How is the Bible like a library?",
+         "options": [
+          "It is stored on one very large shelf",
+          "It is a single letter from one person",
+          "It is a collection of many books by many authors"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why a library?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1093,6 +1681,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: what is the Bible?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) What does the word Bible mean?",
+        "m": "The word Bible comes from the Greek biblia, which means books."
+       },
+       {
+        "k": "text",
+        "l": "(b) How many books does it have, and in how many parts?",
+        "m": "Most Bibles have 66 books in two parts: 39 in the Old Testament and 27 in the New Testament."
+       },
+       {
+        "k": "text",
+        "l": "(c) Why do Christians call it the Word of God?",
+        "m": "Christians call it the Word of God because, according to 2 Timothy 3:16, all Scripture is inspired, which means that God guided the people who wrote it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1149,6 +1758,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1253,6 +1871,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. In two sentences, say what inspired means and why it matters to Christians.",
+        "m": "Inspired means God guided the writers. It matters because Christians trust the Bible as God’s message to guide life."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1308,6 +1949,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What is the Bible, and why the Word of God?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is the Bible, and why do Christians call it the Word of God?",
+        "m": "The Bible is a collection of 66 books in most Bibles, written by about 40 authors over about 1,500 years. Christians call it the Word of God because God guided (inspired) the writers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

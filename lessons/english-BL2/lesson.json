@@ -82,6 +82,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is a baseline check used for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -149,6 +158,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The paper is face down. What do you do first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -228,6 +246,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "How many sections does the paper have?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -319,6 +346,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The most time, the most marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -428,6 +467,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You do not know a word in a question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -506,6 +554,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The start and the end of a sentence",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -590,6 +650,18 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -691,6 +763,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Five question words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -769,6 +850,15 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "You are stuck on a question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -885,6 +975,21 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do you feel about each skill?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -978,6 +1083,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What can you already do in English?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What I can already do in English",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What I need to learn this year",
+        "m": "Any honest answer, for example: I can read short passages; I need to practise writing paragraphs."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1093,6 +1214,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ready check",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One thing you will do to get ready",
+        "m": "Any sensible plan, for example: I will read all the questions first."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

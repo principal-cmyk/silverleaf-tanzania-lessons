@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tunu za taifa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Tunu ni nini, na kwa nini kila Mtanzania azilinde?",
+        "m": "Tunu ni kitu chenye thamani kubwa kwa taifa kinachopaswa kulindwa, kama uhuru, amani na umoja. Tukizipoteza tunapoteza usalama na maendeleo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -142,7 +153,29 @@
         "Sheria zinazotungwa na Bunge pekee"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinataja nini kuwa tunu za taifa letu?",
+         "options": [
+          "Madini na mbuga za wanyama",
+          "Barabara na majengo marefu",
+          "Uhuru na amani"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni kauli ipi inaeleza vizuri maana ya maadili?",
+         "options": [
+          "Ni orodha ya viongozi wa nchi",
+          "Ni taratibu na kanuni zinazoongoza tabia ya mtu au jamii",
+          "Ni mali zilizo ardhini mwa taifa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -155,7 +188,29 @@
         "Huwawezesha watu kusafiri nje ya nchi"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni umuhimu upi mwingine wa maadili kwa jamii?",
+         "options": [
+          "Huongeza ugomvi kati ya majirani",
+          "Hupunguza uhalifu na kuimarisha utii wa sheria",
+          "Huwafanya watu wasiaminiane"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Maadili yanasaidiaje uhusiano kati ya watu?",
+         "options": [
+          "Huwatenganisha watu",
+          "Hayana kazi katika uhusiano",
+          "Hujenga uhusiano wa karibu, heshima na uaminifu"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-3",
@@ -168,10 +223,47 @@
         "Kuelewa tulikotoka, tulipo na tunakokwenda kama taifa"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sababu ipi nyingine ya kujifunza somo hili?",
+         "options": [
+          "Kujenga moyo wa kuipenda na kuilinda nchi yetu",
+          "Kuacha mila na desturi za jamii",
+          "Kuepuka kusoma historia ya taifa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kujifunza somo hili kunatusaidiaje kuhusu mila, desturi na maadili ya jamii za asili?",
+         "options": [
+          "Tunayarithisha kwa vizazi vya sasa na vijavyo",
+          "Tunayahifadhi kwenye maktaba pekee",
+          "Tunayaacha kwa wazee pekee"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: maadili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -241,10 +333,41 @@
         "Kudanganya wateja kuhusu vitamini"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni tendo lipi linaonyesha maadili mazuri katika somo la Jiografia?",
+         "options": [
+          "Kutokata miti hovyo",
+          "Kuchoma misitu ili kupata mkaa",
+          "Kuchimba madini bila kujali mazingira"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni tendo lipi linaonyesha maadili mazuri katika Sanaa na Michezo?",
+         "options": [
+          "Kutumia dawa za kuongeza nguvu",
+          "Kuvaa nguo zisizo na staha jukwaani",
+          "Kushindana kwa haki"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maadili katika Chakula na Lishe",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -311,10 +434,41 @@
         "Namna watu wanavyohusiana na wenzao"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Neno uaminifu lina maana gani?",
+         "options": [
+          "Kuwa mkweli na mtu anayeweza kutegemewa",
+          "Kuwakaribisha wageni kwa furaha",
+          "Vitu vyenye thamani kubwa kwa taifa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Maneno tunu za taifa yana maana gani?",
+         "options": [
+          "Kanuni zinazotawala tabia ya mtu",
+          "Zawadi anazopewa mtu siku ya sherehe",
+          "Vitu vyenye thamani kubwa kwa taifa vinavyopaswa kulindwa"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maana ya neno jipya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -395,10 +549,39 @@
         "Ni tendo linalofaa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mteja amelipa zaidi kwa makosa, na muuzaji anamrudishia chenji yake. Tendo hili ni la aina gani?",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mtu anatupa taka mtoni ambapo watu huchota maji. Tendo hili ni la aina gani?",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Tendo jipya: linafaa au halifai?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -466,10 +649,41 @@
         "Heshima"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Katika jamii ambayo watu wanafuata maadili, ni jambo gani huongezeka?",
+         "options": [
+          "Utii wa sheria",
+          "Uhalifu",
+          "Ugomvi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni jambo gani maadili huleta katika jamii?",
+         "options": [
+          "Wizi na rushwa",
+          "Hofu na wasiwasi",
+          "Haki, usalama na furaha"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Jamii yenye maadili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -532,10 +746,41 @@
         "Chakula na Lishe"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanamichezo anatumia dawa za kuongeza nguvu ili ashinde mashindano. Tendo hili linahusiana na somo gani?",
+         "options": [
+          "Kilimo",
+          "Sanaa na Michezo",
+          "Hisabati"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mkulima analima kwenye chanzo cha maji. Tendo hili linahusiana na somo gani?",
+         "options": [
+          "Kilimo",
+          "Muziki",
+          "Chakula na Lishe"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Tendo hili ni la somo gani?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -597,10 +842,39 @@
         "Si kweli, maadili yanahusu tabia katika maisha yote"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kauli: Maadili ni mambo ambayo wazee tu wanapaswa kufuata.",
+         "options": [
+          "Si kweli, kila mtu anapaswa kufuata maadili",
+          "Kweli, vijana hawahusiki na maadili"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kauli: Maadili ni miongozo ya tabia na matendo ya mtu au jamii.",
+         "options": [
+          "Si kweli, maadili hayahusu tabia",
+          "Kweli, hiyo ndiyo maana ya maadili"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kweli au si kweli?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -676,6 +950,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Umuhimu wa maadili kwa jamii",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Hoja ya kwanza: umuhimu wa maadili kwa jamii",
+        "m": "Kwa mfano: maadili hutambulisha utu wetu."
+       },
+       {
+        "k": "text",
+        "l": "Hoja ya pili",
+        "m": "Kwa mfano: maadili hudumisha amani."
+       },
+       {
+        "k": "text",
+        "l": "Hoja ya tatu",
+        "m": "Kwa mfano: maadili hupunguza uhalifu na kuimarisha utii wa sheria, au huleta maendeleo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -728,7 +1023,27 @@
         "Ni tendo lisilofaa"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kadi ya 1: kulima kwenye chanzo cha maji",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mwanafunzi anamrudishia mwalimu pochi aliyoiokota",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-2",
@@ -740,7 +1055,27 @@
         "Ni tendo lisilofaa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kadi ya 4: kuuza samaki waliovuliwa kwa sumu",
+         "options": [
+          "Ni tendo lisilofaa",
+          "Ni tendo linalofaa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mfanyabiashara anachanganya maji kwenye maziwa anayouza",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-3",
@@ -752,7 +1087,27 @@
         "Ni tendo linalofaa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kadi ya 5: kupanda miti kuzunguka shule",
+         "options": [
+          "Ni tendo linalofaa",
+          "Ni tendo lisilofaa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Wanafunzi wanashindana kwa haki kwenye michezo ya shule",
+         "options": [
+          "Ni tendo lisilofaa",
+          "Ni tendo linalofaa"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s10-C10-4",
@@ -764,10 +1119,48 @@
         "Ni tendo lisilofaa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kadi ya 7: kutunga wimbo unaoelimisha jamii kuhusu rushwa",
+         "options": [
+          "Ni tendo lisilofaa",
+          "Ni tendo linalofaa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kampuni inamwaga taka za sumu mtoni",
+         "options": [
+          "Ni tendo lisilofaa",
+          "Ni tendo linalofaa"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Panga kadi za matendo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -820,6 +1213,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ushauri kwa kijana",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Ushauri wako wa sentensi tatu kwa kijana aliyekamatwa akiibia mtihani",
+        "m": "Ndugu yangu, kuibia mtihani kunaharibu heshima na uaminifu wako mbele ya walimu na wazazi. Maadili yanatambulisha utu wako; ukiyaacha, utaonekana mtu asiyeaminika. Pia maadili hupunguza uhalifu: ukizoea kudanganya sasa, utaweza kupokea rushwa ukiwa mtumishi baadaye, hivyo soma kwa bidii na ufaulu kwa haki."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -895,6 +1299,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: maadili na masomo mengine",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Maadili ni nini? Eleza maana kwa maneno yako",
+        "m": "Maadili ni miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii, hivyo yanahusu kila tunachofanya."
+       },
+       {
+        "k": "text",
+        "l": "Masomo mawili: kwa kila somo, tendo moja linalofaa na moja lisilofaa",
+        "m": "Kwa mfano, Kilimo: linafaa kulima mbali na vyanzo vya maji, halifai kuchoma misitu. Chakula na Lishe: linafaa kuuza chakula salama, halifai kuuza mafuta yaliyopita muda au samaki waliovuliwa kwa sumu."
+       },
+       {
+        "k": "text",
+        "l": "Kwa nini dai la mwanafunzi wa Dodoma si sahihi?",
+        "m": "Maadili yanaongoza matendo yetu katika kila somo na kazi; dini ni chanzo kimoja tu cha maadili."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -968,6 +1393,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jipime jibu lako la swali kuu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1087,6 +1521,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Kijana wa Mwanza anasema hahitaji somo hili kwa sababu anataka kuwa mfanyabiashara tu. Mpe sababu tatu zinazomfaa",
+        "m": "Zozote tatu: uaminifu na kuepuka rushwa; kujua mila na desturi za jamii anazohudumia; kujenga upendo na thamani kwa nchi; kujua tulikotoka, tulipo na tunakokwenda."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1137,6 +1594,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Maadili yanaonekanaje katika kila somo tunalojifunza shuleni? Jibu kwa sentensi moja",
+        "m": "Kwa mfano: maadili yanaonekana katika matendo yanayofaa ya kila somo, kama kutokata miti hovyo katika Jiografia na kutouza chakula kilichoharibika katika Chakula na Lishe."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

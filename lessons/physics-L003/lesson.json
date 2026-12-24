@@ -73,6 +73,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Where is the Physics in a microscope?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your idea",
+        "m": "The lenses bend light so that very small things look big. Bending light is a Physics idea (light, or optics)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -132,10 +143,41 @@
         "sound moves along the tube"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A hand lens makes tiny print look big. It works because",
+         "options": [
+          "the glass bends light",
+          "the glass makes a sound",
+          "the glass gives out heat"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Spectacles help a person to see clearly. They work because",
+         "options": [
+          "the lenses give out heat",
+          "the lenses make a sound",
+          "the lenses bend light"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which Physics idea makes a microscope work?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -219,6 +261,25 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two links between Physics and one subject",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Link 1",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Link 2",
+        "m": "For example. Biology: the microscope (light) and the stethoscope (sound). Chemistry: heating, and pressure in a gas cylinder. Geography: rain gauges, barometers and seismometers. Mathematics: formulas and graphs. Agriculture: solar pumps, tractors and scales. Medicine: the thermometer and ultrasound. Engineering: bridges and the SGR train."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -323,7 +384,29 @@
         "the weather"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Biophysicists study how the heart",
+         "options": [
+          "pumps blood",
+          "grows leaves",
+          "measures rainfall"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Biophysicists study how nerves carry",
+         "options": [
+          "rain",
+          "signals",
+          "seeds"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -336,10 +419,44 @@
         "an X-ray and an ultrasound scanner"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these machines helps a doctor to see a baby before it is born?",
+         "options": [
+          "a barometer",
+          "an ultrasound scanner",
+          "a rain gauge"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is a Physics machine used in hospitals?",
+         "options": [
+          "An MRI scanner",
+          "A tractor",
+          "A rain gauge"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A short reading: biophysics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -390,7 +507,29 @@
         "algebra and geometry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which subjects does the book say physics is closely related to?",
+         "options": [
+          "Chemistry, biology and mathematics",
+          "History, art and music",
+          "Business, law and drama"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The book says astronomy is the study of objects such as",
+         "options": [
+          "rivers and lakes",
+          "stars, planets and galaxies",
+          "plants and animals"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -403,7 +542,29 @@
         "wind vane"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Figure 1.5, which instrument measures rainfall?",
+         "options": [
+          "rain gauge",
+          "wind vane",
+          "thermometer"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "The book says chemistry principles are used to produce",
+         "options": [
+          "bricks and cement",
+          "engines and tyres",
+          "pesticides, perfumes and fertilisers"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -416,10 +577,47 @@
         "the extension"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Figure 1.4, the graph of force against extension is",
+         "options": [
+          "a flat line",
+          "a line that curves down",
+          "a straight line sloping upwards"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "The book says that mathematics is",
+         "options": [
+          "a branch of Biology",
+          "a working tool of almost all disciplines",
+          "a subject that has nothing to do with Physics"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: Physics and other subjects",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -561,10 +759,35 @@
        "kind": "text",
        "a": "(^|[^\\d,.])15(?!\\d)|fifteen",
        "eg": "15 N. First k = 6 ÷ 2 = 3 N/cm. Then F = ke = 3 × 5 = 15 N.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A spring stretches 2 cm for every 14 N. What force stretches it by 3 cm? (in newtons)",
+         "a": "(^|[^\\d,.])21(?!\\d)|twenty[- ]?one",
+         "eg": "21 N. First k = 14 ÷ 2 = 7 N/cm. Then F = ke = 7 × 3 = 21 N.",
+         "context": ""
+        },
+        {
+         "prompt": "A spring stretches 4 cm for every 8 N. What force stretches it by 9 cm? (in newtons)",
+         "a": "(^|[^\\d,.])18(?!\\d)|eighteen",
+         "eg": "18 N. First k = 8 ÷ 4 = 2 N/cm. Then F = ke = 2 × 9 = 18 N.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A new spring: find the force",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A spring stretches 2 cm for every 6 N. What force stretches it by 5 cm? (in newtons)",
+        "m": "15 N. First k = 6 ÷ 2 = 3 N/cm. Then F = ke = 3 × 5 = 15 N."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -629,7 +852,29 @@
         "Geography only"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A tractor pulls a plough through the field. Which subject explains the pulling?",
+         "options": [
+          "Physics, which Agriculture uses",
+          "History only",
+          "Biology only"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A sprayer pushes liquid out of a nozzle onto the maize. Which subject explains how?",
+         "options": [
+          "Chemistry only",
+          "Mathematics only",
+          "Physics, which Agriculture uses"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -642,10 +887,44 @@
         "pressure and force"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which two ideas does the tractor use?",
+         "options": [
+          "rain and wind",
+          "light and sound",
+          "energy and force"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which two ideas does the sprayer use?",
+         "options": [
+          "pressure and force",
+          "light and sound",
+          "heat and expansion"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which subject explains the irrigation pump?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -726,10 +1005,39 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mathematics in Physics is only used in exams.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Geography uses instruments, such as the rain gauge, that are built with Physics.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Do subjects use each other?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -791,6 +1099,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exam style: Physics and other subjects",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) How is Physics related to Biology?",
+        "m": "Physics gives Biology instruments, such as the microscope and the X-ray, and it explains heat transfer in living things."
+       },
+       {
+        "k": "text",
+        "l": "(b) How is Physics related to Geography?",
+        "m": "Physics helps to explain the weather, earthquakes and rivers."
+       },
+       {
+        "k": "text",
+        "l": "(c) How is Physics related to Mathematics?",
+        "m": "Equations and graphs express physical laws, for example F = ke."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -886,7 +1215,33 @@
         "Heating and pressure"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Medicine",
+         "context": "Round 1 again: five new links",
+         "options": [
+          "Bridges and the SGR train",
+          "Rain gauges and barometers",
+          "Ultrasound and the thermometer",
+          "Speed formulas and graphs",
+          "Solar pumps and tractors"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Geography",
+         "context": "Round 1 once more: new links",
+         "options": [
+          "Scales to weigh the harvest",
+          "Seismometers for earthquakes",
+          "Graphs of data",
+          "The stethoscope",
+          "Gas cylinders (pressure)"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s12-C10-2",
@@ -902,7 +1257,33 @@
         "Heating and pressure"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Engineering",
+         "context": "Round 1 again: five new links",
+         "options": [
+          "Bridges and the SGR train",
+          "Rain gauges and barometers",
+          "Ultrasound and the thermometer",
+          "Speed formulas and graphs",
+          "Solar pumps and tractors"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Biology",
+         "context": "Round 1 once more: new links",
+         "options": [
+          "Scales to weigh the harvest",
+          "Seismometers for earthquakes",
+          "Graphs of data",
+          "The stethoscope",
+          "Gas cylinders (pressure)"
+         ],
+         "a": 3
+        }
+       ]
       },
       {
        "id": "s12-C10-3",
@@ -918,7 +1299,33 @@
         "Heating and pressure"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Geography",
+         "context": "Round 1 again: five new links",
+         "options": [
+          "Bridges and the SGR train",
+          "Rain gauges and barometers",
+          "Ultrasound and the thermometer",
+          "Speed formulas and graphs",
+          "Solar pumps and tractors"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Chemistry",
+         "context": "Round 1 once more: new links",
+         "options": [
+          "Scales to weigh the harvest",
+          "Seismometers for earthquakes",
+          "Graphs of data",
+          "The stethoscope",
+          "Gas cylinders (pressure)"
+         ],
+         "a": 4
+        }
+       ]
       },
       {
        "id": "s12-C10-4",
@@ -934,7 +1341,33 @@
         "Heating and pressure"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mathematics",
+         "context": "Round 1 again: five new links",
+         "options": [
+          "Bridges and the SGR train",
+          "Rain gauges and barometers",
+          "Ultrasound and the thermometer",
+          "Speed formulas and graphs",
+          "Solar pumps and tractors"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "Mathematics",
+         "context": "Round 1 once more: new links",
+         "options": [
+          "Scales to weigh the harvest",
+          "Seismometers for earthquakes",
+          "Graphs of data",
+          "The stethoscope",
+          "Gas cylinders (pressure)"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s12-C10-5",
@@ -950,10 +1383,57 @@
         "Heating and pressure"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Agriculture",
+         "context": "Round 1 again: five new links",
+         "options": [
+          "Bridges and the SGR train",
+          "Rain gauges and barometers",
+          "Ultrasound and the thermometer",
+          "Speed formulas and graphs",
+          "Solar pumps and tractors"
+         ],
+         "a": 4
+        },
+        {
+         "prompt": "Agriculture",
+         "context": "Round 1 once more: new links",
+         "options": [
+          "Scales to weigh the harvest",
+          "Seismometers for earthquakes",
+          "Graphs of data",
+          "The stethoscope",
+          "Gas cylinders (pressure)"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: one link for each subject",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1000,7 +1480,29 @@
         "It measures temperature"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A daladala driver reads 80 km/h. Physics: what does the speedometer show?",
+         "options": [
+          "Speed",
+          "Rainfall",
+          "Air pressure"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer in Iringa reads 30 mm on her rain gauge. Physics: what does the rain gauge do?",
+         "options": [
+          "It measures speed",
+          "It measures rainfall",
+          "It measures sound"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C11-2",
@@ -1013,7 +1515,29 @@
         "speed = distance ÷ time"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mathematics: how do we find speed from distance and time?",
+         "options": [
+          "Multiply the distance by the time",
+          "Add the distance and the time",
+          "Divide the distance by the time"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Mathematics: how can she find the total rain for the week?",
+         "options": [
+          "Multiply each reading by the day number",
+          "Subtract the readings from 30",
+          "Add the daily readings"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C11-3",
@@ -1026,10 +1550,47 @@
         "The age of the rider"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Geography: which information helps the driver plan the journey?",
+         "options": [
+          "The colour of the bus",
+          "The number of seats",
+          "The road distance on a map"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Geography: the rain gauge helps to describe",
+         "options": [
+          "The speed of a bus",
+          "The weather of a place",
+          "The heartbeat of a child"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 2: the boda boda speedometer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1094,6 +1655,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a farm near Morogoro",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Show how Physics connects with Agriculture, Geography and Mathematics on this farm.",
+        "m": "Agriculture: the solar pump uses energy from the Sun to lift water for the maize (1). Geography: the weather forecast comes from Physics instruments that measure rain, temperature and wind (1). Mathematics: she calculates how much water each plot gets (1)."
+       },
+       {
+        "k": "text",
+        "l": "(b) How many litres does each plot get? Say which subject you used.",
+        "m": "2,000 ÷ 4 = 500 litres per plot, using Mathematics (1)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1149,6 +1726,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1282,6 +1868,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Find the force for 5 cm (in newtons)",
+        "m": "25 N. k = 10 ÷ 2 = 5 N/cm, so F = ke = 5 × 5 = 25 N."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1334,6 +1946,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How does Physics link with other subjects?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Physics gives other subjects instruments and ideas: the microscope for Biology, weather instruments for Geography, pumps for Agriculture, and formulas and graphs for Mathematics."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

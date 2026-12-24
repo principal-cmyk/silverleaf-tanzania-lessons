@@ -73,10 +73,41 @@
         "Kujua mwanafunzi anachokijua tayari ili apange masomo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi anaogopa upimaji wa awali. Ni sentensi ipi ni ya kweli kuhusu upimaji huu?",
+         "options": [
+          "Hauingii kwenye ripoti, na unamsaidia mwalimu kupanga masomo",
+          "Mwanafunzi mwenye alama chache anafeli mwaka mzima",
+          "Alama zake zinaamua nani atapanda darasa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anafanya upimaji wa awali mwanzoni mwa mwaka. Kwa nini?",
+         "options": [
+          "Kuona nani ni mwerevu kuliko wote darasani",
+          "Kutoa alama za mtihani wa mwisho wa muhula",
+          "Kujua wanafunzi wanachokijua tayari, na kuwasaidia"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Upimaji wa awali unatumika kwa nini?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -134,10 +165,41 @@
         "Maisha yetu ya leo"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wanafunzi wanajadili hali ya shule yao ilivyo leo. Wanazungumzia nini?",
+         "options": [
+          "Maisha yetu ya leo",
+          "Zamani zetu",
+          "Maisha yetu ya baadaye"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anapanga jinsi ya kutunza misitu ya Tanzania kwa miaka ijayo. Anafikiria nini?",
+         "options": [
+          "Zamani zetu",
+          "Maisha yetu ya leo",
+          "Maisha yetu ya baadaye"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Zamani, leo au baadaye?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -205,7 +267,29 @@
         "Vitatu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Somo hili hufanyika mara ngapi kwa wiki?",
+         "options": [
+          "Mara mbili",
+          "Mara moja",
+          "Mara nne"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kwa wiki moja, somo hili lina vipindi vingapi?",
+         "options": [
+          "Vinne",
+          "Vitano",
+          "Viwili"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -218,10 +302,44 @@
         "Kwa tiketi ya kutoka"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwishoni mwa kila kipindi, unafanya nini?",
+         "options": [
+          "Unaanza mada mpya",
+          "Unajibu tiketi ya kutoka",
+          "Unafanya mtihani wa mwisho"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Tiketi ya kutoka ni nini?",
+         "options": [
+          "Maswali mafupi unayojibu peke yako mwishoni mwa kipindi",
+          "Mtihani mkubwa wa mwisho wa mwaka",
+          "Karatasi ya kuomba ruhusa ya kutoka darasani"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Vipindi vya kila wiki",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -273,6 +391,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tukio la kihistoria la Tanzania",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Tukio moja la kihistoria la Tanzania ninalolijua",
+        "m": "Tukio lolote la kweli, kwa mfano Uhuru wa Tanganyika, Mapinduzi ya Zanzibar au Muungano wa Tanganyika na Zanzibar."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -329,7 +458,21 @@
        "kind": "text",
        "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:23|ishirini\\s+na\\s+tatu)\\s*\\.?\\s*$",
        "eg": "23",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Fungua Yaliyomo. Sura ya Nne inaanza ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:35|thelathini\\s+na\\s+tano)\\s*\\.?\\s*$",
+         "eg": "35",
+         "context": ""
+        },
+        {
+         "prompt": "Fungua Yaliyomo. Sura ya Tano inaanza ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:48|arobaini\\s+na\\s+nane)\\s*\\.?\\s*$",
+         "eg": "48",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -338,10 +481,40 @@
        "kind": "text",
        "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:2|pili)\\s*\\.?\\s*$",
        "eg": "2",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kazi ya kufanya 1.2 iko ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:3|tatu)\\s*\\.?\\s*$",
+         "eg": "3",
+         "context": ""
+        },
+        {
+         "prompt": "Kazi ya kufanya 1.3 iko ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:4|nne)\\s*\\.?\\s*$",
+         "eg": "4",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu: Yaliyomo na kazi ya kufanya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Sura ya Tatu inaanza ukurasa gani?",
+        "m": "23"
+       },
+       {
+        "k": "text",
+        "l": "Kazi ya kufanya 1.1 iko ukurasa gani?",
+        "m": "2"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -409,7 +582,29 @@
         "Sura ya Saba"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sura ipi inahusu uhusiano wa jamii za Kitanzania na jamii nyingine?",
+         "options": [
+          "Sura ya Nne",
+          "Sura ya Sita",
+          "Sura ya Saba"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni sura ipi inahusu chimbuko la jamii za Kitanzania na maadili yake?",
+         "options": [
+          "Sura ya Pili",
+          "Sura ya Tatu",
+          "Sura ya Tano"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -418,7 +613,21 @@
        "kind": "text",
        "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:83|themanini\\s+na\\s+tatu)\\s*\\.?\\s*$",
        "eg": "83",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sura hiyo inaanza ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:72|sabini\\s+na\\s+mbili)\\s*\\.?\\s*$",
+         "eg": "72",
+         "context": ""
+        },
+        {
+         "prompt": "Sura hiyo inaanza ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:7|saba)\\s*\\.?\\s*$",
+         "eg": "7",
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-3",
@@ -427,10 +636,43 @@
        "kind": "text",
        "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:22|ishirini\\s+na\\s+mbili)\\s*\\.?\\s*$",
        "eg": "22",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Zoezi la marudio la Sura ya Tatu liko ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:34|thelathini\\s+na\\s+nne)\\s*\\.?\\s*$",
+         "eg": "34",
+         "context": ""
+        },
+        {
+         "prompt": "Zoezi la marudio la Sura ya Nne liko ukurasa gani?",
+         "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:47|arobaini\\s+na\\s+saba)\\s*\\.?\\s*$",
+         "eg": "47",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu: sura na zoezi la marudio",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Sura hiyo inaanza ukurasa gani?",
+        "m": "83"
+       },
+       {
+        "k": "text",
+        "l": "Zoezi la marudio la Sura ya Pili liko ukurasa gani?",
+        "m": "22"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -495,10 +737,41 @@
         "Chimbuko la jamii za Kitanzania na maadili yake"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni mada ipi kati ya hizi ni ya Muhula wa Kwanza?",
+         "options": [
+          "Maadili na urithi wa jamii za Kitanzania",
+          "Sayansi na teknolojia kabla ya ukoloni",
+          "Uhusiano wa jamii za Kitanzania na jamii nyingine"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwanafunzi anataka kusoma mada ya Muhula wa Kwanza. Ni mada ipi anaweza kuchagua?",
+         "options": [
+          "Mifumo ya kijamii, kiuchumi na kisiasa kabla ya ukoloni",
+          "Dhana ya Historia ya Tanzania na Maadili",
+          "Sayansi na teknolojia kabla ya ukoloni"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mada ya Muhula wa Kwanza",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -566,10 +839,41 @@
         "Ninamuuliza jirani yangu kwa sauti ya juu"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu ameuliza swali darasani, na unajua jibu. Unafanya nini?",
+         "options": [
+          "Ninasema jibu kwa sauti mara moja",
+          "Ninanyoosha mkono na kusubiri mwalimu aniite",
+          "Ninamwambia jirani yangu tu"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anaeleza mada mpya. Ni jambo gani sahihi kufanya?",
+         "options": [
+          "Kuongea na wenzangu",
+          "Kuangalia nje ya dirisha",
+          "Kusikiliza kwa makini bila kukatiza"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Una swali wakati mwalimu anaeleza",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -625,10 +929,41 @@
         "Simcheki; ninamheshimu"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi mwenzako anasoma kwa sauti na anakosea neno. Unafanya nini?",
+         "options": [
+          "Ninamsaidia kwa upole baadaye",
+          "Ninamcheka mbele ya wenzangu",
+          "Ninamwambia asisome tena"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwanafunzi mpya anajibu swali kwa sauti ndogo, na wengine wanacheka. Unafanya nini?",
+         "options": [
+          "Ninacheka pamoja na wengine",
+          "Ninamsikiliza na kumheshimu",
+          "Ninamwomba aache kujibu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwenzako amekosea",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -685,6 +1020,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Taratibu muhimu zaidi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Taratibu ninayoiona muhimu zaidi, na kwa nini",
+        "m": "Taratibu yoyote kati ya tano, pamoja na sababu yake. Kwa mfano: tunasikiliza anayeongea, ili kila mtu apate kujifunza."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -742,10 +1088,41 @@
         "Ili mwalimu asione makosa yako kwenye karatasi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi ananakili majibu ya rafiki yake kwenye upimaji. Ni tatizo gani linatokea?",
+         "options": [
+          "Mwalimu haoni anachokijua mwanafunzi huyo, kwa hiyo hawezi kumsaidia",
+          "Hakuna tatizo, kwa sababu majibu ni sahihi",
+          "Upimaji unakuwa mrefu zaidi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwalimu anataka kila mwanafunzi ajibu mwenyewe. Kwa nini?",
+         "options": [
+          "Ili aone nani anaandika haraka",
+          "Ili ajue kila mwanafunzi anachokijua, na kumsaidia",
+          "Ili darasa liwe kimya tu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Uaminifu wakati wa upimaji",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -812,10 +1189,41 @@
         "Ninaendelea kufanya peke yangu, kimya, bila kumwonyesha"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wakati wa upimaji wa awali, mwanafunzi aliyekaa karibu nawe anatazama karatasi yako. Unafanya nini?",
+         "options": [
+          "Ninaendelea kujibu mwenyewe, kimya",
+          "Ninamgeukia na kumwonyesha majibu yangu",
+          "Ninamwandikia majibu kwenye karatasi yake"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Umekwama kwenye swali moja la upimaji wa awali. Unafanya nini?",
+         "options": [
+          "Ninamwomba jirani anipe jibu",
+          "Ninaacha karatasi tupu",
+          "Ninajaribu kujibu kadiri ninavyojua, bila kunakili"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Mwenzako anaomba jibu lako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -871,6 +1279,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi: kwa nini tujifunze historia?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini tujifunze historia ya Tanzania na maadili yake?",
+        "m": "Ili tujue tulikotoka, tulipo na tunakokwenda; tuenzi historia na maadili yetu; na tujenge uzalendo."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -989,6 +1408,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2a. Sura ya Tatu ya Kitabu inaanza ukurasa gani?",
+        "m": "23"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1039,6 +1481,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Jambo ninalolijua na swali langu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Jambo moja ninalolijua tayari kuhusu historia ya jamii yangu",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Swali moja ningependa somo hili lijibu",
+        "m": "Najua Wasukuma hucheza ngoma ya Bulabo; nataka kujua Wasukuma walitoka wapi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -75,6 +75,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What did the pharmacist need to know?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What the pharmacist needed to know",
+        "m": "The right amounts of salt and sugar, and how they behave in water."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -137,6 +148,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "I study chemistry so that I can",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "I study chemistry so that I can…",
+        "m": "Any honest ending, for example: make useful things, keep water clean, work safely or become a pharmacist."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -195,10 +217,31 @@
         "The colour of the packet"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What could go wrong if a packet of ORS is made carelessly?",
+         "options": [
+          "The packet would cost more money",
+          "The drink would only taste different",
+          "The drink could do harm instead of good"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Salt and sugar in the packet",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -270,6 +313,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Three problems, three ideas",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Bwana Juma: weevils eat his maize",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "The Mollel family: dirty pond water",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Mama Rehema: cooking oil that smells bad",
+        "m": "Bwana Juma: dry the maize well and store it in hermetic bags. The Mollel family: filter the water, then boil it or add chlorine, and test it. Mama Rehema: keep the oil in a cool, dark, closed container."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -325,10 +389,31 @@
         "Bwana Juma"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which person could chemistry help by using hermetic bags, which keep out air and moisture?",
+         "options": [
+          "The Mollel family",
+          "Mama Rehema",
+          "Bwana Juma"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who could use a water purifier?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -398,7 +483,19 @@
         "Anything that has mass and occupies space"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the paragraph, matter includes…",
+         "options": [
+          "only the living things in a forest",
+          "the materials of nature that make up our environment",
+          "only the things that people make in factories"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -411,10 +508,34 @@
         "the people who make medicines"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does the paragraph say chemistry deals with?",
+         "options": [
+          "The names of all the learners",
+          "The weather in each region",
+          "The structure of matter"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: page one",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -506,7 +627,19 @@
         "Football referee"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these jobs is on the list in your book?",
+         "options": [
+          "Singer",
+          "Shopkeeper",
+          "Chemical analyst"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-2",
@@ -519,7 +652,19 @@
         "Research centres"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In which of these places does your book say chemists find work?",
+         "options": [
+          "Testing laboratories",
+          "Football stadiums",
+          "Bus stations"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C7-3",
@@ -531,6 +676,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Student’s Book: careers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "One job from the list that you would like to do",
+        "m": "Any job from the list, for example pharmacist, nurse or chemical engineer."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -630,10 +792,30 @@
         "No, I do not agree"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A nurse and a farmer both use chemistry in their work. Do you agree?",
+         "options": [
+          "Yes, I agree",
+          "No, I do not agree"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Chemistry only for laboratories?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -704,7 +886,15 @@
        "kind": "text",
        "a": "^(?=[\\s\\S]*compos)(?=[\\s\\S]*structur)(?=[\\s\\S]*propert)",
        "eg": "A branch of science that deals with the composition, structure and properties of matter.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) Define matter",
+         "context": "Exam style: define matter, and three jobs",
+         "a": "^(?=[\\s\\S]*mass)(?=[\\s\\S]*(space|volume|occup))",
+         "eg": "Anything that has mass and occupies space."
+        }
+       ]
       },
       {
        "id": "s09-C9-2",
@@ -716,6 +906,22 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: define and give reasons",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Define chemistry",
+        "m": "A branch of science that deals with the composition, structure and properties of matter."
+       },
+       {
+        "k": "text",
+        "l": "(b) Three reasons why chemistry is important to Tanzanian society",
+        "m": "Any three: make useful products; solve problems such as water, food and health; use chemicals safely; protect the environment; careers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -807,7 +1013,21 @@
         "e, tests samples"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(i) Environmentalist",
+         "context": "Match five more careers to their work",
+         "options": [
+          "explains chemistry to learners",
+          "protects water, soil and air from harmful chemicals",
+          "cares for patients and gives medicines safely",
+          "looks for new materials and new answers to problems",
+          "tests food and water to find what is in them"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -823,7 +1043,21 @@
         "e, tests samples"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(ii) Teacher",
+         "context": "Match five more careers to their work",
+         "options": [
+          "explains chemistry to learners",
+          "protects water, soil and air from harmful chemicals",
+          "cares for patients and gives medicines safely",
+          "looks for new materials and new answers to problems",
+          "tests food and water to find what is in them"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s11-C10-3",
@@ -839,7 +1073,21 @@
         "e, tests samples"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iii) Researcher",
+         "context": "Match five more careers to their work",
+         "options": [
+          "explains chemistry to learners",
+          "protects water, soil and air from harmful chemicals",
+          "cares for patients and gives medicines safely",
+          "looks for new materials and new answers to problems",
+          "tests food and water to find what is in them"
+         ],
+         "a": 3
+        }
+       ]
       },
       {
        "id": "s11-C10-4",
@@ -855,7 +1103,21 @@
         "e, tests samples"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(iv) Nurse",
+         "context": "Match five more careers to their work",
+         "options": [
+          "explains chemistry to learners",
+          "protects water, soil and air from harmful chemicals",
+          "cares for patients and gives medicines safely",
+          "looks for new materials and new answers to problems",
+          "tests food and water to find what is in them"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s11-C10-5",
@@ -871,10 +1133,45 @@
         "e, tests samples"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(v) Chemical analyst",
+         "context": "Match five more careers to their work",
+         "options": [
+          "explains chemistry to learners",
+          "protects water, soil and air from harmful chemicals",
+          "cares for patients and gives medicines safely",
+          "looks for new materials and new answers to problems",
+          "tests food and water to find what is in them"
+         ],
+         "a": 4
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the careers",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -928,6 +1225,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A problem in your community",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One problem in your community",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "A chemistry-based way to solve it",
+        "m": "For example: rusting roofs, protected with paint or galvanised sheets; malaria, reduced with treated mosquito nets."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -984,6 +1297,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two reasons to study chemistry",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Reason one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Reason two",
+        "m": "Any two: make useful products; solve problems such as water, food and health; use chemicals safely; protect the environment; careers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1034,6 +1363,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: dirty water",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Explain how knowledge of chemistry can help a village with dirty drinking water",
+        "m": "Chemistry helps: let the dirt settle and filter the water; kill germs by boiling it or adding chlorine; test the water in a laboratory to show that it is safe. Learning chemistry also teaches people to keep water sources clean and away from latrines."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1097,6 +1437,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Give your answer a code",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1216,6 +1565,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Define chemistry",
+        "m": "A branch of science that deals with the composition, structure and properties of matter."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One way that chemistry can help a farmer",
+        "m": "Choosing fertilisers and pesticides, testing the soil, or storing crops."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1273,6 +1647,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Why study chemistry?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why should every Form One learner study chemistry?",
+        "m": "To make useful products, to solve problems such as dirty water, to stay safe, and to prepare for careers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

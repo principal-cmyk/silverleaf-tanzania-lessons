@@ -112,7 +112,29 @@
         "The customer"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A pupil buys a pen. Who made the pen?",
+         "options": [
+          "The bookshop owner",
+          "A pen factory",
+          "The pupil"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mama Halima sells soap in her duka. Who made the soap?",
+         "options": [
+          "A soap factory",
+          "The customer",
+          "The bus driver"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C1-2",
@@ -125,10 +147,44 @@
         "A school teacher"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Who sold the pen to the pupil?",
+         "options": [
+          "The head teacher",
+          "A stationery shop",
+          "A pen factory"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Who sold the soap to a customer?",
+         "options": [
+          "A school teacher",
+          "The soap factory",
+          "Mama Halima, in her duka"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Who made it? Who sold it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -186,10 +242,41 @@
         "To earn money"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A tailor sews school uniforms and asks for payment. Why does the tailor do this?",
+         "options": [
+          "Because uniforms are free",
+          "To earn money",
+          "To waste time"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A boda boda rider asks for a fare at the end of each ride. Why?",
+         "options": [
+          "To earn money",
+          "To get a free ride",
+          "Because the road is long"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why did each person do it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -242,10 +329,31 @@
         "Reading and writing"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about business is true?",
+         "options": [
+          "Only big companies do business",
+          "A person selling things beside the road is doing business",
+          "Business has nothing to do with money"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Complete the sentence about business",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -293,6 +401,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "People behind the bottle",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -333,10 +450,31 @@
         "To show your teacher what you already know"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about the baseline check is true?",
+         "options": [
+          "It helps your teacher plan good lessons for you",
+          "It decides whether you pass Form One",
+          "It is only for the best learners"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What is the baseline check for?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -457,6 +595,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Student’s Book: the contents page",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The page where Chapter Two begins",
+        "m": "13"
+       },
+       {
+        "k": "text",
+        "l": "The page where the Glossary begins",
+        "m": "39"
+       },
+       {
+        "k": "text",
+        "l": "A topic in Chapter One that you want to read first",
+        "m": "Any honest choice from the contents page."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -516,10 +675,41 @@
         "Chapter Three"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your uncle owns a small duka, and he is its only owner. Which chapter is about a business like his?",
+         "options": [
+          "Chapter Three",
+          "Chapter One",
+          "Chapter Two"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A learner wants to know what goods and services are. Which chapter should they read?",
+         "options": [
+          "Chapter Two",
+          "Chapter Three",
+          "Chapter One"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which chapter should you read?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -592,10 +782,43 @@
         "Recorder"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your group has only five minutes left. Which job is to watch the clock?",
+         "options": [
+          "Reporter",
+          "Timekeeper",
+          "Leader",
+          "Recorder"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "At the end, someone tells the whole class what your group decided. Which job is that?",
+         "options": [
+          "Leader",
+          "Timekeeper",
+          "Reporter",
+          "Recorder"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A job in the group",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -677,7 +900,19 @@
         "Faida"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means customer?",
+         "options": [
+          "Muuzaji",
+          "Faida",
+          "Mteja"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-2",
@@ -691,10 +926,34 @@
         "Faida"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which Kiswahili word means seller?",
+         "options": [
+          "Biashara",
+          "Muuzaji",
+          "Mteja"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two Kiswahili words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -764,10 +1023,43 @@
         "Engage, Explore, Explain, Elaborate, Evaluate"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which stage comes straight after Explore?",
+         "options": [
+          "Evaluate",
+          "Explain",
+          "Engage",
+          "Elaborate"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which stage comes at the very end of every lesson?",
+         "options": [
+          "Explain",
+          "Engage",
+          "Evaluate",
+          "Explore"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Put the five stages in order",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -857,6 +1149,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A business on your way to school",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A business you pass on your way to school",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What it sells",
+        "m": "Say what it sells, for example: sugar, soap and flour."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -909,7 +1217,18 @@
         "Work done for you"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A pair of shoes",
+         "context": "Which kind is it? Two more examples",
+         "options": [
+          "Work done for you",
+          "A thing you can touch"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s14-C12-2",
@@ -921,10 +1240,33 @@
         "A thing you can touch"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cobbler repairing your shoes",
+         "options": [
+          "A thing you can touch",
+          "Work done for you"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which kind is it?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1003,6 +1345,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: a business near your home",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A business near your home",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What it sells",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Who buys from it",
+        "m": "For example: Mama Halima’s duka is near my home. It sells sugar, soap and flour. People who live nearby buy from it."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1073,6 +1436,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1146,6 +1518,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Is your notebook ready?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1196,6 +1577,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Back to the guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What is Business Studies?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What do you already know about business?",
+        "m": "Business Studies is about how people buy, sell and earn money. I already see businesses near my home every day."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1296,6 +1693,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. One business near your home, and what it sells",
+        "m": "Any business, with what it sells. For example: Mama Halima’s duka sells sugar, soap and flour."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

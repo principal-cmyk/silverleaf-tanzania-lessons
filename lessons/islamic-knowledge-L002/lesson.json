@@ -76,6 +76,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "One subject every Muslim must learn",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which subject must every Muslim learn, and why?",
+        "m": "Because worship is accepted when we perform it correctly, and this needs knowledge (Muslim 2699 encourages seeking knowledge)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -211,7 +222,29 @@
         "Engineering of bridges"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Fard ’ayn is knowledge that every Muslim needs. Which of these is fard ’ayn?",
+         "options": [
+          "Teaching Mathematics",
+          "Farming food crops",
+          "Fasting Ramadan"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Fard ’ayn is knowledge that every Muslim needs. Which of these is fard ’ayn?",
+         "options": [
+          "Good character towards parents",
+          "Farming food crops",
+          "Children’s medicine"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-2",
@@ -224,10 +257,44 @@
         "Children’s medicine"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Fard kifayah is knowledge that the community needs: it is enough if some people have it. Which of these is fard kifayah?",
+         "options": [
+          "Engineering of bridges",
+          "Good character towards parents",
+          "Fasting Ramadan"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Fard kifayah is knowledge that the community needs: it is enough if some people have it. Which of these is fard kifayah?",
+         "options": [
+          "Knowing the pillars of faith",
+          "Teaching Mathematics",
+          "Praying Salah correctly"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sorting four kinds of knowledge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -282,10 +349,41 @@
         "To pass every examination"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A Muslim seeks Islamic knowledge mainly in order to…",
+         "options": [
+          "become famous in the community",
+          "win arguments with other people",
+          "To know Allah (S.W) and worship Him correctly"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which is the best aim for a Muslim who seeks knowledge?",
+         "options": [
+          "To worship Allah (S.W) correctly",
+          "To be better than the other pupils",
+          "To finish school quickly"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The aim of knowledge",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -349,10 +447,41 @@
         "To Paradise"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Whoever walks a path seeking knowledge, Allah makes easy for him…",
+         "options": [
+          "the way to the market",
+          "the path to Paradise",
+          "the road to school"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What does the Hadith of Muslim 2699 promise to the one who seeks knowledge?",
+         "options": [
+          "Allah makes his examinations easy",
+          "Allah gives him a big house",
+          "Allah makes the path to Paradise easy for him"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where the path leads",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -447,10 +576,41 @@
         "Fard kifayah: it is enough if some people have it"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which kind of knowledge is “Teaching Mathematics”?",
+         "options": [
+          "Fard kifayah: it is enough if some people have it",
+          "Neither: it has no place in Islam",
+          "Fard ’ayn: every Muslim must have it"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which kind of knowledge is “Fasting Ramadan”?",
+         "options": [
+          "Fard kifayah: it is enough if some people have it",
+          "Fard ’ayn: every Muslim must have it",
+          "Neither: it has no place in Islam"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Farming food crops",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -541,10 +701,41 @@
         "Mathematics"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which school subject is linked with caring for the environment?",
+         "options": [
+          "Geography",
+          "Mathematics",
+          "Kiswahili"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which school subject helps us to work out the shares in an inheritance?",
+         "options": [
+          "Geography",
+          "Mathematics",
+          "Kiswahili"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Zakah and inheritance",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -625,10 +816,39 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "“A person who has studied religion does not need any other knowledge.”",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "“Knowledge that benefits society is fard kifayah.”",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -720,7 +940,29 @@
         "To become the best in the class"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A Muslim seeks knowledge mainly in order to…",
+         "options": [
+          "win prizes at school",
+          "become famous",
+          "To know Allah (S.W) and worship Him correctly"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "What is the purpose of Islamic knowledge for a Muslim?",
+         "options": [
+          "To get more marks than friends",
+          "To know Allah (S.W) and worship Him correctly",
+          "To have a famous name"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-2",
@@ -733,10 +975,44 @@
         "Fard ’ayn is only for adults. Fard kifayah is only for children."
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence explains the difference between fard ’ayn and fard kifayah?",
+         "options": [
+          "Fard ’ayn: fasting Ramadan, a duty on every Muslim who is able. Fard kifayah: engineering of bridges, enough if some people do it.",
+          "Fard ’ayn: engineering of bridges, a duty on every Muslim. Fard kifayah: fasting Ramadan, enough if some people do it.",
+          "Fard ’ayn and fard kifayah are the same."
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which sentence is correct?",
+         "options": [
+          "Fard ’ayn: farming food crops, a duty on everyone. Fard kifayah: good character towards parents, enough if some people do it.",
+          "Fard ’ayn and fard kifayah are only for teachers.",
+          "Fard ’ayn: good character towards parents, a duty on everyone. Fard kifayah: farming food crops, enough if some people do it."
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam question: aim and difference",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -828,6 +1104,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Biology or Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Choose Biology or Kiswahili. Write one link with Islamic Knowledge, and one example",
+        "m": "Any link that you can justify. In the lesson: Mathematics, Zakah and inheritance, calculating shares; Geography, caring for the environment."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -875,6 +1162,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Advice to a friend",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Three sentences of advice to a friend who says ‘religion does not need studying’",
+        "m": "Religion needs studying because worship is accepted when it is done correctly. Allah makes the path to Paradise easy for the one who seeks knowledge (Muslim 2699). Even medicine and engineering are knowledge that serve the community."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -946,6 +1244,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: aim and two kinds",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The aim of knowledge for a Muslim",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Two examples of fard ’ayn knowledge",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Two examples of fard kifayah knowledge",
+        "m": "Aim: to know Allah (S.W) and worship Him correctly, which is the purpose of our creation (Qur’an 51:56). Fard ’ayn: obligatory on every Muslim, e.g. faith, Salah, Sawm. Fard kifayah: obligatory on the community, e.g. medicine, engineering, teaching."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1009,6 +1328,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1129,6 +1457,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "4. Explain your answer in one sentence",
+        "m": "False: knowledge that benefits society is fard kifayah and serves worship and a good life."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1179,6 +1530,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Medicine and Salah",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Why should a Muslim study medicine and also the knowledge of Salah?",
+        "m": "Salah is fard ’ayn: every Muslim needs to know it. Medicine is fard kifayah: the community needs some people to learn it. All beneficial knowledge has a place in Islam."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

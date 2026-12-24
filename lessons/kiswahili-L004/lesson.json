@@ -106,6 +106,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Maandishi ya kanga na lugha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini maandishi ya kanga huandikwa kwa Kiswahili, si kwa lugha ya kabila moja?",
+        "m": "Kiswahili ni lugha ya taifa inayoeleweka na Watanzania wote; lugha ya kabila moja ingeeleweka na watu wachache tu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -156,10 +167,43 @@
         "Mkutano wa viongozi wa nchi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni kipi kati ya hivi kinaeleza maana ya utambulisho wa mtu au wa taifa?",
+         "options": [
+          "Idadi ya watu wanaoishi nchini",
+          "Vitu vinavyotutambulisha, kama jina, bendera na lugha",
+          "Mipaka ya nchi kwenye ramani",
+          "Fedha ambazo nchi inazo"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Ni mfano upi unaonyesha utambulisho wa Mtanzania?",
+         "options": [
+          "Bei ya mkate",
+          "Hali ya hewa ya jana",
+          "Umbali wa shule",
+          "Lugha ya Kiswahili"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maana ya utambulisho",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -219,7 +263,31 @@
         "Zaidi ya milioni themanini"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kulingana na mwalimu, Kiswahili kinachangia kukuza nini nchini Tanzania na katika nchi za jirani?",
+         "options": [
+          "Michezo na burudani tu",
+          "Uchumi, amani na utulivu",
+          "Kilimo cha mazao ya biashara tu",
+          "Idadi ya watu pekee"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kulingana na mwalimu, Kiswahili kinatumika rasmi katika taasisi na vyombo gani vya dola?",
+         "options": [
+          "Mahakama na bunge",
+          "Masoko ya mitaani tu",
+          "Viwanja vya michezo tu",
+          "Mashamba ya wakulima tu"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -233,7 +301,31 @@
         "Kama lugha ya biashara ya nje tu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwalimu anasema Kiswahili kilitambuliwa na shirika gani la Umoja wa Mataifa na kupewa siku maalumu ya kila mwaka?",
+         "options": [
+          "Shirika la Afya Duniani",
+          "Benki ya Dunia",
+          "UNESCO",
+          "Shirika la Chakula Duniani"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kulingana na mwalimu, Kiswahili ni lugha rasmi katika jumuiya zipi mbili?",
+         "options": [
+          "Umoja wa Ulaya na NATO",
+          "Benki ya Dunia na Shirika la Biashara Duniani",
+          "SADC na Jumuiya ya Afrika Mashariki",
+          "Jumuiya ya Madola na Umoja wa Ulaya"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -247,10 +339,49 @@
         "Afrika Kusini, Nigeria na Sudani Kusini"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kulingana na mwalimu, masomo yote hufundishwa kwa Kiswahili katika shule za aina gani?",
+         "options": [
+          "Shule za msingi",
+          "Shule za sekondari",
+          "Shule za kimataifa pekee",
+          "Vyuo vikuu pekee"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kulingana na mwalimu, baadhi ya Watanzania hupata ajira kupitia taaluma zipi zinazohusu Kiswahili?",
+         "options": [
+          "Ujenzi na uhandisi",
+          "Kilimo na ufugaji",
+          "Udereva na ufundi magari",
+          "Kufundisha, ukalimani na tafsiri"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu: mahojiano ya Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -323,6 +454,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Hoja na ushahidi kutoka mahojiano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika hoja moja kuhusu umuhimu wa Kiswahili uliyoipata kwenye mahojiano.",
+        "m": "Mfano: Kiswahili kinaunganisha Watanzania wenye makabila tofauti."
+       },
+       {
+        "k": "text",
+        "l": "Andika ushahidi wa hoja hiyo kutoka kwenye mahojiano.",
+        "m": "Mfano: Tanzania ina watu zaidi ya milioni sitini wenye makabila tofauti, lakini wanaunganishwa na Kiswahili katika mawasiliano yao."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -453,6 +600,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tofauti ya utaifa na utambulisho",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Eleza kwa maneno yako tofauti kati ya utaifa na utambulisho.",
+        "m": "Utaifa ni hali ya watu wa nchi moja kujiona kuwa kitu kimoja. Utambulisho ni kile kinachoonyesha sisi ni akina nani, kama jina, bendera, wimbo na lugha."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -537,10 +695,43 @@
         "Yasingejali kabisa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni sababu ipi inaeleza kwa nini lugha ya taifa haipaswi kuwa ya kabila moja tu?",
+         "options": [
+          "Kwa sababu serikali haitaki lugha nyingine",
+          "Kwa sababu lugha moja haiwezi kufundishwa",
+          "Kwa sababu kabila ambalo lugha yake haikuchaguliwa lingejisikia kuachwa nje",
+          "Kwa sababu watu wote wanazungumza lugha moja nyumbani"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Kiswahili kinaitwa lugha ya wote kwa sababu gani?",
+         "options": [
+          "Ni lugha ya kabila kubwa zaidi pekee",
+          "Hakipendelei kabila lolote",
+          "Kinazungumzwa na watu wachache tu",
+          "Kinafundishwa nje ya nchi pekee"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Lugha ya kabila moja kuwa lugha ya taifa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -621,10 +812,43 @@
         "Kwenye nyimbo na mazungumzo ya nyumbani"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni jozi ipi inaonyesha matumizi rasmi ya Kiswahili?",
+         "options": [
+          "Kwenye harusi na kwenye mpira",
+          "Mahakamani na kwenye matangazo ya serikali",
+          "Kwenye soga za simu na vijiweni",
+          "Kwenye kupika na kucheza"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kiswahili ni lugha rasmi ya Tanzania. Ni mfano upi unathibitisha hilo?",
+         "options": [
+          "Watu wanapenda kuimba nyimbo za Kiswahili",
+          "Kanga zina maandishi mazuri",
+          "Watoto wanacheza michezo ya mtaani",
+          "Masomo yote ya shule za msingi hufundishwa kwa Kiswahili"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Matumizi rasmi ya Kiswahili",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -685,10 +909,43 @@
         "Si sahihi, kwa sababu Kiswahili hakitumiki shuleni"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Je, dai hili ni sahihi? Utaifa na ukabila ni kitu kimoja.",
+         "options": [
+          "Ni sahihi, kwa sababu kila kabila ni taifa",
+          "Ni sahihi, kwa sababu nchi moja haiwezi kuwa na makabila mengi",
+          "Si sahihi, kwa sababu utaifa ni wa nchi nzima na ukabila ni wa kundi moja",
+          "Si sahihi, kwa sababu ukabila ni wa nchi nzima na utaifa ni wa kundi moja"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Je, dai hili ni sahihi? Kiswahili kinatumika Tanzania tu.",
+         "options": [
+          "Ni sahihi, kwa sababu hakuna nchi nyingine inayokitumia",
+          "Si sahihi, kwa sababu kinatumika pia Afrika Mashariki na Kati, SADC na Umoja wa Afrika",
+          "Ni sahihi, kwa sababu ni lugha ya kabila moja la Tanzania",
+          "Si sahihi, kwa sababu kinatumika Kenya pekee"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Dai kuhusu Kiswahili na lugha ya kabila",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -738,10 +995,43 @@
         "Kinatumika kwenye redio ya taifa na matangazo ya serikali"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni jozi ipi inaonyesha Kiswahili kinavyotambulika nje ya Tanzania?",
+         "options": [
+          "Kinafundishwa nje ya nchi na kinatumika Umoja wa Afrika",
+          "Kinatumika shule za msingi na mahakama za mwanzo",
+          "Kinatumika kwenye redio ya taifa na Bunge",
+          "Kinatumika darasani na kwenye matangazo ya serikali"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni mambo yapi mawili yanayoonyesha kuwa Kiswahili kinaheshimika duniani?",
+         "options": [
+          "Kinaandikwa kwenye kanga na kuimbwa nyumbani",
+          "Kinatumika kwenye matangazo ya serikali na Bungeni",
+          "Kina Siku ya Kiswahili Duniani ya UNESCO, na ni lugha rasmi ya Jumuiya ya Afrika Mashariki",
+          "Kinaunganisha wanafunzi darasani na kinafundishwa shule za msingi"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kiswahili kimataifa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -793,7 +1083,27 @@
         "Hutambuliwa kimataifa"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Wanafunzi wa makabila tofauti wanaelewana darasani",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Kinaunganisha Watanzania wenye makabila tofauti",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-2",
@@ -806,7 +1116,27 @@
         "Hutambuliwa kimataifa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mikutano ya SADC hutumia Kiswahili",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kinatumika katika vikao vya Umoja wa Afrika",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-3",
@@ -819,7 +1149,27 @@
         "Hutambuliwa kimataifa"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Watoto wote wa msingi wanafundishwa kwa Kiswahili",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Redio ya taifa hutangaza kwa Kiswahili",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C10-4",
@@ -832,10 +1182,48 @@
         "Hutambuliwa kimataifa"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "UNESCO ilitenga siku ya Kiswahili duniani",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Nchi za nje zinahitaji walimu wa Kiswahili",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Ndani ya Tanzania au kimataifa",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -896,10 +1284,43 @@
         "Rafiki yangu alisema ni hivyo"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Hoja: Kiswahili kinatambulika duniani. Ni ushahidi upi una nguvu zaidi?",
+         "options": [
+          "Naamini watu wa nchi nyingine wanakipenda",
+          "Kuna Siku ya Kiswahili Duniani kila tarehe 7 Julai",
+          "Mtu mmoja aliniambia kimesikika nje",
+          "Kiswahili ni kizuri kuliko lugha zote"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Hoja: Kiswahili ni lugha ya kufundishia shule za msingi. Ni ushahidi upi una nguvu zaidi?",
+         "options": [
+          "Walimu wanapenda kufundisha",
+          "Nadhani wanafunzi wanakipenda",
+          "Nimesikia kuwa shule zinakitumia",
+          "Watoto wote wa msingi wanafundishwa kwa Kiswahili"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Ushahidi wenye nguvu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -992,6 +1413,30 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu: kubali au kataa kauli",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Hoja ya kwanza na ushahidi wake",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hoja ya pili na ushahidi wake",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Hoja ya tatu na ushahidi wake",
+        "m": "Mfano: Ninakubali kauli hii. Kwanza, Kiswahili kinaunganisha makabila zaidi ya 120; wanafunzi wa makabila tofauti darasani mwetu wanaelewana. Pili, ni lugha ya Bunge na serikali; sheria na matangazo hutolewa kwa Kiswahili. Tatu, kinatutambulisha duniani; UNESCO imetenga tarehe 7 Julai kuwa Siku ya Kiswahili Duniani."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1046,6 +1491,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Linganisha jibu lako na la mfano",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1100,7 +1554,27 @@
         "Hutumika ndani ya Tanzania"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Sheria za nchi hutolewa kwa Kiswahili",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Walimu wa shule za msingi hufundisha kwa Kiswahili",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s17-C14-2",
@@ -1112,7 +1586,27 @@
         "Hutumika ndani ya Tanzania"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Vyuo vya nje vinafundisha Kiswahili",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Kiswahili ni lugha rasmi ya SADC",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s17-C14-3",
@@ -1124,7 +1618,27 @@
         "Hutumika ndani ya Tanzania"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mahakama hutumia Kiswahili",
+         "context": "Hoja nne za mazoezi",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "Wanafunzi wa makabila mengi wanaelewana kwa Kiswahili",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s17-C14-4",
@@ -1136,10 +1650,48 @@
         "Hutumika ndani ya Tanzania"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kiswahili ni lugha rasmi ya Jumuiya ya Afrika Mashariki",
+         "options": [
+          "Hutumika ndani ya Tanzania",
+          "Hutambuliwa kimataifa"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Umoja wa Afrika unatumia Kiswahili",
+         "options": [
+          "Hutambuliwa kimataifa",
+          "Hutumika ndani ya Tanzania"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Panga hoja za mazoezi",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1242,6 +1794,31 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. Taja jumuiya moja ya kimataifa inayotumia Kiswahili.",
+        "m": "SADC, Umoja wa Afrika au Jumuiya ya Afrika Mashariki (yoyote)."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Jibu Swali Kuu kwa hoja mbili: bila Kiswahili, Tanzania isingekuwa taifa moja. Unakubali au unakataa?",
+        "m": "Hoja mbili zenye ushahidi, kwa mfano: kinatumika Bungeni na shuleni; kinaunganisha makabila zaidi ya 120."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1296,6 +1873,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kiswahili kinatufanyaje kuwa taifa moja? Jibu kwa sentensi moja.",
+        "m": "Kiswahili kinaunganisha Watanzania wa makabila mengi, hakipendelei kabila lolote, na kinatutambulisha ndani na nje ya nchi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

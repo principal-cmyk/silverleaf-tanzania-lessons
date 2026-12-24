@@ -77,10 +77,31 @@
         "There are very many kinds"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What does each branch of the tree stand for?",
+         "options": [
+          "A different group of living things",
+          "A different country in Africa",
+          "A different part of one plant"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The Tree of Life: how many kinds?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -135,6 +156,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How could scientists share the work?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Your idea",
+        "m": "Some scientists study plants, some study animals, and some study germs (micro-organisms)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -232,7 +264,20 @@
         "microbiology"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A goat eating grass",
+         "context": "Four new pictures: which branch is each?",
+         "options": [
+          "entomology",
+          "botany",
+          "zoology",
+          "microbiology"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -247,7 +292,20 @@
         "zoology"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A honey bee",
+         "context": "Four new pictures: which branch is each?",
+         "options": [
+          "microbiology",
+          "entomology",
+          "zoology",
+          "botany"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -262,7 +320,20 @@
         "botany"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A maize plant growing in a field",
+         "options": [
+          "botany",
+          "zoology",
+          "microbiology",
+          "entomology"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-4",
@@ -277,10 +348,41 @@
         "zoology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Germs that are too small to see without a microscope",
+         "options": [
+          "zoology",
+          "botany",
+          "entomology",
+          "microbiology"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the first four pictures",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -325,7 +427,20 @@
         "anatomy"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mould growing on a piece of old bread",
+         "options": [
+          "anatomy",
+          "genetics",
+          "ecology",
+          "mycology"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-2",
@@ -340,7 +455,20 @@
         "mycology"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A mother goat and her young goats, all with the same spotted coat",
+         "options": [
+          "mycology",
+          "genetics",
+          "anatomy",
+          "ecology"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-3",
@@ -354,7 +482,20 @@
         "anatomy"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A drawing of the bones and muscles inside an arm",
+         "options": [
+          "anatomy",
+          "ecology",
+          "mycology",
+          "genetics"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C4-4",
@@ -369,10 +510,41 @@
         "ecology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A grassland with zebras, grass and rain",
+         "options": [
+          "genetics",
+          "mycology",
+          "ecology",
+          "anatomy"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match the last four pictures",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -455,7 +627,19 @@
         "Germs and how they spread"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these do botanists also study about plants?",
+         "options": [
+          "How cows give milk",
+          "How plants are used for food, medicine and building",
+          "How germs spread in a hospital"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-2",
@@ -468,7 +652,19 @@
         "TARI, breeding better crops"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What do scientists at the Tanzania Forestry Research Institute study?",
+         "options": [
+          "Trees",
+          "Cattle and goats",
+          "Bacteria on agar plates"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-3",
@@ -481,10 +677,37 @@
         "Entomology, the study of insects"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which two are the main branches of Biology, according to the passage?",
+         "options": [
+          "Ecology and genetics",
+          "Microbiology and mycology",
+          "Botany and zoology"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading check: botany",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -626,7 +849,19 @@
         "Microbiologist"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A person who studies animals is called a",
+         "options": [
+          "Botanist",
+          "Zoologist",
+          "Microbiologist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C6-2",
@@ -639,7 +874,19 @@
         "Mycology"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch in the table is about sorting living things into groups?",
+         "options": [
+          "Parasitology",
+          "Entomology",
+          "Taxonomy"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C6-3",
@@ -651,6 +898,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: pages 2 and 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Choose a different branch from the table that you have not met yet. Write its name and what it studies, in your own words.",
+        "m": "For example: taxonomy is about sorting living things into groups, and immunology is about how the body fights disease."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -720,10 +984,31 @@
         "Entomology, the study of insects"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch of Biology would study how the heart pumps blood round the body?",
+         "options": [
+          "Physiology, the study of the functions of body parts",
+          "Anatomy, the study of the structure of organisms",
+          "Ecology, the study of organisms and their environment"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch studies the tsetse fly?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -803,10 +1088,30 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Bacteria and viruses are studied in microbiology.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Microbiology: true or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -860,7 +1165,19 @@
         "Ecology"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The branch that studies parasites",
+         "options": [
+          "Mycology",
+          "Physiology",
+          "Parasitology"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-2",
@@ -873,7 +1190,19 @@
         "Mycology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The branch that studies cells",
+         "options": [
+          "Ecology",
+          "Cytology",
+          "Entomology"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-3",
@@ -886,10 +1215,37 @@
         "Parasitology"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The branch that studies the structure of organisms",
+         "options": [
+          "Anatomy",
+          "Zoology",
+          "Genetics"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Name the branch: insects, fungi, inheritance",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -945,7 +1301,19 @@
         "Microbiology"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A scientist at TARI breeds a new kind of maize that gives more grain. Which main branch does she study?",
+         "options": [
+          "Zoology",
+          "Botany",
+          "Microbiology"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C10-2",
@@ -958,10 +1326,34 @@
         "Ecology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which other branch also helps her?",
+         "options": [
+          "Anatomy",
+          "Parasitology",
+          "Genetics"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Counting elephants in Ruaha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1024,7 +1416,19 @@
         "animals"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Botany studies",
+         "context": "Round 1 again: more branches and meanings",
+         "options": [
+          "animals",
+          "fungi",
+          "plants"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s13-C11-2",
@@ -1038,7 +1442,19 @@
         "organisms and their environment"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Zoology studies",
+         "context": "Round 1 again: more branches and meanings",
+         "options": [
+          "insects",
+          "animals",
+          "plants"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C11-3",
@@ -1052,7 +1468,19 @@
         "insects"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Entomology studies",
+         "context": "Round 1 again: more branches and meanings",
+         "options": [
+          "insects",
+          "parasites",
+          "fungi"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s13-C11-4",
@@ -1066,7 +1494,19 @@
         "parasites"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mycology studies",
+         "context": "Round 1 again: more branches and meanings",
+         "options": [
+          "animals",
+          "fungi",
+          "structure of organisms"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s13-C11-5",
@@ -1080,10 +1520,43 @@
         "plants"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Parasitology studies",
+         "context": "Round 1 again: more branches and meanings",
+         "options": [
+          "functions of body parts",
+          "parasites",
+          "inheritance"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: branch and what it studies",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1151,7 +1624,19 @@
         "anatomy and mycology"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "In Dodoma, worms live inside goats and make them weak. The problem needs",
+         "options": [
+          "zoology and parasitology",
+          "botany and genetics",
+          "mycology and anatomy"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-2",
@@ -1165,7 +1650,19 @@
         "entomology and parasitology"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mould is growing on maize stored in Morogoro. The problem needs",
+         "options": [
+          "entomology and anatomy",
+          "zoology and ecology",
+          "botany and mycology"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-3",
@@ -1178,7 +1675,19 @@
         "botany"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which branch studies how the fish, reeds and birds of Lake Victoria depend on each other?",
+         "options": [
+          "mycology",
+          "ecology",
+          "entomology"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C12-4",
@@ -1190,6 +1699,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 2: one problem, two branches",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Give a reason for one of your choices.",
+        "m": "For example: cassava disease needs botany to study the plant, and microbiology to study the virus that causes the disease."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1276,6 +1805,23 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): the farmer in Mbeya",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Explain what each of the two branches would study.",
+        "m": "Entomology would study the insects: what kind they are, their life cycle and how to control them. Botany would study the bean plant: how the damage affects its growth and which bean varieties resist the insects."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1360,6 +1906,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1477,6 +2032,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Name two branches needed to control malaria, and explain why each is needed.",
+        "m": "Entomology, because mosquitoes carry the malaria parasite; and microbiology or parasitology, because the parasite Plasmodium causes malaria. Ecology also helps, to find where the mosquitoes breed."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1528,6 +2106,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "How do biologists divide up the study of life?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "Biology splits into branches such as botany, zoology and microbiology. Each branch studies one part of life."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Machines in our town",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Name two places in your town where you could see machines like these working.",
+        "m": "For example: a garage, a maize mill, a carpentry workshop or a hospital."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -130,10 +141,47 @@
         "Atomic physics"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A clinical thermometer shows a patient’s body temperature. Which branch of Physics studies this?",
+         "options": [
+          "Light",
+          "Mechanics",
+          "Atomic physics",
+          "Heat",
+          "Waves and sound",
+          "Electricity and magnetism"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "The motor of a maize mill runs on an electric current. Which branch of Physics studies this?",
+         "options": [
+          "Mechanics",
+          "Waves and sound",
+          "Electricity and magnetism",
+          "Heat",
+          "Atomic physics",
+          "Light"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which branch studies the jack?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -195,10 +243,43 @@
         "Run past the line to get a better view"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "You are at a garage. A mechanic is lifting a car with a jack. You want to see better. What should you do?",
+         "options": [
+          "Crawl under the car to see the jack",
+          "Press the jack handle to try it",
+          "Ask politely, and stay where the mechanic says",
+          "Run closer so that you do not miss anything"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "At a health centre, a nurse is explaining a machine to you. What should you do?",
+         "options": [
+          "Listen, and ask your questions politely",
+          "Press the buttons to see what happens",
+          "Walk away to look at other rooms",
+          "Talk loudly while the nurse is speaking"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A safe observer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -264,7 +345,31 @@
         "Ultrasound machine"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "According to the book, where are babies born too early cared for?",
+         "options": [
+          "In a cold room",
+          "In an incubator",
+          "In a sterilising oven",
+          "On a weighing scale"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What does the book say about the people who operate hospital machines?",
+         "options": [
+          "They must be engineers",
+          "They must be nurses",
+          "They need no special knowledge",
+          "They must know Physics"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -278,7 +383,31 @@
         "Tourism"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which machine does the book say is used for lifting heavy loads?",
+         "options": [
+          "Sawmill",
+          "Spanner",
+          "Crane",
+          "Voltmeter"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "What does the book say spanners are used for?",
+         "options": [
+          "Cutting wood",
+          "Lifting heavy loads",
+          "Tightening and loosening nuts and bolts",
+          "Measuring electric current"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -290,6 +419,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Your book: hospitals and industry",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Choose one instrument the book names under Industry. In your own words, write what it is used for.",
+        "m": "A sawmill cuts wood, a crane lifts heavy loads, and a spanner is used on nuts and bolts."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -359,7 +505,35 @@
         "Atomic physics"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. A spanner: a fundi pushes on its long handle to turn a tight nut",
+         "options": [
+          "Light",
+          "Heat",
+          "Atomic physics",
+          "Mechanics",
+          "Waves and sound",
+          "Electricity and magnetism"
+         ],
+         "a": 3,
+         "context": ""
+        },
+        {
+         "prompt": "1. A thermos flask that keeps tea hot",
+         "options": [
+          "Waves and sound",
+          "Light",
+          "Heat",
+          "Mechanics",
+          "Atomic physics",
+          "Electricity and magnetism"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -376,7 +550,35 @@
         "Electricity and magnetism"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A battery charger: a current from the mains fills a car battery again",
+         "options": [
+          "Mechanics",
+          "Electricity and magnetism",
+          "Waves and sound",
+          "Heat",
+          "Light",
+          "Atomic physics"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "2. A compass whose needle points north",
+         "options": [
+          "Heat",
+          "Atomic physics",
+          "Light",
+          "Electricity and magnetism",
+          "Mechanics",
+          "Waves and sound"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-3",
@@ -392,10 +594,53 @@
         "Waves and sound"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Spectacles: the lenses help a student to see the board",
+         "options": [
+          "Atomic physics",
+          "Mechanics",
+          "Electricity and magnetism",
+          "Waves and sound",
+          "Heat",
+          "Light"
+         ],
+         "a": 5,
+         "context": ""
+        },
+        {
+         "prompt": "3. A boda boda braking to a stop",
+         "options": [
+          "Electricity and magnetism",
+          "Light",
+          "Waves and sound",
+          "Atomic physics",
+          "Heat",
+          "Mechanics"
+         ],
+         "a": 5,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Branches of devices one to three",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -447,7 +692,35 @@
         "Atomic physics"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. A drum: a drummer hits it, and we hear a sound",
+         "options": [
+          "Mechanics",
+          "Heat",
+          "Waves and sound",
+          "Atomic physics",
+          "Light",
+          "Electricity and magnetism"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "4. A charcoal stove heating a pot of water",
+         "options": [
+          "Light",
+          "Atomic physics",
+          "Mechanics",
+          "Waves and sound",
+          "Heat",
+          "Electricity and magnetism"
+         ],
+         "a": 4,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -464,7 +737,35 @@
         "Heat"
        ],
        "a": 5,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. A mirror in a hair salon",
+         "context": "Branches of three more devices",
+         "options": [
+          "Electricity and magnetism",
+          "Light",
+          "Mechanics",
+          "Heat",
+          "Waves and sound",
+          "Atomic physics"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "5. A telescope that shows the Moon",
+         "options": [
+          "Waves and sound",
+          "Mechanics",
+          "Heat",
+          "Light",
+          "Atomic physics",
+          "Electricity and magnetism"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-3",
@@ -481,10 +782,53 @@
         "Electricity and magnetism"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "6. Grinding stones: they crush maize with force and friction",
+         "options": [
+          "Heat",
+          "Waves and sound",
+          "Atomic physics",
+          "Light",
+          "Electricity and magnetism",
+          "Mechanics"
+         ],
+         "a": 5,
+         "context": ""
+        },
+        {
+         "prompt": "6. A magnet picking up nails",
+         "context": "Branches of three everyday devices",
+         "options": [
+          "Atomic physics",
+          "Electricity and magnetism",
+          "Light",
+          "Heat",
+          "Mechanics",
+          "Waves and sound"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Branches of devices four to six",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -569,10 +913,43 @@
         "The ground"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A hydraulic jack has a small piston and a big piston. Which piston gets the much bigger force?",
+         "options": [
+          "The small piston",
+          "The mechanic’s hand",
+          "The big piston",
+          "The two pistons get the same force"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "In a hydraulic jack, what is the job of the large piston?",
+         "options": [
+          "It makes the handle heavier",
+          "It measures the weight of the car",
+          "It switches the jack on",
+          "It pushes the car up"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Inside the jack",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -717,10 +1094,43 @@
         "Because a visit is better when it is longer"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A student has only ten minutes with a mechanic at a garage. What is the best way to prepare?",
+         "options": [
+          "Think of questions while the mechanic works",
+          "Write a few clear questions first",
+          "Let the mechanic choose the questions",
+          "Do not ask anything, just watch"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Which is a good question to prepare for a visit to a maize mill?",
+         "options": [
+          "What is your name?",
+          "Can I touch the belt while it is moving?",
+          "Do you like maize?",
+          "How do you keep workers safe from the machines?"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Why prepare questions?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -794,7 +1204,27 @@
         "False"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Is this statement true or false? Physics is only found in laboratories.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Is this statement true or false? A pair of scissors uses Physics, even though it is a simple tool.",
+         "options": [
+          "True",
+          "False"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C9-2",
@@ -808,10 +1238,46 @@
         "Physics only works in a laboratory"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which is the best reason?",
+         "options": [
+          "Laboratories are the only places with machines",
+          "Garages and mills do not use any energy",
+          "Garages, mills and health centres use Physics too",
+          "Physics stops at the school gate"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which is the best reason?",
+         "options": [
+          "Simple tools never use a force",
+          "Only electric tools use Physics",
+          "Scissors are too small to matter",
+          "Pushing the handles makes a force that cuts the cloth"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -864,10 +1330,43 @@
         "Garage: hydraulic jack. Hospital: X-ray machine. Maize mill: electric motor."
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mention two places where Physics is applied, and give one device in each (2 marks). Which answer earns both marks?",
+         "options": [
+          "Health centre: grinding stones. Garage: X-ray machine.",
+          "Health centre: thermometer. Garage: hydraulic jack.",
+          "Health centre, garage.",
+          "Thermometer, hydraulic jack."
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Mention three places where Physics is applied, and give one device in each (3 marks). Which answer earns all three marks?",
+         "options": [
+          "Clinic: hydraulic jack. Maize mill: thermometer. Workshop: X-ray machine.",
+          "Clinic, maize mill, workshop.",
+          "Clinic: weighing scale. Maize mill: grinding stones. Workshop: spanner.",
+          "Weighing scale, grinding stones, spanner."
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "An exam-style answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -923,7 +1422,31 @@
         "Lifts a car – heat from the body – atomic physics"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The clinical thermometer: which row is correct? (use, energy, branch)",
+         "options": [
+          "Shows body temperature – electricity – atomic physics",
+          "Shows body temperature – heat from the body – heat",
+          "Lifts a car – heat from the body – heat",
+          "Shows body temperature – the push of the mechanic – mechanics"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "The air compressor: which row is correct? (use, energy, branch)",
+         "options": [
+          "Blows air into tyres – heat from the body – heat",
+          "Lifts a car – an electric motor – mechanics",
+          "Blows air into tyres – the push of the mechanic – atomic physics",
+          "Blows air into tyres – an electric motor – mechanics"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s13-C11-2",
@@ -937,10 +1460,46 @@
         "Shows the bones – electricity – atomic physics"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "The weighing scale: which row is correct? (use, energy, branch)",
+         "options": [
+          "Shows the mass of a load – electricity – heat",
+          "Shows body temperature – the weight of the load – mechanics",
+          "Shows the mass of a load – the weight of the load – mechanics",
+          "Shows the mass of a load – heat from the body – light"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "The maize mill motor: which row is correct? (use, energy, branch)",
+         "options": [
+          "Spins the grinding stones – electricity – electricity and magnetism",
+          "Spins the grinding stones – heat from the body – heat",
+          "Shows the bones – electricity – atomic physics",
+          "Spins the grinding stones – the weight of the load – light"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round one: check the rows",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1001,7 +1560,31 @@
         "Waves and sound"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. The hydraulic jack",
+         "context": "Round two: a garage in Arusha",
+         "options": [
+          "Light",
+          "Mechanics",
+          "Heat",
+          "Waves and sound"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "1. The weighing scale",
+         "context": "Round two: a maize mill in Singida",
+         "options": [
+          "Heat",
+          "Light",
+          "Mechanics",
+          "Atomic physics"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s14-C12-2",
@@ -1016,7 +1599,31 @@
         "Electricity and magnetism"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. The battery charger",
+         "context": "Round two: a garage in Arusha",
+         "options": [
+          "Light",
+          "Mechanics",
+          "Atomic physics",
+          "Electricity and magnetism"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "2. The electric motor",
+         "context": "Round two: a maize mill in Singida",
+         "options": [
+          "Mechanics",
+          "Electricity and magnetism",
+          "Heat",
+          "Waves and sound"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s14-C12-3",
@@ -1030,7 +1637,31 @@
         "Atomic physics"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. The welding machine, which joins metal pieces",
+         "options": [
+          "Waves and sound",
+          "Electricity and heat",
+          "Mechanics",
+          "Atomic physics"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "3. The belt and pulleys",
+         "context": "Round two: a maize mill in Singida",
+         "options": [
+          "Electricity and heat",
+          "Waves and sound",
+          "Atomic physics",
+          "Mechanics"
+         ],
+         "a": 3
+        }
+       ]
       },
       {
        "id": "s14-C12-4",
@@ -1042,6 +1673,26 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round two: a clinic in Kibaha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Which one could the clinic not work without? Say why.",
+        "m": "Any choice with a reason. For example: the fridge, because vaccines spoil when they get warm."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1125,6 +1776,25 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: Baraka Garage",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Explain how the jack lets a small push lift a heavy car.",
+        "m": "The mechanic’s small push on the small piston squeezes the oil. The oil passes the pressure to the big piston, which gets a much larger force, enough to lift the car."
+       },
+       {
+        "k": "text",
+        "l": "3. Write one question you would ask the mechanic.",
+        "m": "Any sensible question. For example: Why is oil used and not water? Or: What is the heaviest car this jack can lift?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1182,6 +1852,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1313,6 +1992,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1368,6 +2068,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Physics in our community",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Where can we see Physics at work in our community?",
+        "m": "For example: garages, maize mills, health centres, workshops and homes."
+       },
+       {
+        "k": "text",
+        "l": "Which two devices will you look for at home, or on your way to school? Write what you think each one does.",
+        "m": "Any two real devices, for example an electric iron or a bicycle pump, and what each one does."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

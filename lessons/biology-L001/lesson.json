@@ -70,6 +70,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two things a hen does",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Two things the hen does that show it is alive",
+        "m": "Any two: it eats, walks, grows, lays eggs, runs from danger."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -124,10 +135,31 @@
         "Be warm in the sun"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A goat and a stone are in the same field. What can the goat do that the stone cannot?",
+         "options": [
+          "Stand in the field",
+          "Reproduce and respond to danger",
+          "Be seen from far away"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What a hen can do and a stone cannot",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -178,6 +210,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Your own sentence about a living thing",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A ___ is living because it can ___ and ___.",
+        "m": "Any sensible answer, such as: A goat is living because it can eat and grow."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -249,7 +292,19 @@
         "Four"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Here are six things: a goat, a maize plant, a mushroom, a metal spoon, a candle flame and a dry leaf. How many of them are living?",
+         "options": [
+          "Two",
+          "Four",
+          "Three"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -262,10 +317,34 @@
         "The toy car"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "One of the six things was part of a living plant, but it is dead now. Which one?",
+         "options": [
+          "The candle flame",
+          "The dry leaf",
+          "The metal spoon"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort the eight things",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -313,7 +392,19 @@
         "No, it shows only some of them"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A baobab tree cannot walk. Does it show all the characteristics of life?",
+         "options": [
+          "Yes: it grows, makes its own food, responds to light and makes seeds",
+          "No, because it cannot walk",
+          "No, because it is not an animal"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s05-C5-2",
@@ -326,10 +417,34 @@
         "Once-living, because it is dead"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Dry maize grains lie still in a sack for months. They do not move, feed or grow. Are they living, non-living or once-living?",
+         "options": [
+          "Non-living, because they never grow",
+          "Living, but dormant (resting)",
+          "Once-living, because they came from a plant"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The jiko fire and the bean seed",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -400,7 +515,19 @@
         "Roll, shine and break"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which sentence is true of living things?",
+         "options": [
+          "They rust, melt and burn",
+          "They feed, respire and excrete",
+          "They roll, shine and break"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C6-2",
@@ -420,6 +547,25 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading check: life",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. Why is fire not alive?",
+        "m": "It has no cells and does not reproduce like an organism, so it does not show all the characteristics."
+       },
+       {
+        "k": "text",
+        "l": "3. Why is a resting seed still alive?",
+        "m": "It respires slowly, and it grows when it is planted."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -536,7 +682,19 @@
         "Animal"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Biology comes from two Greek words. Which of these words means life?",
+         "options": [
+          "logos",
+          "bios",
+          "biologist"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -549,7 +707,19 @@
         "Organisms"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence is correct? An organism is…",
+         "options": [
+          "any living thing",
+          "a tool for looking at small things",
+          "a person who studies Biology"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-3",
@@ -561,6 +731,23 @@
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: what does your book say?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "In your own words, what is life, according to your book?",
+        "m": "Life is the state that separates living things from non-living things. Answers will differ: look for this idea in the learner’s own words, and for some of the characteristics of life that the page lists."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -785,10 +972,31 @@
         "Yes, because it feeds, grows and reproduces by spores"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A cloud moves across the sky and gets bigger. Is it living? Choose the best answer.",
+         "options": [
+          "Yes, because it moves and gets bigger",
+          "No, because it does not show all the characteristics of life",
+          "Yes, because it gives us rain"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Is a mushroom living?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -841,10 +1049,31 @@
         "False: they are different things"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which sentence about respiration is correct?",
+         "options": [
+          "It moves air in and out of the lungs",
+          "It happens only in the chest",
+          "It releases energy from food in every living cell"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "True or false: respiration and breathing",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -893,6 +1122,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mention five characteristics",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Five characteristics of living things",
+        "m": "Any five of: nutrition, respiration, excretion, growth, reproduction, movement, sensitivity (irritability), death."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -943,10 +1183,31 @@
         "It is non-living, because it was never alive"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A dry bone lies in the grass. Is it living, non-living or once-living? Choose the best reason.",
+         "options": [
+          "Living, because bones are hard and strong",
+          "Non-living, because it is not a plant",
+          "Once-living, because it was part of a living animal that is now dead"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The dry stick",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1007,10 +1268,36 @@
         "It makes its own food in its leaves, using light"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A mango tree has no mouth. How does it get its food?",
+         "options": [
+          "It eats small animals, like a hen",
+          "Its green leaves make food for the whole plant",
+          "Its roots eat the soil, like a mouth"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Maize seedling: one example for each letter",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One example for each letter of MRS GREND",
+        "m": "M: leaves turn to light. R: releases energy in cells. S: shoot grows to light. G: gets taller. R: makes seeds. E: gives out oxygen or carbon dioxide. N: makes food by photosynthesis. D: dries and dies."
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1079,6 +1366,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which card did you move?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1153,6 +1449,20 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): Mama Juma and the fire",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "Use the characteristics of living things to explain your answer.",
+        "m": "A jiko fire is not a living thing. It grows (spreads) and uses oxygen, but it does not show ALL the characteristics of life: it does not reproduce by itself like an organism, it does not excrete waste from cells, it does not respond to danger, and it has no cells. Because a living thing must show all the characteristics, fire is non-living."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1244,6 +1554,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1381,6 +1700,32 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "2. List four characteristics of living things.",
+        "m": "Any four of: nutrition, respiration, excretion, growth, reproduction, movement, sensitivity, death."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1431,6 +1776,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "What makes something alive?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "My answer",
+        "m": "A living thing shows all the characteristics of life (MRS GREND) during its life: it feeds, respires, excretes, grows, reproduces, moves, responds and dies. A fire or a car shows only some of them."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

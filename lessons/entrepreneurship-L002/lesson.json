@@ -79,10 +79,41 @@
         "A story about a job they hope to get"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which is the best proof of a skill?",
+         "options": [
+          "A log of the sales they really made",
+          "A list of jobs they would like",
+          "A friend saying they are clever"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What would a visitor want to see?",
+         "options": [
+          "A wish to become a trader",
+          "A plan to run a stall some day",
+          "A report on a stall they really ran"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Proof of a skill",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -155,6 +186,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Which strand first?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Which strand do you think we will meet first, and why?",
+        "m": "Any order is fine if you can explain it. For example: read the market comes first, because a business starts with a problem to solve."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -278,7 +320,29 @@
         "How will you make Tanzania’s richest markets grow faster, and for how long?"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which sentence is the question of the whole course?",
+         "options": [
+          "How will you help Tanzania’s farmers grow more, and for how long?",
+          "How will you make Tanzania’s biggest businesses sell more, and to whom?",
+          "How will you make Tanzania’s fastest-growing markets work better, and for whom?"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "1. Which question does the whole course try to answer?",
+         "options": [
+          "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+          "How will you make Tanzania’s oldest markets close earlier, and for how long?",
+          "How will you find the cheapest goods in Tanzania, and from whom?"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -291,7 +355,29 @@
         "Five characters"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. A typing test counts one word as how many characters?",
+         "options": [
+          "Five characters",
+          "Eight characters",
+          "Two characters"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "2. How many characters make up one word when we measure typing speed?",
+         "options": [
+          "Four characters",
+          "Six characters",
+          "Five characters"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -304,10 +390,47 @@
         "Interviews, Market, Venture, Money, Reflections"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Which list has all five portfolio folders?",
+         "options": [
+          "Problem Bank, Market, Venture, Money, Savings",
+          "Problem Bank, Market, Venture, Money, Reflections",
+          "Problem Bank, Market, Stock, Money, Reflections"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "3. Which set names the five folders of your portfolio?",
+         "options": [
+          "Problem Bank, Market, Money, Reflections, Marks",
+          "Interviews, Market, Venture, Money, Reflections",
+          "Problem Bank, Market, Venture, Money, Reflections"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading questions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -383,10 +506,41 @@
         "Where the business will be built"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What is a business asking when it asks for whom?",
+         "options": [
+          "How many workers it needs",
+          "What colour the sign should be",
+          "Who will use what it makes"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "What is the seller thinking about?",
+         "options": [
+          "The customers she will help",
+          "How many stalls the market has",
+          "The weather today"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What does for whom ask?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -473,7 +627,29 @@
         "A place to keep files"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What is a portfolio?",
+         "options": [
+          "A collection of your own work that shows what you can do",
+          "A bag for carrying books",
+          "A list of marks only"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What is a strand of the course?",
+         "options": [
+          "A test at the end of term",
+          "A kind of computer file",
+          "One thread, or one part, of the course"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s06-C5-2",
@@ -486,10 +662,44 @@
         "A starting measure to compare with later"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What is a folder?",
+         "options": [
+          "A way to count words",
+          "A place on a computer where files are kept together",
+          "A kind of strand"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What is your baseline typing speed?",
+         "options": [
+          "Your speed at the start, to compare with later",
+          "Your fastest speed ever",
+          "The speed of a friend"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two of the five words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -566,10 +776,35 @@
        "kind": "text",
        "a": "^\\s*(30|thirty)\\b",
        "eg": "30: 450 ÷ 5 = 90 words, then 90 ÷ 3 = 30 words per minute.",
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "What is the typing speed, in words per minute?",
+         "a": "^\\s*(40|forty)\\b",
+         "eg": "40: 600 ÷ 5 = 120 words, then 120 ÷ 3 = 40 words per minute.",
+         "context": ""
+        },
+        {
+         "prompt": "What is the typing speed, in words per minute?",
+         "a": "^\\s*(25|twenty[- ]?five)\\b",
+         "eg": "25: 375 ÷ 5 = 75 words, then 75 ÷ 3 = 25 words per minute.",
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Typing speed in 3 minutes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "A learner types 450 characters in 3 minutes. What is the typing speed, in words per minute?",
+        "m": "30: 450 ÷ 5 = 90 words, then 90 ÷ 3 = 30 words per minute."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -625,10 +860,41 @@
         "Only the first four strands are used in Form One"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "How do the strands fit together?",
+         "options": [
+          "They work together in every unit",
+          "They are seven separate subjects",
+          "They are taught in seven different years"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "What is wrong with this idea?",
+         "options": [
+          "Nothing: each strand is finished after one week",
+          "Strand one is not part of the course",
+          "Every unit uses all seven strands, so strand one comes back"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "About the seven strands",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -668,10 +934,39 @@
         "No, it is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A portfolio can only hold work that got full marks.",
+         "options": [
+          "Yes, it is true",
+          "No, it is false"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A portfolio can include a draft or a sales log.",
+         "options": [
+          "No, it is false",
+          "Yes, it is true"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: the portfolio",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -729,6 +1024,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two reasons for keeping records",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Reason one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Reason two",
+        "m": "To check progress and learn from mistakes; to show customers, lenders or teachers proof of what was done."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -825,7 +1136,29 @@
         "Courage to try"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Keep a record of the money you spend in a week",
+         "options": [
+          "Courage to try",
+          "Money mastery",
+          "Build with technology"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Collect the prices of tomatoes from three stalls",
+         "options": [
+          "Read the market",
+          "Build with technology",
+          "Courage to try"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C10-2",
@@ -838,7 +1171,29 @@
         "Curiosity and self-discovery"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Tell a class about your business idea",
+         "options": [
+          "Curiosity and self-discovery",
+          "Read the market",
+          "Think and speak like a founder"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Make a budget for your pocket money",
+         "options": [
+          "Think and speak like a founder",
+          "Read the market",
+          "Money mastery"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s12-C10-3",
@@ -851,10 +1206,47 @@
         "Make markets work better"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Find out what customers want by asking them",
+         "options": [
+          "Read the market",
+          "Money mastery",
+          "Build with technology"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Give a short talk to sell your product",
+         "options": [
+          "Make markets work better",
+          "Courage to try",
+          "Think and speak like a founder"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Match tasks to strands",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -897,6 +1289,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "A seller at Tengeru Market",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "For whom could a seller make the market work better? Write two sentences.",
+        "m": "A good answer names real customers and says how they benefit. For example: a tomato seller could sell small bags at a low price, so that students and busy families can buy easily."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -955,6 +1358,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: for whom?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "The course question",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "In two sentences: what does “for whom” mean for a business in Tanzania?",
+        "m": "How will you make Tanzania’s fastest-growing markets work better, and for whom? “For whom” asks which people or customers benefit from the business. A business must help a real group of customers; without a “whom” there is no one to buy."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1020,6 +1439,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1117,6 +1545,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Write the course question",
+        "m": "How will you make Tanzania’s fastest-growing markets work better, and for whom?"
+       },
+       {
+        "k": "text",
+        "l": "2. Name the five portfolio folders",
+        "m": "Problem Bank, Market, Venture, Money, Reflections."
+       },
+       {
+        "k": "text",
+        "l": "3. How many characters count as one word in a typing speed test?",
+        "m": "Five characters, including spaces and punctuation."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1168,6 +1623,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What will we do in this course, and how will we show that we can do it?",
+        "m": "We will practise seven strands of business and personal skills, and we will show what we can do with a portfolio of our own evidence."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

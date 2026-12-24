@@ -78,6 +78,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tailors at work",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "What might the tailors enjoy about their work?",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "What might they be good at?",
+        "m": "For example: they may enjoy making clothes that people are proud to wear, and be good at measuring, cutting and sewing straight."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -131,6 +147,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Talking for ten minutes",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I could talk about for ten minutes, without notes",
+        "m": "Any real interest is a good answer, for example football, cooking, farming, music or phones."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -184,7 +211,29 @@
         "Something they enjoyed or knew well"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which of these helped all three people to start?",
+         "options": [
+          "Waiting for a loan from a bank",
+          "Doing something they enjoyed or knew well",
+          "Copying a famous business"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "1. What was the first step for each of these three people?",
+         "options": [
+          "Building on something they enjoyed or knew well",
+          "Finishing a university degree",
+          "Finding a rich partner"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -197,10 +246,44 @@
         "Amon Philemon"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Which person was a farmer who knew cows and feed?",
+         "options": [
+          "Amon Philemon",
+          "Hawa Makweta",
+          "Mama Anna"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "2. Which person wanted to make school bags from primary school?",
+         "options": [
+          "Mama Anna",
+          "Amon Philemon",
+          "Hawa Makweta"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "What the three people started from",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -276,6 +359,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "My Interest Log",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing I enjoy",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One thing I am good at",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One thing I care about",
+        "m": "A strong entry says what you do, for example repair bicycles or count change at the family shop, not just a school subject."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -361,10 +465,41 @@
         "Ask every pupil to buy a new bicycle"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner loves drawing and is good at it. Shops in the market have plain signs that nobody notices. Which idea joins the interest to the problem?",
+         "options": [
+          "Paint bright signs for the shops",
+          "Open a stall that sells shoes",
+          "Sell fish at the market gate"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A learner enjoys farming and is good at growing tomatoes. Families near the school must walk far to buy fresh vegetables. Which idea joins the interest to the problem?",
+         "options": [
+          "Start a school football team",
+          "Sell mobile phone airtime",
+          "Sell fresh tomatoes close to the families"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which idea joins interest and problem?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -421,7 +556,29 @@
         "A problem that other people have and will pay to solve"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Which three things does a good business idea join?",
+         "options": [
+          "What you enjoy, what you are good at, and a problem that others have",
+          "What you own, what you eat, and where you live",
+          "What you buy, what you sell, and what you wear"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "1. What must a business idea meet, besides what you enjoy and are good at?",
+         "options": [
+          "A famous name",
+          "A real problem that people will pay to solve",
+          "A long list of friends"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-2",
@@ -434,7 +591,29 @@
         "I care about"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Which entry fits best under I am good at?",
+         "options": [
+          "Watching football on Sundays",
+          "Clean water for my village",
+          "Fixing phones for my neighbours"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "2. Skills that other people notice go under which heading?",
+         "options": [
+          "I enjoy",
+          "I care about",
+          "I am good at"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s07-C6-3",
@@ -447,10 +626,47 @@
         "Your marks in school subjects"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Which entry fits best under I care about?",
+         "options": [
+          "Playing draughts after lunch",
+          "Clean water for my village",
+          "Fixing phones for my neighbours"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "3. Which heading is for people or causes that matter to you?",
+         "options": [
+          "I care about",
+          "I am good at",
+          "I enjoy"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Reading questions",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -520,7 +736,29 @@
         "A heavy thing to carry"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. What does passion mean?",
+         "options": [
+          "A kind of cloth",
+          "A feeling of being tired",
+          "A very strong love for something you do"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "1. What is an interest, in this lesson?",
+         "options": [
+          "Something you enjoy doing or learning about",
+          "Money that a bank charges on a loan",
+          "A rule at school"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -533,10 +771,44 @@
         "A tool for cutting wood"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. What is a link?",
+         "options": [
+          "A tool for cutting wood",
+          "A connection between two things",
+          "A mistake in an exam"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "2. Which word means something you do well, such as a skill?",
+         "options": [
+          "Link",
+          "Log",
+          "Strength"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Two of the five words",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -626,10 +898,41 @@
         "Money is not important in a business"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A learner says: “I love singing, so singing will be my business.” What is missing?",
+         "options": [
+          "A louder voice",
+          "A longer song",
+          "A real problem that people will pay to solve"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Besides something you enjoy, what must a business idea also have?",
+         "options": [
+          "Customers who have a problem and will pay to solve it",
+          "A very big shop",
+          "A famous name"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "The second common mistake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -682,10 +985,39 @@
         "No, it is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Cooking, repairing and explaining can all be entries in an Interest Log. Is this true?",
+         "options": [
+          "Yes, it is true",
+          "No, it is false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Only a famous talent is worth writing in an Interest Log. Is this true?",
+         "options": [
+          "No, it is false",
+          "Yes, it is true"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake: rare talent",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -746,6 +1078,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two qualities that help",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Quality or interest one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Quality or interest two",
+        "m": "Enjoying the work (passion) and being good at a skill; also caring about customers."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -808,6 +1156,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Two more entries",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "New entry one",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "New entry two",
+        "m": "Any real entries are good. A longer log gives you more to choose from."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -873,6 +1237,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Feedback on my link",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One thing that is strong about my link",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One question I still have",
+        "m": "For example: would people really pay for this?"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -940,6 +1320,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question: interest and problem",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "One interest from my log",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "One real problem (from my Problem Bank, or one I know)",
+        "m": ""
+       },
+       {
+        "k": "text",
+        "l": "Two sentences that link the interest to the problem",
+        "m": "For example: I am good at explaining. Younger pupils near me need help with homework, so I could run a paid homework club."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1004,6 +1405,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1099,6 +1509,33 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "text",
+        "l": "1. Name the three columns of the Interest Log",
+        "m": "I enjoy; I am good at; I care about."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "3. What did Amon Philemon want to make since primary school?",
+        "m": "School bags."
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Write one link: my interest + a problem = an idea",
+        "m": "For example: interest, cooking; problem, workers at the market have no hot lunch nearby; idea, sell cooked lunch. Check that all three are named."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1148,6 +1585,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our guiding question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How can what I enjoy and what I am good at help me solve a problem for other people?",
+        "m": "What I enjoy and what I am good at can show me a problem that I am able to solve. A strong idea joins my interest to a real problem that other people have."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

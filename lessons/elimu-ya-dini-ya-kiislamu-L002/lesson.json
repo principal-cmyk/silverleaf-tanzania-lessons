@@ -67,6 +67,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Somo kwa kila Muislamu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Ni somo lipi ambalo kila Muislamu lazima alijifunze, na kwa nini?",
+        "m": "Ni Elimu ya Dini ya Kiislamu, kwa sababu ibada hukubaliwa tukitekeleza kwa usahihi, na hili linahitaji elimu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -144,7 +155,29 @@
         "Elimu ya dunia pekee"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni mfano upi wa elimu ambayo kila Muislamu lazima aisome?",
+         "options": [
+          "Kuosha maiti",
+          "Uhandisi",
+          "Kusoma na kuandika"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Elimu ambayo wachache wakiisoma inawatosha wengine inaitwaje?",
+         "options": [
+          "Faradhi 'ayn",
+          "Elimu isiyo na wajibu",
+          "Faradhi kifaya"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s02-C2-2",
@@ -157,10 +190,44 @@
         "Kusoma na kuandika"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni mfano upi wa faradhi kifaya?",
+         "options": [
+          "Kuosha maiti",
+          "Funga",
+          "Hija"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Ni mfano upi wa elimu ambayo kila Muislamu lazima aisome?",
+         "options": [
+          "Hija",
+          "Kugawa zaka",
+          "Uhandisi"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: mgawanyo wa elimu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -232,7 +299,27 @@
         "Faradhi kifaya"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Ualimu wa shule ya msingi",
+         "context": "Weka elimu katika makundi yake",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "1. Wudhu",
+         "context": "Elimu nne: ayn au kifaya?",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s03-C3-2",
@@ -245,7 +332,27 @@
         "Faradhi 'ayn"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Saumu ya Ramadhani",
+         "context": "Weka elimu katika makundi yake",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "2. Udaktari wa meno",
+         "context": "Elimu nne: ayn au kifaya?",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s03-C3-3",
@@ -258,7 +365,27 @@
         "Faradhi kifaya"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Kilimo cha mboga",
+         "context": "Weka elimu katika makundi yake",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "3. Uhandisi wa majengo",
+         "context": "Elimu nne: ayn au kifaya?",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s03-C3-4",
@@ -271,10 +398,48 @@
         "Faradhi 'ayn"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. Tabia njema kwa majirani",
+         "context": "Weka elimu katika makundi yake",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "4. Kujifunza kuswali",
+         "context": "Elimu nne: ayn au kifaya?",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 0
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Elimu nne za kwanza",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -318,7 +483,27 @@
         "Faradhi 'ayn"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Uhandisi wa barabara",
+         "context": "Elimu nne zaidi",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "1. Udaktari wa wanyama",
+         "context": "Elimu nne tofauti",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s04-C4-2",
@@ -331,7 +516,27 @@
         "Faradhi 'ayn"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Wudhu wa kila siku",
+         "context": "Elimu nne zaidi",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "2. Imani",
+         "context": "Elimu nne tofauti",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 0
+        }
+       ]
       },
       {
        "id": "s04-C4-3",
@@ -344,7 +549,27 @@
         "Faradhi kifaya"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Ualimu wa Kiswahili",
+         "context": "Elimu nne zaidi",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "3. Tabia njema kwa walimu",
+         "context": "Elimu nne tofauti",
+         "options": [
+          "Faradhi kifaya",
+          "Faradhi 'ayn"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s04-C4-4",
@@ -356,10 +581,48 @@
         "Faradhi kifaya"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. Saumu",
+         "context": "Elimu nne zaidi",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "4. Uhandisi wa maji",
+         "context": "Elimu nne tofauti",
+         "options": [
+          "Faradhi 'ayn",
+          "Faradhi kifaya"
+         ],
+         "a": 1
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Elimu nne za mwisho",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -467,10 +730,41 @@
         "Kufaulu mitihani tu"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Ni lengo lipi kuu la kutafuta elimu ya Kiislamu?",
+         "options": [
+          "Kumjua Allaah (S.W) na kumwabudu kwa usahihi",
+          "Kuwashinda wenzetu darasani",
+          "Kupata sifa kwa watu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwanafunzi wa Kiislamu anapaswa kutafuta elimu kwa lengo kuu lipi?",
+         "options": [
+          "Kupata utajiri tu",
+          "Kuwa maarufu",
+          "Kumjua Allaah (S.W) na kumwabudu kwa usahihi"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Lengo kuu la elimu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -543,10 +837,41 @@
         "Daktari wa mji jirani pekee hupata dhambi"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Jamii haina mhandisi hata mmoja. Kwa mujibu wa somo letu, nini kinatokea?",
+         "options": [
+          "Jamii nzima hupata dhambi",
+          "Mhandisi wa nchi nyingine pekee hupata dhambi",
+          "Hakuna kinachotokea"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Hakuna mtu aliyesomea ualimu katika kijiji. Nani hupata dhambi kwa mujibu wa somo letu?",
+         "options": [
+          "Mwalimu mmoja wa mji jirani",
+          "Jamii nzima",
+          "Hakuna mtu"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Wataalamu wakikosekana",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -613,7 +938,29 @@
         "Nane"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kitabu kinaeleza sababu ngapi za umuhimu wa somo hili?",
+         "options": [
+          "Sita",
+          "Tatu",
+          "Kumi"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Idadi ya sababu za umuhimu wa somo kwenye kitabu ni ipi?",
+         "options": [
+          "Mbili",
+          "Nane",
+          "Sita"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -626,10 +973,44 @@
         "Zaka na mirathi"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mahesabu ya zaka na mirathi yanategemea ujuzi wa somo gani?",
+         "options": [
+          "Jiografia",
+          "Kiswahili",
+          "Hisabati"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Ni ujuzi upi wa Hisabati unaomsaidia mwanafunzi katika zaka na mirathi?",
+         "options": [
+          "Kuchora ramani",
+          "Kugawanya na sehemu",
+          "Kuandika insha"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Kitabu cha Mwanafunzi: umuhimu wa somo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -692,10 +1073,41 @@
         "Uislamu unakataza kusoma masomo ya shuleni"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Mwanafunzi anasema: Kusoma udaktari hakuhusiani na dini. Kwa nini kauli hii si sahihi?",
+         "options": [
+          "Udaktari ni faradhi kifaya, na jamii nzima hupata dhambi ikikosa wataalamu",
+          "Udaktari ni faradhi 'ayn kwa kila Muislamu",
+          "Uislamu unataka watu wasome dini tu"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Mwenzako anasema: Masomo ya shuleni hayamsaidii Muislamu kumwabudu Allaah. Kwa nini kauli hii si sahihi?",
+         "options": [
+          "Muislamu hahitaji kujifunza chochote kingine",
+          "Masomo ya shuleni ni hatari kwa imani",
+          "Elimu zenye manufaa hutusaidia kuishi na kumtumikia Allaah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Elimu ya dunia na Uislamu",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -765,6 +1177,22 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali la mtindo wa NECTA",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) Taja lengo la elimu kwa mtazamo wa Uislamu.",
+        "m": "Lengo la elimu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi."
+       },
+       {
+        "k": "text",
+        "l": "(b) Eleza tofauti kati ya faradhi 'ayn na faradhi kifaya, kwa mfano mmoja kila moja.",
+        "m": "Faradhi 'ayn ni elimu ya lazima kwa kila mtu, kwa mfano swala. Faradhi kifaya ni elimu inayotosha baadhi ya watu wakiitekeleza, kwa mfano udaktari."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -817,7 +1245,31 @@
         "Kutunza mazingira"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kuumbwa",
+         "context": "Kila uhusiano ni wa somo gani?",
+         "options": [
+          "Hisabati",
+          "Biolojia",
+          "Kiswahili",
+          "Jiografia"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "Uhusiano wa Kiswahili na somo la Elimu ya Dini ya Kiislamu ni upi?",
+         "options": [
+          "Kuumbwa",
+          "Lugha ya tafsiri",
+          "Zaka na mirathi",
+          "Kutunza mazingira"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -831,7 +1283,31 @@
         "Kuumbwa"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Kutunza mazingira",
+         "context": "Kila uhusiano ni wa somo gani?",
+         "options": [
+          "Kiswahili",
+          "Hisabati",
+          "Jiografia",
+          "Biolojia"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Uhusiano wa Hisabati na somo la Elimu ya Dini ya Kiislamu ni upi?",
+         "options": [
+          "Kutunza mazingira",
+          "Kuumbwa",
+          "Lugha ya tafsiri",
+          "Zaka na mirathi"
+         ],
+         "a": 3,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-3",
@@ -845,7 +1321,31 @@
         "Zaka na mirathi"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Zaka na mirathi",
+         "context": "Kila uhusiano ni wa somo gani?",
+         "options": [
+          "Jiografia",
+          "Kiswahili",
+          "Biolojia",
+          "Hisabati"
+         ],
+         "a": 3
+        },
+        {
+         "prompt": "Uhusiano wa Jiografia na somo la Elimu ya Dini ya Kiislamu ni upi?",
+         "options": [
+          "Zaka na mirathi",
+          "Kutunza mazingira",
+          "Kuumbwa",
+          "Lugha ya tafsiri"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-4",
@@ -859,10 +1359,52 @@
         "Kutunza mazingira"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Lugha ya tafsiri",
+         "context": "Kila uhusiano ni wa somo gani?",
+         "options": [
+          "Biolojia",
+          "Jiografia",
+          "Kiswahili",
+          "Hisabati"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "Uhusiano wa Biolojia na somo la Elimu ya Dini ya Kiislamu ni upi?",
+         "options": [
+          "Lugha ya tafsiri",
+          "Zaka na mirathi",
+          "Kuumbwa",
+          "Kutunza mazingira"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Uhusiano wa masomo na Elimu ya Dini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -912,6 +1454,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Ushauri kwa mwenzako",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Andika ushauri wa sentensi tatu kwa mwenzako anayesema: dini haihitaji kusoma.",
+        "m": "Mwenzangu, lengo la elimu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi. Ibada hukubaliwa tukitekeleza kwa usahihi, na hili linahitaji elimu. Pia Allaah humwepesishia njia ya Pepo anayetafuta elimu."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -973,6 +1526,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali kuu la tathmini",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Lengo la elimu kwa Muislamu ni nini?",
+        "m": "Kumjua Allaah (S.W) na kumwabudu kwa usahihi (aya ya hamsini na moja, hamsini na sita)."
+       },
+       {
+        "k": "text",
+        "l": "Toa mifano miwili ya elimu ya faradhi 'ayn.",
+        "m": "Kwa mfano imani na swala (pia saumu, wudhu au tabia njema)."
+       },
+       {
+        "k": "text",
+        "l": "Toa mifano miwili ya elimu ya faradhi kifaya.",
+        "m": "Kwa mfano udaktari na uhandisi (pia ualimu au kilimo)."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1029,7 +1603,35 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 4,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "1. Saumu na wudhu",
+         "context": "Oanisha tena: kipengele na jibu",
+         "options": [
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "1. Tabia njema",
+         "context": "Oanisha vipengele sita",
+         "options": [
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)"
+         ],
+         "a": 1
+        }
+       ]
       },
       {
        "id": "s14-C13-2",
@@ -1046,7 +1648,35 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 3,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "2. Ualimu na kilimo",
+         "context": "Oanisha tena: kipengele na jibu",
+         "options": [
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)"
+         ],
+         "a": 0
+        },
+        {
+         "prompt": "2. Uhandisi na udaktari",
+         "context": "Oanisha vipengele sita",
+         "options": [
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia"
+         ],
+         "a": 2
+        }
+       ]
       },
       {
        "id": "s14-C13-3",
@@ -1063,7 +1693,35 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 5,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "3. Kusudi la kuumbwa kwetu",
+         "context": "Oanisha tena: kipengele na jibu",
+         "options": [
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "3. Lengo la kuumbwa kwa watu na majini",
+         "options": [
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-4",
@@ -1080,7 +1738,35 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "4. Njia ya kuelekea Pepo",
+         "context": "Oanisha tena: kipengele na jibu",
+         "options": [
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia"
+         ],
+         "a": 1
+        },
+        {
+         "prompt": "4. Kinachomwepesishia mtu njia ya Pepo",
+         "options": [
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s14-C13-5",
@@ -1097,7 +1783,35 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "5. Mahesabu ya mirathi",
+         "context": "Oanisha tena: kipengele na jibu",
+         "options": [
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn"
+         ],
+         "a": 2
+        },
+        {
+         "prompt": "5. Zaka",
+         "context": "Oanisha vipengele sita",
+         "options": [
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati"
+         ],
+         "a": 5
+        }
+       ]
       },
       {
        "id": "s14-C13-6",
@@ -1114,10 +1828,62 @@
         "F, kumwabudu Allaah (S.W)"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "6. Kutunza mazingira ya shule",
+         "options": [
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya",
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "6. Mazingira",
+         "context": "Oanisha vipengele sita",
+         "options": [
+          "E, faradhi 'ayn",
+          "F, kumwabudu Allaah (S.W)",
+          "A, Jiografia",
+          "B, Hisabati",
+          "C, kutafuta elimu (Muslim 2699)",
+          "D, faradhi kifaya"
+         ],
+         "a": 2
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Zoezi la kuoanisha",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1256,6 +2022,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Tiketi ya kutoka",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Jibu Swali Kuu la Tathmini: eleza lengo la elimu kwa Muislamu, na toa mifano miwili ya faradhi 'ayn na miwili ya faradhi kifaya.",
+        "m": "Lengo ni kumjua Allaah (S.W) na kumwabudu kwa usahihi (51:56). Faradhi 'ayn: imani na swala. Faradhi kifaya: udaktari na uhandisi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1333,6 +2122,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Swali elekezi la leo",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Kwa nini Muislamu anapaswa kusoma udaktari na pia elimu ya swala?",
+        "m": "Elimu ya swala ni faradhi 'ayn: kila Muislamu anaihitaji ili amwabudu Allaah (S.W) kwa usahihi. Udaktari ni faradhi kifaya: jamii inahitaji baadhi ya watu waliosomea udaktari, vinginevyo jamii nzima hupata dhambi."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

@@ -72,10 +72,41 @@
         "The boats would be there even if there was no lake"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Vegetable gardens grow beside a stream. Why are they there?",
+         "options": [
+          "The stream gives water for the plants",
+          "The gardens made the stream",
+          "Gardens do not need water"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A herder takes goats to a grassy slope every day. Why does the herder go there?",
+         "options": [
+          "The goats made the slope",
+          "Goats do not need food",
+          "The slope has natural grass for the goats to eat"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Boats on Lake Tanganyika",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -192,7 +223,27 @@
         "Human, because people made it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A bridge: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A hill: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-2",
@@ -204,7 +255,27 @@
         "Human, because people made it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A stream: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A well: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-3",
@@ -216,7 +287,27 @@
         "Human, because people made it"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A classroom: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A vegetable garden: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s03-C2-4",
@@ -228,10 +319,48 @@
         "Human, because people made it"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Natural grass: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Rocks: physical or human?",
+         "options": [
+          "Physical, because nature made it",
+          "Human, because people made it"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Sort four features",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -278,7 +407,29 @@
         "A report on the weather"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Your book says that physical geography studies which kind of features of the Earth?",
+         "options": [
+          "Man-made features",
+          "Natural features",
+          "Imaginary features"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "Your book says that human geography is concerned with which kind of features of the Earth’s surface?",
+         "options": [
+          "Man-made features",
+          "Natural features",
+          "Frozen features"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-2",
@@ -291,7 +442,29 @@
         "Water features"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does your book name as a landform?",
+         "options": [
+          "Plateaus",
+          "Cities",
+          "Markets"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does your book say that human geography studies?",
+         "options": [
+          "Volcanoes",
+          "Population and settlement",
+          "Rocks and soil"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s04-C3-3",
@@ -304,10 +477,47 @@
         "Landforms, plants and animals"
        ],
        "a": 0,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these does Figure 1.1 list under Human?",
+         "options": [
+          "Plants",
+          "Water features",
+          "Where people live and work"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these does Figure 1.1 list under Physical?",
+         "options": [
+          "Animals",
+          "Markets",
+          "Schools"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Textbook: pages 2 and 3",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -363,10 +573,41 @@
         "Road → market: they are near each other"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which arrow is drawn correctly?",
+         "options": [
+          "Maize farm → red soil: the farm makes the soil",
+          "Murram road → maize farm: both are near each other",
+          "Red soil → maize farm: fertile soil for the crops"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which arrow is drawn correctly?",
+         "options": [
+          "Grass slope → grazing goats: food for the animals",
+          "Goats → grass slope: the goats grow the slope",
+          "Market kiosk → classroom: both are made by people"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "An arrow on your chart",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -429,10 +670,41 @@
         "Rainfall on a slope"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which of these was made by people?",
+         "options": [
+          "A murram road",
+          "A waterfall",
+          "A natural forest"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which of these is a human phenomenon?",
+         "options": [
+          "Red soil",
+          "A stream",
+          "A market kiosk"
+         ],
+         "a": 2,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Which is human?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -527,10 +799,41 @@
         "A steep, rocky slope"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Rain water collects around a school and does not drain away. Which physical feature would help the water to run off?",
+         "options": [
+          "A flat hollow",
+          "A gentle slope",
+          "A thick rock"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "A farmer needs water for a vegetable garden. Which physical feature should the garden be near?",
+         "options": [
+          "A bare rock hill",
+          "A stream",
+          "A flat, dry rock"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Where to build",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -600,7 +903,27 @@
         "It is false"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "People fish in Lake Tanganyika because the lake has fish. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Vegetable gardens grow just as well far from any water. True or false?",
+         "options": [
+          "It is true",
+          "It is false"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s08-C7-2",
@@ -613,10 +936,44 @@
         "Physical features are found only far from people"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "The lake is a physical feature that people use for fishing",
+          "The boats made the lake",
+          "Fish live only in towns"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "Which reason is best?",
+         "options": [
+          "Gardens do not need soil",
+          "Plants need water, so gardens are placed where water is easy to get",
+          "Streams are made by farmers"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Spot the mistake",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -708,7 +1065,29 @@
         "Physical phenomena are small, and human phenomena are large"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(a) What is the difference between a physical phenomenon and a human phenomenon?",
+         "options": [
+          "A physical phenomenon is natural, but a human phenomenon is made by people",
+          "A physical phenomenon is made by people, but a human phenomenon is natural",
+          "A physical phenomenon is old, but a human phenomenon is new"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "(a) Which sentence is correct?",
+         "options": [
+          "Human phenomena are made by people, and physical phenomena are natural",
+          "Human phenomena are natural, and physical phenomena are made by people",
+          "Human phenomena and physical phenomena are the same"
+         ],
+         "a": 0,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s09-C8-2",
@@ -721,10 +1100,44 @@
         "Physical: a river. Human: a road"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "(b) Which pair gives one example of each?",
+         "options": [
+          "Physical: a lake. Human: a river",
+          "Physical: a mountain. Human: a market",
+          "Physical: a market. Human: a mountain"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "(b) Which pair gives one example of each?",
+         "options": [
+          "Physical: a bridge. Human: a bus stand",
+          "Physical: a rock. Human: a bridge",
+          "Physical: a bridge. Human: a rock"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Exam style: 4 marks",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -774,10 +1187,41 @@
         "A scale bar"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Which part of a sketch map explains what each symbol means?",
+         "options": [
+          "A title",
+          "A frame",
+          "A key"
+         ],
+         "a": 2,
+         "context": ""
+        },
+        {
+         "prompt": "Which part of a sketch map tells the reader what the map shows?",
+         "options": [
+          "A key",
+          "A title",
+          "A frame"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "A corner of the map",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -833,7 +1277,29 @@
         "The key"
        ],
        "a": 2,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "A map uses a small square for a building. Where does the reader find out what the square means?",
+         "options": [
+          "In the key",
+          "In the frame",
+          "In the north arrow"
+         ],
+         "a": 0,
+         "context": ""
+        },
+        {
+         "prompt": "A dotted area on a map stands for a farm. Which part of the map explains this?",
+         "options": [
+          "The title",
+          "The key",
+          "The frame"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       },
       {
        "id": "s11-C10-2",
@@ -846,10 +1312,44 @@
         "Yes, but only for the school"
        ],
        "a": 1,
-       "mode": "check"
+       "mode": "check",
+       "alt": [
+        {
+         "prompt": "Two features are 2 centimetres apart on a sketch map, but much farther apart on the ground. Is that a mistake?",
+         "options": [
+          "Yes, the map must be redrawn to exact scale",
+          "No, a sketch map is not drawn to exact scale",
+          "Yes, because a sketch map has no features"
+         ],
+         "a": 1,
+         "context": ""
+        },
+        {
+         "prompt": "What is true about the distances on a sketch map?",
+         "options": [
+          "They are exact, measured with a ruler",
+          "They are only roughly right: the map shows where features are compared with each other",
+          "There are no distances on it"
+         ],
+         "a": 1,
+         "context": ""
+        }
+       ]
       }
      ],
      "gate": "check",
+     "old": {
+      "title": "Round 1: check your sketch map",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -908,6 +1408,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Round 2: why is it there?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "Choose one human feature from your chart. Why is it there? Write one sentence with the word because.",
+        "m": "For example: the vegetable gardens are beside the stream because they need water every day."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -982,6 +1493,27 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "The big question (UAQ): two features",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "(a) One physical feature from your field walk",
+        "m": "For example: the slope near the school."
+       },
+       {
+        "k": "text",
+        "l": "(b) One human feature that uses it",
+        "m": "For example: houses, and farms in the flat valley below."
+       },
+       {
+        "k": "text",
+        "l": "(c) Explain how the physical feature affects the human activity.",
+        "m": "The slope near the school drains water quickly, so people built houses on it and farm the flat valley below."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1049,6 +1581,15 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Mark your own answer to the big question",
+      "exit": false,
+      "fields": [
+       {
+        "k": "choice"
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1161,6 +1702,29 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Exit ticket",
+      "exit": true,
+      "fields": [
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "choice"
+       },
+       {
+        "k": "text",
+        "l": "5. Choose two features from your field walk (one physical, one human). Explain how the physical feature affects the human activity.",
+        "m": "For example: the slope near the school drains water quickly, so people built houses on it and farm the flat valley below."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",
@@ -1217,6 +1781,17 @@
       }
      ],
      "gate": "any",
+     "old": {
+      "title": "Our big question: how are they connected?",
+      "exit": false,
+      "fields": [
+       {
+        "k": "text",
+        "l": "How are the physical and human features around our school connected?",
+        "m": "Human activities depend on physical features. For example, people farm where there is water and good soil, fish where there is a lake, and build on flat land. People can also change physical features, for example by cutting trees for a farm."
+       }
+      ]
+     },
      "blocks": [
       {
        "kind": "slide",

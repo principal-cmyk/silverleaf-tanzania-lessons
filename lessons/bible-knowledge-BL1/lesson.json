@@ -1,0 +1,1105 @@
+{
+ "format": 1,
+ "code": "bible-knowledge-BL1",
+ "legacyId": "Bible Knowledge BL1",
+ "title": "Orientation to Bible Knowledge and baseline check",
+ "subject": "Bible Knowledge",
+ "term": 1,
+ "week": 1,
+ "minutes": 12,
+ "lang": "en",
+ "about": "What you study in Form One Bible Knowledge, our class rule, and how your baseline check works.",
+ "start": {
+  "kicker": "Form One Bible Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What you study in Form One Bible Knowledge, our class rule, and how your baseline check works. About 12 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. Bring your Bible Knowledge Student’s Book if you have it. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 748.11
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "start",
+   "name": "Start",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One Bible Knowledge.",
+      "I will guide you through this lesson.",
+      "This is your first Bible Knowledge lesson.",
+      "You will think about what you already know about the Bible, meet the topics for this year, and learn how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "Your Bible Knowledge Student’s Book helps too.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Bible Knowledge lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about what you already know about the Bible, and hear what a baseline check is for.",
+      "Then you will meet this year’s topics and our class rule.",
+      "After that, you will see how the paper is set out, and set a goal.",
+      "Keep one question in mind.",
+      "What do I already know about the Bible, and how will I learn Bible Knowledge this year?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 38.3,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 75.8,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end, you will know what Form One Bible Knowledge studies this year.",
+      "You will know that the baseline check is not graded, and that we study the Bible as a text, with respect for every learner’s belief.",
+      "You will also know that the Bible has two main parts: the Old Testament and the New Testament.",
+      "Then you will be able to say how to treat a Bible, and you will set a goal of your own.",
+      "Let’s begin with a picture.",
+      "It shows a Bible.",
+      "Biblia is the Kiswahili word for Bible.",
+      "Under it, you can read Old Testament and New Testament.",
+      "These are the two main parts of the Bible.",
+      "Many people in Tanzania own a Bible, in Kiswahili or in English.",
+      "The question mark is for you.",
+      "Soon, you will tell me what you know.",
+      "Now, say it in your own words.",
+      "Think for a moment.",
+      "Tell me one thing you know about the Bible."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "One thing I know about the Bible",
+       "kind": "write",
+       "model": "Any true fact, for example: the Bible has two main parts, the Old Testament and the New Testament.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 76.28,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 103.43,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 124.73,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 130.62,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "One thing you know about the Bible"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Any true fact is a good answer.",
+      "For example, the Bible comes in Kiswahili and in English.",
+      "Or it has two main parts, the Old Testament and the New Testament.",
+      "Here is our guiding question for today.",
+      "What do I already know about the Bible, and how will I learn Bible Knowledge this year?",
+      "We will come back to it at the end.",
+      "Soon, in class, you will do a baseline check on paper.",
+      "Think about why.",
+      "Think for a moment.",
+      "What is the baseline check used for?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "What is the baseline check used for?",
+       "hint": "Think about what a teacher needs to find out before planning the lessons.",
+       "kind": "choice",
+       "options": [
+        "To give you a grade for your school report",
+        "To find out who finishes first",
+        "To decide who passes Form One",
+        "To show your teacher what you already know, so that they can plan"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 142.12,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 142.27,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 155.86,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "What is the baseline check for?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The baseline check is not graded.",
+      "It tells your teacher what you already know, so that they can plan for you.",
+      "A baseline is a starting point.",
+      "Your teacher checks where you start, so that they can help you go further.",
+      "So do your best, and show what you know.",
+      "Now think about the paper itself.",
+      "In class, it is handed out face down.",
+      "Think for a moment.",
+      "The paper is on your desk, face down.",
+      "What do you do first?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "The baseline paper is on your desk, face down. What do you do first?",
+       "hint": "Think about the steps in order: what comes before you turn the paper over?",
+       "kind": "choice",
+       "options": [
+        "Turn it over and begin at once",
+        "Write your name, then wait for the teacher’s signal to turn it over",
+        "Begin with the last section",
+        "Pass it to your neighbour"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 181.47,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 181.52,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The paper is face down: what do you do first?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The paper starts face down.",
+      "First, write your name.",
+      "Then wait for your teacher’s signal.",
+      "Only then turn the paper over.",
+      "Now we Explain.",
+      "Here is what you study in Form One Bible Knowledge.",
+      "Form One studies the Book of Genesis.",
+      "First, the Bible and its books.",
+      "Then the Book of Genesis itself.",
+      "Next, creation.",
+      "You will study the accounts of creation.",
+      "Then man’s responsibility.",
+      "This means our responsibility for creation.",
+      "After that, the Fall of Man.",
+      "And last, the Patriarchs.",
+      "They are Abraham, Isaac, Jacob and Joseph.",
+      "Now look at your own Student’s Book.",
+      "Open it at the contents page, near the front, and read the chapter titles.",
+      "Pause the video now, and look.",
+      "If you do not have your Student’s Book with you, do your best, and look at it later.",
+      "Then press play, and answer.",
+      "How many chapters does the contents page list?",
+      "And which chapter would you like to read first?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "How many chapters are listed on the contents page?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Three",
+        "Four"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "The chapter you would like to read first",
+       "kind": "write",
+       "model": "Any chapter, with a reason, for example: Chapter Two, because I want to read about creation.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 218.04,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 218.19,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 221.07,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 223.5,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 226.43,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 229.07,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 239.76,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 242.99,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 245.87,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 251.61,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 257.77,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 260.26,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        }
+       ],
+       "of": 14
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Bible Knowledge Student’s Book Form One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Find the contents page, near the front. Read the chapter titles, and count the chapters.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: the contents page"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The contents page lists four chapters.",
+      "Any chapter is a good one to start with.",
+      "Keep your Student’s Book with you.",
+      "You will use it all year.",
+      "Now our class rule.",
+      "It is about respect: respect for every learner’s belief.",
+      "The first part of the rule says: we study the Bible as a text.",
+      "That means we read it, think about what it says, and learn from it.",
+      "Learners in our class may belong to different faiths and traditions.",
+      "Imagine that a classmate follows a different faith from yours.",
+      "Think for a moment.",
+      "What does our rule say about what each learner believes?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "A classmate follows a different faith from yours. What does our class rule say about what each learner believes?",
+       "hint": "Read the first part of the rule again: what do we study, and how?",
+       "kind": "choice",
+       "options": [
+        "Every learner must say what they believe",
+        "Nobody is asked to say what they believe",
+        "Every learner must believe the same thing",
+        "Learners of other faiths must sit apart"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 297.27,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        },
+        {
+         "t": 309.35,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A classmate follows a different faith"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Nobody is asked to say what they believe.",
+      "Bible Knowledge studies the Bible as a text, and every learner’s belief is respected.",
+      "Now imagine you are in a class discussion.",
+      "Think for a moment.",
+      "A classmate is sharing an idea.",
+      "What does our rule ask you to do?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A classmate is sharing an idea. What does our class rule ask you to do?",
+       "hint": "Think about what respect looks like when someone else is talking.",
+       "kind": "choice",
+       "options": [
+        "Talk to your friend while they speak",
+        "Laugh if the idea is different",
+        "Listen while they speak",
+        "Finish your own work"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 345.78,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 345.93,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A classmate is sharing an idea"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "We listen when others speak.",
+      "Listening shows respect, even when we think differently.",
+      "Let’s say the rule together.",
+      "We study the Bible as a text.",
+      "Nobody is asked to say what they believe.",
+      "We listen when others speak.",
+      "Now say it aloud, twice.",
+      "There is one more part of our rule, about the Bible itself.",
+      "Think for a moment.",
+      "How should we treat a Bible in the classroom?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "How should we treat a Bible in the classroom?",
+       "hint": "Think about how we treat something that is special to many people.",
+       "kind": "choice",
+       "options": [
+        "Put it on the floor under your chair",
+        "Throw it to a friend across the room",
+        "Handle it carefully, and place it on a desk",
+        "Leave it open outside in the rain"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 370.2,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 370.35,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A Bible in the classroom"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Handle it carefully.",
+      "Place it on a desk, and not on the floor.",
+      "This shows respect for the Bible, and for the people who value it.",
+      "Now, five new words for your exercise book.",
+      "Hear each word, say it aloud, and learn its Kiswahili.",
+      "Baseline.",
+      "In Kiswahili, tathmini ya awali.",
+      "Bible.",
+      "In Kiswahili, Biblia.",
+      "Testament.",
+      "In Kiswahili, Agano.",
+      "Scripture.",
+      "In Kiswahili, Maandiko.",
+      "Passage.",
+      "In Kiswahili, Kifungu.",
+      "A passage is a short part of a text.",
+      "Copy all five words into your exercise book.",
+      "Now think about the paper again.",
+      "Your teacher says: turn over.",
+      "Think for a moment.",
+      "How do you work on the baseline paper?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "How do you work on the baseline paper?",
+       "hint": "Think about how a paper can show what YOU know, and not what someone else knows.",
+       "kind": "choice",
+       "options": [
+        "With a friend, so that you can share ideas",
+        "Alone and in silence, and you read every instruction",
+        "Quickly, and you skip the instructions",
+        "In pairs, talking quietly"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 408.53,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 408.68,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 418.79,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 428.63,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 433.73,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 438.41,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 443.54,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 449.0,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Working on the baseline paper"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "You work alone, and in silence, and you read every instruction.",
+      "You have 18 minutes in all.",
+      "And remember, it is not graded.",
+      "The paper has three sections:",
+      "A, B and C.",
+      "Here is the plan for your 18 minutes.",
+      "You spend about 10 minutes on Section A.",
+      "Then about 5 minutes on Section B.",
+      "And about 3 minutes on Section C.",
+      "Your teacher keeps time, and gives you two warnings.",
+      "Let’s practise with a clock.",
+      "Think for a moment.",
+      "The paper is 18 minutes long.",
+      "Your teacher says that 10 minutes have gone.",
+      "How many minutes are left?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "The paper is 18 minutes long. After 10 minutes have gone, how many minutes are left?",
+       "hint": "Take the minutes that have gone away from the whole 18 minutes.",
+       "kind": "text",
+       "a": "^\\s*(8|eight)\\s*(minutes?|mins?)?\\s*$",
+       "eg": "8 minutes: 18 − 10 = 8",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 474.46,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 474.51,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 496.16,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 499.58,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 502.96,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Minutes left in the paper"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "18 − 10 = 8.",
+      "So 8 minutes are left.",
+      "When your teacher says that 3 minutes are left, finish the answer you are writing.",
+      "After the paper, there are 5 more minutes.",
+      "You use them to set a goal.",
+      "A goal is something you want to reach.",
+      "Think about what you want to learn in Bible Knowledge this year.",
+      "Think for a moment.",
+      "Then pause the video, and write your goal on the inside cover of your exercise book.",
+      "Press play when you are ready to answer.",
+      "What is your goal for Bible Knowledge this year?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "My goal for Bible Knowledge this year is…",
+       "kind": "write",
+       "model": "A goal that says what you want to learn, for example: I want to learn about creation.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 526.6,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 537.69,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 542.87,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Your goal for Bible Knowledge"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Here is an example:",
+      "I want to learn about creation.",
+      "A good goal says what you want to learn.",
+      "Does yours?",
+      "Now we Evaluate.",
+      "Think about the Bible, and the topics you have met today.",
+      "Think for a moment.",
+      "Name one thing in the Bible you want to learn about this year."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "One thing in the Bible I want to learn about",
+       "kind": "write",
+       "model": "Any answer, for example: creation, Adam and Eve, Abraham or Joseph.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 566.26,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 576.02,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "One thing you want to learn about"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Any answer is a good one.",
+      "For example, creation, Adam and Eve, Abraham or Joseph.",
+      "Well done.",
+      "Here are your next steps.",
+      "In class, you do the baseline paper, and you show what you already know.",
+      "In class, you also follow our class rule.",
+      "We respect every learner’s belief.",
+      "And all year, you keep working on your goal.",
+      "Remember the five new words from earlier?",
+      "Let’s check two of them.",
+      "Think for a moment.",
+      "Which Kiswahili word means baseline?",
+      "And which means testament?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "In Kiswahili, baseline is",
+       "context": "Two Kiswahili words",
+       "hint": "Think back to the five new words, and match each English word to its Kiswahili word.",
+       "kind": "choice",
+       "options": [
+        "Maandiko",
+        "Tathmini ya awali",
+        "Kifungu",
+        "Biblia"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "In Kiswahili, Testament is",
+       "context": "Two Kiswahili words",
+       "hint": "Think back to the five new words, and match each English word to its Kiswahili word.",
+       "kind": "choice",
+       "options": [
+        "Agano",
+        "Biblia",
+        "Maandiko",
+        "Kifungu"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 591.04,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 591.19,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 598.9,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 602.76,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 607.3,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 614.84,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Baseline is tathmini ya awali.",
+      "Testament is Agano.",
+      "The other three words were Bible, Scripture and Passage.",
+      "In Kiswahili, they are Biblia, Maandiko and Kifungu.",
+      "Now the big question.",
+      "Work alone, and write your answer in your exercise book too.",
+      "A good answer has two points: something true that you already know about the Bible, and how you will learn Bible Knowledge this year.",
+      "What do you already know about the Bible, and how will you learn Bible Knowledge this year?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "What do you already know about the Bible?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "How will you learn Bible Knowledge this year?",
+       "kind": "write",
+       "model": "I will study the Bible as a text, with my Student’s Book, listening with respect when others speak, and I will work on my goal.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 634.0,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The big question: what you know and how you learn"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Compare your answer with this.",
+      "You may know that the Bible has two main parts, the Old Testament and the New Testament.",
+      "You will learn Bible Knowledge by studying the Bible as a text, with your Student’s Book, and by listening with respect when others speak.",
+      "You will also work on your goal.",
+      "Missing a point?",
+      "Add it now.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "1. About the baseline check",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "It is graded, and it goes in your report",
+        "It is not graded, and it shows your teacher what you already know",
+        "It is only for the learners who write fastest"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "2. How do you work on the baseline paper?",
+       "kind": "choice",
+       "options": [
+        "Alone and in silence, and you read every instruction",
+        "With a partner, talking quietly",
+        "Alone, without reading the instructions"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "3. The Bible has two main parts. They are",
+       "kind": "choice",
+       "options": [
+        "The Old Passage and the New Passage",
+        "The Old Testament and the New Testament",
+        "The First Scripture and the Last Scripture"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "4. Which is part of our class rule?",
+       "kind": "choice",
+       "options": [
+        "We say aloud what we believe",
+        "We keep our Bibles on the floor",
+        "We listen when others speak"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-5",
+       "prompt": "5. One thing in the Bible you want to learn about",
+       "kind": "write",
+       "model": "Any honest answer, for example: creation or Abraham.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 673.06,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Question one: the baseline check is not graded.",
+      "It shows your teacher what you already know.",
+      "Question two: you work alone and in silence, and you read every instruction.",
+      "Question three: the Bible has two main parts, the Old Testament and the New Testament.",
+      "Question four: we listen when others speak.",
+      "Question five: any honest answer is a good one.",
+      "Thank you for working so well.",
+      "In class, you do the baseline paper.",
+      "All year, you work on your goal.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 707.76,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

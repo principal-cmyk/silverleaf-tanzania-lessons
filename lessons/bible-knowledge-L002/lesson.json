@@ -1,0 +1,1471 @@
+{
+ "format": 1,
+ "code": "bible-knowledge-L002",
+ "legacyId": "Bible Knowledge L002",
+ "title": "Meaning and purpose of Bible Knowledge",
+ "subject": "Bible Knowledge",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "What Bible Knowledge is, four reasons to study it, and how it helps us in daily life.",
+ "start": {
+  "kicker": "Form One Bible Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Bible Knowledge is, four reasons to study it, and how it helps us in daily life. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Bible Knowledge Student’s Book (you will read pages 1 and 5).",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 977.66
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Bible Knowledge.",
+      "I will guide you through this lesson.",
+      "Today we learn the meaning and purpose of Bible Knowledge as a subject.",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a picture, match actions to purposes, read your book, learn new words, and practise.",
+      "Keep one question in mind.",
+      "Why do we study Bible Knowledge, and how does it help us in daily life?",
+      "By the end, you will know what Bible Knowledge is, and that it is an elective subject, so you choose to study it.",
+      "You will know four purposes of studying it.",
+      "Then you will define the subject, give three purposes, and give an example from your own community.",
+      "Let’s begin with a picture.",
+      "The link is under this video, and its title is on the slide.",
+      "Read the question, and think.",
+      "Think for a moment.",
+      "What is the book in the picture, according to its title?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What is the book in the picture, according to its title?",
+       "kind": "choice",
+       "options": [
+        "A Greek Bible, printed by a machine",
+        "A Hebrew Bible, copied by hand",
+        "A book about the history of Spain"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 23.95,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 49.25,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 67.62,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The book in the picture"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "It is a Hebrew Bible, copied by hand.",
+      "The word manuscript means a book written by hand.",
+      "Around the words Bible Knowledge are four words: know, values, care and peace.",
+      "They are four reasons to study this subject.",
+      "Scribes spent many months copying one book like this.",
+      "Think about the trouble they took.",
+      "Hold that thought for the next slide.",
+      "Here is a sentence frame to use all lesson:",
+      "We study Bible Knowledge so that, blank.",
+      "For example:",
+      "We study Bible Knowledge so that we know the Bible and live with good values.",
+      "Now say the frame aloud, twice.",
+      "Think back to the scribes and their book.",
+      "Think for a moment.",
+      "Why would people spend months copying one book by hand?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Why would people spend months copying one book by hand?",
+       "hint": "Think about the months of care the scribes gave. What does that show about how they saw the book?",
+       "kind": "choice",
+       "options": [
+        "They had no other work to do that year",
+        "They valued its message and wanted to keep it safe for the future",
+        "Copying by hand was the quickest way to make a book"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 86.26,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 86.41,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 104.02,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 114.43,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why copy a book by hand?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "They valued the message of the book, and they wanted to keep it safe for the future.",
+      "Now today’s guiding question.",
+      "Why do we study Bible Knowledge, and how does it help us in daily life?",
+      "Keep it in mind.",
+      "Now we Explore.",
+      "The slide shows four purposes of Bible Knowledge, and six actions.",
+      "Purpose a is to know the Bible.",
+      "Purpose b is to build good values.",
+      "Purpose c is to care for creation.",
+      "Purpose d is to live peacefully with others.",
+      "Decide which purpose each action shows.",
+      "If you feel stuck, read the action again and look for the key word.",
+      "Think for a moment.",
+      "Which purpose does each of the first three actions show?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "1. A shopkeeper in Kariakoo returns extra change to a customer.",
+       "hint": "Read each action again and look for the key word. Which purpose does that word match?",
+       "kind": "choice",
+       "options": [
+        "(a) Knowing the Bible",
+        "(b) Building good values",
+        "(c) Caring for creation",
+        "(d) Living peacefully with others"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "2. Form 1 learners clean the school compound and plant trees.",
+       "hint": "Read each action again and look for the key word. Which purpose does that word match?",
+       "kind": "choice",
+       "options": [
+        "(a) Knowing the Bible",
+        "(b) Building good values",
+        "(c) Caring for creation",
+        "(d) Living peacefully with others"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "3. A Christian neighbour helps a Muslim neighbour whose child is sick.",
+       "hint": "Read each action again and look for the key word. Which purpose does that word match?",
+       "kind": "choice",
+       "options": [
+        "(a) Knowing the Bible",
+        "(b) Building good values",
+        "(c) Caring for creation",
+        "(d) Living peacefully with others"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 150.66,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 150.81,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 156.26,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 165.71,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Match the first three actions"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Action one, returning extra change, shows honesty.",
+      "That builds good values.",
+      "Action two, cleaning the compound and planting trees, is caring for creation.",
+      "Action three, a Christian neighbour helping a Muslim neighbour, is living peacefully with others.",
+      "Now match actions four, five and six.",
+      "For action five, write the letter."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "4. A learner can name the first book of the Bible and say what it is about.",
+       "hint": "Read each action again and look for the key word. For action five, write one letter.",
+       "kind": "choice",
+       "options": [
+        "(a) Knowing the Bible",
+        "(b) Building good values",
+        "(c) Caring for creation",
+        "(d) Living peacefully with others"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "5. A leader shares food after floods without choosing by religion or tribe. Write the letter of the purpose: a, b, c or d.",
+       "hint": "Read each action again and look for the key word. For action five, write one letter.",
+       "kind": "text",
+       "a": "^\\W*[bd]\\W*(?:(?:[,&/]|and|or)?\\W*[bd]?\\W*)?$",
+       "eg": "b or d: sharing builds good values and keeps the peace. Either is accepted.",
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "6. A farmer in Kilimanjaro plants trees on a steep slope to stop soil washing away.",
+       "hint": "Read each action again and look for the key word. For action five, write one letter.",
+       "kind": "choice",
+       "options": [
+        "(a) Knowing the Bible",
+        "(b) Building good values",
+        "(c) Caring for creation",
+        "(d) Living peacefully with others"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 206.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Match the last three actions"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Action four, naming a book of the Bible and saying what it is about, is knowing the Bible.",
+      "Action five, sharing food without choosing by religion or tribe, can be good values or living peacefully.",
+      "Either answer is correct.",
+      "Action six, planting trees to stop the soil washing away, is caring for creation.",
+      "Now two resources.",
+      "Under this video you will find a link to each one.",
+      "First, a picture of the Gutenberg Bible, a famous Bible from long ago.",
+      "Think about the hand-copied Bible.",
+      "Think for a moment.",
+      "How was the Gutenberg Bible made differently from a hand-copied Bible?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "How was the Gutenberg Bible made differently from a hand-copied Bible?",
+       "kind": "write",
+       "model": "It was printed with movable type, so many copies could be made quickly.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 232.71,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 259.22,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The Gutenberg Bible"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "It was printed with movable type, so many copies could be made quickly.",
+      "The Gutenberg Bible was the first major book made this way.",
+      "The second resource is a reading about Christianity in Tanzania.",
+      "Listen to a short extract.",
+      "Christianity is one of the main religions in Tanzania, alongside Islam.",
+      "Churches such as the Roman Catholic, Lutheran, Anglican and Pentecostal churches run schools, hospitals and community projects across the country.",
+      "Many Tanzanian communities live side by side with people of different faiths, and the country’s constitution protects freedom of belief.",
+      "Think about what you heard.",
+      "Think for a moment.",
+      "Besides places of worship, what do many churches run?",
+      "And what does the constitution protect?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Besides places of worship, many churches run…",
+       "hint": "Listen again to the two sentences about what churches run and what the constitution protects.",
+       "kind": "choice",
+       "options": [
+        "Banks and shops",
+        "Schools, hospitals and community projects",
+        "Bus companies and farms"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "The country’s constitution protects…",
+       "hint": "Listen again to the two sentences about what churches run and what the constitution protects.",
+       "kind": "choice",
+       "options": [
+        "Freedom of belief",
+        "Only one religion",
+        "The price of food"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 283.76,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The reading: Christianity in Tanzania"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Many churches run schools, hospitals and community projects.",
+      "And the constitution protects freedom of belief.",
+      "People of different faiths live side by side, so respect matters.",
+      "Now the report back.",
+      "In class, reporters would share.",
+      "The question on the slide is about the farmer in action six.",
+      "The farmer is caring for creation.",
+      "The trees hold the soil, so the rain does not wash it away."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 343.21,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 358.19,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 368.44,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now we move to Explain.",
+      "But first, read your Student’s Book.",
+      "Open it at page one, and read the part called The meaning of Bible Knowledge.",
+      "Then turn to page five, and read the part called Importance of studying Bible Knowledge.",
+      "Look for what the subject is about, and for some benefits of studying it.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "According to page one, what is Bible Knowledge about?",
+      "Which benefit does page five name?",
+      "And write one more benefit that you found."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Page 1: Bible Knowledge is a subject about…",
+       "hint": "Look again at the two parts you read: The meaning of Bible Knowledge on page 1, and Importance of studying Bible Knowledge on page 5.",
+       "kind": "choice",
+       "options": [
+        "Counting people and things",
+        "Learning about God",
+        "Describing the weather"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Page 5: Which of these is a benefit of studying Bible Knowledge?",
+       "hint": "Look again at the two parts you read: The meaning of Bible Knowledge on page 1, and Importance of studying Bible Knowledge on page 5.",
+       "kind": "choice",
+       "options": [
+        "It replaces all the other school subjects",
+        "It teaches us how to build roads and bridges",
+        "It helps us to get on well with other people"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-3",
+       "prompt": "Write one more benefit of studying Bible Knowledge that you found on page 5",
+       "hint": "Look again at the two parts you read: The meaning of Bible Knowledge on page 1, and Importance of studying Bible Knowledge on page 5.",
+       "kind": "write",
+       "model": "For example: thinking critically and communicating well; understanding the Bible correctly; using what we learn in daily life; knowing God; good relationships and good leadership; being a responsible citizen; getting ready to study the Bible further.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 379.08,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Bible Knowledge Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at pages 1 and 5. Read them, then answer below.",
+       "look": "On page 1, read the part called The meaning of Bible Knowledge. On page 5, read the part called Importance of studying Bible Knowledge. Notice what the subject is about, and some benefits of studying it.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: pages 1 and 5"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "The book says Bible Knowledge deals with knowledge about God.",
+      "It also deals with studying the Bible carefully, and applying it to daily life.",
+      "On page five, the benefits include critical thinking, good communication, knowing God, good relationships with others, and being a responsible citizen.",
+      "First, the meaning.",
+      "Bible Knowledge is the study of the Bible: its books, people, events and teachings.",
+      "Your book words the meaning a little differently, but this short meaning is the one we use today.",
+      "It is also an elective subject in Form One to Form Four.",
+      "Elective means that you choose to study it.",
+      "Here are the four purposes.",
+      "Purpose a: to know the Bible.",
+      "We study what the Bible says.",
+      "Purpose b: to build good values.",
+      "Honesty and respect are examples.",
+      "Purpose c: to care for creation.",
+      "In the Book of Genesis, we learn about creation and our responsibility for it.",
+      "Purpose d: to live peacefully with others.",
+      "The Tanzania Institute of Education says the subject helps us to know the Holy Scripture, to learn about creation and responsibility, and to live faithful, respectful lives."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 423.16,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 445.74,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 471.1,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 478.38,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 484.88,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 493.33,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 509.61,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s10",
+     "type": "talk",
+     "narration": [
+      "A value is a good quality that guides how people live.",
+      "Here are five values that this subject builds.",
+      "In Tanzania, Christians, Muslims and others live side by side.",
+      "Honesty means telling the truth.",
+      "Respect means treating people, and what they believe, with honour.",
+      "Responsibility means doing what you should do.",
+      "So we study with respect: you may belong to any belief.",
+      "Care means looking after people and creation.",
+      "Peace means living together without fighting.",
+      "And you must listen, and be able to explain what the Bible says.",
+      "This year we use the Book of Genesis."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 510.09,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 523.64,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 526.77,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 531.53,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 539.9,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 544.41,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 552.08,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Which four big stories will we meet there?",
+      "First, creation.",
+      "Second, our responsibility for creation.",
+      "Third, the Fall of Man.",
+      "Fourth, the Patriarchs:",
+      "Abraham, Isaac, Jacob and Joseph.",
+      "Here are five new words, with the Kiswahili word for each.",
+      "Say each word twice.",
+      "Bible Knowledge:",
+      "Elimu ya Biblia.",
+      "It is the study of the Bible.",
+      "Purpose:",
+      "Kusudi.",
+      "The reason why we do something.",
+      "Value:",
+      "Maadili.",
+      "A good quality that guides how people live.",
+      "Respect:",
+      "Heshima.",
+      "Treating people, and what they believe, with honour.",
+      "Elective:",
+      "Somo la hiari.",
+      "A subject that you choose to study.",
+      "Now check yourself.",
+      "Think for a moment.",
+      "What does the word Maadili mean?",
+      "And what does Somo la hiari mean?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "Maadili means…",
+       "context": "The new words",
+       "hint": "Think back to the meanings you heard for the five words.",
+       "kind": "choice",
+       "options": [
+        "The reason why we do something",
+        "A good quality that guides how people live",
+        "A subject that you choose to study"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-2",
+       "prompt": "Somo la hiari means…",
+       "context": "The new words",
+       "hint": "Think back to the meanings you heard for the five words.",
+       "kind": "choice",
+       "options": [
+        "Treating other people with honour",
+        "The study of the Bible",
+        "A subject that you choose to study"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 555.8,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 559.56,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 562.54,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 566.87,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 569.63,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 575.76,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 588.51,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 594.98,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 601.09,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 607.2,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 614.06,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The new words"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Maadili means values: good qualities that guide how people live.",
+      "Somo la hiari means an elective: a subject that you choose to study.",
+      "Now check yourself.",
+      "Look at the statement on the slide.",
+      "Think for a moment.",
+      "True or false?",
+      "You must be a Christian to study Bible Knowledge."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "You must be a Christian to study Bible Knowledge.",
+       "hint": "Think about what you learned about respect, and about people with different beliefs.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 633.19,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 643.84,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Who may study it?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Learners of any belief may study Bible Knowledge.",
+      "The subject teaches respect, and nobody is asked to say that they hold a faith.",
+      "Here is an exam-style question, worth three marks.",
+      "Part a asks for a definition.",
+      "Part b asks for two purposes.",
+      "Think for a moment.",
+      "Choose the best definition of Bible Knowledge.",
+      "Then choose the pair that gives two purposes of studying it."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "(a) Which is the best definition of Bible Knowledge?",
+       "hint": "Think about what the subject studies, and about the four purposes you met in the lesson.",
+       "kind": "choice",
+       "options": [
+        "The study of old buildings and churches",
+        "The study of all the religions of the world",
+        "The study of the Bible: its books, people, events and teachings"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C10-2",
+       "prompt": "(b) Which pair gives two purposes of studying Bible Knowledge?",
+       "hint": "Think about what the subject studies, and about the four purposes you met in the lesson.",
+       "kind": "choice",
+       "options": [
+        "To win prizes and to travel abroad",
+        "To know the Bible and to build good values",
+        "To learn mathematics and to measure land"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 659.14,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 659.29,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 670.8,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Define it and give two purposes"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Part a is one mark.",
+      "Bible Knowledge is the study of the Bible: its books, people, events and teachings.",
+      "Part b is two marks, one for each purpose.",
+      "Any two of these: to know the Bible, to build good values, to care for creation, and to live peacefully with others.",
+      "Now a quick one.",
+      "Remember, a value is a good quality that guides how people live.",
+      "Think for a moment.",
+      "Give one value that Bible Knowledge teaches."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "A value that Bible Knowledge teaches",
+       "kind": "write",
+       "model": "Honesty, respect, responsibility, love or a similar good quality.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 695.33,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 695.48,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 716.33,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One value"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Honesty, respect, responsibility, love, or a similar good quality.",
+      "All of these are values.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Think of an action at home, and an action at school, that show one of the four purposes.",
+      "Write both in your book.",
+      "Think for a moment.",
+      "Write one action at home and one action at school that shows a good value."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "An action at home that shows a good value",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C12-2",
+       "prompt": "An action at school that shows a good value",
+       "kind": "write",
+       "model": "For example: at home, sharing food shows generosity; at school, not copying in a test shows honesty.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 732.66,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 732.81,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 741.56,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "An action at home and at school"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Here is a model.",
+      "At home, sharing food shows generosity.",
+      "At school, not copying in a test shows honesty.",
+      "Yours may be different.",
+      "Check that each action shows a good value.",
+      "Round two.",
+      "Write one sentence in your book.",
+      "Think for a moment.",
+      "Why does respect for other beliefs matter in Tanzania?",
+      "Write one sentence."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "One sentence: why respect for other beliefs matters in Tanzania",
+       "kind": "write",
+       "model": "Because Christians, Muslims and others live and work together, respect keeps the peace.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 764.59,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 764.74,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 779.89,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why respect matters"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Here is a model.",
+      "Because Christians, Muslims and others live and work together, respect keeps the peace.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "You may use your notes and your Student’s Book.",
+      "A Form One learner asks: why do we study Bible Knowledge?",
+      "Write a short note.",
+      "Part a: define Bible Knowledge.",
+      "Part b: give three purposes of the subject.",
+      "Part c: give one example from Tanzanian life."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "(a) Define Bible Knowledge.",
+       "context": "The big question: why study Bible Knowledge?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C14-2",
+       "prompt": "(b) Give three purposes of the subject.",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C14-3",
+       "prompt": "(c) Give one example from Tanzanian life.",
+       "kind": "write",
+       "model": "(a) Bible Knowledge is the study of the Bible: its books, people, events and teachings. (b) It helps us to know the Bible, to build good values such as honesty and respect, and to care for creation and live peacefully with others. (c) A farmer who plants trees is caring for creation; a shopkeeper who returns extra change shows honesty.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 796.38,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 796.53,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 804.66,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: why study Bible Knowledge?"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each part you wrote.",
+      "Part a is the meaning: the study of the Bible, its books, people, events and teachings.",
+      "Part b gives purposes, such as to know the Bible, to build good values, to care for creation and to live peacefully with others.",
+      "Part c is an example, such as a farmer who plants trees, or a shopkeeper who returns extra change.",
+      "Missing a part?",
+      "Add it in a different colour.",
+      "How many of the three parts did you write?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s18-C15-1",
+       "prompt": "How many of the three parts did you write?",
+       "kind": "choice",
+       "options": [
+        "All three parts",
+        "Two parts",
+        "One part or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 836.06,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 839.53,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 845.78,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "If you missed a part, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s19-C16-1",
+       "prompt": "1. Define Bible Knowledge.",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "The study of rocks and soil",
+        "The study of the Bible: its books, people, events and teachings",
+        "The study of numbers and shapes"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C16-2",
+       "prompt": "2. Two purposes of studying Bible Knowledge",
+       "kind": "choice",
+       "options": [
+        "To win every race and to buy a car",
+        "To learn to cook and to repair engines",
+        "To care for creation and to live peacefully with others"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C16-3",
+       "prompt": "3. A learner returns a lost phone to its owner. Which purpose does this show?",
+       "kind": "choice",
+       "options": [
+        "Building good values",
+        "Knowing the Bible",
+        "Caring for creation"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C16-4",
+       "prompt": "4. Asha says only Christians may study Bible Knowledge. Why is she not correct?",
+       "kind": "choice",
+       "options": [
+        "Bible Knowledge is not a real subject",
+        "Learners of any belief may study it, because the subject teaches respect",
+        "Only teachers may study it"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C16-5",
+       "prompt": "5. In two sentences, explain how Bible Knowledge can help your community",
+       "kind": "write",
+       "model": "It teaches values such as honesty and respect, so people live peacefully. It also teaches care for creation, so the environment is protected.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 880.92,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 885.28,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "Now the answers.",
+      "Question one:",
+      "Bible Knowledge is the study of the Bible: its books, people, events and teachings.",
+      "Question two: any two purposes.",
+      "To know the Bible, to build good values, to care for creation, or to live peacefully with others.",
+      "Question three: returning a lost phone shows honesty.",
+      "So it builds good values.",
+      "Question four: learners of any belief may study the subject, because it teaches respect.",
+      "Question five: it teaches values such as honesty and respect, so people live peacefully.",
+      "It also teaches care for creation, so the environment is protected.",
+      "Well done.",
+      "For homework, open Topic one of your Student’s Book, called The concept of the Bible and Bible Knowledge.",
+      "Write four sentences about today’s lesson, using the new words.",
+      "Now go back to the guiding question.",
+      "Think for a moment.",
+      "Why do we study Bible Knowledge, and how does it help us in daily life?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s20-C17-1",
+       "prompt": "My answer to the guiding question",
+       "kind": "write",
+       "model": "We study Bible Knowledge to know the Bible, to build good values, to care for creation and to live peacefully with others. It helps us to be honest, respectful and responsible in daily life.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 898.16,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 898.21,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 901.01,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 909.44,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 920.21,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 927.23,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 934.11,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 945.72,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why we study Bible Knowledge"
+    },
+    {
+     "id": "s21",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 972.9,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picture: A Hebrew Bible manuscript from Spain",
+   "url": "https://commons.wikimedia.org/wiki/File:Hebrew_Bible_Spain.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: The Gutenberg Bible, the first major book printed with movable type",
+   "url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Christianity in Tanzania (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Christianity_in_Tanzania",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

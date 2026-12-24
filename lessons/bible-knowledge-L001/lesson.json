@@ -1,0 +1,1415 @@
+{
+ "format": 1,
+ "code": "bible-knowledge-L001",
+ "legacyId": "Bible Knowledge L001",
+ "title": "What is the Bible?",
+ "subject": "Bible Knowledge",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "en",
+ "about": "What the word Bible means, how many books it has, and why Christians call it the Word of God.",
+ "start": {
+  "kicker": "Form One Bible Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What the word Bible means, how many books it has, and why Christians call it the Word of God. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Bible Knowledge Student’s Book. If you have a Bible at home, keep it near you.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 947.2
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Bible Knowledge.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is the Bible, and why do Christians call it the Word of God?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "First you will think about what you already know.",
+      "Then you will read your book, and sort eight statements.",
+      "Next you will learn how the Bible is built, and who wrote it.",
+      "At the end you will practise, and take an exit ticket.",
+      "Keep our guiding question in mind all lesson.",
+      "By the end, you will know where the word Bible comes from, and how many books the Bible has.",
+      "You will read 2 Timothy 3:16, and explain in your own words what inspired means.",
+      "At the end you will answer a friend who asks, what is the Bible?",
+      "You will write three sentences.",
+      "Now we Engage.",
+      "Look at the shelf of books on your screen.",
+      "There are two rows of books.",
+      "Now think about the Bible.",
+      "Think for a moment.",
+      "Is the Bible one book, or many books?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Look at the shelf. Is the Bible one book, or many books?",
+       "kind": "choice",
+       "options": [
+        "One book",
+        "Many books",
+        "I am not sure"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 25.06,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 51.98,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 72.85,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One book or many?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The Bible is many books.",
+      "Look at the words under the shelf.",
+      "The word Bible comes from the Greek word biblia, which means books.",
+      "One of the first books ever printed was a Bible.",
+      "It is called the Gutenberg Bible, and it was printed in Germany about 570 years ago.",
+      "Today the Bible is printed in Swahili, English and more than 700 languages.",
+      "Now, what do you already know about the Bible?",
+      "Think for a moment.",
+      "Here is a sentence frame to use today:",
+      "The Bible is a collection of, blank, written by, blank.",
+      "For example:",
+      "The Bible is a collection of books written by many authors.",
+      "Now say the frame aloud, twice.",
+      "Then think about what you know.",
+      "Think for a moment.",
+      "Write one thing you already know about the Bible."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Write one thing you already know about the Bible.",
+       "kind": "write",
+       "model": "Any correct fact is fine, for example: the Bible has an Old Testament and a New Testament; it contains Genesis; Christians read it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 92.01,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 92.16,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 102.55,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 128.11,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One thing you already know"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "Any correct fact is good.",
+      "For example, the Bible has an Old Testament and a New Testament.",
+      "It contains the book of Genesis.",
+      "Christians read it.",
+      "Now keep our guiding question in mind.",
+      "You will answer it again at the end."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 166.31,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 166.46,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 178.56,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 184.53,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "On your screen are eight statements about the Bible.",
+      "Some are true, and some are false.",
+      "But first, let us find some facts in your Student’s Book.",
+      "Open your Student’s Book at page 1, at the start of the first topic.",
+      "Find the part called Meaning of the Bible, and read it slowly.",
+      "Look for the Greek word that Bible comes from, and for what the book says the Bible is a collection of.",
+      "Then turn to page 4, and read the whole page.",
+      "Look for how many books the Catholic Bible has.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages 1 and 4, then answer the questions on your screen."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "On page 1, which Greek word means one book?",
+       "hint": "Look again at the part called Meaning of the Bible on page 1, and at the part called The Canon of the Bible on page 4.",
+       "kind": "choice",
+       "options": [
+        "biblia",
+        "biblion",
+        "bible"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "What does your book say the Bible is a collection of?",
+       "hint": "Look again at the part called Meaning of the Bible on page 1, and at the part called The Canon of the Bible on page 4.",
+       "kind": "choice",
+       "options": [
+        "Old Greek stories",
+        "Church songs",
+        "Sacred Writings"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "How many books does the Catholic Bible have, according to page 4?",
+       "hint": "Look again at the part called Meaning of the Bible on page 1, and at the part called The Canon of the Bible on page 4.",
+       "kind": "choice",
+       "options": [
+        "66",
+        "73",
+        "39"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 184.86,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Bible Knowledge Student’s Book Form One",
+       "where": "Open your textbook at pages 1 and 4. Read them, then answer below.",
+       "look": "On page 1, read the part called Meaning of the Bible: look for the Greek word that Bible comes from, and for what the book says the Bible is a collection of. On page 4, read the whole page: look for how many books the Catholic Bible has.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: pages 1 and 4"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "On page 1, the Greek word biblion means a book, and its plural, biblia, means books.",
+      "The book calls the Bible a collection of Sacred Writings.",
+      "They are the Christian scriptures, in two parts: the Old Testament and the New Testament.",
+      "On page 4, the Catholic Bible counts 73 books, while the Protestant Churches count 66.",
+      "Keep these facts in mind for the next task.",
+      "Now read the eight statements on your screen, one by one.",
+      "Decide which are true and which are false.",
+      "Use your Student’s Book if you are stuck.",
+      "Pause the video now, and write T or F for each one in your exercise book.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "For each of the eight statements, choose true or false."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "1. The word Bible comes from the Greek word biblia, which means books.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "2. The Bible is one book that was written by one person.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "3. Most Bibles have 66 books.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-4",
+       "prompt": "4. The Old Testament has 27 books and the New Testament has 39 books.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-5",
+       "prompt": "5. The Bible was written over about 1,500 years.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-6",
+       "prompt": "6. The Bible was written in Swahili and English only.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-7",
+       "prompt": "7. Christians believe the Bible is inspired by God.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-8",
+       "prompt": "8. In Bible Knowledge every learner must say that they believe the Bible.",
+       "hint": "Read each card again slowly. The facts you need are in your Student’s Book, on pages 1 and 4.",
+       "kind": "choice",
+       "options": [
+        "T: true",
+        "F: false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 235.67,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "True or false: eight statements"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Statements one, three, five and seven are true.",
+      "Two is false: the Bible is a collection of books, by about 40 authors.",
+      "Four is false: the two numbers are the wrong way round.",
+      "You will see why in a moment.",
+      "Six is false: it was first written in Hebrew, Aramaic and Greek, and later translated into Swahili, English and many other languages.",
+      "Eight is false: we study the Bible as a text, and nobody is asked to say that they believe it.",
+      "Under the video, if you have the internet, you will find two links.",
+      "The first is a picture of Genesis chapter one, printed in Swahili in eighteen forty-four.",
+      "It shows that the Bible was translated into Swahili long ago.",
+      "The second is a page about the Bible, for fast readers.",
+      "Now a quick check on the two parts of the Bible.",
+      "Think for a moment.",
+      "How many books are in the Old Testament, and how many in the New Testament?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "How many books are in the Old Testament, and how many in the New Testament?",
+       "hint": "Think about the two shelves of the library, and about page 4 of your Student’s Book.",
+       "kind": "choice",
+       "options": [
+        "27 and 39",
+        "39 and 27",
+        "66 and 27"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 293.87,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 327.38,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 349.85,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Books in each part of the Bible"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "The Old Testament has 39 books, and the New Testament has 27 books.",
+      "That is why statement four was false: its numbers were the wrong way round.",
+      "Now we Explain.",
+      "Look at the bookshelf.",
+      "Remember, biblia means books.",
+      "So the Bible is not one book.",
+      "It is a library of books.",
+      "The top shelf is the Old Testament, with 39 books.",
+      "Twelve are history books, and seventeen are books of the prophets.",
+      "The bottom shelf is the New Testament, with 27 books.",
+      "Twenty-one are letters, called epistles.",
+      "Add them up:",
+      "39 + 27 = 66.",
+      "Most Bibles have 66 books.",
+      "Catholic Bibles have 73, because they include seven more books in the Old Testament."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 366.45,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 366.6,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 380.29,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 411.68,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 428.26,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now, why do Christians call the Bible the Word of God?",
+      "Listen to 2 Timothy 3:16, in the King James Version:",
+      "All scripture is given by inspiration of God, and is profitable for doctrine, for reproof, for correction, for instruction in righteousness.",
+      "Some of these words are old.",
+      "Doctrine means teaching, and righteousness means doing what is right.",
+      "Inspired means that God guided the writers, so the words are God’s message through people.",
+      "First, God guides.",
+      "He guides the human writers.",
+      "And the result is the Bible:",
+      "God’s message, written through people.",
+      "That is why Christians call it the Word of God.",
+      "Now, who wrote the Bible?",
+      "Your screen says about 40 authors, over about 1,500 years.",
+      "Think about the kinds of people who could write in those years.",
+      "Think for a moment.",
+      "Name one kind of person who you think wrote part of the Bible."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Name one kind of person who you think wrote part of the Bible.",
+       "kind": "write",
+       "model": "Any real answer is fine. The lesson names shepherds, kings, fishermen, a doctor, a tax collector and prophets.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 428.44,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 464.46,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 467.04,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 469.53,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 479.44,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Who wrote the Bible?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "They were very different people.",
+      "Some were shepherds, who look after sheep.",
+      "Some were kings.",
+      "Some were fishermen.",
+      "One was a doctor, called Luke.",
+      "One was a tax collector, called Matthew.",
+      "And some were prophets.",
+      "In Bible Knowledge we study the Bible as a text, with respect for every belief.",
+      "You do not have to profess a faith, which means to say in public that you believe.",
+      "But you must be able to explain what the Bible says.",
+      "Here are five new words.",
+      "For each word, say it twice, listen to the meaning, then hear the Kiswahili.",
+      "Say each word twice.",
+      "Bible.",
+      "In Kiswahili, Biblia.",
+      "The holy book, or collection of books, of Christians.",
+      "Scripture.",
+      "In Kiswahili, Maandiko.",
+      "Another name for the Bible.",
+      "It comes from a Latin word meaning writings.",
+      "Author.",
+      "In Kiswahili, Mwandishi.",
+      "A person who writes a book.",
+      "Inspired.",
+      "In Kiswahili, Kuongozwa na Mungu.",
+      "Guided by God.",
+      "Library.",
+      "In Kiswahili, Maktaba.",
+      "A place with many books.",
+      "Now check yourself.",
+      "There is a statement on your screen.",
+      "Is it true or false?",
+      "Think for a moment.",
+      "True or false: the Bible is one book written by one person.",
+      "If it is false, choose the answer that says why."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "True or false: the Bible is one book written by one person. Which answer is right?",
+       "hint": "Think about the shelf of books at the start of the lesson.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False: it is many books by many authors",
+        "False: it is one book by many authors"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 504.11,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 504.26,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 510.13,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 512.2,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 514.37,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 517.43,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 520.64,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 538.06,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 556.63,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 564.23,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 574.2,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 582.42,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 590.5,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 596.43,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The Bible is a library of 66 books, written by about 40 authors.",
+      "Here is an exam-style question, worth three marks.",
+      "Read it on your screen, and write your answer in your exercise book.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Part a: what does the word Bible mean?",
+      "Part b: state two facts about how the Bible was written."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "(a) What does the word Bible mean? (1 mark)",
+       "hint": "Think back to the shelf at the start, and to the part of the lesson about who wrote the Bible.",
+       "kind": "choice",
+       "options": [
+        "Prayers",
+        "Books",
+        "Songs"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "(b) Fact one about how the Bible was written (1 mark)",
+       "hint": "Think back to the shelf at the start, and to the part of the lesson about who wrote the Bible.",
+       "kind": "choice",
+       "options": [
+        "It was written by about 40 authors",
+        "It was written by one person",
+        "It was written by about 400 authors"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-3",
+       "prompt": "(b) Fact two about how the Bible was written (1 mark)",
+       "hint": "Think back to the shelf at the start, and to the part of the lesson about who wrote the Bible.",
+       "kind": "choice",
+       "options": [
+        "It was written in one year",
+        "It was written in one week",
+        "It was written over about 1,500 years"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 616.92,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 617.07,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 624.66,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: three marks"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Part a is worth one mark: books, from the Greek word biblia.",
+      "Part b is worth two marks.",
+      "Any two of these: about 40 authors; about 1,500 years; Hebrew, Aramaic and Greek; inspired by God.",
+      "Tick each point you wrote.",
+      "One more check.",
+      "Think back to the verse from 2 Timothy 3:16, and the three boxes.",
+      "Think for a moment.",
+      "What does the word inspired mean in 2 Timothy 3:16?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "What does the word inspired mean in 2 Timothy 3:16?",
+       "hint": "Look again at the three boxes on the slide about 2 Timothy 3:16.",
+       "kind": "choice",
+       "options": [
+        "Written down by hand",
+        "God guided the people who wrote",
+        "Translated into Swahili"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 649.7,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 649.85,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 669.86,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The word inspired"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Inspired means that God guided the people who wrote.",
+      "So the words are God’s message, written through people.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Look at the five numbers on your screen.",
+      "Each number goes with a fact about the Bible.",
+      "Pause the video now, and write three facts in your exercise book, using the numbers.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Choose the fact that goes with each number."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Which fact goes with the number 2?",
+       "hint": "Think back to the slide called A library of 66 books.",
+       "kind": "choice",
+       "options": [
+        "The Bible was written in two days",
+        "The Bible has two main parts",
+        "The Bible has two authors"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Which fact goes with the number 39?",
+       "hint": "Think back to the slide called A library of 66 books.",
+       "kind": "choice",
+       "options": [
+        "The Old Testament has 39 books",
+        "The New Testament has 39 books",
+        "The Bible was written in 39 years"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Which fact goes with the number 40?",
+       "hint": "Think back to the slide called A library of 66 books.",
+       "kind": "choice",
+       "options": [
+        "The Bible has about 40 languages",
+        "The Bible was written in 40 days",
+        "The Bible was written by about 40 authors"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 690.56,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 690.71,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 699.07,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Numbers and facts"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here are the facts.",
+      "Two parts.",
+      "39 books in the Old Testament.",
+      "27 in the New Testament.",
+      "66 books in all.",
+      "And about 40 authors.",
+      "Round two.",
+      "Now explain your thinking.",
+      "Write two sentences in your exercise book.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Why do we call the Bible a library?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Why do we call the Bible a library?",
+       "hint": "Think about the shelf of books at the start of the lesson, and what is on it.",
+       "kind": "choice",
+       "options": [
+        "It is kept in a library",
+        "It holds many different books by different authors",
+        "One author wrote all of it"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 721.62,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 721.77,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 736.87,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why a library?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "We call the Bible a library because it holds many books of different kinds, such as history, poetry and letters.",
+      "They were written by different authors, at different times.",
+      "Now the most important question of the lesson, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "You may use your notes and your Student’s Book.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "A friend asks you: what is the Bible?",
+      "Write three sentences.",
+      "First, what the word Bible means.",
+      "Second, how many books it has, and in how many parts.",
+      "Third, why Christians call it the Word of God."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "(a) What does the word Bible mean?",
+       "kind": "write",
+       "model": "The word Bible comes from the Greek biblia, which means books.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "(b) How many books does it have, and in how many parts?",
+       "kind": "write",
+       "model": "Most Bibles have 66 books in two parts: 39 in the Old Testament and 27 in the New Testament.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "(c) Why do Christians call it the Word of God?",
+       "kind": "write",
+       "model": "Christians call it the Word of God because, according to 2 Timothy 3:16, all Scripture is inspired, which means that God guided the people who wrote it.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 754.65,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 754.8,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 766.97,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: what is the Bible?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model answer.",
+      "Tick each point you wrote.",
+      "Part a: the word Bible comes from the Greek biblia, which means books.",
+      "Part b: most Bibles have 66 books, in two parts:",
+      "39 in the Old Testament, and 27 in the New Testament.",
+      "Part c:",
+      "Christians call it the Word of God because, according to 2 Timothy 3:16, all Scripture is inspired, which means that God guided the people who wrote it.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three parts did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the three parts did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two of them",
+        "One, or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 801.19,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 804.51,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 810.32,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a part, you have it now for next time.",
+      "Now the exit ticket.",
+      "Answer all five questions on your own.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. What does the word Bible mean?",
+       "kind": "choice",
+       "options": [
+        "A kind of prayer",
+        "A kind of song",
+        "A set of books"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. How many books do most Bibles have, and how many parts?",
+       "kind": "choice",
+       "options": [
+        "66 books in three parts",
+        "66 books in two parts",
+        "39 books in two parts"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. Which verse says that all Scripture is inspired by God?",
+       "kind": "choice",
+       "options": [
+        "2 Timothy 3:16",
+        "John 3:16",
+        "Genesis 1:1"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. Mary says the Bible is one book written by Moses. Why is she not correct?",
+       "kind": "choice",
+       "options": [
+        "Moses wrote it in Greek",
+        "It has only one part",
+        "It is a library of 66 books, by about 40 authors"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "5. In two sentences, say what inspired means and why it matters to Christians.",
+       "kind": "write",
+       "model": "Inspired means God guided the writers. It matters because Christians trust the Bible as God’s message to guide life.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 847.39,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 851.6,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Well done.",
+      "Next, mark your own answers, and count how many you got right.",
+      "Here are the answers.",
+      "Question one: books, from the Greek biblia.",
+      "Question two:",
+      "66 books, in two parts, the Old and the New Testament.",
+      "Question three:",
+      "2 Timothy 3:16.",
+      "Question four: it is a library of 66 books, by about 40 authors, over about 1,500 years.",
+      "Question five: inspired means that God guided the writers.",
+      "It matters because Christians trust the Bible as God’s message to guide life.",
+      "Well done.",
+      "For homework, open your Student’s Book at page 1, and write three sentences on what the Bible is.",
+      "If you have a Bible, bring it to the next lesson.",
+      "Any translation is fine.",
+      "Now go back to the guiding question.",
+      "Say your answer aloud in one sentence, then write it.",
+      "Think for a moment.",
+      "What is the Bible, and why do Christians call it the Word of God?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "What is the Bible, and why do Christians call it the Word of God?",
+       "kind": "write",
+       "model": "The Bible is a collection of 66 books in most Bibles, written by about 40 authors over about 1,500 years. Christians call it the Word of God because God guided (inspired) the writers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 863.65,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 870.35,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 873.34,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 877.13,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 884.51,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 889.95,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 899.29,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 910.43,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What is the Bible, and why the Word of God?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in the next lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 941.6,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: The Gutenberg Bible",
+   "url": "https://commons.wikimedia.org/wiki/File:Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Genesis 1 in Swahili, printed in 1844",
+   "url": "https://commons.wikimedia.org/wiki/File:Krapf_Gen1_1844_a.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: The Bible",
+   "url": "https://en.wikipedia.org/wiki/Bible",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

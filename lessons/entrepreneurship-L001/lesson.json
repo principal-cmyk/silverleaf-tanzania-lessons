@@ -1,0 +1,1236 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L001",
+ "legacyId": "Entrepreneurship L001",
+ "title": "What is an entrepreneur?",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 1,
+ "minutes": 14,
+ "lang": "en",
+ "about": "What an entrepreneur does: notice a problem, take a risk and earn a profit, shown by three true Tanzanian stories.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What an entrepreneur does: notice a problem, take a risk and earn a profit, shown by three true Tanzanian stories. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 852.5
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is an entrepreneur?",
+      "You need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind.",
+      "What does an entrepreneur do that other people do not?",
+      "By the end, you will know what an entrepreneur is, and you will know three key words: problem, risk and profit.",
+      "You will also write one sentence that defines an entrepreneur, with a Tanzanian example.",
+      "Now we Engage.",
+      "Picture Tengeru Market, near Arusha.",
+      "Many women sell kitenge and kanga there, from small stalls.",
+      "There is a photo under the video.",
+      "Think about these sellers, and about their work.",
+      "Think for a moment.",
+      "Do you think the sellers at this market are entrepreneurs?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Do you think the sellers at Tengeru Market are entrepreneurs?",
+       "kind": "choice",
+       "options": [
+        "Yes, I think they are",
+        "No, I think they are not",
+        "I am not sure yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 20.03,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 33.51,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 48.1,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Are the market sellers entrepreneurs?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "There is no wrong answer yet.",
+      "Today’s guiding question is: what does an entrepreneur do that other people do not?",
+      "We will come back to it at the end.",
+      "Now a quick check.",
+      "Every seller wants to earn money from her cloth.",
+      "Think for a moment.",
+      "Which of these must a seller at this market do, to earn money?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which of these must a seller at the market do, to earn money?",
+       "hint": "Think about who gives a seller her money, and what that person gets in return.",
+       "kind": "choice",
+       "options": [
+        "Wait for the government to pay her",
+        "Find customers who want to buy her cloth",
+        "Give all her cloth away for free"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 76.26,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 86.57,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What a seller must do to earn money"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "A seller finds or makes a product, finds customers, and sets a price.",
+      "Any one of these is a good answer.",
+      "Now we Explore.",
+      "You will hear the stories of three real Tanzanian entrepreneurs.",
+      "For each person, listen for what the person noticed, tried and earned.",
+      "After each story, there is a short question.",
+      "The first story is about Mama Anna, from Mulala village, near Mount Meru.",
+      "She began as a bean farmer.",
+      "Many families near her kept cows, but land was scarce, so the cows lived in a small space.",
+      "Cows in a small space need someone to bring them feed.",
+      "Mama Anna noticed this.",
+      "She bought animal feed from wholesalers in Arusha town, and sold it to her neighbours.",
+      "Later, she learned to make cheese, and she opened a shop.",
+      "The profits helped to pay for a preschool, and then for a primary school and a secondary school.",
+      "Why did the neighbours of Mama Anna need to buy animal feed?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Why did the neighbours of Mama Anna need to buy animal feed?",
+       "hint": "Think about where the cows lived, and what that means for how they eat.",
+       "kind": "choice",
+       "options": [
+        "Their land was big and full of grass",
+        "They wanted to make cheese for visitors",
+        "Their cows lived in a small space and needed feed"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 102.34,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 102.49,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 110.5,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mama Anna and the cows"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The cows lived in a small space, so they could not graze.",
+      "Mama Anna noticed this need, and she met it.",
+      "The second story is about Hawa Makweta, from Dar es Salaam.",
+      "While she studied at university, Hawa began to sell vitenge cloth to other students.",
+      "Her customers kept asking who could sew the cloth into clothes.",
+      "So Hawa learned tailoring and fashion design herself.",
+      "She saved 80 per cent of her salary, to pay for her business.",
+      "Her brand, Maktouch, now employs more than 25 young people.",
+      "Customers kept asking Hawa who could sew the cloth.",
+      "What did Hawa do?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Customers kept asking Hawa who could sew the cloth. What did Hawa do?",
+       "hint": "Remember what Hawa did next, after her customers asked.",
+       "kind": "choice",
+       "options": [
+        "She stopped selling vitenge",
+        "She learned tailoring and fashion design herself",
+        "She told her customers to find a tailor"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 173.52,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Hawa and her customers"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Hawa did not wait for someone else to solve the problem.",
+      "She learned to sew herself.",
+      "The third story is about Amon Philemon, also from Dar es Salaam.",
+      "Amon played football, until an injury ended his career.",
+      "But since primary school, he had wanted to make school bags.",
+      "In 2015, he started a business called MAB Industries, with 700,000 shillings, a friend, and one sewing machine.",
+      "At first, they sold only about five bags a week.",
+      "Today, the business sells up to 15 bags a day, and gives work to 20 young people.",
+      "How many shillings did Amon start his business with?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "How many shillings did Amon start his business with?",
+       "hint": "Think about the numbers in the story of Amon.",
+       "kind": "text",
+       "a": "^\\D*(700[ ,.]?000|seven hundred thousand)\\D*$",
+       "eg": "700,000 shillings (with a friend and one sewing machine)",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 221.74,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Amon and his money"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Amon started small, with 700,000 shillings, and his business grew.",
+      "Now think about all three people together.",
+      "Think for a moment.",
+      "Match each person to what that person earned."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Mama Anna earned…",
+       "context": "What each person earned",
+       "hint": "Think about how each story ended.",
+       "kind": "choice",
+       "options": [
+        "Sales of up to 15 bags a day",
+        "Profits that helped to pay for schools",
+        "A brand that employs more than 25 young people"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Hawa Makweta earned…",
+       "context": "What each person earned",
+       "hint": "Think about how each story ended.",
+       "kind": "choice",
+       "options": [
+        "A brand that employs more than 25 young people",
+        "Sales of up to 15 bags a day",
+        "Profits that helped to pay for schools"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-3",
+       "prompt": "Amon Philemon earned…",
+       "context": "What each person earned",
+       "hint": "Think about how each story ended.",
+       "kind": "choice",
+       "options": [
+        "Profits that helped to pay for schools",
+        "A brand that employs more than 25 young people",
+        "Sales of up to 15 bags a day"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 265.99,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What each person earned"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Mama Anna earned profits that helped to pay for schools.",
+      "Hawa earned a brand that employs more than 25 young people.",
+      "And Amon earned sales of up to 15 bags a day.",
+      "Each person noticed a need, tried to meet it, and earned a reward.",
+      "These two links are under the video.",
+      "You need the internet for them, so look at them after the lesson.",
+      "One is a video called, Entrepreneur explained in five minutes.",
+      "The other is the full story of Mama Anna."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 284.11,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 301.32,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 318.23,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Mama Anna sold feed, Hawa made clothes, and Amon made bags.",
+      "These businesses are very different, but the three people share one thing.",
+      "Think for a moment.",
+      "What do Mama Anna, Hawa and Amon have in common?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "What do Mama Anna, Hawa and Amon have in common?",
+       "hint": "Think about what each person saw around them at the start.",
+       "kind": "choice",
+       "options": [
+        "Each started with a large company",
+        "Each noticed something that people needed, and tried to provide it",
+        "Each began by studying at university"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 318.41,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What the three stories share"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Each one noticed something that people needed, and tried to provide it.",
+      "That is the key idea.",
+      "An entrepreneur is a person who notices a problem or a need, organises people, money and materials to meet it, and earns a reward, if customers value the answer.",
+      "In Kiswahili, an entrepreneur is a mjasiriamali.",
+      "Say the word aloud, twice.",
+      "Look back at the first story.",
+      "What was the risk?",
+      "Her own money and time.",
+      "If nobody had bought the feed, she would have lost both.",
+      "Notice this: none of these three started with a big company.",
+      "In Tanzania, about 89 per cent of employment is informal, so most people earn through small activities of their own.",
+      "Now read this paragraph closely.",
+      "It repeats the key idea, and says that an entrepreneur takes a risk, because the idea may fail.",
+      "An economist called Joseph Schumpeter said that entrepreneurs bring new combinations to the market: a new product, a new method, or a new place to sell.",
+      "Think for a moment.",
+      "Now the key idea in three words: problem, risk and profit.",
+      "Let us test them on the story of Mama Anna.",
+      "Think for a moment.",
+      "Match each part of the story of Mama Anna to one of the three key words."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Cows near Mama Anna needed feed.",
+       "hint": "One word is a need, one is a chance of losing something, and one is what you earn.",
+       "kind": "choice",
+       "options": [
+        "profit",
+        "problem",
+        "risk"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "Mama Anna used her own money and time, and the feed might not sell.",
+       "hint": "One word is a need, one is a chance of losing something, and one is what you earn.",
+       "kind": "choice",
+       "options": [
+        "risk",
+        "profit",
+        "problem"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-3",
+       "prompt": "Mama Anna earned money from selling feed and cheese.",
+       "hint": "One word is a need, one is a chance of losing something, and one is what you earn.",
+       "kind": "choice",
+       "options": [
+        "problem",
+        "risk",
+        "profit"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 340.73,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 340.88,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 371.16,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 382.58,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 394.79,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 419.96,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Key words in the story of Mama Anna"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The cows needed feed: that was the problem.",
+      "Her own money and time were at stake: that was the risk.",
+      "And the money that she earned was the profit.",
+      "Now copy the key idea into your exercise book.",
+      "An entrepreneur, a mjasiriamali, does three things.",
+      "First, an entrepreneur notices a problem, a tatizo.",
+      "Then the entrepreneur takes a risk, a hatari.",
+      "A risk is a chance of losing money or time.",
+      "Then the entrepreneur earns a profit, a faida.",
+      "Profit is the money that is left after you pay all your costs.",
+      "And remember: size does not matter.",
+      "Here are five new words.",
+      "Say each word aloud.",
+      "Entrepreneur: mjasiriamali.",
+      "Problem: tatizo.",
+      "Opportunity: fursa.",
+      "An opportunity is a chance to do something useful.",
+      "Risk: hatari.",
+      "Profit: faida.",
+      "Now say all five words aloud, twice.",
+      "Now three common mistakes.",
+      "Each of these ideas is wrong.",
+      "Read them on the slide, and think about the third one.",
+      "Think for a moment.",
+      "A woman opened a stall to sell mandazi.",
+      "Few customers came, so she closed it.",
+      "Was she an entrepreneur?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "A woman opened a stall to sell mandazi. Few customers came, so she closed it. Was she an entrepreneur?",
+       "hint": "Think about what the word risk tells us.",
+       "kind": "choice",
+       "options": [
+        "No, because her business failed",
+        "No, because her stall was small",
+        "Yes, because failure is a risk that entrepreneurs take"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 440.96,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 452.2,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 461.35,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 467.31,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 476.18,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 484.73,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 487.81,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 493.59,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 497.11,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 499.22,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 506.11,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 508.27,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 519.11,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A stall that closed"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Idea one is wrong.",
+      "Size does not matter: a mandazi seller also notices a problem, takes a risk and earns a reward.",
+      "Idea two is wrong.",
+      "Hawa began with her own savings, and Amon with 700,000 shillings.",
+      "They began small, and reinvested their profits.",
+      "Idea three is wrong.",
+      "Risk means that failure is possible, and entrepreneurs learn from it.",
+      "Now a check about size.",
+      "Read the sentence, and decide.",
+      "Think for a moment.",
+      "A woman selling mandazi outside school cannot be an entrepreneur, because her business is small.",
+      "True or false?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "A woman selling mandazi outside school cannot be an entrepreneur, because her business is small. Is this true or false, and why?",
+       "hint": "Think about what the woman notices, risks and earns, not how big she is.",
+       "kind": "choice",
+       "options": [
+        "True, because a small business cannot take risks",
+        "False, because size does not decide who is an entrepreneur",
+        "True, because she earns only a little money"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 542.7,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 542.85,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 552.68,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 565.8,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 573.92,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A small business: true or false?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "The answer is false.",
+      "Size does not matter.",
+      "She noticed that people want breakfast, she takes a risk with her money, and she earns a profit.",
+      "Now a question in the style of NECTA, the national exams.",
+      "It is worth two marks.",
+      "Think for a moment.",
+      "Define the term entrepreneur."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Define the term entrepreneur.",
+       "hint": "Think about the three steps on the board: what the person notices, takes and earns.",
+       "kind": "text",
+       "a": "(?=[\\s\\S]*(opportunit|problem|need))(?=[\\s\\S]*risk)(?=[\\s\\S]*(profit|reward|income|earn))",
+       "eg": "A person who identifies a business opportunity, organises resources and takes the risk of producing goods or services in order to earn a profit.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 593.11,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 593.26,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 604.44,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Define the term entrepreneur"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is a model answer.",
+      "An entrepreneur is a person who identifies a business opportunity, organises resources, and takes the risk of producing goods or services, in order to earn a profit.",
+      "Check that your answer has all of these points.",
+      "Now Round one, on your own.",
+      "Finish a sentence, using the three key words.",
+      "Think for a moment.",
+      "Finish the sentence, “An entrepreneur is someone who”, using the words problem, risk and profit."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "An entrepreneur is someone who… (use the words problem, risk and profit)",
+       "kind": "write",
+       "model": "An entrepreneur is someone who notices a problem, takes a risk and earns a profit.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 619.96,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 620.11,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 636.82,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Finish the sentence"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here is one example: an entrepreneur is someone who notices a problem, takes a risk, and earns a profit.",
+      "Your words may be different, if your sentence has all three key words.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Write your answer in your exercise book, and show every step.",
+      "Afterwards, these codes will help you check it.",
+      "A tick means everything is correct.",
+      "The code S means a step is missing.",
+      "The code R means: look at the lesson again.",
+      "Listen to the question, then write your answer.",
+      "Write one sentence that defines an entrepreneur.",
+      "Then name one Tanzanian example, and say what the person noticed, tried and earned."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Write one sentence that defines an entrepreneur. Then name one Tanzanian example and say what the person noticed, tried and earned.",
+       "kind": "write",
+       "model": "An entrepreneur is a person who notices a problem, takes a risk and earns a profit. For example, Mama Anna noticed that cows needed feed, tried buying feed in Arusha and selling it, and earned money.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 655.71,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 669.28,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 681.98,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 685.11,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 688.79,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question: define an entrepreneur"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Let us check your answer.",
+      "Here is a model answer.",
+      "An entrepreneur notices a problem, takes a risk and earns a profit.",
+      "For example, Mama Anna noticed that cows needed feed, tried selling feed from Arusha, and earned money.",
+      "Your example may be different.",
+      "Compare your answer with this one.",
+      "How many of the three points did your answer have?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "Your answer should have three points: a definition with problem, risk and profit; one Tanzanian example; and what that person noticed, tried and earned. How many points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three points",
+        "Two points",
+        "One point, or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 707.65,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 707.7,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Answer the five questions on your screen, on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Complete the sentence: An entrepreneur is a person who…",
+       "kind": "choice",
+       "options": [
+        "has a lot of money and owns a big company",
+        "notices a problem or need, takes a risk and earns a reward by organising resources to meet it",
+        "works for a big company and gets a salary every month"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. Name the problem that Hawa Makweta’s customers had.",
+       "kind": "choice",
+       "options": [
+        "They could not find any vitenge to buy",
+        "They had no money to pay her",
+        "They wanted the vitenge sewn, but did not know who would sew them"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. What did Mama Anna sell to her neighbours at first?",
+       "kind": "choice",
+       "options": [
+        "Animal feed",
+        "Cheese and yoghurt",
+        "Beans"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Why is a woman who sells mandazi outside school an entrepreneur? Give one reason.",
+       "kind": "choice",
+       "options": [
+        "Her business is big, and she has many workers",
+        "She notices that people want breakfast, takes a risk and earns a profit",
+        "She is rich, so she can start any business"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Why did Hawa save 80 per cent of her salary?",
+       "kind": "choice",
+       "options": [
+        "To buy a house",
+        "To pay for her studies at university",
+        "To fund her business"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 734.82,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 739.07,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one: a person who notices a problem or a need, takes a risk, and earns a reward.",
+      "Question two: the customers wanted the vitenge sewn, but did not know who would sew them.",
+      "Question three: animal feed.",
+      "Question four: she notices what people want, risks her money and time, and earns a profit.",
+      "Size does not matter.",
+      "Question five: to fund her business.",
+      "Count your correct answers.",
+      "Four or five: you are ready for the next lesson.",
+      "Fewer: go over the Explain part again.",
+      "Last of all, our guiding question.",
+      "Think about the market, and about the three stories.",
+      "Think for a moment.",
+      "What does an entrepreneur do that other people do not?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "What does an entrepreneur do that other people do not?",
+       "kind": "write",
+       "model": "An entrepreneur notices a problem or a need that other people have, takes a risk to meet it, and earns a reward if customers value the answer.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 752.23,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 752.38,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 759.9,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 767.02,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 769.83,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 781.62,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 793.85,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Back to the guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "An entrepreneur notices a problem or a need that other people have, and takes a risk to meet it.",
+      "If customers value the answer, the entrepreneur earns a reward.",
+      "Now say your answer aloud, in one sentence.",
+      "For homework, after this lesson, ask one adult at home what problem their work solves.",
+      "Write one sentence in your exercise book.",
+      "You will use it in the next lesson.",
+      "The links for this lesson are under the video: the photo of Tengeru Market, the video about entrepreneurs, and the story of Mama Anna.",
+      "Look at them after the lesson.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 811.98,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 823.69,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 839.0,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: kitenge and kanga stalls, Tengeru Market, Arusha (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Kanga_and_kitenge_in_Tengeru_Market,_Arusha,_Tanzania.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "video",
+   "id": "8VkGRAWmxp0",
+   "start": 0,
+   "title": "▶ Entrepreneur explained in 5 minutes (FuseSchool)",
+   "url": "https://www.youtube.com/watch?v=8VkGRAWmxp0"
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Mama Anna’s grassroots revolution on Mount Meru (Global Voices, 2025)",
+   "url": "https://globalvoices.org/2025/05/31/it-was-the-cow-that-built-your-school-mama-annas-grassroots-revolution-on-mount-meru-tanzania/",
+   "outlet": "globalvoices.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

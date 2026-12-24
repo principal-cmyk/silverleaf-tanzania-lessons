@@ -1,0 +1,1253 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L006",
+ "legacyId": "Entrepreneurship L006",
+ "title": "Guest 1: the problem I solved",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "How to get ready for a guest visit: open questions, three-box notes on a true story, why mistakes help, and a thank-you note.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How to get ready for a guest visit: open questions, three-box notes on a true story, why mistakes help, and a thank-you note. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. There is no guest in this video: you practise on a true story. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 856.38
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today’s lesson is called Guest 1: the problem I solved.",
+      "A visit by a real entrepreneur teaches what no textbook can.",
+      "But you learn more when you are ready.",
+      "There is no guest in this video, so you will practise on a true story from your Reader.",
+      "You need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will write your own questions, practise taking notes on a true story, and take a short exit ticket.",
+      "By the end, you will know what makes a good question for a guest, and why mistakes are normal.",
+      "You will be able to write open questions, take notes in three boxes, and write a thank-you note.",
+      "Now we Engage.",
+      "Picture a shop, or a duka, that you know well.",
+      "Behind every shop, there is a person who noticed a problem.",
+      "A guest who visits a class tells the story of a problem they solved.",
+      "A good visit is not only listening: we prepare questions, and we take notes.",
+      "Our guiding question is on the screen.",
+      "Now think about your shop.",
+      "Think for a moment.",
+      "What problem do you think the owner of that shop noticed?",
+      "Write one idea."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What problem do you think the owner of a shop you know noticed? Write one idea.",
+       "kind": "write",
+       "model": "Any real idea, for example: people lived far from a market, or could not buy what they needed near their home.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 31.14,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 47.83,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 61.6,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A shop you know"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Any real idea is good.",
+      "A shop may help people who live far from a market.",
+      "Every shop begins with someone who noticed a problem.",
+      "Now a quick check.",
+      "Two questions are on the screen, and one of them is an open question.",
+      "Think for a moment.",
+      "Which is the open question:",
+      "Did you like the market?",
+      "Or:",
+      "What happened the first time you sold?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which is the open question: ‘Did you like the market?’ or ‘What happened the first time you sold?’",
+       "hint": "Think about which question could be answered with just one word.",
+       "kind": "choice",
+       "options": [
+        "The first one: it asks about the market",
+        "The second one: it asks about the first sale"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 97.56,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 107.48,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which is open?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The second one.",
+      "It asks for a story, not for a yes or no.",
+      "The first one can be answered with one word.",
+      "Now we Explore.",
+      "Your task is on the screen.",
+      "Read the example, and think of a guest who runs a business.",
+      "Think for a moment.",
+      "Write three open questions for a guest who runs a business.",
+      "Start each one with What, How or Why."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Write an open question for a guest who runs a business. Start with What, How or Why.",
+       "hint": "Look at the first word of each question, and at the example on the slide.",
+       "kind": "text",
+       "a": "^\\W*(what|how|why)\\b",
+       "eg": "What problem did you notice first?",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Write a second open question for the same guest.",
+       "hint": "Look at the first word of each question, and at the example on the slide.",
+       "kind": "text",
+       "a": "^\\W*(what|how|why)\\b",
+       "eg": "How did you decide on your price?",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Write a third open question for the same guest.",
+       "hint": "Look at the first word of each question, and at the example on the slide.",
+       "kind": "text",
+       "a": "^\\W*(what|how|why)\\b",
+       "eg": "Why did you choose this product?",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 128.68,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 128.83,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 137.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Three open questions"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "Does each of your questions start with What, How or Why?",
+      "Does it ask about a real event, like the first sale?",
+      "Two good ones:",
+      "Why did you choose this product?",
+      "And:",
+      "What did you do when something went wrong?",
+      "You can use your questions when a guest visits your class.",
+      "Two things for after the lesson, with links under the video.",
+      "You need the internet.",
+      "First, a British Council video called Entrepreneurs are GREAT.",
+      "Watch two minutes, then use the transcript to practise a three-box note.",
+      "Second, the story of Amon Philemon, a young Tanzanian entrepreneur, from Youth Business International."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 160.44,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 180.43,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 205.92,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "This page from your Reader is called Asking a guest good questions.",
+      "First, think about two kinds of question.",
+      "One asks what a guest thinks, such as:",
+      "Is business hard?",
+      "The other asks what happened, such as:",
+      "What happened on the day you opened your shop?",
+      "Think for a moment.",
+      "Which kind of question gets a better answer from a guest: a question about an opinion, or a question about a real event?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Which kind of question gets a better answer from a guest?",
+       "hint": "Think about which kind of question gives the guest facts to tell.",
+       "kind": "choice",
+       "options": [
+        "A question about an opinion",
+        "A question about a real event",
+        "A question that only needs yes or no"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 206.25,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Opinion or real event?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The Reader says that questions about real events produce better answers than questions about opinions.",
+      "A real event has facts: what happened, when, and how much.",
+      "Now say your first question aloud, as if the guest were here.",
+      "Start politely:",
+      "Thank you for coming.",
+      "My question is, and then your question.",
+      "Think for a moment.",
+      "Now notice what went wrong in a story.",
+      "Mistakes are normal.",
+      "Our motto for this course is Kukosea ni kujifunza: to make a mistake is to learn.",
+      "Here is the Reader page.",
+      "Take notes in three boxes: the problem, the first try, and what went wrong.",
+      "Write key words and numbers, not whole sentences.",
+      "A number is evidence, because it can be checked.",
+      "The page gives an example.",
+      "Amon Philemon is a young Tanzanian entrepreneur.",
+      "He needed school bags, and he wanted to make them.",
+      "In 2015, he started MAB Industries, with 700,000 shillings and one sewing machine.",
+      "At first, he sold about five bags a week.",
+      "He struggled with business management, marketing and capital, until he joined a training programme in 2017.",
+      "Which part goes in which box?",
+      "Think for a moment.",
+      "Amon struggled with business management, marketing and capital.",
+      "Which box does this go in?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Amon struggled with business management, marketing and capital. Which box of the note does this go in?",
+       "hint": "Read the three box names again, and think about what the word ‘struggled’ tells you.",
+       "kind": "choice",
+       "options": [
+        "Box 1: the problem",
+        "Box 2: the first try",
+        "Box 3: what went wrong"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 243.67,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 243.82,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 272.34,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 285.02,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which box?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Box 3, what went wrong.",
+      "Box 1 holds the problem, and Box 2 holds the first try.",
+      "Now think about numbers.",
+      "Think for a moment.",
+      "A guest says she began by selling mandazi.",
+      "Which note can be checked later?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A guest says she began by selling mandazi. Which note can be checked later?",
+       "hint": "Think about which note someone else could count or check.",
+       "kind": "choice",
+       "options": [
+        "She sold many mandazi",
+        "She sold 40 mandazi on her first day",
+        "She sold mandazi to people nearby"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 345.37,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which note can be checked?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The note with a number.",
+      "Someone can count, or ask, and see if it is true.",
+      "Words like many, or nearby, cannot be checked.",
+      "Now some notes for your notebook.",
+      "An open question begins with What, How or Why.",
+      "A closed question begins with Did or Do, and can be answered with yes or no.",
+      "A three-box note has the problem, the first try, and what went wrong.",
+      "A guest is asked to tell their story in five parts: the problem, the first try, what went wrong, what they learned, and one number in shillings.",
+      "And Kukosea ni kujifunza: to make a mistake is to learn.",
+      "Five new words, with their Kiswahili names.",
+      "Say each one aloud.",
+      "Guest, mgeni: a visitor who tells their story.",
+      "Question, swali: what we ask to learn.",
+      "Story, hadithi: what happened, in order.",
+      "Mistake, kosa: something that went wrong, and a source of learning.",
+      "Thank-you note, barua ya shukrani: a short note that names the guest, says what you learned, and is signed.",
+      "Now, common mistakes.",
+      "Each sentence with a cross is wrong.",
+      "Look at the third one.",
+      "Think for a moment.",
+      "A guest speaks for a long time.",
+      "What is the best way to take notes?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "A guest speaks for a long time. What is the best way to take notes?",
+       "hint": "Think about what you can still find and use when the guest has finished.",
+       "kind": "choice",
+       "options": [
+        "Write key words and numbers in three boxes",
+        "Copy every word the guest says",
+        "Write nothing and trust your memory"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 367.63,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 379.65,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 383.09,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 387.87,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 395.31,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 410.61,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 415.66,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 422.72,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 426.82,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 430.76,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 434.43,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 440.4,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 447.73,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Better notes"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "First, every entrepreneur makes mistakes.",
+      "In one study by CB Insights, of 101 failed start-ups, founders gave reasons such as no market need, 42 per cent, and running out of capital, 29 per cent.",
+      "They learn from mistakes, and try again.",
+      "Second, a good question is open, and asks about a real event.",
+      "Third, good notes are key words and numbers in three boxes.",
+      "If you copy every word, you stop listening.",
+      "Now a check.",
+      "Think for a moment.",
+      "A guest never made a mistake, so there is nothing to learn from them.",
+      "True or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "A guest never made a mistake, so there is nothing to learn from them. True or false?",
+       "hint": "Think about what the Reader says about mistakes in an entrepreneur’s story.",
+       "kind": "choice",
+       "options": [
+        "True: there is nothing to learn",
+        "False: every entrepreneur makes mistakes, and their story shows what they learned"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 465.33,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 465.48,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 486.66,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 492.67,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 499.88,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "Every entrepreneur makes mistakes, and their story shows what went wrong and what they learned.",
+      "Now an exam-style question, worth two marks.",
+      "Think for a moment.",
+      "Which answer gives two good reasons why an entrepreneur should keep records of what went wrong?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Which answer gives two good reasons why an entrepreneur should keep records of what went wrong?",
+       "hint": "Think about what a written record lets you do on your next try.",
+       "kind": "choice",
+       "options": [
+        "To hide the mistake, and to blame other people",
+        "To make the business look perfect, and to impress the guest",
+        "To avoid repeating the same mistake, and to learn and improve the next try",
+        "To copy other businesses, and to save time"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 514.41,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 514.56,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 523.41,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why keep records?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "To avoid repeating the same mistake, and to learn and improve the next try.",
+      "Another good reason is to show lenders or partners.",
+      "Now we Elaborate.",
+      "Round one: a three-box note for the story of Amon.",
+      "Think for a moment.",
+      "Fill in the three boxes for the story of Amon: the problem, the first try, and what went wrong.",
+      "Use key words and numbers."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Box 1: the problem. The story: Amon needed school bags, and he wanted to make them. In 2015 he started MAB Industries with TSh 700,000 and one sewing machine. At first he sold about five bags a week. He struggled with business management, marketing and capital until he joined a training programme in 2017.",
+       "kind": "write",
+       "model": "School bags were needed, and Amon wanted to make them.",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Box 2: the first try, with numbers",
+       "kind": "write",
+       "model": "2015: started MAB Industries with 700,000 shillings and one sewing machine; about five bags a week.",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C10-3",
+       "prompt": "Box 3: what went wrong",
+       "context": "Your three-box note",
+       "kind": "write",
+       "model": "Struggled with business management, marketing and capital, until he joined a training programme in 2017.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 539.91,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 540.06,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 549.93,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Your three-box note"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "For example.",
+      "Box 1, the problem: school bags were needed.",
+      "Box 2, the first try:",
+      "2015, 700,000 shillings, one sewing machine, about five bags a week.",
+      "Box 3, what went wrong: business management, marketing and capital.",
+      "The notes are short, and Box 2 has numbers.",
+      "Now check the problem.",
+      "Think for a moment.",
+      "Think about the problem behind Amon’s bags.",
+      "Who has it?",
+      "How often?",
+      "How painful is it?",
+      "Would they pay?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Think about the problem behind Amon’s bags. Who has it? How often? How painful is it? Would they pay? Write one or two sentences.",
+       "kind": "write",
+       "model": "For example: students need school bags every school day, a torn bag is painful, and families would pay for a good one.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 571.61,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Is it a real problem?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Good answers use all four questions.",
+      "For example: students need school bags every school day, a torn bag is painful, and families would pay for a good one.",
+      "If many people have a problem, often, and would pay to solve it, it is worth solving.",
+      "Round two.",
+      "A guest gives you their time, so thank them.",
+      "A thank-you note has three sentences: thank the guest by name, say one thing you learned, and sign with your name.",
+      "Think for a moment.",
+      "Write the first two sentences of a thank-you note that you could give a guest."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Sentence 1: thank the guest by name. Write Dear Mr or Mrs, then a name or a blank.",
+       "kind": "write",
+       "model": "Dear Mr or Mrs ___, thank you for coming.",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Sentence 2: say one thing you learned.",
+       "kind": "write",
+       "model": "I learned that a good question is open and asks about a real event.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 616.32,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 635.6,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Your thank-you note"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "A good note is short.",
+      "For example:",
+      "Dear Mr or Mrs, thank you for coming.",
+      "I learned that a good question is open.",
+      "Then sign with your name.",
+      "When a guest really visits, write it again with their real name, and give it to them.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own.",
+      "These codes show how to mark your answer.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means ask your teacher.",
+      "Write one thing Amon noticed, one thing he tried, and one thing he got wrong.",
+      "Then write one question you still have for him."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "One thing Amon noticed",
+       "context": "The big question: a true story",
+       "kind": "write",
+       "model": "School bags were needed, and he wanted to make them.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "One thing he tried",
+       "context": "The big question: a true story",
+       "kind": "write",
+       "model": "In 2015 he started MAB Industries with 700,000 shillings and one sewing machine, and sold about five bags a week.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "One thing he got wrong",
+       "context": "The big question: a true story",
+       "kind": "write",
+       "model": "He struggled with business management, marketing and capital.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-4",
+       "prompt": "One question you still have for him",
+       "kind": "write",
+       "model": "For example: How did you find your first customer?",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 662.49,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 679.81,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 688.46,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 691.02,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 693.77,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question: a true story"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is a model answer.",
+      "Amon noticed that school bags were needed.",
+      "He tried a business in 2015, with 700,000 shillings and one sewing machine, and sold about five bags a week.",
+      "What went wrong: business management, marketing and capital.",
+      "A question I still have:",
+      "How did you find your first customer?",
+      "Your answer will differ, but it needs all four things.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R ask your teacher"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 706.35,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 706.4,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it now.",
+      "When a real guest speaks, listen for the same four things.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Name the three boxes of the note.",
+       "kind": "choice",
+       "options": [
+        "The problem, the first try, what went wrong",
+        "The name, the date, the price",
+        "The question, the answer, the thank-you",
+        "The beginning, the middle, the end"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. Write one open question beginning with ‘How’.",
+       "kind": "text",
+       "a": "^\\W*how\\b",
+       "eg": "For example: How did you find your first customer?",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. What is the difference between an open and a closed question?",
+       "kind": "choice",
+       "options": [
+        "An open question can be answered with yes or no; a closed question asks for a story",
+        "An open question asks for a story or explanation; a closed question can be answered with yes or no",
+        "An open question is long; a closed question is short",
+        "There is no difference"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Why should a note contain numbers?",
+       "kind": "choice",
+       "options": [
+        "Numbers make the note look longer",
+        "Numbers are easier to spell than words",
+        "Guests only talk in numbers",
+        "Numbers are evidence that can be checked"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Which is the best first sentence of a thank-you note to a guest?",
+       "kind": "choice",
+       "options": [
+        "Hello. Your talk was too long.",
+        "Please send me your telephone number.",
+        "Dear Mr or Mrs ___, thank you for coming to talk to us.",
+        "We came to school today."
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 741.71,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 748.64,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Now check your answers.",
+      "One: the problem, the first try, and what went wrong.",
+      "Two: any real open question that begins with How.",
+      "Three: an open question asks for a story or an explanation.",
+      "A closed question can be answered with yes or no.",
+      "Four: numbers are evidence that can be checked.",
+      "Five: a polite thanks that names the guest.",
+      "Give yourself one mark for each correct answer.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, go over the weakest part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, write one question about Amon’s story, or any guest’s story, that you would like to research.",
+      "When a guest visits, use your open questions, your three boxes and your thank-you note.",
+      "Last of all, our guiding question.",
+      "What can a real entrepreneur teach us about the problem they solved?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "What can a real entrepreneur teach us about the problem they solved?",
+       "kind": "write",
+       "model": "A real entrepreneur can teach us how to notice a problem, what to try first, what can go wrong, and what to learn from it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 758.99,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 761.59,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 765.86,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 771.5,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 781.44,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 785.81,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 805.33,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Our guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "For example: a real entrepreneur can teach us how to notice a problem, what to try first, what can go wrong, and what to learn from it.",
+      "Under the video, you will find the photo of a duka, the British Council video, and the story of Amon Philemon.",
+      "Use them after the lesson, if you have the internet.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 827.78,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 827.93,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 841.3,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Duka la vitabu, a bookshop (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Duka_la_vitabu.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "▶ Entrepreneurs are GREAT (British Council video with transcript)",
+   "url": "https://learnenglishteens.britishcouncil.org/study-break/video-series/britain-great/entrepreneurs-are-great",
+   "outlet": "learnenglishteens.britishcouncil.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Amon Philemon, a young Tanzanian entrepreneur (Youth Business International)",
+   "url": "https://www.youthbusiness.org/success-story/amon-philemon",
+   "outlet": "youthbusiness.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,1260 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L003",
+ "legacyId": "Entrepreneurship L003",
+ "title": "Campus problem walk",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "en",
+ "about": "How to spot a problem worth solving at school, and how to note it down with who, where, how often and evidence, ready for a safe walk on your own.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How to spot a problem worth solving at school, and how to note it down with who, where, how often and evidence, ready for a safe walk on your own. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. The walk comes after the lesson: ask a teacher first, and stay inside the school grounds. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 943.37
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today’s lesson is the Campus problem walk.",
+      "An entrepreneur starts with a problem that real people have.",
+      "You will learn how to spot a problem worth solving, and how to write it down well.",
+      "After the lesson, you will take a short, safe walk inside your school grounds, on your own.",
+      "This lesson gets you ready.",
+      "You need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "In Explore, you plan your walk.",
+      "You do the walk itself after the lesson.",
+      "By the end, you will know what makes a problem worth solving, and how to write a good problem note.",
+      "You will know the safety rules for a walk outside.",
+      "And you will be able to write a note with evidence, and choose the two problems most worth solving.",
+      "Now we Engage.",
+      "Picture a place you know very well: your own classroom.",
+      "Think about the desks, the walls, the light and the people.",
+      "Think for a moment.",
+      "What might be slow, hard or costly for the people in your classroom?",
+      "Write one idea."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What might be slow, hard or costly for the people in your classroom? Write one idea.",
+       "kind": "write",
+       "model": "Any real idea, for example crowded desks, a dark corner, a board that is hard to see, or a long wait for something.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 36.66,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 52.04,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 68.02,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your classroom"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "There is no wrong answer here.",
+      "Crowded desks, a dark corner, or a board that is hard to see all cost people time, comfort or learning.",
+      "An entrepreneur notices problems like these.",
+      "Now think about your whole school day.",
+      "Where do you wait, or search, or repeat a job?",
+      "Think for a moment.",
+      "Name one thing at your school that wastes people’s time."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Name one thing at your school that wastes people’s time.",
+       "kind": "write",
+       "model": "Any real example, for example a queue for water, lunch or the printer, a slow register, or searching for books.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 90.76,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 105.99,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wasted time"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Many students say queues for water, lunch or the printer, slow registers, or searching for books.",
+      "Any real example is good, because each one costs people time.",
+      "Now we Explore.",
+      "In a class, you would go outside now.",
+      "Today, you will do your walk on your own, after this lesson.",
+      "So first, let us plan it.",
+      "Ask a teacher when you may go, for example at break.",
+      "Choose a route inside the school grounds, with no road to cross.",
+      "Start and end at your classroom, and pass the dining area, the water points, the gate and the playground.",
+      "Look at the gate from inside.",
+      "Do not go out.",
+      "You will stop three times.",
+      "At each stop, write five things: the problem, who has it, where it is, how often it happens, and your evidence.",
+      "Evidence is a photo, a sketch, or a count.",
+      "A count is a number you really count, for example 12 learners waiting at the tap at 10:05.",
+      "A photo or a sketch needs a caption: one line to say what it shows.",
+      "Here is a model row.",
+      "Problem: a queue at the tap.",
+      "Who has it:",
+      "Form One learners.",
+      "Where: the dining-area tap.",
+      "How often: every break.",
+      "Evidence:",
+      "I counted 12 learners at 10:05.",
+      "Plan about 17 minutes.",
+      "Think for a moment.",
+      "A student writes this note at a stop.",
+      "Problem: rubbish on the ground.",
+      "Who has it:",
+      "Form One learners.",
+      "How often: every lunchtime.",
+      "Evidence: a photo.",
+      "Which part is missing?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "A student writes this note at a stop. Problem: rubbish on the ground. Who has it: Form One learners. How often: every lunchtime. Evidence: a photo. Which part is missing?",
+       "hint": "Check the note against the five things you write at each stop, one by one.",
+       "kind": "choice",
+       "options": [
+        "Who has the problem",
+        "Where it happens",
+        "How often it happens",
+        "The evidence"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 124.11,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 124.26,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 135.74,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A missing part"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The note does not say where.",
+      "Rubbish at the dining area is a different problem from rubbish at the gate.",
+      "Without the place, nobody can find it.",
+      "Now the safety rules, because you will walk on your own.",
+      "One: ask an adult first, and say where you are going.",
+      "Two: stay on your route, inside the school grounds.",
+      "Do not go out of the gate, and do not cross a road.",
+      "Three: do what any adult in charge tells you.",
+      "Four: photograph only things, never faces, and only if your school allows it.",
+      "If not, draw a sketch or make a count.",
+      "Five: be back at the time you agreed.",
+      "Six: if someone is hurt, or you are lost, find the nearest adult.",
+      "Think for a moment.",
+      "The gate is open, and a long queue stands outside it, along the road.",
+      "You want to count it.",
+      "What do you do?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "The gate is open, and a long queue stands outside it, along the road. You want to count it. What do you do?",
+       "hint": "Think about safety rule two: where must you stay?",
+       "kind": "choice",
+       "options": [
+        "Go out of the gate, because it only takes a minute",
+        "Cross the road to get a better view",
+        "Stay inside the grounds and note what you can see from there",
+        "Ask a friend to come out with you"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 252.52,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 263.17,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "An open gate"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Stay inside the grounds, and note only what you can see from there.",
+      "A problem on the road can wait for another day, with an adult.",
+      "Two things for after your walk, with links under the video.",
+      "You need the internet.",
+      "First, a video from FuseSchool called Entrepreneur explained in five minutes.",
+      "Watch minutes one to three.",
+      "Second, a reading about young entrepreneurs in Tanzania, and how they turned problems into businesses.",
+      "Now we Explain.",
+      "Think about the notes you will write on your walk.",
+      "Some are useful, and some are not.",
+      "Think for a moment.",
+      "Three students write about water.",
+      "Which note is best?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Three students write about water. Which note is best?",
+       "hint": "Which note could a stranger use to find the problem, and check it?",
+       "kind": "choice",
+       "options": [
+        "About 30 learners wait 10 minutes at the dining-area tap, every lunchtime.",
+        "Water is a problem at our school.",
+        "I do not like the water."
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 319.91,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 329.8,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 352.92,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which note is best?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "A good note says who, where and how often.",
+      "The toilets are bad, is not a good note.",
+      "Form One girls wait eight minutes at the toilet block at break, every day, is a good note.",
+      "Anyone can find that problem, and check it.",
+      "Here is the Reader page.",
+      "Good businesses start with real problems that real people have.",
+      "A problem is worth solving when it passes three tests.",
+      "First, many people have it.",
+      "Second, it happens often.",
+      "Third, it costs people time, money, health or comfort.",
+      "If people would pay money, or give time, to see it solved, there is an opportunity.",
+      "The page also gives a water example, from UNICEF Tanzania.",
+      "Think for a moment.",
+      "Which of these problems passes all three tests?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Which of these problems passes all three tests?",
+       "hint": "Test each problem against the three tests in the Reader, one at a time.",
+       "kind": "choice",
+       "options": [
+        "One student does not like the colour of the school bell",
+        "A teacher was late once, last term",
+        "A friend lost a pencil this morning",
+        "About 40 learners queue for 10 minutes at the only water tap, every break"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 371.38,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 371.53,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 389.9,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Pass the three tests"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The queue is shared by many people, it happens every break, and it costs time.",
+      "The others are about one person, or one moment, or cost nothing.",
+      "Now some notes for your notebook.",
+      "A problem worth solving has many people, and it happens often.",
+      "And it costs time, money, health or comfort.",
+      "A note has four parts: who, where, how often, and evidence.",
+      "Evidence is a photo, a sketch or a count.",
+      "On a campus, problems often show up as waiting, such as a queue; as waste, such as litter or lost food; or as lost time, such as searching for things.",
+      "Think for a moment.",
+      "Half of the rice on the plates is thrown away at lunch, every day.",
+      "Which kind of campus problem is this?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Half of the rice on the plates is thrown away at lunch, every day. Which kind of campus problem is this?",
+       "hint": "Think about what is being lost in this problem.",
+       "kind": "choice",
+       "options": [
+        "Waiting",
+        "Waste",
+        "Lost time"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 432.52,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 443.45,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 446.74,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 452.18,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 456.73,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 463.34,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What kind of problem?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is waste, because food is lost.",
+      "A queue is waiting, and a slow register is lost time.",
+      "Five new words, with their Kiswahili names.",
+      "Say each one aloud.",
+      "Problem, tatizo: something that costs people time, money, health or comfort.",
+      "Observe, kuchunguza: to look carefully.",
+      "Entrepreneurs observe the problems people face.",
+      "They also listen to complaints, and ask people what they need.",
+      "Evidence, ushahidi: proof, such as a photo, a sketch or a count.",
+      "Problem Bank, hazina ya matatizo: the shared list of real problems, used to choose an idea for a new business.",
+      "Customer, mteja: a person who buys or uses what a business offers.",
+      "Now, common mistakes.",
+      "Each of the three sentences on the screen is wrong.",
+      "Look at the third one.",
+      "Think for a moment.",
+      "A classmate says: the tap queue is terrible, everyone hates it.",
+      "What would turn this opinion into evidence?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "A classmate says: The tap queue is terrible, everyone hates it. What would turn this opinion into evidence?",
+       "hint": "Think about what another person could check for themselves.",
+       "kind": "choice",
+       "options": [
+        "Say it again, more loudly",
+        "Ask a friend to agree",
+        "Count the learners in the queue and note the time",
+        "Write it in capital letters"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 491.8,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 500.49,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 507.4,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 514.02,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 525.83,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 533.56,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 542.02,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 547.57,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Opinion or evidence"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "First, a problem is not anything I dislike.",
+      "A business problem is shared by many people, and it costs them time, money or comfort.",
+      "Second, the best problem is not the biggest one in the country.",
+      "Start with problems you can see and test.",
+      "A small, real problem can become a business.",
+      "Third, an opinion is not evidence.",
+      "Evidence is a photo, a sketch or a count.",
+      "Now a check.",
+      "Think for a moment.",
+      "A problem is anything I dislike, so, I dislike maths, is a business problem.",
+      "True or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "A problem is anything I dislike, so ‘I dislike maths’ is a business problem. True or false?",
+       "hint": "Think about the three tests, and check the sentence against them.",
+       "kind": "choice",
+       "options": [
+        "True: it is a business problem",
+        "False: it is not a business problem"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 570.5,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 570.65,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 581.31,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 595.02,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 601.86,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "A business problem is shared by many people, and they would pay or give time to see it solved.",
+      "A personal dislike is not enough.",
+      "Now an exam-style question, worth two marks.",
+      "Think for a moment.",
+      "State two ways an entrepreneur can find a business opportunity in the community."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Which two things can an entrepreneur do to find a business opportunity in the community?",
+       "hint": "Think about how an entrepreneur finds out what people need.",
+       "kind": "choice",
+       "options": [
+        "Wait at home until customers call",
+        "Observe the problems people face, and listen to their complaints",
+        "Copy a business from another country exactly",
+        "Guess, without looking or asking"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 618.05,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 618.2,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 629.42,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Finding an opportunity"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Observing the problems people face, and listening to complaints, or asking people what they need.",
+      "Following changes in the market is another good answer.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Think of the places you know at school, and choose one problem that you know well.",
+      "Think for a moment.",
+      "Write one problem note.",
+      "Say who has the problem, where it happens, and how often."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Who has the problem?",
+       "kind": "write",
+       "model": "Form One learners",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Where does it happen?",
+       "kind": "write",
+       "model": "At the dining-area tap",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "How often does it happen?",
+       "kind": "write",
+       "model": "Every break",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 644.99,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 645.14,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 656.32,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One problem note"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A full note names the people, the place, and how often.",
+      "For example:",
+      "Form One learners, the dining-area tap, every break.",
+      "After your walk, write your three best problems like this.",
+      "Later, add them to the class Problem Bank, if your teacher keeps one.",
+      "Round two.",
+      "In a class, many students put their notes on the Problem Bank, and everyone reads them.",
+      "Think about that.",
+      "Think for a moment.",
+      "Three students write about the same long queue.",
+      "Why does that matter?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Three students write about the same long queue. Why does that matter?",
+       "hint": "Think about who else has the same problem, and what that means for a business.",
+       "kind": "choice",
+       "options": [
+        "It means nobody else has this problem",
+        "It means the three students copied each other",
+        "It means the problem is common, so many customers have it"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 677.43,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 700.01,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Many notes, one problem"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "When many people name the same problem, it is common.",
+      "So many customers have it, and a business could help them all.",
+      "Now look at your own problems, and choose the two that are most worth solving.",
+      "Think for a moment.",
+      "Which two problems are most worth solving?",
+      "Give one reason for each."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Problem one, and one reason",
+       "context": "Your best two problems",
+       "kind": "write",
+       "model": "For example: the queue at the tap, because many learners have it every break and it wastes time.",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "Problem two, and one reason",
+       "context": "Your best two problems",
+       "kind": "write",
+       "model": "For example: rubbish at the gate, because it happens every day and many people walk past it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 720.73,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your best two problems"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "A good reason uses the tests: many people have it, it happens often, or it costs a lot.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own.",
+      "These codes show how to mark your answer.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means ask your teacher.",
+      "Choose one problem at a place you know at school.",
+      "Say who has it, where it is, and how often it happens.",
+      "Then give one piece of evidence you could collect there."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "Choose one problem at a place you know at school. Say who has it, where it is, and how often it happens.",
+       "kind": "write",
+       "model": "A queue at the tap: Form One learners have it, at the dining-area tap, every break.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "Name one piece of evidence you could collect there.",
+       "kind": "write",
+       "model": "A count: for example, 12 learners waiting at the tap at 10:05. A photo or a sketch with a caption is also good.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 746.43,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 752.91,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 761.7,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 764.26,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 767.01,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: a campus problem"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is a model answer.",
+      "The problem is a queue at the tap.",
+      "Form One learners have it, at the dining-area tap, every break.",
+      "The evidence is a count:",
+      "12 learners at 10:05.",
+      "Your answer will differ, but it needs the people, the place, how often, and one piece of evidence.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R ask your teacher"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 782.68,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 782.73,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it now.",
+      "After your walk, try this question again, with real evidence.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "1. Which are the three tests for a problem worth solving?",
+       "kind": "choice",
+       "options": [
+        "It is big, it is new, and it is on the news",
+        "Many people have it, it happens often, and it costs something",
+        "One person has it, it happened once, and it costs nothing"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-2",
+       "prompt": "2. Which is the best example of a good problem note?",
+       "kind": "choice",
+       "options": [
+        "Water problems in Tanzania",
+        "The dining area is bad",
+        "Form One learners wait about 8 minutes at the dining-area tap, every break",
+        "I do not like queues"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-3",
+       "prompt": "3. Which two are kinds of evidence you can collect on a problem walk?",
+       "kind": "choice",
+       "options": [
+        "An opinion and a rumour",
+        "A photo and a count",
+        "A guess and a feeling",
+        "A name and a date"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-4",
+       "prompt": "4. Why is ‘I dislike maths’ not a business problem?",
+       "kind": "choice",
+       "options": [
+        "Because maths is too easy",
+        "Because businesses never solve problems",
+        "Because only teachers can name problems",
+        "Because it is a personal dislike, not a problem many people share"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-5",
+       "prompt": "5. What is the Problem Bank used for?",
+       "kind": "choice",
+       "options": [
+        "To list real problems that teams use to choose a venture idea",
+        "To keep the money of a business",
+        "To store photos of the school",
+        "To mark students’ books"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 812.97,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 820.75,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Now check your answers.",
+      "One: many people have it, it happens often, and it costs time, money, health or comfort.",
+      "Two: a good note names who, where and how often.",
+      "For example, Form One learners wait about 8 minutes at the dining-area tap every break.",
+      "Three: any two of a photo, a sketch, or a count.",
+      "Four: it is a personal dislike, not a problem that many people share.",
+      "Five: the Problem Bank is the shared list of real problems that teams use to choose a venture idea.",
+      "Give yourself one mark for each correct answer.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, go over the weakest part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, first do your problem walk.",
+      "Ask a teacher when you may go, stay inside the school grounds, and follow the six safety rules.",
+      "Then ask one adult at home: what problem do you face every week?",
+      "Write their answer in your notebook.",
+      "The Problem Bank will be used in the next lessons, so keep your notes.",
+      "Last of all, our guiding question.",
+      "What problems do people around us have that a business could solve?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s17-C17-1",
+       "prompt": "What problems do people around us have that a business could solve?",
+       "kind": "write",
+       "model": "People around us have problems such as long queues, litter, wasted food and lost time. A business could solve a problem that many people have, that happens often, and that costs them something.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 830.95,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 833.55,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 839.8,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 851.8,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 856.19,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 861.8,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 884.3,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Our guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "For example: people around us have problems such as queues, litter and lost time, and a business could solve them.",
+      "Under the video, you will find the classroom photo, the FuseSchool video and the reading.",
+      "Use them after your walk, if you have the internet.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 915.8,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 915.95,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 928.81,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: a public school classroom in Tanzania (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Public_School_Classroom_Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "video",
+   "id": "8VkGRAWmxp0",
+   "start": 0,
+   "title": "▶ Entrepreneur explained in 5 minutes (FuseSchool)",
+   "url": "https://www.youtube.com/watch?v=8VkGRAWmxp0"
+  },
+  {
+   "kind": "article",
+   "title": "Young entrepreneurs in Tanzania now (UN Youth Envoy)",
+   "url": "https://www.un.org/youthenvoy/2017/04/young-entrepreneurs-tanzania-now/",
+   "outlet": "un.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

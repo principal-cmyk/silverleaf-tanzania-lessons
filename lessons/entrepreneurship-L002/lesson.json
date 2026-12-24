@@ -1,0 +1,1284 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L002",
+ "legacyId": "Entrepreneurship L002",
+ "title": "Course promise and portfolio set-up",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 1,
+ "minutes": 17,
+ "lang": "en",
+ "about": "The course question, the seven strands, your portfolio and how typing speed is measured.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "The course question, the seven strands, your portfolio and how typing speed is measured. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. After the lesson you will need a computer, your school Google account and a free typing test.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1003.86
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today’s lesson is called Course promise and portfolio set-up.",
+      "You will need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about proof of a skill, meet the seven strands of the course, learn the course question, and finish with a short exit ticket.",
+      "Keep one question in mind: what will we do in this course, and how will we show that we can do it?",
+      "By the end, you will know the course question and the seven strands.",
+      "You will know what a portfolio is, and the five folders it needs.",
+      "You will also know how typing speed is measured.",
+      "After the lesson, you will make your five folders in Google Drive, and test your typing speed.",
+      "This course is different.",
+      "At the end of the year, you will not only have marks.",
+      "You will have a folder of real work: interviews you did, prices you collected, and a business you ran.",
+      "We call this a portfolio.",
+      "Our guiding question is on the screen.",
+      "We will come back to it at the end.",
+      "Under the video, there is a link to photos of students in Tanzania.",
+      "Imagine that a visitor asks you: what can you do?",
+      "Think about what you could show them.",
+      "Now think about proof, the way a visitor would.",
+      "Think for a moment.",
+      "What is one thing a student could show to prove that they can do a job?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What is one thing a student could show to prove that they can do a job?",
+       "hint": "A visitor wants something real that they can see and check.",
+       "kind": "choice",
+       "options": [
+        "A promise to try hard next year",
+        "A finished product they made, or a report they wrote",
+        "A story about a job they hope to get"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 20.01,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 46.82,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 67.95,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 103.32,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Proof of a skill"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The best proof is their own work: a finished product, a report, or a log of sales.",
+      "Any evidence of doing counts.",
+      "A promise, or a wish, is not evidence.",
+      "A visitor wants to see what you really did.",
+      "Now we Explore.",
+      "Our course has seven strands.",
+      "A strand is one thread of the course, like one strand of a rope.",
+      "Here they are.",
+      "One: read the market.",
+      "Two: make markets work better.",
+      "Three: think and speak like a founder.",
+      "Four: build with technology.",
+      "Five: courage to try.",
+      "In Kiswahili, Kukosea ni kujifunza, which means, to make a mistake is to learn.",
+      "Six: curiosity and self-discovery.",
+      "Seven: money mastery.",
+      "In what order will we meet them?",
+      "Any order is fine today, but you must be able to explain it.",
+      "Pause the video now and think for a minute.",
+      "Then press play, and answer.",
+      "Which strand do you think we will meet first, and why?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which strand do you think we will meet first, and why?",
+       "kind": "write",
+       "model": "Any order is fine if you can explain it. For example: read the market comes first, because a business starts with a problem to solve.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 117.97,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 118.12,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 134.17,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which strand first?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "Any order is fine today, if you can explain it.",
+      "A good reason uses the word because.",
+      "For example: read the market comes first, because a business starts with a problem to solve.",
+      "Next, a skill for every entrepreneur: typing.",
+      "Under the video, there are links to a picture of a keyboard, and to a page about touch typing.",
+      "Look at the middle row of letters.",
+      "This is the home row.",
+      "Your left hand rests on A, S, D and F.",
+      "Your right hand rests on J, K, L and the semicolon."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 194.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 208.14,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 234.59,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "This page comes from the Entrepreneurship Reader.",
+      "Our course question is:",
+      "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+      "“Make markets work” means solve a problem, so that buying and selling is easier or cheaper.",
+      "“For whom” means: which people, which customers, which family, benefit?",
+      "A good business helps a real person.",
+      "Strand seven is money mastery: you will learn a budget, and how to stay safe with mobile money.",
+      "Strand four is build with technology:",
+      "Google tools, and typing.",
+      "Typing speed is measured in words per minute.",
+      "One word is counted as five characters.",
+      "After this lesson, make five folders in Google Drive:",
+      "Problem Bank, Market, Venture, Money and Reflections.",
+      "Check each spelling, and show them to your teacher at school.",
+      "Now read closely.",
+      "This is the start of the Reader.",
+      "Look for the course question in the first sentence, and for the three sectors that run through all four years: tourism and hospitality, agribusiness and food, and IT and digital services.",
+      "Pause the video now, and read.",
+      "Then press play.",
+      "Next is a page to copy into your notebook.",
+      "But first, a quick check of what you have just heard and read.",
+      "Think for a moment.",
+      "Answer these three questions.",
+      "One: which is the course question?",
+      "Two: in a typing test, how many characters count as one word?",
+      "Three: which are the five portfolio folders?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "1. Which is the course question?",
+       "hint": "Think back to the key ideas page and to the paragraph from the Reader.",
+       "kind": "choice",
+       "options": [
+        "How will you sell more goods in Tanzania’s biggest markets, and to whom?",
+        "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+        "How will you make Tanzania’s richest markets grow faster, and for how long?"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "2. In a typing test, how many characters count as one word?",
+       "hint": "Think back to the key ideas page and to the paragraph from the Reader.",
+       "kind": "choice",
+       "options": [
+        "Three characters",
+        "Ten characters",
+        "Five characters"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "3. Which are the five portfolio folders?",
+       "hint": "Think back to the key ideas page and to the paragraph from the Reader.",
+       "kind": "choice",
+       "options": [
+        "Problem Bank, Market, Venture, Money, Reflections",
+        "Problem Bank, Shop, Venture, Savings, Marks",
+        "Interviews, Market, Venture, Money, Reflections"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 235.07,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 241.32,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 267.69,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 288.57,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 301.36,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 324.45,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Reading questions"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Now copy each line into your notebook, and check your answers.",
+      "Start with the course question.",
+      "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+      "Next, the seven strands.",
+      "One, read the market.",
+      "Two, make markets work better.",
+      "Three, speak like a founder.",
+      "Four, technology, short for build with technology.",
+      "Five, courage to try.",
+      "Six, curiosity, short for curiosity and self-discovery.",
+      "Seven, money mastery.",
+      "Last, the five folders:",
+      "Problem Bank, Market, Venture, Money and Reflections.",
+      "And five characters count as one word in a typing test.",
+      "Look again at the end of the course question.",
+      "What does “for whom” ask?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "What does “for whom” ask?",
+       "hint": "Listen to that part again: it explained the end of the course question.",
+       "kind": "choice",
+       "options": [
+        "How much money the owner will make",
+        "Which people or customers benefit",
+        "Where the business will be built"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 355.28,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 361.03,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 363.99,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 369.86,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 378.0,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 387.15,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 398.35,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What does for whom ask?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "“For whom” asks which people benefit: which customers, which family.",
+      "A good business helps a real person.",
+      "Without a “whom”, there is no one to buy.",
+      "Here are five new words.",
+      "Say each word aloud, and listen to its meaning.",
+      "Portfolio.",
+      "A portfolio is a collection of your own work, which shows what you can do.",
+      "In Kiswahili, jalada la kazi.",
+      "Strand.",
+      "A strand is one thread, or one part, of the course.",
+      "In Kiswahili, mkondo.",
+      "Evidence.",
+      "Evidence is proof, such as work that shows what you did.",
+      "In Kiswahili, ushahidi.",
+      "Baseline.",
+      "A baseline is your starting measure, which you compare with later.",
+      "In Kiswahili, kipimo cha mwanzo.",
+      "Folder.",
+      "A folder is a place on a computer where you keep files together.",
+      "In Kiswahili, folda.",
+      "Think for a moment.",
+      "What does evidence mean?",
+      "And what is a baseline?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "What does evidence mean?",
+       "hint": "Think back to the meaning you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A list of your best marks",
+        "Proof that shows what you did",
+        "A place to keep files"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "What is a baseline?",
+       "hint": "Think back to the meaning you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A line at the bottom of a page",
+        "The best result you can get",
+        "A starting measure to compare with later"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 417.72,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 430.52,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 438.03,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 449.18,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 458.9,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 468.66,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 477.82,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two of the five words"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Evidence is proof of what you did, such as a log, a report or a finished product.",
+      "A baseline is your starting measure, such as your typing speed today.",
+      "Now look at three common mistakes.",
+      "Each sentence with a cross is wrong.",
+      "Ask yourself: why is it wrong?",
+      "The first says: the portfolio is only for my best marks.",
+      "That is wrong.",
+      "A portfolio holds evidence of the work you did, including drafts, logs and reflections.",
+      "The second says: typing speed is the number of letters I type.",
+      "That is wrong.",
+      "Typing speed is words per minute, and one word is counted as five characters.",
+      "To find it, take the characters typed, divide by five, then divide by the minutes.",
+      "For example, 300 characters in 3 minutes is 300 ÷ 5 ÷ 3, which is 20 words per minute.",
+      "Now try one yourself.",
+      "Think for a moment.",
+      "A learner types 450 characters in 3 minutes.",
+      "What is the typing speed, in words per minute?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A learner types 450 characters in 3 minutes. What is the typing speed, in words per minute?",
+       "hint": "First find how many words there are: one word is five characters. Then divide by the minutes.",
+       "kind": "text",
+       "a": "^\\s*(30|thirty)\\b",
+       "eg": "30: 450 ÷ 5 = 90 words, then 90 ÷ 3 = 30 words per minute.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 496.49,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 506.84,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 515.54,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 528.56,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Typing speed in 3 minutes"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "450 ÷ 5 = 90 words.",
+      "Then 90 ÷ 3 = 30 words per minute.",
+      "That is above the Form One goal of 25 words per minute.",
+      "Now look at the third sentence: every strand is a separate subject.",
+      "Is that right?",
+      "Think for a moment.",
+      "Which sentence about the seven strands is right?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Which sentence about the seven strands is right?",
+       "hint": "Look at the third sentence on your screen. It has a cross, so it is wrong.",
+       "kind": "choice",
+       "options": [
+        "Each strand is a separate subject",
+        "Every unit carries all seven strands, and they work together",
+        "Only the first four strands are used in Form One"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 573.26,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "About the seven strands"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Every unit carries all seven strands, and they work together.",
+      "A business needs business skills and personal skills at the same time.",
+      "Now check yourself with a statement about a portfolio.",
+      "Is it true or false?",
+      "Think for a moment.",
+      "A portfolio is a folder of my best marks only.",
+      "True or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "A portfolio is a folder of my best marks only. Is this true?",
+       "hint": "Think about the first common mistake that you saw a moment ago.",
+       "kind": "choice",
+       "options": [
+        "Yes, it is true",
+        "No, it is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 603.83,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 603.98,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 615.45,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Spot the mistake: the portfolio"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "A portfolio holds evidence of what I did, including drafts, logs and reflections.",
+      "It shows how you worked, not only your best marks.",
+      "Here is an exam-style question, worth two marks.",
+      "Write your answer in your exercise book, and then type it here.",
+      "Give two reasons.",
+      "State two reasons why keeping records of work is useful to an entrepreneur."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Reason one",
+       "context": "Two reasons for keeping records",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "Reason two",
+       "context": "Two reasons for keeping records",
+       "kind": "write",
+       "model": "To check progress and learn from mistakes; to show customers, lenders or teachers proof of what was done.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 633.52,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 633.67,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 647.28,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two reasons for keeping records"
+    },
+    {
+     "id": "s11",
+     "type": "talk",
+     "narration": [
+      "Two good reasons.",
+      "One: to check progress and learn from mistakes.",
+      "Two: to show customers, lenders or teachers proof of what was done.",
+      "A lender is someone who lends money.",
+      "Each reason is one mark.",
+      "If you missed one, add it now."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 664.55,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 664.7,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 685.97,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "Round one: match each Form One task to one strand.",
+      "For example, the task interview five people matches strand one, read the market.",
+      "Now try three tasks.",
+      "Task b: make a personal budget.",
+      "Task c: give a one-minute talk.",
+      "Task d: measure where a venture loses time or money.",
+      "Pause the video now and think.",
+      "Then press play, and answer.",
+      "Match each of the three tasks to one strand."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Task b: make a personal budget",
+       "hint": "Read each task slowly. Which strand names the main skill that the task needs?",
+       "kind": "choice",
+       "options": [
+        "Read the market",
+        "Money mastery",
+        "Courage to try"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Task c: give a one-minute talk",
+       "hint": "Read each task slowly. Which strand names the main skill that the task needs?",
+       "kind": "choice",
+       "options": [
+        "Think and speak like a founder",
+        "Build with technology",
+        "Curiosity and self-discovery"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Task d: measure where a venture loses time or money",
+       "hint": "Read each task slowly. Which strand names the main skill that the task needs?",
+       "kind": "choice",
+       "options": [
+        "Courage to try",
+        "Curiosity and self-discovery",
+        "Make markets work better"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 686.3,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Match tasks to strands"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "A personal budget is about money: strand seven, money mastery.",
+      "A one-minute talk is thinking and speaking like a founder: strand three.",
+      "Measuring where a venture loses time or money helps you make markets work better: strand two.",
+      "Some tasks fit more than one strand.",
+      "Interviewing people also uses curiosity, strand six.",
+      "Round two.",
+      "Take the course question, and think of the sellers at Tengeru Market, or at a market near you.",
+      "Think about the people a seller serves.",
+      "Write two sentences in your exercise book, and then type them here.",
+      "For whom could a seller make the market work better?",
+      "Write two sentences."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "For whom could a seller make the market work better? Write two sentences.",
+       "kind": "write",
+       "model": "A good answer names real customers and says how they benefit. For example: a tomato seller could sell small bags at a low price, so that students and busy families can buy easily.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 723.31,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 749.63,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A seller at Tengeru Market"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "A good answer names real customers, and says how they benefit.",
+      "For example, a tomato seller could sell small bags at a low price, so that students and busy families can buy easily.",
+      "Now the most important question: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "Your teacher may mark it with these codes.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means you should ask for help.",
+      "Write the course question.",
+      "Then explain, in two sentences, what “for whom” means for a business in Tanzania."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "The course question",
+       "context": "The big question: for whom?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "In two sentences: what does “for whom” mean for a business in Tanzania?",
+       "kind": "write",
+       "model": "How will you make Tanzania’s fastest-growing markets work better, and for whom? “For whom” asks which people or customers benefit from the business. A business must help a real group of customers; without a “whom” there is no one to buy.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 774.26,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 789.88,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 802.21,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 804.77,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 807.52,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: for whom?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see a model answer, so that you can mark your own.",
+      "Here is the model answer.",
+      "It has three points.",
+      "One: the course question, written correctly.",
+      "Two:",
+      "“for whom” asks which people, which customers, benefit.",
+      "Three: a business must help a real group of customers.",
+      "Without a “whom”, there is no one to buy.",
+      "Tick each point that you wrote, and add any missing point in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 819.67,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 824.45,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "Do not look at your notes.",
+      "Answer the five questions on your own.",
+      "One: write the course question.",
+      "Two: name the five portfolio folders.",
+      "Three: how many characters count as one word in a typing speed test?",
+      "Four: name two of the seven strands.",
+      "Five: why does a business need to ask “for whom”?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. Write the course question",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "^(?=.*fastest[- ]?growing)(?=.*market)(?=.*better)(?=.*for\\s+whom)",
+       "eg": "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. Name the five portfolio folders",
+       "kind": "text",
+       "a": "^(?=.*problem)(?=.*market)(?=.*venture)(?=.*money)(?=.*reflection)",
+       "eg": "Problem Bank, Market, Venture, Money, Reflections.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. How many characters count as one word in a typing speed test?",
+       "kind": "text",
+       "a": "^\\s*(5|five)\\b",
+       "eg": "Five characters, including spaces and punctuation.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. Which two are strands of the course?",
+       "kind": "choice",
+       "options": [
+        "Selling fast and counting stock",
+        "Courage to try and cheap prices",
+        "Read the market and money mastery"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "5. Why does a business need to ask “for whom”?",
+       "kind": "choice",
+       "options": [
+        "So that it can charge a higher price",
+        "A business must help a real group of customers; without a “whom” there is no one to buy",
+        "Because the teacher asks every year"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 858.11,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 862.08,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "How will you make Tanzania’s fastest-growing markets work better, and for whom?",
+      "Two:",
+      "Problem Bank, Market, Venture, Money and Reflections.",
+      "Three: five characters, including spaces and punctuation.",
+      "Four: any two of the seven strands, for example read the market and money mastery.",
+      "Five: a business must help a real group of customers.",
+      "Without a “whom”, there is no one to buy.",
+      "Count one mark for each right answer.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, read your notes again.",
+      "With fewer, ask your teacher for help.",
+      "Well done.",
+      "Now back to our guiding question.",
+      "What will we do in this course, and how will we show that we can do it?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "What will we do in this course, and how will we show that we can do it?",
+       "kind": "write",
+       "model": "We will practise seven strands of business and personal skills, and we will show what we can do with a portfolio of our own evidence.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 891.82,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 891.97,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 898.98,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 904.88,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 909.84,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 915.85,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 938.92,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Our guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "In this course, we practise seven strands, and we show what we can do with a portfolio of our own evidence.",
+      "After this lesson, you have three things to do, on your own or at school.",
+      "One: make your five folders in Google Drive, with your school Google account, and show them to your teacher.",
+      "Two: take a free three-minute typing test.",
+      "Your speed is the characters typed, divided by five, divided by three.",
+      "Write it down as your baseline, and set a goal for the end of Term One.",
+      "The Form One goal is 25 words per minute.",
+      "Three: finish your answer to the big question in your exercise book.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 950.02,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 950.17,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photos: Students in Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/Category:Students_in_Tanzania",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: US keyboard layout (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:KB_United_States.svg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Touch typing",
+   "url": "https://en.wikipedia.org/wiki/Touch_typing",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

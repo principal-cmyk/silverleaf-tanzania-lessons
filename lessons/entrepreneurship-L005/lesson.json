@@ -1,0 +1,1261 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L005",
+ "legacyId": "Entrepreneurship L005",
+ "title": "Interest Log",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "Find what you enjoy and what you are good at, and link it to a real problem that other people have.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Find what you enjoy and what you are good at, and link it to a real problem that other people have. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 823.75
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today’s lesson is called Interest Log.",
+      "You will need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind: how can what I enjoy, and what I am good at, help me solve a problem for other people?",
+      "By the end, you will know that an Interest Log is a table with three columns: what I enjoy, what I am good at, and what I care about.",
+      "You will link one of your own interests to a real problem.",
+      "The Problem Bank is a list of real problems that people have.",
+      "If you do not have one yet, use a problem that you have noticed.",
+      "Now we Engage.",
+      "Under the video, there is a link to a photo of tailors at work in Tanzania.",
+      "Open it if you can, or just picture a busy workshop.",
+      "We will come back to the guiding question at the end.",
+      "Think for thirty seconds.",
+      "Then answer.",
+      "What might the tailors enjoy about their work, and what might they be good at?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What might the tailors enjoy about their work?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "What might they be good at?",
+       "kind": "write",
+       "model": "For example: they may enjoy making clothes that people are proud to wear, and be good at measuring, cutting and sewing straight.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 19.14,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 40.45,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 62.72,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Tailors at work"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Many answers are good.",
+      "They might enjoy making clothes that people are proud to wear, and be good at measuring and sewing.",
+      "What you enjoy is how you feel.",
+      "What you are good at is what you do well.",
+      "Now a question about you.",
+      "Think for a moment.",
+      "What is one thing that you could talk about for ten minutes, without notes?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing I could talk about for ten minutes, without notes",
+       "kind": "write",
+       "model": "Any real interest is a good answer, for example football, cooking, farming, music or phones.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 89.18,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 103.09,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Talking for ten minutes"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Any real interest is a good answer: football, cooking, farming, music or phones.",
+      "Remember yours for your Interest Log.",
+      "Now we Explore.",
+      "Listen to how three Tanzanians started.",
+      "Amon Philemon wanted to make school bags from primary school.",
+      "In 2015, he started MAB Industries, with 700,000 shillings and a sewing machine.",
+      "Hawa Makweta liked fashion.",
+      "She sold vitenge, a kind of cloth, to students.",
+      "Customers asked who would sew it, so she learned tailoring.",
+      "Mama Anna, a farmer, knew cows and feed.",
+      "She turned that into selling feed, and then into making cheese.",
+      "Think for a moment.",
+      "Two questions about the three stories.",
+      "One: what did all three people start from?",
+      "Two: who began by selling vitenge to students?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "1. What did all three people start from?",
+       "hint": "Listen to the three short stories again. Think about what each person began with.",
+       "kind": "choice",
+       "options": [
+        "A job in a big company",
+        "A large amount of money",
+        "Something they enjoyed or knew well"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "2. Who began by selling vitenge to students?",
+       "hint": "Listen to the three short stories again. Think about what each person began with.",
+       "kind": "choice",
+       "options": [
+        "Hawa Makweta",
+        "Mama Anna",
+        "Amon Philemon"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 115.39,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 115.54,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 125.66,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What the three people started from"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Each person started from something they enjoyed or knew well, and then met a real need.",
+      "Hawa Makweta sold vitenge.",
+      "Now fill your own Interest Log.",
+      "Rule three columns in your exercise book:",
+      "I enjoy, I am good at, and I care about.",
+      "Write three real things in each, and say what you do.",
+      "For example, write “I count change at my family’s shop”, not just “maths”.",
+      "Pause the video now, and take six minutes.",
+      "Then press play.",
+      "Type one entry from each of your three columns."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "One thing I enjoy",
+       "context": "My Interest Log",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "One thing I am good at",
+       "context": "My Interest Log",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "One thing I care about",
+       "context": "My Interest Log",
+       "kind": "write",
+       "model": "A strong entry says what you do, for example repair bicycles or count change at the family shop, not just a school subject.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 183.9,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "My Interest Log"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "Good.",
+      "Keep your log in your portfolio, and revise it during the year.",
+      "Under the video are two links.",
+      "One is a photo of a seamstress at her sewing machine: a skill can be a first product.",
+      "The other is a page about ikigai, a Japanese idea about what you love and what people need.",
+      "Read it later."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 223.91,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 230.66,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 253.08,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "This page comes from the Entrepreneurship Reader.",
+      "The Reader says that a good idea joins what you enjoy, and what you are good at, to a problem that other people have.",
+      "Amon Philemon’s school bags are an example.",
+      "Now try it yourself.",
+      "Think for a moment.",
+      "A learner enjoys fixing bicycles, and is good at it.",
+      "Many pupils’ bicycles break on the way to school, and the repair shop is far away.",
+      "Which idea joins the interest to the problem?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "A learner enjoys fixing bicycles, and is good at it. Many pupils’ bicycles break on the way to school, and the repair shop is far away. Which idea joins the interest to the problem?",
+       "hint": "The idea must use the learner’s skill, and it must also help the pupils with their problem.",
+       "kind": "choice",
+       "options": [
+        "Sell cold drinks at the school gate",
+        "Repair pupils’ bicycles near the school",
+        "Ask every pupil to buy a new bicycle"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 253.56,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 259.81,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which idea joins interest and problem?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The best idea is to repair pupils’ bicycles near the school.",
+      "It uses the learner’s interest and skill, and solves a problem that pupils will pay to have solved.",
+      "Here is another example.",
+      "The interest is cooking.",
+      "The problem is that workers at the market have no hot lunch nearby.",
+      "The idea is to sell cooked lunch.",
+      "Now find the overlap in your own log.",
+      "Now read closely.",
+      "This paragraph from the Reader explains what a good idea joins, and what goes under each heading.",
+      "Pause the video now, and read.",
+      "Then press play.",
+      "Next is a page to copy into your notebook.",
+      "But first, a quick check on what you have just read.",
+      "Think for a moment.",
+      "Three questions about the paragraph.",
+      "One: a good business idea joins what you enjoy, what you are good at, and what else?",
+      "Two: under which heading do you write skills that other people notice?",
+      "Three: what do you write under I care about?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "1. A good business idea joins what you enjoy, what you are good at, and what else?",
+       "hint": "Think back to the paragraph from the Reader that you have just read.",
+       "kind": "choice",
+       "options": [
+        "A loan from a bank",
+        "A shop in a busy street",
+        "A problem that other people have and will pay to solve"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "2. Under which heading do you write skills that other people notice?",
+       "hint": "Think back to the paragraph from the Reader that you have just read.",
+       "kind": "choice",
+       "options": [
+        "I enjoy",
+        "I am good at",
+        "I care about"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-3",
+       "prompt": "3. What do you write under I care about?",
+       "hint": "Think back to the paragraph from the Reader that you have just read.",
+       "kind": "choice",
+       "options": [
+        "People or causes that matter to you",
+        "Things you want to buy",
+        "Your marks in school subjects"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 291.76,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 303.98,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 319.98,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 334.71,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Reading questions"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Now copy each line into your notebook, and check your answers.",
+      "First, the three columns of the log.",
+      "Next, the idea: my interest plus a real problem.",
+      "Draw two circles, and write idea where they overlap.",
+      "Last, Amon: school bags since primary school, then MAB in 2015.",
+      "Here are five new words.",
+      "Say each aloud.",
+      "Interest: something you enjoy doing or learning about.",
+      "In Kiswahili, kipaji or mapendeleo.",
+      "Strength: something you do well, such as a skill.",
+      "In Kiswahili, uwezo or kipaji.",
+      "Passion: a very strong love for what you do.",
+      "In Kiswahili, shauku.",
+      "Link: a connection between two things.",
+      "In Kiswahili, uhusiano.",
+      "Log: a written record that you keep and add to.",
+      "In Kiswahili, kumbukumbu.",
+      "Think for a moment.",
+      "What does strength mean?",
+      "And what is a log?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "1. What does strength mean?",
+       "hint": "Think back to the meaning you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A very strong feeling of anger",
+        "Something you do well, such as a skill",
+        "A heavy thing to carry"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "2. What is a log?",
+       "hint": "Think back to the meaning you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A written record that you keep and add to",
+        "A test at the end of term",
+        "A tool for cutting wood"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 366.06,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 371.81,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 374.96,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 385.05,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 391.82,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 396.85,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 405.73,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 412.94,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 419.91,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 426.46,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two of the five words"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "A strength is something you do well.",
+      "A log is a written record that you keep and add to.",
+      "Now look at three common mistakes.",
+      "Each sentence with a cross is wrong.",
+      "Ask yourself: why?",
+      "The first says: only rare talents can start a business.",
+      "Wrong.",
+      "Everyday skills like cooking, repairing or explaining can link to real problems.",
+      "The second says: if I enjoy it, it will make money.",
+      "Think for a moment.",
+      "Why is the second sentence wrong?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Why is this sentence wrong: “If I enjoy it, it will make money”?",
+       "hint": "Think back to the bicycle and cooking examples: what did each interest meet?",
+       "kind": "choice",
+       "options": [
+        "Nobody can make money from something they enjoy",
+        "Enjoying it is not enough: it must also meet a problem that people will pay to solve",
+        "Money is not important in a business"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 443.82,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 450.28,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 458.92,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The second common mistake"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Enjoying it is a good start, but it is not enough.",
+      "An interest must also meet a problem that people will pay to solve.",
+      "The third says: my log is fixed for the year.",
+      "Wrong too.",
+      "You revise your log as your interests change.",
+      "Now check yourself.",
+      "Is this statement true or false?",
+      "Think for a moment.",
+      "Only a very rare talent can start a business, so most of us have nothing to put in the Interest Log.",
+      "True or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Only a very rare talent can start a business, so most of us have nothing to put in the Interest Log. Is this true?",
+       "hint": "Think about the first common mistake that you saw a moment ago.",
+       "kind": "choice",
+       "options": [
+        "Yes, it is true",
+        "No, it is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 484.19,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 484.34,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 497.73,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 503.11,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Spot the mistake: rare talent"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Everyday interests and skills, like cooking, repairing, drawing and explaining, can link to real problems.",
+      "Here is an exam-style question, worth two marks.",
+      "Write your answer in your exercise book, and then type it here.",
+      "Name two personal qualities or interests that can help an entrepreneur keep going."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Quality or interest one",
+       "context": "Two qualities that help",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Quality or interest two",
+       "context": "Two qualities that help",
+       "kind": "write",
+       "model": "Enjoying the work (passion) and being good at a skill; also caring about customers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 521.97,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 522.12,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 533.38,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two qualities that help"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Good answers are: enjoying the work, which is passion, and being good at a skill.",
+      "Caring about customers is also good.",
+      "Each right answer earns one mark.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Read your log again, and ask: what else could I add?",
+      "Begin with:",
+      "I could also.",
+      "Add two more entries.",
+      "Pause the video now, and take three minutes.",
+      "Then press play.",
+      "Type the two new entries that you added to your log."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "New entry one",
+       "context": "Two more entries",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "New entry two",
+       "context": "Two more entries",
+       "kind": "write",
+       "model": "Any real entries are good. A longer log gives you more to choose from.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 549.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 549.8,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 562.59,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two more entries"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "A longer log gives you more to choose from.",
+      "After the lesson, you can ask a friend what you are good at.",
+      "Round two.",
+      "Choose one entry in your log, and a real problem it could help to solve.",
+      "Say your link aloud: my interest, the problem, and why they fit.",
+      "Then give yourself one strong point and one question.",
+      "Pause the video now, and take four minutes.",
+      "Then press play.",
+      "Type your feedback: one strong thing about your link, and one question that you still have."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "One thing that is strong about my link",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "One question I still have",
+       "context": "Feedback on my link",
+       "kind": "write",
+       "model": "For example: would people really pay for this?",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 587.2,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 594.37,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Feedback on my link"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "A good question improves the idea.",
+      "For example: would people really pay for this?",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Write your answer in your exercise book.",
+      "Then mark it yourself, with these codes.",
+      "A tick means all correct.",
+      "S means a part is missing.",
+      "R means ask for help.",
+      "Write one interest from your log, and one real problem, from your Problem Bank or one that you know.",
+      "Then write two sentences that link them."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "One interest from my log",
+       "context": "The big question: interest and problem",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "One real problem (from my Problem Bank, or one I know)",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "Two sentences that link the interest to the problem",
+       "kind": "write",
+       "model": "For example: I am good at explaining. Younger pupils near me need help with homework, so I could run a paid homework club.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 623.23,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 629.81,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 642.16,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 644.72,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 648.01,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: interest and problem"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next, compare your answer with a model answer.",
+      "Here is a model answer.",
+      "Yours will differ, because your interests are your own.",
+      "It has three points.",
+      "One: a real interest or skill, here explaining.",
+      "Two: a real problem, here pupils who need help with homework.",
+      "Three: two sentences that link them.",
+      "Tick each point that you wrote, and add any missing point in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 660.94,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 664.89,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "Do not look at your notes.",
+      "Answer the five questions on your own.",
+      "One: name the three columns of the Interest Log.",
+      "Two: which entry belongs under I am good at?",
+      "Three: what did Amon Philemon want to make since primary school?",
+      "Four: why is an interest alone not yet a business?",
+      "Five: write one link: my interest, plus a problem, equals an idea."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Name the three columns of the Interest Log",
+       "kind": "text",
+       "a": "^(?=.*enjoy)(?=.*good\\s*at)(?=.*care)",
+       "eg": "I enjoy; I am good at; I care about.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. Which entry belongs under I am good at?",
+       "kind": "choice",
+       "options": [
+        "Watching football with my friends",
+        "Clean water for my village",
+        "Fixing bicycles that friends bring to me"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. What did Amon Philemon want to make since primary school?",
+       "kind": "text",
+       "a": "\\bbags?\\b",
+       "eg": "School bags.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Why is an interest alone not yet a business?",
+       "kind": "choice",
+       "options": [
+        "A business also needs a real problem that other people have and will pay to solve",
+        "Interests are always too small to sell",
+        "A business only needs a shop"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Write one link: my interest + a problem = an idea",
+       "kind": "write",
+       "model": "For example: interest, cooking; problem, workers at the market have no hot lunch nearby; idea, sell cooked lunch. Check that all three are named.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 697.76,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 701.88,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "I enjoy, I am good at, and I care about.",
+      "Two: a skill that other people notice goes under I am good at.",
+      "Three: school bags.",
+      "Four: a business also needs a real problem that other people have, and will pay to solve.",
+      "Five: your link is your own.",
+      "Check that it names an interest, a problem and an idea.",
+      "Count your marks.",
+      "With four or five, you are ready for the next lesson.",
+      "With fewer, read your notes again.",
+      "Well done.",
+      "Now back to our guiding question.",
+      "How can what I enjoy, and what I am good at, help me solve a problem for other people?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "How can what I enjoy and what I am good at help me solve a problem for other people?",
+       "kind": "write",
+       "model": "What I enjoy and what I am good at can show me a problem that I am able to solve. A strong idea joins my interest to a real problem that other people have.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 737.13,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 737.28,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 742.44,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 748.52,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 751.38,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 758.47,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 776.13,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Our guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "What you enjoy and what you are good at can show you a problem that you are able to solve.",
+      "After this lesson, you have three things to do, on your own or at school.",
+      "One: finish your Interest Log, and keep it in your portfolio.",
+      "Two: share your link with a friend or someone at home, and write down their feedback.",
+      "Three: the next lesson is a visit from a real entrepreneur.",
+      "Think of questions to ask.",
+      "Thank you for working so well."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 788.5,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 788.65,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Tailors at work in Tanzania (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Tailors_working_in_in_a_fashion_factoryTanzania.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: A seamstress at her sewing machine (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:A_seamstress_working_at_her_sewing_machine.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Ikigai",
+   "url": "https://en.wikipedia.org/wiki/Ikigai",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

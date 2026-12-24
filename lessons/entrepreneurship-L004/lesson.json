@@ -1,0 +1,1262 @@
+{
+ "format": 1,
+ "code": "entrepreneurship-L004",
+ "legacyId": "Entrepreneurship L004",
+ "title": "Problems worth solving",
+ "subject": "Entrepreneurship",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Four questions that score a problem, so you can tell which problem is worth solving first.",
+ "start": {
+  "kicker": "Form One Entrepreneurship",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Four questions that score a problem, so you can tell which problem is worth solving first. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. The links under the video (two photo pages and a reading) need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 971.76
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Entrepreneurship.",
+      "I will guide you through this lesson.",
+      "Today’s lesson is called Problems worth solving.",
+      "Every business starts with a problem that real people have.",
+      "You will learn four questions that help you choose which problem to solve first.",
+      "You need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about two problems, score three problem cards, learn four questions, practise on your own, and finish with an exit ticket.",
+      "Keep the guiding question in mind: how can we tell which problem is worth solving first?",
+      "By the end, you will know four questions for judging a problem, and how to add their scores to get a total out of 12.",
+      "You will know the top reason that start-ups fail.",
+      "And you will be able to score five problems, rank them, and explain your top problem.",
+      "Now we Engage.",
+      "Here are two problems.",
+      "Problem 1: a pupil loses a pen.",
+      "Problem 2: a village has no clean drinking water.",
+      "There is a photo of drinking water in the links under the video.",
+      "Picture each problem.",
+      "Think for a moment.",
+      "Which of these two problems is worth solving first?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which of these two problems is worth solving first?",
+       "kind": "choice",
+       "options": [
+        "Problem 1: a pupil loses a pen",
+        "Problem 2: a village has no clean drinking water"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 30.01,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 55.79,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 73.41,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which problem first?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "There is no wrong answer yet.",
+      "Remember your choice.",
+      "By the end, you will have a way to test it.",
+      "Look at the question on your screen.",
+      "It is about a whole village, not just one pupil.",
+      "Say your answer out loud, and say why.",
+      "Think for a moment.",
+      "Lost pens, or no clean water?",
+      "Which sentence best explains why one is the bigger problem for a whole village?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Lost pens, or no clean water? Which sentence best explains why one is the bigger problem for a whole village?",
+       "hint": "Think about the whole village, not one pupil. Which problem would matter most to everyone there?",
+       "kind": "choice",
+       "options": [
+        "Lost pens: every pupil loses a pen sometimes, and pens cost money, so it is the bigger problem",
+        "No clean water: more people are affected, it happens every day, it hurts, and people would pay or work to fix it",
+        "They are the same size, because both are problems for somebody, and every problem matters equally"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 103.05,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 110.44,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Why is one problem bigger?"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "The best answer is no clean water.",
+      "More people are affected, it happens every day, it hurts, and people would pay or work hard to fix it.",
+      "A lost pen happens to one pupil, now and then, and nobody would pay much to fix it.",
+      "Today you will learn how to compare problems like this."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 136.82,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 136.97,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 159.09,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Here are three problem cards.",
+      "Card 1: about 300 pupils queue for 15 minutes at one tap, every break.",
+      "Card 2: one pupil in Form 1 often forgets to carry a pen.",
+      "Card 3:",
+      "Mama Rehema sells tomatoes in the market.",
+      "About one box in every five rots before it sells.",
+      "She says she would pay a transporter to deliver sooner.",
+      "Score each card from one to three on four questions: who has the problem, how often, how painful, and would they pay.",
+      "Then add the four scores.",
+      "Take five minutes.",
+      "When the video stops, score the three cards in your exercise book.",
+      "What total out of 12 did you give each card?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Card 1 (the tap queue): my total out of 12",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Card 2 (the forgotten pen): my total out of 12",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "Card 3 (the tomatoes): my total out of 12",
+       "kind": "write",
+       "model": "Card 1: 10 (3, 3, 2, 2). Card 2: 5 (1, 2, 1, 1). Card 3: 11 (2, 3, 3, 3). Your scores may be one higher or lower on a question, if you have a reason.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 159.42,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Your three totals"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "Here are the scores in the answer key.",
+      "Card 1:",
+      "3, 3, 2, 2.",
+      "The total is 10.",
+      "Many pupils have it, every day.",
+      "It wastes break time, and the school may pay for more taps.",
+      "Card 2:",
+      "1, 2, 1, 1.",
+      "The total is 5.",
+      "Only one pupil has it, and it is a small nuisance.",
+      "Card 3:",
+      "2, 3, 3, 3.",
+      "The total is 11.",
+      "Many sellers lose money, and Mama Rehema would pay for delivery.",
+      "So the order is Card 3, Card 1, then Card 2.",
+      "Your scores may differ by one, if you have a reason."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 211.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 261.64,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 8,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Entrepreneurs do not guess which problem to solve.",
+      "They score it.",
+      "The reading gives four questions.",
+      "One: who has the problem?",
+      "Two: how often?",
+      "Three: how painful?",
+      "And four: would they pay, with money or with time?",
+      "Each gets a score of one, two or three, so the total is out of 12.",
+      "A high total means many people, often, painfully, with money to spend.",
+      "Let us practise adding.",
+      "Think for a moment.",
+      "A problem scores 3, 2, 3 and 2.",
+      "What is its total?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "A problem scores 3, 2, 3 and 2. What is its total?",
+       "hint": "Add the four scores one at a time, from left to right.",
+       "kind": "text",
+       "a": "^\\s*(?:the (?:highest )?total is |total |= )?(10|ten)(?: out of (?:12|twelve)| ?/ ?12)?\\s*\\.?\\s*$",
+       "eg": "3 + 2 + 3 + 2 = 10",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 262.12,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 269.73,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Add the four scores"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "3 + 2 = 5.",
+      "5 + 3 = 8.",
+      "8 + 2 = 10.",
+      "The total is 10.",
+      "Why does this matter?",
+      "A company called CB Insights read what the founders of 101 failed start-ups wrote about why they failed.",
+      "Think for a moment.",
+      "Which reason did founders give most often?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "A study looked at 101 start-ups that failed. Which reason did their founders give most often?",
+       "kind": "choice",
+       "options": [
+        "They ran out of money",
+        "Nobody needed what they made",
+        "They had the wrong team",
+        "Strong competitors beat them"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 311.74,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Why start-ups fail"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The top reason was no market need.",
+      "42% of the founders said the product solved a problem that too few people cared about.",
+      "The next reasons were running out of money, at 29%, the wrong team, at 23%, and strong competitors, at 19%.",
+      "Some founders gave more than one reason, so these add up to more than 100.",
+      "So a business can fail even when the owner works hard, if nobody needs what it sells.",
+      "You can read about this study after the lesson, with the link under the video.",
+      "Now read closely.",
+      "The reading explains what each score means.",
+      "One is low, and three is high.",
+      "Add the four scores.",
+      "A total from nine to twelve is worth testing.",
+      "A total below six is weak.",
+      "The reading also says that a problem is easier to sell when people already pay something to deal with it.",
+      "Now copy the key points into your exercise book.",
+      "First, score each question from one to three.",
+      "Now a quick question.",
+      "Think for a moment.",
+      "Mama Rehema says she would pay a transporter to deliver her tomatoes sooner.",
+      "Which of the four questions does this help to answer?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Mama Rehema says she would pay a transporter to deliver her tomatoes sooner. Which of the four questions does this help to answer?",
+       "hint": "Read the sentence again. What is Mama Rehema ready to do?",
+       "kind": "choice",
+       "options": [
+        "Who has the problem?",
+        "How often does it happen?",
+        "How painful is it?",
+        "Would they pay?"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 342.92,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 343.07,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 380.85,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 407.63,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 412.22,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which question does it answer?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "She is ready to pay, so this answers the fourth question: would they pay?",
+      "Here, the four questions are shortened to four words: who, often, pain and pay.",
+      "Next, the total.",
+      "The reading gave us a rule for it.",
+      "Think for a moment.",
+      "Which totals out of 12 are worth testing as a business idea?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Which totals out of 12 are worth testing as a business idea?",
+       "hint": "Think about the rule in the reading. Which end of the scale shows a strong problem?",
+       "kind": "choice",
+       "options": [
+        "Totals from 9 to 12",
+        "Only a total of 12",
+        "Totals from 3 to 5"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 432.13,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 438.97,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which totals are worth testing?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "A total from nine to twelve means test it.",
+      "A total below six is weak.",
+      "A total from six to eight is in the middle, so look for more evidence before you decide.",
+      "And remember the top reason that start-ups fail: no market need, at 42%.",
+      "Here are five new words.",
+      "Say each one out loud after me.",
+      "Score.",
+      "In Kiswahili, alama.",
+      "A score is a number.",
+      "Say it twice.",
+      "Painful.",
+      "In Kiswahili, inauma, or inasumbua.",
+      "Something painful hurts.",
+      "Say it twice.",
+      "Frequency.",
+      "In Kiswahili, mara ngapi.",
+      "It means how often.",
+      "Say it twice.",
+      "Customer.",
+      "In Kiswahili, mteja.",
+      "A customer buys from a business.",
+      "Say it twice.",
+      "Evidence.",
+      "In Kiswahili, ushahidi.",
+      "It is a fact, such as a count, a price or a quote.",
+      "Say it twice.",
+      "Now, some common mistakes.",
+      "Look at the first one on your screen.",
+      "Think for a moment.",
+      "Why is the first mistake wrong?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "The first mistake says: the biggest problem is always the best business idea. Why is that wrong?",
+       "hint": "Read the mistake again. Then think about all four questions, not only one.",
+       "kind": "choice",
+       "options": [
+        "Big problems are always too hard for a young entrepreneur",
+        "Big problems never happen often enough to count",
+        "Even a big problem is a weak business if nobody is willing to pay"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.94,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 461.09,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 473.33,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 480.37,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 486.56,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 499.72,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 514.13,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 528.17,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 543.54,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 560.28,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Is the biggest problem always best?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A big problem with nobody willing to pay is a weak business.",
+      "All four scores matter, not just one.",
+      "The second mistake says scoring is guessing.",
+      "Not true.",
+      "Scores need evidence, such as counts, prices and quotes.",
+      "You can change a score when you learn new facts.",
+      "The third mistake says that if I would pay to fix it, everyone will.",
+      "Not always.",
+      "Check with other people.",
+      "After this lesson, you can ask a few people at home or at school.",
+      "Here is a statement.",
+      "Read it carefully, and think about the total.",
+      "Think for a moment.",
+      "A problem with a total of 5 out of 12 should be our first business idea.",
+      "True or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "A problem with a total of 5 out of 12 should be our first business idea. True or false?",
+       "hint": "Look at the total. Is it a high total, or a low one?",
+       "kind": "choice",
+       "options": [
+        "True: it is a good first idea",
+        "False: a low total means a weak problem"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 573.61,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 573.76,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 582.79,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 597.47,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 610.32,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A low total: first idea?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "A low total means few people have it, it is rare, it is mild, or nobody would pay.",
+      "Choose a problem with a higher total.",
+      "Here is an exam-style question, in the style of NECTA, the national exams.",
+      "It is worth two marks, so you need two points.",
+      "Think for a moment.",
+      "State two reasons why a business can fail even when the owner works hard."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Which pair gives two reasons why a business can fail even when the owner works hard?",
+       "hint": "Think about the study of 101 failed start-ups. What did the founders say went wrong?",
+       "kind": "choice",
+       "options": [
+        "No market need, and running out of capital",
+        "A big market, and loyal customers",
+        "No market need, and customers who love the product",
+        "Running out of capital, and many happy customers"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 629.71,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 629.86,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 642.99,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two reasons a business can fail"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Good answers are no market need, because no customers want the product, and running out of capital.",
+      "The wrong team and strong competition also earn a mark.",
+      "Now we Elaborate.",
+      "This is Round 1.",
+      "A Problem Bank is a list of real problems that people around you have.",
+      "Take five from yours.",
+      "If you have no list yet, write five problems you have seen at school, at home or in a market.",
+      "Score each one on the four questions, and write its total.",
+      "Then put them in order, from the highest total to the lowest.",
+      "The top one is your favourite.",
+      "Take six minutes.",
+      "When the video stops, do this in your exercise book.",
+      "Which problem is at the top of your list, and what is its total?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "The problem at the top of my list",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Its total out of 12",
+       "context": "Your top problem",
+       "kind": "write",
+       "model": "Any real problem is fine. For example: pupils queue 15 minutes at one tap every break, total 10 out of 12.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 665.72,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 665.87,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 676.17,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Your top problem"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Check that each total is added correctly, and that no score is higher than three.",
+      "The top problem should have a high total.",
+      "Round 2.",
+      "Say it out loud, for 30 seconds.",
+      "Say your top problem, who has it, and two of your scores.",
+      "Then ask yourself one question that could challenge a score.",
+      "For example: how do I know that many people have this problem?",
+      "Think for a moment.",
+      "Which score could someone challenge, and what would they ask?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "One question that could challenge one of my scores",
+       "kind": "write",
+       "model": "For example: How do I know that many people have this problem? I could count them, or ask a few people.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 719.78,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 728.96,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Challenge one score"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "A good challenge asks for evidence, such as a count, a price or a quote.",
+      "After this lesson, you can ask a few people if they have your problem, and if they would pay to fix it.",
+      "Now the big question, the UAQ.",
+      "It shows what you have learned today.",
+      "Write your answer in your exercise book, and show every step.",
+      "Take four minutes.",
+      "When the video stops, give your answer.",
+      "Pick one problem, score it on the four questions, and write one sentence about why it is, or is not, worth solving."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "The problem I chose",
+       "context": "The big question: score one problem",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "My four scores and the total, for example 3, 1, 2, 2 = 8",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "One sentence: why it is, or is not, worth solving",
+       "kind": "write",
+       "model": "For example: Pupils queue 15 minutes at one tap every break. Who 3, often 3, pain 2, pay 2: total 10. It is worth testing, because about 300 pupils have it every day, and the school may pay for more taps.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 758.79,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 771.42,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: score one problem"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "When you mark an answer, you can use three codes.",
+      "A tick means all correct.",
+      "The letter S means a step is missing.",
+      "And the letter R means go back and review.",
+      "Next, you will see a model answer.",
+      "Here is a model answer, using Card 1.",
+      "The problem: pupils queue for 15 minutes at one tap, every break.",
+      "Who has it:",
+      "3, about 300 pupils.",
+      "How often:",
+      "3, every break.",
+      "How painful:",
+      "2, it wastes break time.",
+      "Would they pay:",
+      "2, the school may pay for more taps.",
+      "The total is 10, so it is worth testing.",
+      "Now mark your own answer in a different colour, and add anything that is missing.",
+      "Think for a moment.",
+      "Which code do you give your own answer?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give your own answer?",
+       "kind": "choice",
+       "options": [
+        "✔ Correct",
+        "S: a step is missing",
+        "R: go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 798.01,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 798.16,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 804.53,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 807.97,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 815.55,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If a step is missing, add it to your answer now.",
+      "Now we Evaluate, with the exit ticket.",
+      "Close your books.",
+      "There are five questions on your screen.",
+      "Take three minutes.",
+      "When the video stops, give your answers.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. Which four questions are used to score a problem?",
+       "kind": "choice",
+       "options": [
+        "Who made it; how big; how old; would they sell it",
+        "Who has it; how far; how loud; would they share",
+        "Who has it; how often; how painful; would they pay"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. What is the highest total a problem can score?",
+       "kind": "text",
+       "a": "^\\s*(?:the (?:highest )?total is |total |= )?(12|twelve)(?: points?)?\\s*\\.?\\s*$",
+       "eg": "12",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. A problem scores 3, 3, 2 and 3. What is its total?",
+       "kind": "text",
+       "a": "^\\s*(?:the (?:highest )?total is |total |= )?(11|eleven)(?: out of (?:12|twelve)| ?/ ?12)?\\s*\\.?\\s*$",
+       "eg": "11",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. Why does ‘would they pay’ matter for a business?",
+       "kind": "write",
+       "model": "A business needs customers who will pay money or give time. Without that there is no income.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. What was the top reason for start-up failure in the CB Insights study?",
+       "kind": "choice",
+       "options": [
+        "Strong competitors",
+        "No market need",
+        "Running out of money"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 862.8,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 867.74,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one.",
+      "The four questions are: who has it, how often, how painful, and would they pay.",
+      "Question two.",
+      "The highest total is 12, because there are four questions and each is scored up to three.",
+      "Question three.",
+      "3 + 3 + 2 + 3 = 11.",
+      "Question four.",
+      "A business needs customers who will pay money or give time.",
+      "Without that, there is no income.",
+      "Question five.",
+      "The top reason was no market need, at 42%.",
+      "Let us go back to the guiding question.",
+      "Think for a moment.",
+      "How can we tell which problem is worth solving first?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "My answer in one sentence",
+       "context": "Back to the guiding question",
+       "kind": "write",
+       "model": "Score each problem on four questions: who has it, how often, how painful and would they pay. Add the scores. The problem with the highest total is the best one to test first.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 889.42,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 889.57,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 898.61,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 906.01,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 912.83,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 923.02,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 929.11,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Back to the guiding question"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Say your answer in one sentence, out loud.",
+      "We score each problem on four questions: who has it, how often, how painful, and would they pay.",
+      "We add the scores.",
+      "The problem with the highest total is the best one to test first.",
+      "For the next lesson, think about what you enjoy.",
+      "You will write an Interest Log.",
+      "Thank you for working so well.",
+      "See you in the next lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 941.47,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 941.62,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Drinking water (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Drinking_water.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photos: Markets in Tanzania (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Markets_in_Tanzania",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Why startups fail, according to their founders (Fortune, 2014)",
+   "url": "https://fortune.com/2014/09/25/why-startups-fail-according-to-their-founders/",
+   "outlet": "fortune.com",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

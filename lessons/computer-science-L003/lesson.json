@@ -1,0 +1,1351 @@
+{
+ "format": 1,
+ "code": "computer-science-L003",
+ "legacyId": "Computer Science L003",
+ "title": "Artificial intelligence, data science and software engineering",
+ "subject": "Computer Science",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Three branches of Computer Science: what artificial intelligence, data science and software engineering do, and why a real project needs more than one.",
+ "start": {
+  "kicker": "Form One Computer Science",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Three branches of Computer Science: what artificial intelligence, data science and software engineering do, and why a real project needs more than one. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Computer Science Student’s Book: you read page 3. The links under the video need the internet, but you can finish the lesson without them.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 934.89
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Computer Science.",
+      "I will guide you through this lesson.",
+      "Today we ask one big question: how do different branches of Computer Science work on real problems?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will look at a robot, sort nine cards, read your Student’s Book, and plan an app for a hospital.",
+      "By the end, you will know three branches of Computer Science: artificial intelligence, data science and software engineering.",
+      "You will say what each one does, and why one real project needs more than one.",
+      "Let’s begin with a robot called Kismet.",
+      "Scientists built Kismet to react to faces and voices.",
+      "Its eyes see faces, and its ears hear voices.",
+      "Many phones can unlock when they see your face.",
+      "Think for a moment.",
+      "Do you think a machine can learn to recognise a face?",
+      "How?",
+      "Write what you think."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Can a machine learn to recognise a face? How?",
+       "kind": "write",
+       "model": "Yes. A machine can learn from many examples of faces. This is artificial intelligence.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.15,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 44.66,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 61.51,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 65.22,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A machine and a face"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Your idea may be different, and that is fine.",
+      "A machine can learn from many examples of faces.",
+      "This is artificial intelligence, or AI.",
+      "Here is a sentence frame for today.",
+      "Blank is the branch of Computer Science that, blank.",
+      "Listen to a whole sentence.",
+      "Data science is the branch of Computer Science that studies data to find useful information.",
+      "Now say it aloud, twice.",
+      "Then think about the robot again.",
+      "Can a machine learn to recognise a face?",
+      "Choose the best answer."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Can a machine learn to recognise a face? Choose the best answer.",
+       "hint": "Think about how you first learned to tell people apart.",
+       "kind": "choice",
+       "options": [
+        "No: only people can recognise faces",
+        "Yes: an AI system can learn from many examples",
+        "No: a machine can only add numbers"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 90.97,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 91.12,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 102.58,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Learning to recognise a face"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Yes.",
+      "An artificial intelligence system can learn from many examples.",
+      "Now we Explore.",
+      "In class you would sort nine task cards in a group.",
+      "Here, you sort them on your own.",
+      "Decide which branch does each job: artificial intelligence, data science, or software engineering.",
+      "Card A: a phone obeys the voice command “call Mama”.",
+      "Card B: counting how many people use mobile money each month, and drawing a chart.",
+      "Card C: a team plans, writes and tests a school fees app.",
+      "Card D: a system spots a crop disease from a photo of a leaf.",
+      "Card E: collecting and cleaning exam results, to find which subject needs help.",
+      "Card F: fixing errors found in an app after people started using it.",
+      "Card G: a chatbot answers customers’ questions.",
+      "Card H: studying rainfall records to predict floods.",
+      "Card I: designing the screens of a bus ticket app.",
+      "Now sort the nine cards into three piles.",
+      "Pause the video now, and think.",
+      "Then press play, and answer.",
+      "Which cards belong in each pile?",
+      "Choose the cards for artificial intelligence, for data science, and for software engineering."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Which cards belong in the artificial intelligence pile?",
+       "hint": "For each card, ask: is a machine doing something clever, is someone studying data, or is a team building an app?",
+       "kind": "choice",
+       "options": [
+        "B, E, H",
+        "A, D, G",
+        "C, F, I",
+        "A, B, C"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Which cards belong in the data science pile?",
+       "hint": "For each card, ask: is a machine doing something clever, is someone studying data, or is a team building an app?",
+       "kind": "choice",
+       "options": [
+        "A, D, G",
+        "C, F, I",
+        "D, E, F",
+        "B, E, H"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Which cards belong in the software engineering pile?",
+       "hint": "For each card, ask: is a machine doing something clever, is someone studying data, or is a team building an app?",
+       "kind": "choice",
+       "options": [
+        "C, F, I",
+        "G, H, I",
+        "A, D, G",
+        "B, E, H"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 135.01,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 135.16,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 141.7,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 160.07,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 177.01,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 196.24,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sort the nine task cards"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Here are the piles.",
+      "Artificial intelligence: cards A, D and G.",
+      "Data science: cards B, E and H.",
+      "Software engineering: cards C, F and I.",
+      "In the first pile, machines hear, see and talk, like a person.",
+      "In the second, someone studies data.",
+      "Card H says predict floods, but the job is studying the rainfall records.",
+      "In the third, people build and look after apps.",
+      "Two things to explore.",
+      "First, a TED-Ed video called How does artificial intelligence learn?",
+      "If you have the internet, watch the first minute.",
+      "Second, a picture about drawing graphs of data.",
+      "Open both from the links under the video, if you like.",
+      "Think about the next question.",
+      "Why do you think data scientists draw graphs of their data?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Why do data scientists draw graphs of their data?",
+       "hint": "Think about what you can notice quickly in a picture, but not in a long list of numbers.",
+       "kind": "choice",
+       "options": [
+        "To make the numbers look longer",
+        "To see patterns and mistakes that numbers alone do not show",
+        "Because computers cannot read numbers"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 231.12,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 231.27,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 264.75,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why draw a graph?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Graphs help us see patterns, and mistakes, that numbers alone do not show.",
+      "Now we Explain.",
+      "Open your Student’s Book at page 3, and find the heading Branches of Computer Science.",
+      "Read the list under it, once.",
+      "You have about three minutes.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Answer the three questions about page 3."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Which branch is about keeping computer systems and networks safe from attacks?",
+       "hint": "Read the list under the heading again, slowly. Each branch has a short description.",
+       "kind": "choice",
+       "options": [
+        "Computer Architecture",
+        "Computer Networking",
+        "Cyber Security",
+        "Quantum Computing"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Which branch connects computers so that they can exchange information?",
+       "hint": "Read the list under the heading again, slowly. Each branch has a short description.",
+       "kind": "choice",
+       "options": [
+        "Cyber Security",
+        "Computer Networking",
+        "Computer Architecture"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "According to the book, data science gets useful knowledge from large sets of data by using…",
+       "hint": "Read the list under the heading again, slowly. Each branch has a short description.",
+       "kind": "choice",
+       "options": [
+        "statistical analysis and machine learning",
+        "drawing pictures of robots",
+        "typing the same data again and again"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 290.9,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 296.32,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Computer Science Student’s Book Form One",
+       "where": "Open your textbook at page 3. Read it, then answer below.",
+       "look": "Find the heading Branches of Computer Science, and read the list under it. Notice what each branch is about, especially the ones that this lesson does not study.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: Branches of Computer Science"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The book lists seven branches.",
+      "Cyber Security keeps computer systems and networks safe from attacks.",
+      "Computer Networking lets computers communicate and share information.",
+      "Data science uses statistical analysis and machine learning.",
+      "We study the first three branches today.",
+      "The first branch: artificial intelligence, or AI.",
+      "AI builds computer systems that do tasks which normally need human intelligence.",
+      "Look at the leaf photos.",
+      "Some leaves are healthy, and some are sick.",
+      "There are thousands of photos.",
+      "The AI learns from these examples.",
+      "Think for a moment.",
+      "Who still writes the instructions for an AI system, and checks its results?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Who still writes the instructions for an AI system, and checks its results?",
+       "hint": "Think about who built the app, and who must be sure that it gives the right answers.",
+       "kind": "choice",
+       "options": [
+        "The AI system on its own",
+        "People",
+        "Nobody checks it"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 323.94,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 343.64,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 362.43,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Who checks the AI?"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "A new photo arrives.",
+      "The AI says: sick leaf!",
+      "Cassava disease.",
+      "Farmers in Tanzania can use an app like this.",
+      "But people write the instructions, and people check the results.",
+      "The second branch: data science.",
+      "This chart shows a year of mobile money records, from January to December.",
+      "Each bar is the money sent in one month, in millions of shillings.",
+      "It is only an example.",
+      "The tallest bar is the peak:",
+      "December.",
+      "A data scientist sees at once which month people send the most money.",
+      "That is useful information.",
+      "Data science collects the data, cleans it, analyses it, and finds the useful information."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 376.95,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 377.1,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 392.48,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 408.27,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 420.01,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 426.17,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "The third branch: software engineering.",
+      "Software is the programs and apps on computers and phones.",
+      "Step one: plan.",
+      "Step two: design.",
+      "Step three: write the code.",
+      "Step four: test, to find mistakes.",
+      "Step five: maintain.",
+      "Fix problems, and keep the app working.",
+      "So software engineering plans, designs, writes, tests and maintains software, in an organised way.",
+      "For example, a team builds a school fees app, step by step.",
+      "Here is the lesson in one table: branch, what it does, and a Tanzanian example.",
+      "Artificial intelligence: the leaf disease app.",
+      "Data science: the mobile money months.",
+      "Software engineering: the school fees app.",
+      "One real project uses all three at once.",
+      "In a hospital app, software engineers build the app, data scientists study its data, and AI makes it smart."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 426.65,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 436.14,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 438.14,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 441.0,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 443.94,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 448.37,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 463.0,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 468.02,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 474.77,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 478.71,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 482.69,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 485.93,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 498.37,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Now, five new words.",
+      "Say each word twice.",
+      "Artificial intelligence.",
+      "In Kiswahili, Akili bandia.",
+      "Data science.",
+      "Sayansi ya data.",
+      "Software engineering.",
+      "Uhandisi wa programu.",
+      "Branch.",
+      "In Kiswahili, Tawi.",
+      "Data.",
+      "In Kiswahili, we say data too.",
+      "Now check yourself.",
+      "Is the statement on the screen true, or false?",
+      "Think for a moment.",
+      "True or false?",
+      "Artificial intelligence only means robots that look like people."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Artificial intelligence only means robots that look like people",
+       "hint": "Think about the AI cards you sorted: did every one of them look like a person?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 498.85,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 508.66,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 513.76,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 517.73,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 523.61,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 528.81,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 534.5,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "AI is software that can learn or reason.",
+      "Robots are only one use.",
+      "A chatbot is AI too, and it has no body.",
+      "An exam-style question, with two parts.",
+      "Part a is worth three marks, and part b one mark.",
+      "Think for a moment.",
+      "Part a: which list names three branches of Computer Science?",
+      "Part b: which one is a task done in data science?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "(a) Which list names three branches of Computer Science?",
+       "hint": "Think about the branches in your Student’s Book, and about what a data scientist does with data.",
+       "kind": "choice",
+       "options": [
+        "Data science, typing, scanning",
+        "Artificial intelligence, word processing, printing",
+        "Artificial intelligence, data science, software engineering",
+        "Software engineering, spreadsheets, cooking"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "(b) Which one is a task done in data science?",
+       "hint": "Think about the branches in your Student’s Book, and about what a data scientist does with data.",
+       "kind": "choice",
+       "options": [
+        "Planning, writing and testing a school fees app",
+        "Collecting, cleaning or analysing data to find useful information",
+        "Building a robot with eyes and ears"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 552.97,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 553.12,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 565.43,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Branches and a data science task"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Part a.",
+      "Any three of the seven branches in your book, for example artificial intelligence, data science and software engineering.",
+      "Part b.",
+      "Collecting, cleaning or analysing data, to find useful information.",
+      "One more check.",
+      "Think for a moment.",
+      "Which branch writes and tests the app itself?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Which branch writes and tests the app itself?",
+       "hint": "Think about who plans, designs, writes and tests the programs.",
+       "kind": "choice",
+       "options": [
+        "Data science",
+        "Artificial intelligence",
+        "Software engineering"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 591.19,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 591.34,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 608.63,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Who builds the app?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Software engineering.",
+      "Software engineers plan, design, write and test the app.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Write one sentence for each of the three branches.",
+      "Say what it does, and give one Tanzanian example.",
+      "Pause the video now, and write in your exercise book.",
+      "Then press play, and type your sentences.",
+      "Your turn.",
+      "For each branch, type one sentence that says what it does, with one Tanzanian example."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Artificial intelligence: what it does, and one Tanzanian example",
+       "kind": "write",
+       "model": "AI learns from examples, for example recognising crop disease from a photo.",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Data science: what it does, and one Tanzanian example",
+       "kind": "write",
+       "model": "Data science studies data, for example mobile money records.",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Software engineering: what it does, and one Tanzanian example",
+       "kind": "write",
+       "model": "Software engineering builds and tests software, for example a school fees app.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 619.97,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 620.12,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 627.77,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One sentence for each branch"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is a model answer.",
+      "Artificial intelligence learns from examples, for example, recognising crop disease from a photo.",
+      "Data science studies data, for example, mobile money records.",
+      "Software engineering builds and tests software, for example, a school fees app.",
+      "Yours may differ.",
+      "Check that each sentence says what the branch does, and gives an example.",
+      "Round two.",
+      "Think of a problem in your village or town.",
+      "Which branch would help, and how?",
+      "Pause the video now, and write.",
+      "Then press play, and type your answer.",
+      "Your turn.",
+      "What is your problem?",
+      "Which branch would help, and how?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Your problem, the branch that would help, and how",
+       "kind": "write",
+       "model": "For example: predicting maize prices is data science; an app for farmers to see the prices is software engineering; a system that learns to spot crop disease is artificial intelligence.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 656.11,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 656.26,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 666.08,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 672.17,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 685.69,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A problem near you"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "For example, predicting maize prices is data science.",
+      "An app for farmers to see the prices is software engineering.",
+      "A system that learns to spot crop disease is artificial intelligence.",
+      "Check that you named a branch, and said how it helps.",
+      "Now the Ultimate Assessment Question, or UAQ.",
+      "It is about a hospital app.",
+      "Work on your own.",
+      "You may use your notes and your Student’s Book.",
+      "Pause the video now, and write.",
+      "Then press play, and type your answer.",
+      "A district hospital in Tanzania wants an app that records malaria cases and predicts when cases will rise.",
+      "Part a: name the three branches you would use, and say the job of each.",
+      "Part b: say which branch builds the app itself, and why.",
+      "Part c: explain why one branch alone is not enough."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "(a) The three branches you would use, and the job of each",
+       "kind": "write",
+       "model": "Software engineering plans, writes and tests the malaria app. Data science studies the hospital’s records to find patterns, such as which months have more cases. Artificial intelligence uses those patterns to predict when cases will rise.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "(b) Which branch builds the app itself, and why?",
+       "kind": "write",
+       "model": "Software engineering builds the app, because it designs and writes the software.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "(c) Why is one branch alone not enough?",
+       "kind": "write",
+       "model": "One branch alone is not enough: the app needs to be built (software engineering), needs its data studied (data science) and needs a prediction method (AI).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 710.2,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 710.35,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 729.16,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: a hospital app"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "Point one, part a.",
+      "Software engineering plans, writes and tests the malaria app.",
+      "Data science studies the hospital’s records, to find patterns.",
+      "Artificial intelligence uses those patterns to predict when cases will rise.",
+      "Point two, part b.",
+      "Software engineering builds the app, because it designs and writes the software.",
+      "Point three, part c.",
+      "The app needs to be built, which is software engineering.",
+      "It needs its data studied, which is data science.",
+      "And it needs a way to predict, which is AI.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 773.32,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 776.58,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 782.3,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "Answer the five questions on your own.",
+      "You will hear the answers afterwards.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. Name the three branches of Computer Science from this lesson",
+       "kind": "choice",
+       "options": [
+        "Artificial intelligence, networking and typing",
+        "Data science, drawing and printing",
+        "Artificial intelligence, data science and software engineering"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. What does data science do?",
+       "kind": "choice",
+       "options": [
+        "It collects, cleans and studies data to find useful information",
+        "It plans, writes and tests software",
+        "It builds machines that see and hear"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. A bank studies two years of customer records to find which month most people take loans. Which branch is this?",
+       "kind": "choice",
+       "options": [
+        "Software engineering, because it builds apps",
+        "Artificial intelligence, because it learns from examples",
+        "Data science, because it studies records to find a pattern"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. A farmers’ group wants an app that tells them the price of maize each day. Which branch builds the app, and why?",
+       "kind": "choice",
+       "options": [
+        "Data science, because it studies the prices",
+        "Software engineering, because it plans, writes and tests the app",
+        "Artificial intelligence, because every app is AI"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "5. Explain why a hospital app for predicting malaria needs more than one branch",
+       "kind": "write",
+       "model": "It needs software engineering to build it, data science to study the records and AI to predict cases.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 832.48,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 836.6,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one: artificial intelligence, data science and software engineering.",
+      "Question two: it collects, cleans and studies data, to find useful information.",
+      "Question three: data science.",
+      "Question four: software engineering, because it plans, writes and tests the app.",
+      "Question five: the app needs software engineering to build it, data science to study the records, and AI to predict the cases.",
+      "Well done.",
+      "For homework, open your Student’s Book at page 3 again.",
+      "Write one sentence on each of the three branches, in your own words.",
+      "Now go back to the big question.",
+      "Say the answer in one sentence, aloud.",
+      "Then type it.",
+      "How do different branches of Computer Science work on real problems?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "My answer",
+       "context": "Back to the guiding question",
+       "kind": "write",
+       "model": "Different branches do different jobs and work together on one real problem. Software engineering builds the app, data science studies its data, and artificial intelligence learns from examples to recognise or predict.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 849.12,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 884.02,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Back to the guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Different branches do different jobs, and they work together on one real problem.",
+      "Here are the online resources for this lesson: a picture of Kismet, the TED-Ed video, a picture about graphs, and a Wikipedia page about AI.",
+      "Open them from the links under the video, if you like.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 908.86,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 914.73,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Kismet, a robot built to respond to people’s faces and voices",
+   "url": "https://commons.wikimedia.org/wiki/File:Kismet-IMG_6007-gradient.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "▶ TED-Ed: How does artificial intelligence learn?",
+   "url": "https://ed.ted.com/lessons/how-does-artificial-intelligence-learn-briana-brownell",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: why we always draw a graph of data",
+   "url": "https://commons.wikimedia.org/wiki/File:EDA_example_-_Always_plot_your_data.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Artificial intelligence (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

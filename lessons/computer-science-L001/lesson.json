@@ -1,0 +1,1475 @@
+{
+ "format": 1,
+ "code": "computer-science-L001",
+ "legacyId": "Computer Science L001",
+ "title": "Living in a world without Computer Science",
+ "subject": "Computer Science",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Computers in daily life in Tanzania, autonomous systems, and why a computer only follows instructions written by people.",
+ "start": {
+  "kicker": "Form One Computer Science",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Computers in daily life in Tanzania, autonomous systems, and why a computer only follows instructions written by people. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Computer Science Student’s Book. You will read pages 1 and 2.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 912.82
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Computer Science.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how would life change if there were no Computer Science?",
+      "You will need your exercise book, a pencil and your Computer Science Student’s Book.",
+      "You will read two pages of your book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a shop till, listen to a story about a self-driving car, read your book, and practise.",
+      "By the end, you will know what Computer Science is, and what an autonomous system is.",
+      "You will name services in Tanzania that use computers, and decide whether a machine is controlled by a computer.",
+      "At the end, you will answer a big question.",
+      "Now we Engage.",
+      "Look at this payment till in a shop in Tanzania.",
+      "Many people pay here with a phone.",
+      "M-Pesa, Tigo Pesa and Airtel Money are three ways to pay with mobile money.",
+      "Behind the till, computers check the customer’s balance and move the money.",
+      "The shopkeeper uses this till every day.",
+      "Now think about the shop.",
+      "Think for a moment.",
+      "What happens to the shop if the computer system behind the till stops?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What happens to the shop if the computer system behind the till stops?",
+       "hint": "Think about how the customer pays at this till, and what the computers do for the shop.",
+       "kind": "choice",
+       "options": [
+        "Nothing changes, because the till works without computers",
+        "Customers cannot pay by phone, and some go to another shop",
+        "The shop sells more, because everyone pays in cash"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 26.94,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 41.55,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 60.4,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 75.18,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The shop till and the computers"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Without the computers, nobody can pay by phone.",
+      "Some customers go to another shop.",
+      "The shopkeeper must write every sale by hand.",
+      "Here is a sentence frame for today.",
+      "Without, blank, we could not, blank.",
+      "For example: without computers, we could not send money by phone.",
+      "Now say the frame aloud, twice.",
+      "Think about your day so far.",
+      "Think for a moment.",
+      "Name one thing you did today that used a computer or a phone."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing I did today that used a computer or a phone",
+       "kind": "write",
+       "model": "Any sensible answer: sent a message, paid with mobile money, set an alarm, listened to music.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 97.13,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 97.28,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 107.98,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Your day and computers"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Many things use computers.",
+      "Sending a message, paying with mobile money, setting an alarm, or listening to music.",
+      "Did you think of one of these?",
+      "Now we Explore.",
+      "Listen to a short story about a car that drives itself.",
+      "A taxi company in a big city has a car that drives itself.",
+      "The car has cameras and sensors on its roof.",
+      "A person at a bus stop calls the car from a phone.",
+      "The car finds the road.",
+      "It stops at red lights, and it slows down for people crossing.",
+      "Then it brings the passenger to the school gate.",
+      "No person turns the steering wheel.",
+      "The company’s programmers wrote the instructions that the car follows.",
+      "Now look at the three questions on the screen.",
+      "Think about the story.",
+      "Think for a moment.",
+      "Question one: which parts of the car sense the road?",
+      "Question two: what does the car do when the light turns red?",
+      "Question three: who wrote the steps that the car follows?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "1. Which parts of the car sense the road?",
+       "hint": "Think back to the story about the taxi in the big city.",
+       "kind": "choice",
+       "options": [
+        "The radio and the seats",
+        "The wheels and the doors",
+        "The cameras and sensors on the roof"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "2. What does the car do when the light turns red?",
+       "hint": "Think back to the story about the taxi in the big city.",
+       "kind": "choice",
+       "options": [
+        "It speeds up",
+        "It stops by itself",
+        "It waits for a person to press a button"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "3. Who wrote the steps that the car follows?",
+       "hint": "Think back to the story about the taxi in the big city.",
+       "kind": "choice",
+       "options": [
+        "The programmers of the company",
+        "The passenger",
+        "The traffic police"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 141.08,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 141.23,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 154.54,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The taxi story: three questions"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "One: the cameras and sensors on the roof sense the road.",
+      "Two: when the light turns red, the car stops by itself.",
+      "Three: people wrote the steps.",
+      "They are the company’s programmers.",
+      "A programmer is a person who writes instructions for a computer.",
+      "Under the video, there are links to a photo of a self-driving car, and to a page about computer science.",
+      "Open them after the lesson, to learn more."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 213.2,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 213.35,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 218.22,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 222.72,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 232.99,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 243.83,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "First, let us look in your Student’s Book.",
+      "Open it at page 1, in Chapter One.",
+      "Find the box called Think, and read Scenario 1.1.",
+      "Then turn to page 2.",
+      "Read the two questions, and the part called Meaning of Computer Science.",
+      "Look for how the doors know when to open, and what the book compares an algorithm to.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "How do the doors in Scenario 1.1 know when to open?",
+      "What does your book compare a computer algorithm to?",
+      "And have you met an autonomous system?",
+      "Describe one."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "How do the doors in Scenario 1.1 know when to open?",
+       "hint": "Look again at Scenario 1.1 on page 1, and at the part called Meaning of Computer Science on page 2.",
+       "kind": "choice",
+       "options": [
+        "A guard pushes them open",
+        "They sense that a person is there",
+        "They open when it rains"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "What does your book compare a computer algorithm to?",
+       "hint": "Look again at Scenario 1.1 on page 1, and at the part called Meaning of Computer Science on page 2.",
+       "kind": "choice",
+       "options": [
+        "A bus ticket",
+        "A school bell",
+        "A recipe"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "Have you met an autonomous system? Describe one",
+       "hint": "Look again at Scenario 1.1 on page 1, and at the part called Meaning of Computer Science on page 2.",
+       "kind": "write",
+       "model": "Any sensible example, such as an automatic door, a tap that senses your hand, a smart traffic light or a self-driving car.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 244.01,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Computer Science Student’s Book Form One",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below.",
+       "look": "On page 1, read the box called Think, and Scenario 1.1. On page 2, read the two questions, and the part called Meaning of Computer Science. Look for how the doors in the scenario know when to open, and what the book compares a computer algorithm to.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student Book: Think box and Scenario 1.1"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The doors sense that a person is there, and they open by themselves.",
+      "The book compares an algorithm to a recipe: a set of steps.",
+      "Your book says that Computer Science is the study of how computers work.",
+      "Our lesson adds that it is also the study of how computers are used.",
+      "And it is about solving problems, as a recipe does.",
+      "Here is the meaning, in full.",
+      "Computer Science is the study of how computers work, and how they are used to solve problems.",
+      "Now say it aloud, twice.",
+      "Now a big idea.",
+      "An autonomous system is a system that works by itself.",
+      "A person does not control each action.",
+      "It follows three steps.",
+      "Step one: sense.",
+      "The system senses its surroundings.",
+      "Step two: decide.",
+      "It decides what to do, using instructions.",
+      "Step three: act.",
+      "It does something.",
+      "Now think about a smart traffic light, at a busy road.",
+      "Think for a moment.",
+      "A smart traffic light is an autonomous system.",
+      "What does it sense?",
+      "What does it decide?",
+      "And what does it do?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "SENSE: what does the smart traffic light sense?",
+       "hint": "Use the three steps you just met: sense, decide and act. Think about what a traffic light is for.",
+       "kind": "choice",
+       "options": [
+        "The cars waiting at the road",
+        "The colour of the sky",
+        "The time on a clock"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "DECIDE: what does it decide?",
+       "hint": "Use the three steps you just met: sense, decide and act. Think about what a traffic light is for.",
+       "kind": "choice",
+       "options": [
+        "Which song to play",
+        "Which light should turn green",
+        "How fast the wind blows"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-3",
+       "prompt": "ACT: what does it do?",
+       "hint": "Use the three steps you just met: sense, decide and act. Think about what a traffic light is for.",
+       "kind": "choice",
+       "options": [
+        "It sends a letter",
+        "It drives away",
+        "It changes the light"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 291.61,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 302.51,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 307.61,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 312.48,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 335.58,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 347.87,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 352.68,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 360.31,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A smart traffic light in three steps"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The traffic light senses the cars.",
+      "Cameras see them.",
+      "It decides which light should turn green.",
+      "Then it acts.",
+      "It changes the light.",
+      "So an autonomous system senses, decides and acts, without a person controlling each action.",
+      "And remember: the instructions were written by people.",
+      "Now let us follow the self-driving car, step by step.",
+      "It uses the same three steps again and again.",
+      "First, it senses.",
+      "The cameras see a red light.",
+      "Then it decides.",
+      "The instruction says: red means stop.",
+      "Then it acts.",
+      "The brakes press, and the car stops.",
+      "Now the road changes.",
+      "Think about what happens next.",
+      "Think for a moment.",
+      "The light turns green.",
+      "What does the car’s instruction tell it?",
+      "And what does the car do?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "The light turns green. What does the car’s instruction tell it?",
+       "hint": "Use the same three steps as before: sense, decide and act.",
+       "kind": "choice",
+       "options": [
+        "Green means stop",
+        "Green means wait for a person",
+        "Green means go"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "Then what does the car do?",
+       "hint": "Use the same three steps as before: sense, decide and act.",
+       "kind": "choice",
+       "options": [
+        "The car moves",
+        "The brakes press",
+        "The car switches off"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 385.24,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 385.39,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 389.75,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 393.04,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 404.91,
+         "src": "shots/s9_7.webp",
+         "n": 9
+        },
+        {
+         "t": 408.62,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 417.59,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 422.96,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 428.21,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The light changes"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The car senses that the light is green.",
+      "It decides, using the instruction: green means go.",
+      "And it acts.",
+      "The car moves.",
+      "The same three steps repeat, again and again.",
+      "Here are five new words.",
+      "Say each one twice, and listen to the meaning.",
+      "Computer Science, in Kiswahili Sayansi ya Kompyuta, is the study of how computers work and how they are used.",
+      "A computer, in Kiswahili kompyuta, is a machine that follows instructions to work with information.",
+      "A phone is a computer too.",
+      "An autonomous system, in Kiswahili mfumo unaojiendesha, senses its surroundings and acts by itself.",
+      "Technology, in Kiswahili teknolojia, means tools and machines that people make, using science.",
+      "An instruction, in Kiswahili maelekezo, is a step that tells a computer what to do.",
+      "Now a quick check on two of the words.",
+      "Think for a moment.",
+      "What does the word instruction mean?",
+      "And what does the word technology mean?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "What does the word instruction mean?",
+       "hint": "Think back to the meanings you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A kind of screen",
+        "A step that tells a computer what to do",
+        "A place to buy phones"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "What does the word technology mean?",
+       "hint": "Think back to the meanings you heard for each word.",
+       "kind": "choice",
+       "options": [
+        "A kind of food",
+        "A place where people sleep",
+        "Tools and machines that people make, using science"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 450.69,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 450.84,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 453.81,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 459.24,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 469.26,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 478.53,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 486.48,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 496.44,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 505.48,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 513.16,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two new words"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "An instruction is a step that tells a computer what to do.",
+      "Technology means tools and machines that people make, using science.",
+      "Now check yourself.",
+      "Here is a statement about computers.",
+      "Is it true or false?",
+      "Think for a moment.",
+      "True or false?",
+      "A computer can think and decide on its own, without any instructions."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "A computer can think and decide on its own, without any instructions",
+       "hint": "Think about who writes the steps that a self-driving car follows.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 534.69,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 543.73,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "True or false about computers"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "A computer only follows instructions written by people.",
+      "Now an exam-style question.",
+      "It has two parts, and four marks in all.",
+      "Write your answer in your exercise book first.",
+      "Think for a moment.",
+      "Part a: what is an autonomous system?",
+      "Part b: give two examples."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "(a) What is an autonomous system?",
+       "hint": "Think back to the smart traffic light and the self-driving car.",
+       "kind": "choice",
+       "options": [
+        "A machine that only a person can control",
+        "A computer that is switched off",
+        "A system that senses its surroundings and acts by itself, following instructions"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "(b) Which of these is an autonomous system?",
+       "hint": "Think back to the smart traffic light and the self-driving car.",
+       "kind": "choice",
+       "options": [
+        "A bicycle",
+        "A smart traffic light",
+        "A hand water pump"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-3",
+       "prompt": "(b) Which other one is an autonomous system?",
+       "hint": "Think back to the smart traffic light and the self-driving car.",
+       "kind": "choice",
+       "options": [
+        "A school desk",
+        "A robot cleaner",
+        "A wooden spoon"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 563.39,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 563.54,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 569.19,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exam style: autonomous systems"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Part a: an autonomous system is a system that senses its surroundings and acts by itself, by following instructions.",
+      "Part b: any two of these: a self-driving car, a smart traffic light, an automatic door, a robot cleaner, or an aeroplane autopilot.",
+      "One more check, about the self-driving car.",
+      "Think for a moment.",
+      "Why does a self-driving car need instructions written by a person?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Why does a self-driving car need instructions written by a person?",
+       "hint": "Think about whether a computer can decide what to do without being told how.",
+       "kind": "choice",
+       "options": [
+        "It can think like a person",
+        "It only follows the steps that people give it",
+        "It gets tired and needs a rest"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 591.63,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 591.78,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 616.56,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The car and its instructions"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A self-driving car only follows the steps that people give it.",
+      "Without them, it cannot decide what to do.",
+      "Now we Elaborate.",
+      "Round one.",
+      "This is about computers in Tanzania.",
+      "Take two minutes to write your list.",
+      "Here is a model for one item: weather forecasts tell farmers when the rain is coming.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Write five services in Tanzania that use computers, and what each one does for people."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Five services in Tanzania that use computers, and what each one does for people",
+       "kind": "write",
+       "model": "For example: mobile money (sends money), bank ATM (gives cash), traffic lights (control cars), hospital records (store patient details), airport (booking and flight control).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 631.87,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 632.02,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 638.97,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Computers in Tanzania"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is a model list.",
+      "Mobile money sends money.",
+      "A bank ATM gives cash.",
+      "Traffic lights control the cars.",
+      "Hospital records store patient details.",
+      "An airport uses computers for booking and for flight control.",
+      "Yours may be different.",
+      "Does each one really use a computer?",
+      "Round two.",
+      "Look at four machines: an automatic door, a bicycle, a smart traffic light, and a hand water pump.",
+      "Think about each one.",
+      "Think for a moment.",
+      "Is each of these machines controlled by a computer?",
+      "Answer yes or no.",
+      "Then give a reason for one of them."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "An automatic door",
+       "context": "Computer-controlled or not?",
+       "hint": "Ask yourself: does the machine sense something, and follow instructions that people wrote?",
+       "kind": "choice",
+       "options": [
+        "Yes, computer-controlled",
+        "No, not computer-controlled"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "A bicycle",
+       "context": "Computer-controlled or not?",
+       "hint": "Ask yourself: does the machine sense something, and follow instructions that people wrote?",
+       "kind": "choice",
+       "options": [
+        "Yes, computer-controlled",
+        "No, not computer-controlled"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "A smart traffic light",
+       "context": "Computer-controlled or not?",
+       "hint": "Ask yourself: does the machine sense something, and follow instructions that people wrote?",
+       "kind": "choice",
+       "options": [
+        "Yes, computer-controlled",
+        "No, not computer-controlled"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-4",
+       "prompt": "A hand water pump",
+       "context": "Computer-controlled or not?",
+       "hint": "Ask yourself: does the machine sense something, and follow instructions that people wrote?",
+       "kind": "choice",
+       "options": [
+        "Yes, computer-controlled",
+        "No, not computer-controlled"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-5",
+       "prompt": "A reason for one of your answers",
+       "hint": "Ask yourself: does the machine sense something, and follow instructions that people wrote?",
+       "kind": "write",
+       "model": "Automatic door: it has a sensor and instructions. Bicycle: pedals and chain only. Smart traffic light: it senses cars. Hand water pump: it works by arm force.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 669.34,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 669.49,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 676.92,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 679.68,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 683.15,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 686.98,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 694.95,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Computer-controlled or not?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The automatic door: yes.",
+      "It has a sensor and instructions.",
+      "The bicycle: no.",
+      "It works with pedals and a chain only.",
+      "The smart traffic light: yes.",
+      "It senses the cars.",
+      "The hand water pump: no.",
+      "It works by arm force.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Imagine that every computer in Tanzania stops working for one day.",
+      "Choose one service: mobile money, a hospital or a bank.",
+      "Then answer three parts.",
+      "Part a: two things that would go wrong.",
+      "Part b: how the service uses computers normally.",
+      "Part c: what people would do instead, and why it would be slower.",
+      "If you are stuck, these words may help: money, queue, records, cash, slower.",
+      "Choose one service.",
+      "Then answer parts a, b and c."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "The service I chose",
+       "context": "The big question: no computers for a day",
+       "kind": "choice",
+       "options": [
+        "Mobile money",
+        "A hospital",
+        "A bank"
+       ],
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "reflect"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "(a) Two things that would go wrong",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "(b) How the service uses computers to work normally",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-4",
+       "prompt": "(c) What people would do instead, and why it would be slower",
+       "kind": "write",
+       "model": "Model answer for mobile money. (a) Nobody could send or receive money by phone, and shops that depend on payments would sell less. (b) Mobile money uses computers to check the sender’s balance, move the money and send a message to both phones within seconds. (c) People would use cash and queue at banks, or travel to pay. That is slower, because someone must count and carry cash and write records by hand.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 721.85,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 722.0,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 727.39,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 731.96,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 737.08,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 743.41,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: no computers for a day"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is a model answer, for mobile money.",
+      "Part a: nobody could send or receive money by phone, and shops that depend on payments would sell less.",
+      "Part b: mobile money uses computers to check the sender’s balance, move the money, and send a message to both phones within seconds.",
+      "Part c: people would use cash, and queue at banks or travel to pay.",
+      "That is slower, because cash must be counted and carried, and records written by hand.",
+      "Tick each part you wrote.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three parts did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "How many of the three parts did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 791.5,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. What is Computer Science?",
+       "kind": "choice",
+       "options": [
+        "The study of how to type quickly",
+        "The study of how computers work and how they are used to solve problems",
+        "The study of how to repair phones only"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. Which two services in Tanzania use computers?",
+       "kind": "choice",
+       "options": [
+        "Mobile money and a bank ATM",
+        "A hand water pump and a bicycle",
+        "A broom and a hoe"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. The payment system of a shop stops for a day. Which are two problems for the shopkeeper?",
+       "kind": "choice",
+       "options": [
+        "Customers pay double, and the shop gets bigger",
+        "The shop gets free goods, and the till plays music",
+        "Customers cannot pay by phone, and records must be written by hand"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. A bus station has an automatic gate that opens when a ticket is shown. Is it an autonomous system?",
+       "kind": "choice",
+       "options": [
+        "No, because a person must push it open",
+        "Yes, it senses the ticket, follows its instructions, and opens",
+        "No, because gates never use instructions"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Why do people say that a computer is only as good as its instructions? Use a self-driving car in your answer",
+       "kind": "write",
+       "model": "The car can only follow the steps written by its programmers. If the instructions are wrong or missing, the car will act wrongly.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 833.08,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 837.05,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one:",
+      "Computer Science is the study of how computers work, and how they are used to solve problems.",
+      "Question two: any two services, such as mobile money, a bank ATM, hospital records or traffic lights.",
+      "Question three: customers cannot pay by phone, and records must be written by hand.",
+      "Question four: yes.",
+      "The gate senses the ticket, follows its instructions, and opens.",
+      "Question five: a car can only follow the steps its programmers wrote.",
+      "Wrong or missing steps make it act wrongly.",
+      "Well done.",
+      "For homework, look again at the Think box and Scenario 1.1 in your Student’s Book.",
+      "Write two sentences about what your village or town would lose if computers stopped.",
+      "Now go back to the guiding question.",
+      "How would life change if there were no Computer Science?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "My answer to the guiding question",
+       "kind": "write",
+       "model": "Life would be slower and have more mistakes in services such as banking, health and transport.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 848.88,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 887.42,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What would change?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 908.35,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: An M-Pesa payment till",
+   "url": "https://commons.wikimedia.org/wiki/File:An_M-Pesa_Payment_Till.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: A self-driving car at work",
+   "url": "https://commons.wikimedia.org/wiki/File:Waymo_self-driving_car_front_view.gk.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Computer science",
+   "url": "https://en.wikipedia.org/wiki/Computer_science",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

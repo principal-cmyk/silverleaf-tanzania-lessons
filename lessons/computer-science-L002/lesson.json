@@ -1,0 +1,1350 @@
+{
+ "format": 1,
+ "code": "computer-science-L002",
+ "legacyId": "Computer Science L002",
+ "title": "Meaning of Computer Science and the algorithm",
+ "subject": "Computer Science",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "What Computer Science is, what an algorithm is, and why the order of its steps matters.",
+ "start": {
+  "kicker": "Form One Computer Science",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Computer Science is, what an algorithm is, and why the order of its steps matters. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Computer Science Student’s Book: you read page 2. The links under the video need the internet, but you can finish the lesson without them.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 959.56
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Computer Science.",
+      "I will guide you through this lesson.",
+      "Today we ask one big question: what is an algorithm, and why does the order of its steps matter?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about cooking ugali, read your Student’s Book, learn five key words, and write algorithms of your own.",
+      "Keep our big question in mind.",
+      "By the end, you will know what Computer Science is, and what an algorithm is.",
+      "You will know why the order of the steps matters, and where the word algorithm comes from.",
+      "You will also write an algorithm of your own.",
+      "Let’s begin with ugali.",
+      "Most of us have cooked it, or watched someone cook it.",
+      "Now imagine a cook who does the steps in the wrong order.",
+      "Think for a moment.",
+      "A cook adds the flour before the water is hot, and boils the water last.",
+      "What goes wrong?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "A cook adds the flour before the water is hot, and boils the water last. What goes wrong?",
+       "hint": "Think about what the flour needs in order to cook.",
+       "kind": "choice",
+       "options": [
+        "The flour does not cook properly, so the ugali is spoiled",
+        "The flour cooks faster and the ugali is softer",
+        "Nothing goes wrong: the order does not matter"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.32,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 49.8,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 64.47,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Flour first, water last"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Here is what that cook did.",
+      "Add the flour, stir, then boil the water.",
+      "Now the right order.",
+      "Boil the water, add the flour, then stir.",
+      "That gives us ugali.",
+      "The same steps in a different order give a different result.",
+      "The wrong order gives no ugali.",
+      "So the order of the steps matters.",
+      "Here is a sentence frame for today.",
+      "An algorithm is a, blank, of steps that, blank.",
+      "Listen to the whole sentence.",
+      "An algorithm is a set of steps that solves a problem.",
+      "Say it aloud, twice, and write it in your exercise book.",
+      "Now think about ugali again.",
+      "Think for a moment.",
+      "What could go wrong if the steps of cooking ugali are mixed up?",
+      "Write one thing."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing that could go wrong if the steps of cooking ugali are mixed up",
+       "kind": "write",
+       "model": "Raw flour, lumps or burnt ugali: the ugali does not cook properly, so the order of the steps matters.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 89.7,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 89.85,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 95.75,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 105.33,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 115.45,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What could go wrong?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The ugali would not cook properly.",
+      "You could get raw flour, lumps, or even burnt ugali.",
+      "So the order of the steps matters.",
+      "Now we Explore.",
+      "In class you would use six cards, in a group.",
+      "Here, you work on your own.",
+      "The cards show six steps for cooking ugali, in a mixed-up order.",
+      "Each card has a letter.",
+      "Listen as each card appears.",
+      "Card C: keep stirring until thick and cooked.",
+      "Card B: collect the maize flour and the sufuria.",
+      "A sufuria is a cooking pot.",
+      "Card A: serve with vegetables or sauce.",
+      "Card D: add maize flour slowly while stirring.",
+      "Card E: boil clean water in a sufuria.",
+      "Card K: turn the ugali onto a plate.",
+      "Now work out the right order for the six cards.",
+      "Pause the video now, and think.",
+      "Then press play, and answer.",
+      "Which order of the cards is correct?",
+      "Then, if you swap card C with card K, does the cooking still work?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Which order of the six cards is correct?",
+       "hint": "Start with the card that must come first. Then ask: what has to happen before the next step?",
+       "kind": "choice",
+       "options": [
+        "C, B, A, D, E, K",
+        "B, D, E, C, K, A",
+        "B, E, D, K, C, A",
+        "B, E, D, C, K, A"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Swap card C, “Keep stirring until thick and cooked”, with card K, “Turn the ugali onto a plate”. Does the cooking still work?",
+       "hint": "Start with the card that must come first. Then ask: what has to happen before the next step?",
+       "kind": "choice",
+       "options": [
+        "Yes, it works just the same",
+        "No, the ugali is not cooked yet, so it cannot be turned out"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 151.69,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 151.84,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 161.63,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 181.73,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 186.43,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 193.82,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 197.87,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 202.52,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 206.87,
+         "src": "shots/s6_6.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Put the six cards in order"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "First, collect the flour and the sufuria: card B.",
+      "Second, boil clean water: card E.",
+      "Third, add the flour slowly while stirring: card D.",
+      "Fourth, keep stirring until thick and cooked: card C.",
+      "Fifth, turn the ugali onto a plate: card K.",
+      "And last, serve: card A.",
+      "So the right order is B, E, D, C, K, A.",
+      "If you swap card C with card K, the cooking fails.",
+      "You cannot turn out ugali that is not cooked yet.",
+      "Here are two things to look at.",
+      "A portrait of a scholar called al-Khwarizmi, whose name gave us the word algorithm, and a reading about algorithms on Wikipedia.",
+      "Open them from the links under the video if you like.",
+      "You do not need them to finish this lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 231.63,
+         "src": "shots/s6_6.webp",
+         "n": 6
+        },
+        {
+         "t": 272.84,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 292.48,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Open your Student’s Book at page 2, and find the heading Meaning of Computer Science.",
+      "Read the text under it, slowly, once.",
+      "You have about three minutes.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "What is Computer Science the study of?",
+      "What is a computer algorithm similar to?",
+      "And which game does the book use as its example?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Computer Science is the study of…",
+       "hint": "Read the text under the heading again, slowly.",
+       "kind": "choice",
+       "options": [
+        "how to type fast on a keyboard",
+        "how computers work",
+        "how to sell computers"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "A computer algorithm is similar to…",
+       "hint": "Read the text under the heading again, slowly.",
+       "kind": "choice",
+       "options": [
+        "a map",
+        "a photograph",
+        "a recipe"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "The book’s example of algorithms at work is…",
+       "hint": "Read the text under the heading again, slowly.",
+       "kind": "choice",
+       "options": [
+        "a computer playing a game of cards",
+        "a football match",
+        "a telephone call"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 292.81,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Computer Science Student’s Book Form One",
+       "where": "Open your textbook at page 2. Read it, then answer below.",
+       "look": "Find the heading Meaning of Computer Science, and read the text under it. Notice what it says about Computer Science and about algorithms.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: Meaning of Computer Science"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The book says that Computer Science is the study of how computers work.",
+      "A computer algorithm is similar to a recipe.",
+      "And the book’s example is a computer playing a game of cards.",
+      "Using a computer is like driving a car.",
+      "Most people only use computers.",
+      "Computer Science is like knowing how the engine is built, and how to design a better one.",
+      "Computer scientists write algorithms.",
+      "An algorithm tells a computer what to do.",
+      "So Computer Science is the study of how computers work, including how they are built and understood.",
+      "Now the word algorithm.",
+      "An algorithm is a set of instructions.",
+      "It tells a computer what steps to take, to solve a problem or perform a task.",
+      "Here is ugali again.",
+      "Step one: boil water.",
+      "Each step must be clear.",
+      "Step two: add flour.",
+      "Step three: stir.",
+      "Step four: serve.",
+      "The order is fixed.",
+      "Think for a moment.",
+      "Which of these steps is clear enough to be part of an algorithm?",
+      "Cook it.",
+      "Make it nice.",
+      "Or, boil clean water in a sufuria."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Which step is clear enough to be part of an algorithm?",
+       "hint": "Think about which step tells you exactly what to do.",
+       "kind": "choice",
+       "options": [
+        "Cook it",
+        "Make it nice",
+        "Boil clean water in a sufuria"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 326.79,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 340.39,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 346.67,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 352.74,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 359.25,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 366.15,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 380.05,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 387.76,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 390.73,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 394.74,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "A clear step"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Boil clean water in a sufuria tells you exactly what to do.",
+      "Cook it and make it nice are too vague.",
+      "A computer cannot guess what you mean.",
+      "It follows the steps one by one, exactly as written.",
+      "Now let’s see why the order matters.",
+      "On the screen are the four steps in the right order.",
+      "They give us ugali.",
+      "Now imagine that a computer gets the same steps in a different order.",
+      "Think for a moment.",
+      "A computer is given these steps for ugali: add flour, boil water, stir, serve.",
+      "What does it do?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A computer is given these steps for ugali: add flour, boil water, stir, serve. What does it do?",
+       "hint": "Think about whether a computer can guess what the writer meant.",
+       "kind": "choice",
+       "options": [
+        "It works out that the water must be boiled first",
+        "It follows the steps as written, so the ugali has lumps of raw flour",
+        "It refuses to cook anything"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 417.2,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 425.78,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 433.35,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What does the computer do?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The computer follows the steps as written.",
+      "It adds the flour first, so we get lumps of raw flour.",
+      "A computer cannot guess.",
+      "A wrong order gives a wrong answer.",
+      "Where does the word algorithm come from?",
+      "It comes from the name of a scholar, al-Khwarizmi.",
+      "He lived over 1,000 years ago, long before computers.",
+      "Think for a moment.",
+      "What did al-Khwarizmi write about?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "What did al-Khwarizmi write about?",
+       "hint": "He lived over 1,000 years ago, long before computers. Think about what an algorithm is.",
+       "kind": "choice",
+       "options": [
+        "How computers are built",
+        "How to cook ugali",
+        "Step-by-step methods for solving problems"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 461.94,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 462.09,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 469.66,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 474.98,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What did al-Khwarizmi write about?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "He wrote about step-by-step methods for solving problems.",
+      "That is why the word algorithm comes from his name.",
+      "Now, five new words.",
+      "Say each word twice.",
+      "Computer Science.",
+      "In Kiswahili, Sayansi ya Kompyuta.",
+      "It is the study of how computers work.",
+      "Algorithm.",
+      "In Kiswahili, algorithimu.",
+      "It is a set of steps that solves a problem.",
+      "Step.",
+      "In Kiswahili, hatua.",
+      "A step is one thing to do.",
+      "Order.",
+      "In Kiswahili, mpangilio.",
+      "The order tells us which step comes first, next and last.",
+      "Problem.",
+      "In Kiswahili, tatizo.",
+      "A problem is something we want to solve.",
+      "Now check yourself.",
+      "On the screen is a statement about Computer Science.",
+      "Is it true, or false?",
+      "Think for a moment.",
+      "True or false?",
+      "Computer Science means only learning to use Word and Excel."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Computer Science means only learning to use Word and Excel",
+       "hint": "Think about what you read in your Student’s Book about Computer Science.",
+       "kind": "choice",
+       "options": [
+        "That is true",
+        "That is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 496.6,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 496.75,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 501.39,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 505.27,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 515.56,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 525.52,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 532.14,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 539.32,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 548.79,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 558.03,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Learning to use Word and Excel is learning to use a computer.",
+      "Computer Science goes further.",
+      "It is the study of how computers work, and how to solve problems with them.",
+      "Here is an exam-style question, with two parts.",
+      "Each part is worth two marks.",
+      "Think for a moment.",
+      "Part a: define Computer Science.",
+      "Part b: what is an algorithm?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "(a) Define Computer Science",
+       "context": "Define the two terms",
+       "hint": "Think about what you read in your Student’s Book, and about the ugali steps.",
+       "kind": "choice",
+       "options": [
+        "Learning to use Word and Excel",
+        "The study of how to sell computers",
+        "The study of how computers work, including how they are built and understood"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "(b) What is an algorithm?",
+       "hint": "Think about what you read in your Student’s Book, and about the ugali steps.",
+       "kind": "choice",
+       "options": [
+        "A program written on a computer",
+        "A set of instructions that tells a computer what steps to take to solve a problem or perform a task",
+        "A part inside a computer"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 578.33,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 578.48,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 593.46,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Define the two terms"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Part a.",
+      "Computer Science is the study of how computers work, including how they are built and understood.",
+      "Part b.",
+      "An algorithm is a set of instructions that tells a computer what steps to take, to solve a problem or perform a task.",
+      "One more check, on the big idea.",
+      "Think about the ugali, and about computers.",
+      "Think for a moment.",
+      "Why does the order of steps in an algorithm matter?",
+      "Answer in your own words."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Why does the order of steps in an algorithm matter?",
+       "kind": "write",
+       "model": "A computer follows the steps one by one, exactly as written, so a wrong order gives a wrong result.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 613.66,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 613.81,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 632.43,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why does the order matter?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A computer follows the steps one by one, exactly as written.",
+      "So a wrong order gives a wrong result.",
+      "Now we Elaborate.",
+      "Round one.",
+      "You will write an algorithm of four numbered steps, for charging a phone.",
+      "Make every step clear, and put the steps in the right order.",
+      "Pause the video now, and write in your exercise book.",
+      "Then press play, and type your steps.",
+      "Your turn.",
+      "Type your four numbered steps for charging a phone."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Your four numbered steps for charging a phone",
+       "kind": "write",
+       "model": "1 Find the charger and a working socket. 2 Plug the cable into the phone. 3 Plug the charger into the socket and switch on. 4 Unplug when the phone shows 100%.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 650.61,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 650.76,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 660.01,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Charging a phone: four steps"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Cooking ugali is an algorithm.",
+      "Here is a model answer for another one.",
+      "One, find the charger and a working socket.",
+      "Two, plug the cable into the phone.",
+      "Three, plug the charger into the socket and switch on.",
+      "Four, unplug when the phone shows 100%.",
+      "Yours may use different words.",
+      "Check that every step is clear, and in a sensible order.",
+      "Charging a phone is an everyday algorithm.",
+      "So is borrowing a library book.",
+      "You will write that one at the end of the lesson.",
+      "Round two.",
+      "Look at your algorithm for charging a phone.",
+      "Now make it fail, by swapping two of the steps.",
+      "Pause the video now, and try it in your exercise book.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Which two steps did you swap, and what goes wrong?",
+      "And why does a computer need the steps in the right order?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Which two steps did you swap, and what goes wrong?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Why does a computer need the steps in the right order?",
+       "kind": "write",
+       "model": "For example, switching on before plugging in: nothing charges. A computer cannot guess; it does exactly what the steps say.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 687.17,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 687.32,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 716.87,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 720.69,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 726.07,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Swap two steps"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "For example, switching on before plugging in: nothing charges.",
+      "A computer cannot guess.",
+      "It does exactly what the steps say.",
+      "Now the most important question, the Ultimate Assessment Question, or UAQ.",
+      "It is about borrowing a book from the school library.",
+      "Work on your own, and write your answer in your exercise book.",
+      "You may use your notes and your Student’s Book.",
+      "Pause the video now, and write.",
+      "Then press play, and type your answer.",
+      "Write an algorithm of at least five numbered steps for borrowing a book from the school library.",
+      "Say which two steps you swapped, and what goes wrong.",
+      "Then explain how writing algorithms connects to Computer Science."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Your algorithm: at least five numbered steps for borrowing a book from the school library",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "Which two steps did you swap, and what goes wrong?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "How does writing algorithms connect to Computer Science?",
+       "kind": "write",
+       "model": "1 Go to the library. 2 Write your name and class in the register. 3 Choose a book from the shelf. 4 Take it to the librarian. 5 The librarian records the book and the return date. Swapping 3 and 4 fails because there is no book to take to the librarian or to record. Computer Science is about writing such clear step-by-step instructions so that a computer can do the task correctly.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 755.83,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 755.98,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 765.9,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question: borrowing a library book"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model.",
+      "Tick each point you wrote.",
+      "Point one: an algorithm of at least five numbered steps, in a sensible order.",
+      "For example: one, go to the library.",
+      "Two, write your name and class in the register.",
+      "Three, choose a book from the shelf.",
+      "Four, take it to the librarian.",
+      "Five, the librarian records the book and the return date.",
+      "Point two: swapping steps three and four fails, because there is no book to take to the librarian, or to record.",
+      "Point three:",
+      "Computer Science is about writing such clear step-by-step instructions, so that a computer can do the task correctly.",
+      "Missing a point?",
+      "Add it in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 807.91,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 811.38,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 817.1,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now the exit ticket.",
+      "Answer the five questions on your own.",
+      "You will hear the answers afterwards.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. What is an algorithm?",
+       "kind": "choice",
+       "options": [
+        "A part inside a computer",
+        "A kind of keyboard",
+        "A set of steps that solves a problem or performs a task"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. The scholar whose name gave us the word algorithm",
+       "kind": "choice",
+       "options": [
+        "Al-Khwarizmi",
+        "Alan Turing",
+        "Albert Einstein"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. A learner writes these steps for making tea: 1 Drink the tea. 2 Pour water. 3 Boil water. What is wrong?",
+       "kind": "choice",
+       "options": [
+        "Nothing is wrong",
+        "The order is wrong: boil the water, then pour, then drink",
+        "There are too few steps"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Write an algorithm of four steps for sending a text message",
+       "kind": "write",
+       "model": "1 Open the messages app. 2 Choose the contact. 3 Type the message. 4 Press send.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Why does a computer need the steps in the right order? Use the ugali example",
+       "kind": "choice",
+       "options": [
+        "A computer needs the order only so that it works faster",
+        "A computer does exactly what the steps say, in order, so flour added before the water is hot gives lumps",
+        "The order does not matter to a computer"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 868.94,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 872.91,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one: an algorithm is a set of steps, or instructions, that solves a problem or performs a task.",
+      "Question two: al-Khwarizmi.",
+      "Question three: the order is wrong.",
+      "You boil the water first, then pour, then drink.",
+      "Question four: for example, open the messages app, choose the contact, type the message, and press send.",
+      "Question five: a computer does exactly what it is told, in order.",
+      "Flour added before the water is hot gives lumps, just as wrong steps give a wrong result.",
+      "Well done.",
+      "For homework, open your Student’s Book at Activity 1.1, on page 2.",
+      "Write your own answers to its two questions.",
+      "Then write one algorithm for washing your school shirt.",
+      "Now go back to the big question.",
+      "Say the answer in one sentence, aloud.",
+      "Then type it.",
+      "What is an algorithm, and why does the order of its steps matter?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "My answer",
+       "context": "What is an algorithm?",
+       "kind": "write",
+       "model": "An algorithm is a set of steps that solves a problem. The order matters because a computer follows the steps one by one, exactly as written, so a wrong order gives a wrong result.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 885.58,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 926.84,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What is an algorithm?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 954.8,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: a plate of ugali with beef sauce",
+   "url": "https://commons.wikimedia.org/wiki/File:Ugali_with_beef_and_sauce.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Portrait of al-Khwarizmi, whose name gave us the word algorithm",
+   "url": "https://commons.wikimedia.org/wiki/File:Al-Khwarizmi_portrait.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Algorithm (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Algorithm",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

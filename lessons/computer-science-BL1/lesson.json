@@ -1,0 +1,1146 @@
+{
+ "format": 1,
+ "code": "computer-science-BL1",
+ "legacyId": "Computer Science BL1",
+ "title": "Welcome to Form One Computer Science",
+ "subject": "Computer Science",
+ "term": 1,
+ "week": 1,
+ "minutes": 13,
+ "lang": "en",
+ "about": "Phones and computers, your eight chapters, the computer lab rule and how the baseline check works.",
+ "start": {
+  "kicker": "Form One Computer Science",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Phones and computers, your eight chapters, the computer lab rule and how the baseline check works. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. Bring your Computer Science Student’s Book if you have it. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 781.2
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Computer Science.",
+      "I will guide you through this lesson.",
+      "This is your first Computer Science lesson.",
+      "You will think about phones and computers, meet your eight chapters, learn the computer lab rule, and hear how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "Your Computer Science Student’s Book helps too.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Computer Science lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about a phone and a calculator, and hear what a baseline check is for.",
+      "Then you will meet the eight chapters and the computer lab rule, see how the paper is set out, and set a goal.",
+      "Keep one question in mind.",
+      "What do I already know about computers, and how will I learn Computer Science this year?",
+      "By the end, you will know that Form One Computer Science has eight chapters, and that the baseline check is not graded.",
+      "You will know what the computer lab rule says, and that a phone is a computer too.",
+      "You will also be able to tell which of two machines does more jobs, and say how the baseline paper is set out.",
+      "Then you will set a goal, and name one thing you want to learn.",
+      "Let’s begin with a puzzle.",
+      "On one side is a phone.",
+      "On the other side is a calculator.",
+      "Both of them can add numbers.",
+      "Think for a moment.",
+      "Which one can also send money, take a photo and play music?",
+      "And why?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which one can do more jobs?",
+       "hint": "Think about how many different jobs each one can do.",
+       "kind": "choice",
+       "options": [
+        "The calculator",
+        "The phone",
+        "Both do the same jobs"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "Why?",
+       "hint": "Think about how many different jobs each one can do.",
+       "kind": "choice",
+       "options": [
+        "It is bigger",
+        "It has more buttons",
+        "It can run many different programs"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 40.6,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 73.61,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 99.79,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Phone or calculator: which does more jobs?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The phone can do more jobs.",
+      "It can run many different programs.",
+      "A program is what makes a computer do one job.",
+      "The camera is one program.",
+      "A music player is another.",
+      "A calculator has only one program, so it does one job.",
+      "So a phone is a computer.",
+      "A computer is not only a big box on a desk.",
+      "A tablet is a computer too."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 120.97,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 121.12,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 140.86,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 149.38,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Soon, in class, you will do a baseline check on paper.",
+      "You work alone, in silence, for 18 minutes.",
+      "Think about why your teacher gives it.",
+      "Think for a moment.",
+      "What is the baseline check used for?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "What is a baseline check for?",
+       "hint": "Think about why a teacher gives a check before planning the year.",
+       "kind": "choice",
+       "options": [
+        "To show your teacher what you already know",
+        "To give you a grade for your school report",
+        "To find out who writes the fastest"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 149.86,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "What is a baseline check for?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The baseline check is not graded.",
+      "It shows your teacher what you already know, so they can plan for you.",
+      "So you have nothing to fear.",
+      "Just show what you know.",
+      "The paper has three sections.",
+      "In Section A, you sort devices, and you write a letter for each one.",
+      "The paper tells you which letters to use.",
+      "In class, your teacher gives out the papers face down.",
+      "Think about the very start of the check.",
+      "Think for a moment.",
+      "The paper is on your desk, face down.",
+      "What do you do first?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "The paper is face down: what do you do first?",
+       "hint": "Think about what you do before you begin, and who tells you when to begin.",
+       "kind": "choice",
+       "options": [
+        "Turn it over and start at once",
+        "Ask a friend what to write",
+        "Write your name and group number, then wait until your teacher says turn over"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 171.32,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 171.47,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "The paper is face down: what do you do first?"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "First, write your name and group number on the paper.",
+      "Then keep it face down, until your teacher says turn over.",
+      "In Section B, you write short answers.",
+      "In Section C, you think and write a little more.",
+      "That is the whole paper.",
+      "Work alone, read every instruction, and show what you know."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 212.93,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 213.08,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 226.04,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 236.91,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "This year you study eight chapters of Computer Science.",
+      "You find them on the contents page of your Student’s Book.",
+      "Chapter one is Introduction to Computer Science.",
+      "Computer Science is about how computers work, and what they can do.",
+      "Chapter two is Computer Systems.",
+      "You learn what a computer system is, and about different kinds of computers.",
+      "Chapter three is Computer Hardware.",
+      "Hardware is the equipment of a computer.",
+      "Chapter four is Computer Software.",
+      "Software is the set of programs that a computer runs.",
+      "Chapter five is Computer System Handling and Care.",
+      "You learn to use a computer carefully, and keep it in good condition.",
+      "Chapter six is Computer System Maintenance.",
+      "You learn how to keep a computer working well.",
+      "Chapter seven is Computer System Troubleshooting.",
+      "Troubleshooting means finding out what is wrong, so that you can fix it.",
+      "Chapter eight is Problem Solving.",
+      "Now look at the eight chapters on the screen.",
+      "Think for a moment.",
+      "Which chapter is about the programs that a computer runs?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "Which chapter is about the programs that a computer runs?",
+       "hint": "Read the eight chapter titles on the screen again.",
+       "kind": "choice",
+       "options": [
+        "Chapter one",
+        "Chapter four",
+        "Chapter seven"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 237.39,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 247.04,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 265.02,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 278.95,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 295.67,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Which chapter is about the programs a computer runs?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Chapter four, Computer Software.",
+      "Software is the set of programs that a computer runs, like the camera on a phone.",
+      "In Term One, you study chapters one to five.",
+      "In Term Two, you study chapters six to eight, and you meet algorithms and flowcharts.",
+      "We work in the computer lab when it is available, and on paper when it is not.",
+      "Now look at your own Student’s Book.",
+      "Open it at the contents page, at the front, and read the list of chapters.",
+      "Pause the video now, and look.",
+      "Then press play, and answer.",
+      "Which chapter would you like to read first?",
+      "And what question do you hope it will answer?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "The chapter you would like to read first",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s07-C5-2",
+       "prompt": "One question you hope it will answer",
+       "kind": "write",
+       "model": "Any honest question, for example: How does a computer store photos?",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 319.72,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 329.03,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        }
+       ],
+       "of": 13
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Computer Science Student’s Book Form One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Find the contents page, the list of chapters. Read the chapter titles.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: the chapter list"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Good choice.",
+      "Keep your book with you.",
+      "You will use it all year.",
+      "Next, a rule that keeps you and the computers safe.",
+      "The computer lab is the room where we use computers.",
+      "Our computer lab rule has three parts.",
+      "First, enter only with the teacher.",
+      "Computers use electricity, and the equipment must be looked after, so your teacher must be there.",
+      "Second, no eating or drinking near a computer.",
+      "Crumbs and spills can damage the keys and the screen.",
+      "Now let’s use that part of the rule.",
+      "Imagine that a friend wants to eat chips while using a computer.",
+      "Think for a moment.",
+      "What do you tell your friend?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "What do you tell your friend?",
+       "hint": "Look back at the second part of the rule.",
+       "kind": "choice",
+       "options": [
+        "Share the chips quietly",
+        "It is fine at the back of the lab",
+        "Keep food and drink away from the computers"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 368.44,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 374.52,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 385.45,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 395.91,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "A friend wants to eat chips at the computers"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Tell your friend to keep food and drink away from the computers.",
+      "Crumbs get stuck in the keys, and a spill near electricity is dangerous.",
+      "Third, report any fault, spark or burning smell at once.",
+      "These can be signs of danger.",
+      "Say the whole rule aloud, twice.",
+      "Now think about a different problem.",
+      "In the lab, you see a spark come from a socket.",
+      "Think for a moment.",
+      "What must you do?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "What must you do?",
+       "hint": "Think about the third part of the rule, and about what is safe near electricity.",
+       "kind": "choice",
+       "options": [
+        "Move away, do not touch it, and tell your teacher at once",
+        "Touch the socket to see if it is hot",
+        "Wait and see if it stops"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 418.91,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 428.84,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "A spark from a socket: what do you do?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Stay away from it, and do not touch it.",
+      "Tell your teacher at once.",
+      "A spark can mean a dangerous fault, and electricity can hurt you.",
+      "Always report a fault, a spark or a burning smell, big or small.",
+      "Here are five new words for your exercise book: baseline, computer, device, instruction and computer lab.",
+      "First, guess the Kiswahili.",
+      "Think for a moment.",
+      "Which Kiswahili word means computer?",
+      "And which means device?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Computer",
+       "context": "Two Kiswahili words",
+       "hint": "Think about what each English word means, then match it to the Kiswahili word that fits.",
+       "kind": "choice",
+       "options": [
+        "Kifaa",
+        "Kompyuta",
+        "Maelekezo"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "Device",
+       "context": "Two Kiswahili words",
+       "hint": "Think about what each English word means, then match it to the Kiswahili word that fits.",
+       "kind": "choice",
+       "options": [
+        "Kifaa",
+        "Tathmini ya awali",
+        "Maabara ya kompyuta"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 458.51,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 458.66,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 475.37,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s11",
+     "type": "talk",
+     "narration": [
+      "Baseline is tathmini ya awali.",
+      "A baseline check shows what you know before you start.",
+      "Computer is kompyuta.",
+      "Device is kifaa.",
+      "A device is a machine made for a job, such as a phone.",
+      "Instruction is maelekezo.",
+      "An instruction tells you what to do.",
+      "For example, “Open your book.”",
+      "Computer lab is maabara ya kompyuta.",
+      "Copy all five words into your exercise book."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 499.54,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 499.69,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 508.46,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 511.07,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 518.74,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 526.57,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 533.95,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "In class, you do the baseline paper.",
+      "You work alone, in silence, and you read every instruction.",
+      "Your teacher does not help you with the answers.",
+      "Remember, it is not graded, so just show what you know.",
+      "Your teacher says begin.",
+      "Now think about the clock.",
+      "Think for a moment.",
+      "The paper lasts 18 minutes.",
+      "Eight minutes have gone.",
+      "How many minutes are left?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "The paper lasts 18 minutes. Eight minutes have gone. How many minutes are left?",
+       "hint": "Take the minutes that have gone away from the 18 minutes in total.",
+       "kind": "text",
+       "a": "^\\s*(10|ten)(\\s*min(ute)?s?)?\\s*$",
+       "eg": "10 minutes: 18 − 8 = 10",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 534.43,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 555.07,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "The clock: how many minutes are left?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "So 18 − 8 = 10.",
+      "When 8 minutes have gone, your teacher tells you that 10 minutes are left.",
+      "At 15 minutes, you hear that 3 minutes are left.",
+      "Use that time to read your answers again.",
+      "Now think about the end of the paper.",
+      "Think for a moment.",
+      "At 18 minutes, your teacher says: pens down.",
+      "What do you do?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "At 18 minutes, your teacher says: pens down. What do you do?",
+       "hint": "Think about the last thing your teacher says, and what it asks of you.",
+       "kind": "choice",
+       "options": [
+        "Finish the page first, then stop",
+        "Keep writing until the teacher comes to you",
+        "Stop writing and put your pen down"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 572.3,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 572.45,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 582.98,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Pens down: what do you do?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Pens down means stop writing at once.",
+      "Put your pen down, and wait quietly.",
+      "A goal is something you want to reach.",
+      "Think about what you want to learn in Computer Science this year.",
+      "Think for a moment.",
+      "Then pause the video, and write your goal on the inside cover of your exercise book.",
+      "Press play when you are ready to answer.",
+      "What is your goal for Computer Science this year?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "My goal for Computer Science this year is…",
+       "kind": "write",
+       "model": "A goal that says what you want to learn, for example: I want to learn how M-Pesa works.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 603.9,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 604.05,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 611.75,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Your goal for Computer Science"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are some examples: how M-Pesa works, how a phone saves photos, or typing fast.",
+      "A good goal says what you want to learn.",
+      "Does yours?",
+      "Now we Evaluate.",
+      "Think about the computers around you, big or small.",
+      "Think for a moment.",
+      "Name one thing a computer does that you want to learn about this year."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "One thing a computer does that I want to learn about",
+       "kind": "write",
+       "model": "Any answer, for example: how a phone saves photos, how M-Pesa works, or how to type fast.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 635.98,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 636.13,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 647.95,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "One thing a computer does that you want to learn"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Any answer is a good answer.",
+      "For example, how a phone saves photos, how M-Pesa works, or how to type fast.",
+      "Now the big question.",
+      "Work alone, and write your answer in your exercise book too.",
+      "A good answer has two points: what you already know about computers, and how you will learn Computer Science.",
+      "What do you already know about computers, and how will you learn Computer Science this year?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "What do you already know about computers?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C13-2",
+       "prompt": "How will you learn Computer Science this year?",
+       "kind": "write",
+       "model": "A phone is a computer too, and it runs many different programs. I will learn Computer Science through eight chapters, in the computer lab when it is available, and on paper when it is not.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 664.22,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 664.37,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "The big question: what you know and how you learn"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Compare your answer with this.",
+      "A phone is a computer too, and it runs many different programs.",
+      "You learn Computer Science through eight chapters, in the computer lab when it is available, and on paper when it is not.",
+      "Missing a point?",
+      "Add it now.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "1. Which sentence is true?",
+       "kind": "choice",
+       "options": [
+        "Only a big box on a desk is a computer",
+        "A phone is a computer too",
+        "A calculator can do more jobs than a phone"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C14-2",
+       "prompt": "2. About the baseline check",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "You do it alone, and it is not graded",
+        "You do it with a partner, and it is graded",
+        "You do it in the lab, and it is graded"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C14-3",
+       "prompt": "3. How many chapters does Form One Computer Science have?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Ten",
+        "Eight"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C14-4",
+       "prompt": "4. Which is part of the computer lab rule?",
+       "kind": "choice",
+       "options": [
+        "Eat lunch at your computer",
+        "Enter only with the teacher",
+        "Go in before the teacher arrives"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C14-5",
+       "prompt": "5. One question you hope Computer Science will answer",
+       "kind": "write",
+       "model": "Any honest question, for example: How does a phone save photos?",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 695.59,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Question one: a phone is a computer too, because it runs many different programs.",
+      "Question two: you do the baseline paper alone, and it is not graded.",
+      "Question three:",
+      "Form One Computer Science has eight chapters.",
+      "Question four: you enter the computer lab only with the teacher.",
+      "Question five: any honest question is a good one.",
+      "Well done.",
+      "Here are your next steps.",
+      "In class, you do the baseline paper.",
+      "It shows your teacher what you already know.",
+      "In the computer lab, you follow the computer lab rule.",
+      "It keeps you and the computers safe.",
+      "And all year, you work on your goal.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 725.61,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 753.37,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 757.38,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 765.01,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 771.72,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        }
+       ],
+       "of": 13
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

@@ -1,0 +1,1436 @@
+{
+ "format": 1,
+ "code": "physics-L001",
+ "legacyId": "Physics L001",
+ "title": "What is Physics?",
+ "subject": "Physics",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Matter, energy, and natural and man-made phenomena.",
+ "start": {
+  "kicker": "Form One Physics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Matter, energy, and natural and man-made phenomena. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Physics Student’s Book.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 973.66
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Physics.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is Physics, and what does it explain around us?",
+      "You will need your exercise book, a pencil and your Physics Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think, sort, read, learn and practise, and then take a short exit ticket.",
+      "By the end, you will know what Physics is, and what matter and energy are.",
+      "You will sort events into two groups, and explain a flash of lightning over Lake Victoria.",
+      "Now we Engage.",
+      "Picture a storm over Lake Victoria, at night.",
+      "The sky suddenly goes white with a flash.",
+      "A few seconds later, you hear a loud boom.",
+      "Now picture a ripe mango, falling from a tree into a basket.",
+      "Lightning, and a falling mango.",
+      "Look at the question on your screen.",
+      "Think for a moment.",
+      "What do lightning and a falling mango have in common?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What do these two have in common?",
+       "hint": "Ask yourself: does a person have to do anything to make either one happen?",
+       "kind": "choice",
+       "options": [
+        "They are events in nature that happen by themselves",
+        "People make each of them happen",
+        "They each make a loud noise"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 24.08,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 37.41,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 49.19,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Lightning and a falling mango"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Here are the two events.",
+      "Both are events in nature.",
+      "We can see them, and each one has a cause.",
+      "Nobody has to make them happen.",
+      "They happen by themselves.",
+      "Now a sentence frame, to help you give a reason.",
+      "A phenomenon is an event that we can observe.",
+      "A natural phenomenon happens without people.",
+      "For example: rain is a natural phenomenon, because no person makes it fall.",
+      "Now say the example aloud, twice.",
+      "Is lightning natural, or man-made?",
+      "Choose the best reason."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Choose the best reason.",
+       "context": "Is lightning natural or man-made?",
+       "hint": "Ask yourself: does any person or machine cause it?",
+       "kind": "choice",
+       "options": [
+        "Man-made, because it is very bright",
+        "Man-made, because it makes a loud noise",
+        "Natural, because no person makes it happen"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 82.17,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 82.32,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 97.3,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Is lightning natural or man-made?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Lightning is natural.",
+      "No person makes it.",
+      "It happens in the clouds, by itself.",
+      "Now we Explore.",
+      "Here are ten events, and you will sort them into two groups.",
+      "Natural means that it happens without people.",
+      "Man-made means that something people built causes it.",
+      "The ten events are: a rainbow after rain, rain falling, the sunrise over Kilimanjaro, a mango falling, waves on Lake Victoria, a boda boda moving, a radio playing, a bulb lighting, a mobile phone ringing, and wind turning a windmill.",
+      "Put the windmill on the line between the two groups, and say why.",
+      "Pause the video now, and sort the events in your exercise book.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Not counting the windmill, how many of the nine events are natural?",
+      "And which one of the three choices is man-made?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Leave out the windmill. A rainbow after rain, rain falling, the sunrise over Kilimanjaro, a mango falling, waves on Lake Victoria, a boda boda moving, a radio playing, a bulb lighting, a mobile phone ringing. How many of these nine events are natural?",
+       "hint": "Go through the events one by one, and ask: does it happen without people?",
+       "kind": "text",
+       "a": "\\b(5|five)\\b",
+       "eg": "5 (the rainbow, the rain, the sunrise, the mango and the waves)",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Which one of these is man-made?",
+       "hint": "Go through the events one by one, and ask: does it happen without people?",
+       "kind": "choice",
+       "options": [
+        "Sunrise over Kilimanjaro",
+        "Waves on Lake Victoria",
+        "A mobile phone ringing"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 128.54,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 128.69,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 135.31,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Sort the ten events"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "Five are natural: the rainbow, the rain, the sunrise, the mango and the waves.",
+      "Four are man-made: the boda boda, the radio, the bulb and the mobile phone.",
+      "People built them.",
+      "The windmill goes on the line.",
+      "The wind is natural, but people built the windmill, and it uses the wind.",
+      "Under the video there are links to photos of lightning and rainbows, and to a page about Physics."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 186.85,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 187.0,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 194.14,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 204.57,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 213.13,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "First, let us see what your own textbook says.",
+      "Open your Physics Student’s Book at page 1, in Chapter One.",
+      "Read the part called Concept of Physics, on pages 1 and 2, and look at Figure 1.1.",
+      "Look for what the word physics means in Greek, which natural phenomena the figure shows, and what a person who studies physics is called.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages 1 and 2, then answer the questions on your screen."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "The word physics comes from the Greek word Physikos. What does Physikos mean?",
+       "hint": "Look again at the part called Concept of Physics, on pages 1 and 2, and at the pictures in Figure 1.1.",
+       "kind": "choice",
+       "options": [
+        "Study",
+        "Nature",
+        "Energy"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Which of these natural phenomena does Figure 1.1 show?",
+       "hint": "Look again at the part called Concept of Physics, on pages 1 and 2, and at the pictures in Figure 1.1.",
+       "kind": "choice",
+       "options": [
+        "Lightning",
+        "Waves on a lake",
+        "A volcanic eruption"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "A person who studies physics is called a …",
+       "hint": "Look again at the part called Concept of Physics, on pages 1 and 2, and at the pictures in Figure 1.1.",
+       "kind": "text",
+       "a": "physicist",
+       "eg": "a physicist",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 220.2,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Physics Student’s Book Form One",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below.",
+       "look": "Read the part called Concept of Physics, on pages 1 and 2, and look at Figure 1.1. Look for what the word physics means in Greek, which natural phenomena the figure shows, and what a person who studies physics is called.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what does your book say?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The word physics comes from the Greek word Physikos, which means nature.",
+      "Figure 1.1 shows four natural phenomena: an eclipse, the sunrise and sunset, a rainbow, and a volcanic eruption.",
+      "And a person who studies physics is called a physicist.",
+      "Physics is the branch of science that deals with matter and energy, and how they interact.",
+      "A branch of science is one part of science.",
+      "First, matter.",
+      "Matter is anything that has mass and takes up space.",
+      "Mass means how much matter something has.",
+      "A stone is matter.",
+      "So is the air inside a balloon.",
+      "Second, energy.",
+      "Energy is the ability to do work.",
+      "A falling mango has energy.",
+      "So does a flash of lightning.",
+      "Your turn.",
+      "First, which one is matter?",
+      "Then, which one is energy?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Which of these is matter?",
+       "hint": "Ask yourself: does it have mass and take up space? Look at the Matter and Energy boxes again.",
+       "kind": "choice",
+       "options": [
+        "The light from a bulb",
+        "A coconut",
+        "The sound of a radio"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Which of these is energy?",
+       "hint": "Ask yourself: does it have mass and take up space? Look at the Matter and Energy boxes again.",
+       "kind": "choice",
+       "options": [
+        "Heat from a charcoal stove",
+        "A stone",
+        "Water in a bucket"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 257.3,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 275.46,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 285.11,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 300.41,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Matter and energy"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Matter has mass and takes up space.",
+      "A coconut is matter, and so is air in a tyre.",
+      "You cannot hold energy in your hand, but it can do work.",
+      "Heat, light and electricity are energy.",
+      "Now, phenomena.",
+      "A phenomenon is an event that we can observe and explain.",
+      "Many events are phenomena.",
+      "Natural phenomena happen without people.",
+      "Man-made phenomena are caused by devices that people make.",
+      "Now see if you can tell them apart.",
+      "Think for a moment.",
+      "Which of these is a man-made phenomenon?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Which of these is a man-made phenomenon?",
+       "hint": "Ask yourself: is it caused by a device that people made?",
+       "kind": "choice",
+       "options": [
+        "An electric fan turning",
+        "An eclipse of the Sun",
+        "A volcano erupting"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 315.35,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 332.81,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Natural or man-made?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "An electric fan is man-made.",
+      "People built it, and they switch it on.",
+      "Here are more examples.",
+      "Rain falling is natural.",
+      "A radio playing is man-made.",
+      "Lightning is natural.",
+      "A boda boda moving is man-made.",
+      "Waves on Lake Victoria are natural.",
+      "A bulb lighting is man-made.",
+      "Now a worked example.",
+      "A race is about to start at Benjamin Mkapa Stadium, in Dar es Salaam.",
+      "A learner sits in the top seats.",
+      "An official fires a starter pistol.",
+      "A person fires it, so it is man-made.",
+      "The matter is the gunpowder and the air.",
+      "When the gunpowder burns, chemical energy changes into light, sound and heat.",
+      "Light travels about 300,000 kilometres in one second.",
+      "Now think about the sound.",
+      "Think for a moment.",
+      "Sound travels about 340 metres in one second.",
+      "The learner in the top seats sees the flash and hears the bang.",
+      "Which does the learner notice first?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Light travels about 300,000 kilometres in one second. Sound travels about 340 metres in one second. A starter pistol fires. Which does the learner in the top seats notice first?",
+       "hint": "Compare how far light and sound travel in one second.",
+       "kind": "choice",
+       "options": [
+        "The bang",
+        "The flash",
+        "They arrive at the same moment"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 361.95,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 368.87,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 375.14,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 381.08,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 386.94,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 409.56,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Light and sound at the stadium"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "The learner sees the flash first.",
+      "Light is much faster than sound, so the flash arrives almost at once, and the bang comes later.",
+      "This is how Physics explains an event.",
+      "It observes the event, it measures it, and it explains the cause.",
+      "Here are six new words, with their Kiswahili meaning.",
+      "Say each one two times.",
+      "Physics is Fizikia.",
+      "Say it twice.",
+      "Matter is Maada.",
+      "Say it twice.",
+      "Energy is Nishati.",
+      "Say it twice.",
+      "Phenomenon is Tukio.",
+      "Say it twice.",
+      "Natural is Asilia.",
+      "Say it twice.",
+      "Man-made is Uliotengenezwa na binadamu.",
+      "Say it twice.",
+      "Now a quick check.",
+      "The question is on your screen.",
+      "Think for a moment.",
+      "Wind is turning a windmill.",
+      "Is this natural, man-made, or both?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Is this natural, man-made, or both?",
+       "hint": "Ask yourself which part is made by people, and which part is not.",
+       "kind": "choice",
+       "options": [
+        "Natural",
+        "Man-made",
+        "Part natural, part man-made"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 442.46,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 442.61,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 460.66,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 466.63,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 476.85,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 485.39,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 496.68,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 505.43,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 514.16,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 525.95,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wind turning a windmill"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is both.",
+      "The wind is natural, but people built the windmill.",
+      "Now spot the mistake.",
+      "Read the statement on your screen.",
+      "Is it right?",
+      "Think for a moment.",
+      "Natural phenomena, like lightning, cannot be explained by science.",
+      "True or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Natural phenomena like lightning cannot be explained by science.",
+       "hint": "Ask yourself: can we observe, measure and find the cause of a natural event?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 543.5,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 543.65,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 549.14,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "True or false: explaining lightning"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Physics explains natural events.",
+      "Lightning is electric energy moving between a cloud and the ground.",
+      "A rainbow is sunlight, split by raindrops.",
+      "Now an exam-style question, worth 4 marks.",
+      "Write your answer in your exercise book.",
+      "Then answer on the screen.",
+      "For part a, define Physics.",
+      "For part b, give two examples each of natural and man-made phenomena."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "(a) Define Physics.",
+       "context": "Exam style: 4 marks",
+       "hint": "For part (a), say what Physics deals with. For part (b), natural events happen without people.",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*matter)(?=[\\s\\S]*energ)[\\s\\S]*$",
+       "eg": "Physics is the branch of science that deals with matter and energy and how they interact.",
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "(b) Which answer gives two natural and two man-made phenomena?",
+       "hint": "For part (a), say what Physics deals with. For part (b), natural events happen without people.",
+       "kind": "choice",
+       "options": [
+        "Natural: a radio playing, rain. Man-made: lightning, a car moving",
+        "Natural: rain, lightning. Man-made: a car moving, a radio playing",
+        "Natural: a car moving, wind. Man-made: a bulb lighting, rain"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 566.73,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 566.88,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 581.56,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exam style: 4 marks"
+    },
+    {
+     "id": "s12",
+     "type": "talk",
+     "narration": [
+      "For part a, Physics is the study of matter and energy, and how they interact.",
+      "For part b, natural examples are rain and lightning.",
+      "Man-made examples are a car moving, and a radio playing.",
+      "Your own examples are right too, if they follow the same rule."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 600.62,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 600.77,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 621.35,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "Round one.",
+      "Look at the six events on your screen.",
+      "For each one, write N for natural, or M for man-made, and give a reason.",
+      "Pause the video now, and write your answers in your exercise book.",
+      "Then press play, and answer on the screen.",
+      "Your turn.",
+      "For each of the six events, choose natural or man-made."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "(1) Charging a phone",
+       "context": "Round 1: natural or man-made?",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Natural: no person causes it",
+        "Man-made: a device that people made causes it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "(2) A rainbow",
+       "context": "Round 1: natural or man-made?",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Natural: no person causes it",
+        "Man-made: a device that people made causes it"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "(3) Wind",
+       "context": "Round 1: natural or man-made?",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Man-made: a device that people made causes it",
+        "Natural: no person causes it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-4",
+       "prompt": "(4) A radio playing",
+       "context": "Round 1: natural or man-made?",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Natural: no person causes it",
+        "Man-made: a device that people made causes it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-5",
+       "prompt": "(5) A coconut falling from a tree",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Man-made: a device that people made causes it",
+        "Natural: no person causes it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-6",
+       "prompt": "(6) A bulb lighting",
+       "context": "Round 1: natural or man-made?",
+       "hint": "For each one, ask: does it happen without people, or is a device that people made causing it?",
+       "kind": "choice",
+       "options": [
+        "Man-made: a device that people made causes it",
+        "Natural: no person causes it"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 621.68,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 1: natural or man-made?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "These three are natural: the rainbow, the wind, and the falling coconut.",
+      "No person causes them.",
+      "These three are man-made: charging a phone, the radio, and the bulb.",
+      "They are devices that people made, and switch on.",
+      "Round two.",
+      "Think about your own home or village.",
+      "Write two natural phenomena, and two man-made phenomena.",
+      "For each one, name the energy.",
+      "Pause the video now, and write them in your exercise book.",
+      "Then press play, and answer.",
+      "Now write one natural phenomenon, and one man-made phenomenon, from your home or village.",
+      "Name the energy in each."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "One natural phenomenon from your home or village, and its energy",
+       "kind": "write",
+       "model": "For example: rain falling (the energy of falling water), or wind blowing (the energy of moving air).",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "One man-made phenomenon from your home or village, and its energy",
+       "kind": "write",
+       "model": "For example: a grain mill working (electric energy changes to movement), or a charcoal stove cooking (chemical energy changes to heat).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 652.76,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 652.91,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 669.84,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 2: examples from your own home or village"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are some examples.",
+      "Rain falling is natural, and it has the energy of falling water.",
+      "A grain mill working is man-made.",
+      "It changes electric energy into movement.",
+      "Now the most important question: the Ultimate Assessment Question.",
+      "Work on your own, and show every step in your exercise book.",
+      "These codes show what a good answer needs.",
+      "A tick means that everything is correct.",
+      "The code S means that a step is missing.",
+      "The code R means go back and review that part of the lesson.",
+      "Read the question on your screen.",
+      "It has four parts.",
+      "A fisherman on Lake Victoria sees a flash of lightning, and hears the thunder 4 seconds later.",
+      "For part a, is this natural or man-made?",
+      "Give a reason.",
+      "For part b, name the matter and the energy involved.",
+      "For part c, explain why he sees the flash before he hears the thunder.",
+      "For part d, explain in two sentences how a physicist would observe, measure and explain this lightning and thunder."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "(a) Is this a natural or man-made phenomenon? Give a reason.",
+       "kind": "choice",
+       "options": [
+        "Man-made, because a person is watching it",
+        "Man-made, because it is very loud",
+        "Natural, because no person caused it"
+       ],
+       "a": 2,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "(b) Name the matter and the energy involved.",
+       "kind": "write",
+       "model": "Matter: the cloud, the air and the drops of water. Energy: electric energy in the cloud, which changes into light and sound (and some heat).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "(c) Why does the fisherman see the flash before he hears the thunder?",
+       "kind": "choice",
+       "options": [
+        "Sound travels much faster than light",
+        "Light travels much faster than sound",
+        "The flash is brighter than the thunder is loud"
+       ],
+       "a": 1,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-4",
+       "prompt": "(d) In two sentences, explain how a physicist would observe, measure and explain this lightning and thunder.",
+       "kind": "write",
+       "model": "The physicist observes the flash and hears the thunder. The physicist measures the 4-second gap with a watch. Then the physicist explains the delay: light travels much faster than sound.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 698.29,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 698.44,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 711.78,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question (UAQ): lightning over Lake Victoria"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let us check your answer, part by part.",
+      "For part a, it is natural, because no person caused it.",
+      "For part b, the matter is the cloud, the air, and the drops of water.",
+      "The energy is electric energy in the cloud.",
+      "It changes into light and sound, and some heat.",
+      "For part c, light travels much faster than sound.",
+      "So the flash reaches the fisherman almost at once, and the thunder comes about 4 seconds later.",
+      "For part d, a physicist observes the flash, and hears the thunder.",
+      "The physicist measures the 4-second gap with a watch.",
+      "Then the physicist explains the delay: light is much faster than sound.",
+      "Now mark your own answer, in a different colour.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ everything is correct",
+        "S a step is missing",
+        "R go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 770.5,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 770.55,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 773.86,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 779.23,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 793.37,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 804.74,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do it on your own, without looking at your notes.",
+      "One: define Physics.",
+      "Two: what is matter?",
+      "Three: a maize mill in Moshi is grinding maize.",
+      "Is this natural or man-made?",
+      "Give a reason.",
+      "Four: dew forms on grass at dawn in Iringa.",
+      "Is this natural or man-made?",
+      "Name the matter involved.",
+      "Five: at the Mwanza fish market, a puddle of water on the floor dries in the sun.",
+      "Use the words matter and energy to explain what happens, and say whether it is natural or man-made."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. What is Physics?",
+       "kind": "choice",
+       "options": [
+        "The study of living things and their environment",
+        "The branch of science that deals with matter and energy and how they interact",
+        "The study of rocks, soil and minerals"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. What is matter?",
+       "kind": "choice",
+       "options": [
+        "The ability to do work",
+        "Anything that we can see",
+        "Anything that has mass and takes up space"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. A maize mill in Moshi is grinding maize. Natural or man-made? Give a reason.",
+       "kind": "choice",
+       "options": [
+        "Man-made: a machine that people built and switch on does it",
+        "Natural: no person is needed",
+        "Natural: maize grows by itself"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. Dew forms on grass at dawn in Iringa. Is this natural or man-made?",
+       "kind": "choice",
+       "options": [
+        "Man-made: people put water on the grass",
+        "Natural: no person causes it",
+        "Man-made: a machine makes it"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "4. Name the matter involved.",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "water|vapou?r|moisture",
+       "eg": "Water (from the water vapour in the air)",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-6",
+       "prompt": "5. At the Mwanza fish market, a puddle of water on the floor dries in the sun. Use the words matter and energy to explain what happens, and say whether it is natural or man-made.",
+       "kind": "write",
+       "model": "The water (matter) takes in heat energy from the sun and changes to water vapour. It is natural, because no person makes it dry.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 827.61,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 831.82,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "Physics is the branch of science that deals with matter and energy, and how they interact.",
+      "Two: matter is anything that has mass and takes up space.",
+      "Three: man-made.",
+      "A machine that people built, and switch on, is grinding the maize.",
+      "Four: natural.",
+      "No person causes dew.",
+      "The matter is water, from the water vapour in the air.",
+      "Five: the water, which is matter, takes in heat energy from the sun, and changes to water vapour.",
+      "It is natural, because no person makes it dry.",
+      "Questions three, four and five have 2 marks each, and the others have 1.",
+      "With seven or eight marks, you are ready for the next lesson.",
+      "With four to six, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, read Chapter One of your Student’s Book again, the part about the meaning of Physics.",
+      "Then list three phenomena at home, and write N or M beside each.",
+      "Last of all, our guiding question.",
+      "What is Physics, and what does it explain around us?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "My answer",
+       "context": "What is Physics, and what does it explain?",
+       "kind": "write",
+       "model": "Physics is the branch of science that deals with matter and energy and how they interact. It helps us understand natural and man-made events around us, such as lightning, rain, a radio and a boda boda, by observing, measuring and explaining their causes.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 877.93,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 940.21,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What is Physics, and what does it explain?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Physics studies matter and energy, and how they interact.",
+      "It helps us understand natural and man-made events.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 959.93,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photos: Lightning",
+   "url": "https://commons.wikimedia.org/wiki/Category:Lightning",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photos: Rainbows",
+   "url": "https://commons.wikimedia.org/wiki/Category:Rainbows",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Physics",
+   "url": "https://en.wikipedia.org/wiki/Physics",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,1421 @@
+{
+ "format": 1,
+ "code": "physics-L005",
+ "legacyId": "Physics L005",
+ "title": "Field trip report-back: applications of Physics",
+ "subject": "Physics",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "Reporting back on a field trip: the devices you saw, the energy they change, their branch of Physics, and how to write a short field trip report.",
+ "start": {
+  "kicker": "Form One Physics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Reporting back on a field trip: the devices you saw, the energy they change, their branch of Physics, and how to write a short field trip report. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil, your notes from the field trip (or think of a place you know, such as a garage or a maize mill) and your Form One Physics Student’s Book, to read pages 6 to 11. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 825.53
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Physics.",
+      "I will guide you through this lesson.",
+      "Today we report back on our field trip.",
+      "What did our field trip teach us about Physics in real life?",
+      "You need your exercise book, a pencil, and your notes from the trip.",
+      "If you have no notes, think of a place you know, such as a garage or a maize mill.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you plan a poster, learn how to write a field trip report, and write one.",
+      "By the end, you will know what a field trip report includes, and how devices change energy.",
+      "You will also write a short report of your own.",
+      "Now we Engage.",
+      "Here are a satellite dish, and a phone.",
+      "Perhaps you have seen devices like these.",
+      "Think for a moment.",
+      "What do a satellite dish and a phone need, to work?",
+      "Write what you think."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Write what a satellite dish and a phone need",
+       "kind": "write",
+       "model": "A phone needs electricity, from its battery, and signals, which travel as waves. A satellite dish catches signals, and the equipment joined to it needs electricity.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 30.94,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 47.2,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 58.33,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What do these devices need to work?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A phone needs electricity, from its battery, and signals, which travel as waves.",
+      "A satellite dish catches signals, and the equipment joined to it needs electricity.",
+      "These are applications of Physics.",
+      "Here is a sentence frame for your report.",
+      "At blank, we saw blank, which uses blank; this is the branch of blank.",
+      "Say the frame aloud, twice.",
+      "Now a quick check.",
+      "A radio plays the news in a village shop.",
+      "Think for a moment.",
+      "Choose the best answer.",
+      "What does the radio need, to work?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "A radio plays the news in a village shop. What does it need to work?",
+       "hint": "Think about what makes a radio work, and how the news reaches it from far away.",
+       "kind": "choice",
+       "options": [
+        "Petrol, and a radio signal",
+        "Electricity or batteries, and a radio signal",
+        "Electricity or batteries, and no signal",
+        "A radio signal only"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 78.31,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 78.46,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 93.75,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A radio in a village shop"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "A radio needs electricity, or batteries, and a radio signal that carries the news.",
+      "Now we Explore.",
+      "Turn your field trip notes into a poster.",
+      "It has five parts.",
+      "One: the place.",
+      "Two: three devices, with a sketch of each.",
+      "Three: what each device does.",
+      "Four: the energy that it uses.",
+      "Five: its branch of Physics.",
+      "For example, in a garage: the jack lifts cars.",
+      "It uses pressure in oil, so its branch is mechanics.",
+      "Pause the video now, and plan your poster in your exercise book.",
+      "Take about five minutes.",
+      "Then press play.",
+      "Choose one device from your poster.",
+      "Write what it does, its energy, and its branch of Physics."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "A device on your poster",
+       "context": "Poster: one device from your trip",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "What it does",
+       "context": "Poster: one device from your trip",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "The energy that it uses",
+       "context": "Poster: one device from your trip",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Its branch of Physics",
+       "context": "Poster: one device from your trip",
+       "kind": "write",
+       "model": "For example: a jack; it lifts cars; the mechanic’s push on the handle; mechanics (pressure in oil).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 125.81,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 125.96,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 133.25,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 141.1,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 143.82,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 149.05,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 152.33,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 155.85,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Poster: one device from your trip"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "A strong poster shows what each device does, its energy, and its branch.",
+      "Under the video are links to photos of hydraulic presses, and a page about them.",
+      "Now here is a short reading.",
+      "A hydraulic press uses a liquid in two connected cylinders of different sizes.",
+      "A small force on the small piston makes a large force on the large piston, because the pressure is passed on through the liquid.",
+      "Presses are used to make car parts, squeeze oil from seeds, and pack cotton bales.",
+      "You will study this in Term Two.",
+      "Think for a moment.",
+      "Choose the best answer for each part on your screen."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "A small force on the small piston makes a large force on the large piston. Why?",
+       "hint": "Listen again to the reading. It tells what the liquid does, and what presses are used for.",
+       "kind": "choice",
+       "options": [
+        "The liquid gets hot and pushes harder",
+        "The large piston is made of heavier metal",
+        "The pressure is passed on through the liquid"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Which of these is a use of a hydraulic press?",
+       "hint": "Listen again to the reading. It tells what the liquid does, and what presses are used for.",
+       "kind": "choice",
+       "options": [
+        "Squeezing oil out of seeds",
+        "Measuring a fever",
+        "Sending the news by radio"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 185.54,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 192.62,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The hydraulic press"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The liquid passes the pressure on, so a small force becomes a large force.",
+      "That is how a garage jack lifts a car.",
+      "Now read your Student’s Book, pages six to eleven.",
+      "Look at In hospital on page seven, Sources of energy on page eight, and Communication on page nine.",
+      "Notice the devices that the book names.",
+      "Pause the video now, and read.",
+      "Then press play.",
+      "Your turn.",
+      "Read pages six to eleven, then answer on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Page 7, In hospital: which machines does the book name for finding out what is wrong with a patient?",
+       "hint": "Read the part named in each question again. Each answer is written on that page.",
+       "kind": "choice",
+       "options": [
+        "Syringes and drip bottles",
+        "X-ray and ultrasound machines",
+        "Pulleys and water pumps"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Page 8, Sources of energy: which of these does the book name as sources of electrical energy?",
+       "hint": "Read the part named in each question again. Each answer is written on that page.",
+       "kind": "choice",
+       "options": [
+        "Batteries, generators and solar cells",
+        "Hammers, hinges and crowbars",
+        "Cranes, sawmills and spanners"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "Page 9, Communication: name one communication device that the book lists",
+       "hint": "Read the part named in each question again. Each answer is written on that page.",
+       "kind": "text",
+       "a": "radio|mast|telephone|phone|satellite|dish|antenna|modem|fax|computer",
+       "eg": "A radio mast, a telephone, a satellite dish, an antenna or a modem",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 235.02,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Physics Student’s Book Form One",
+       "where": "Open your textbook at pages 6–11. Read them, then answer below.",
+       "look": "Read the part called Contribution of Physics to the development of modern society, on pages 6 to 11. Look at In hospital on page 7, Sources of energy on page 8 and Communication on page 9. Notice the devices and machines that the book names.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what do pages 6 to 11 say?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The book names X-ray and ultrasound machines for hospitals, batteries, generators and solar cells for energy, and radio masts, telephones and satellite dishes for communication.",
+      "Add one or two of them to your poster.",
+      "Now we Explain.",
+      "A field trip report has six parts.",
+      "Write the six headings in your book.",
+      "One: the title.",
+      "Two: the place and the date.",
+      "Three: the purpose.",
+      "Why did we go?",
+      "Four: what we observed.",
+      "These are the devices we saw, and what each one does.",
+      "Five: what we learned.",
+      "This is the Physics: the energy, the force, and the branch.",
+      "Six: the conclusion.",
+      "This says what the trip taught us.",
+      "Now an important idea.",
+      "Devices change energy from one form to another, and some energy is always wasted.",
+      "A radio takes in electrical energy.",
+      "It changes it into sound energy.",
+      "A maize mill is similar.",
+      "Its motor changes electrical energy into kinetic energy, which is movement energy.",
+      "But some energy is wasted, as heat.",
+      "The mill also gets warm and noisy.",
+      "So some energy is always wasted, as heat and sound.",
+      "A motor uses electricity, so the maize mill belongs to electricity and magnetism.",
+      "Radio signals are waves, so a radio also belongs to waves and sound.",
+      "Now you try.",
+      "Think for a moment.",
+      "An electric fan turns on.",
+      "Choose the energy change, and choose the branch of Physics."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "An electric fan turns on. Which energy change happens?",
+       "hint": "Look back at the radio and the maize mill. What goes in, and what comes out? Which branch does a motor belong to?",
+       "kind": "choice",
+       "options": [
+        "Kinetic energy into electrical energy",
+        "Electrical energy into kinetic energy",
+        "Heat energy into sound energy"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "The fan’s motor belongs to the branch of ...",
+       "hint": "Look back at the radio and the maize mill. What goes in, and what comes out? Which branch does a motor belong to?",
+       "kind": "choice",
+       "options": [
+        "Waves and sound",
+        "Light",
+        "Electricity and magnetism",
+        "Heat"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 273.74,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 288.83,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 297.25,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 299.36,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 303.14,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 307.58,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 314.59,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 322.54,
+         "src": "shots/s8_6.webp",
+         "n": 8
+        },
+        {
+         "t": 328.01,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 337.5,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 341.1,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 353.38,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "An electric fan: energy and branch"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The fan’s motor changes electrical energy into kinetic energy, and it belongs to electricity and magnetism.",
+      "Now the clinical thermometer.",
+      "A nurse uses it to measure body temperature.",
+      "Inside a thin glass tube there is a liquid, such as mercury or alcohol.",
+      "When the thermometer gets hotter, the liquid expands.",
+      "It rises up the scale.",
+      "Normal body temperature is thirty-seven degrees.",
+      "This belongs to the branch of heat.",
+      "Now think about a thermometer on a classroom wall.",
+      "Think for a moment.",
+      "At dawn, the classroom gets cooler.",
+      "What happens to the liquid inside the wall thermometer?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "At dawn the classroom gets cooler. What happens to the liquid inside the wall thermometer?",
+       "hint": "Remember what the liquid did when it got hotter. Now the room is doing the opposite, so the liquid does the opposite too.",
+       "kind": "choice",
+       "options": [
+        "It expands and rises up the scale",
+        "It shrinks and falls down the scale",
+        "It stays at the same place",
+        "It turns into a gas and escapes"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 392.11,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 400.14,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 411.55,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 416.26,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A thermometer on a classroom wall"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "A wall thermometer also has a liquid.",
+      "When the room gets cooler, the liquid shrinks and falls.",
+      "Now five new words.",
+      "Report, in Kiswahili, ripoti.",
+      "A report is a written or spoken account of what happened.",
+      "Findings, matokeo.",
+      "Findings are what we found out.",
+      "Present, wasilisha.",
+      "To present is to show and explain to others.",
+      "Application, matumizi.",
+      "An application is a practical use of an idea.",
+      "Community, jamii.",
+      "A community is the people living in one area.",
+      "Think for a moment.",
+      "Choose the meaning of each word on your screen."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "A report is ...",
+       "context": "What do the new words mean?",
+       "hint": "Listen again to each word and its meaning. The Kiswahili word may help you.",
+       "kind": "choice",
+       "options": [
+        "a list of devices",
+        "a written or spoken account of what happened",
+        "a drawing of a machine"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-2",
+       "prompt": "Findings are ...",
+       "context": "What do the new words mean?",
+       "hint": "Listen again to each word and its meaning. The Kiswahili word may help you.",
+       "kind": "choice",
+       "options": [
+        "what we found out",
+        "the places we visited",
+        "the tools we carried"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-3",
+       "prompt": "To present is to ...",
+       "context": "What do the new words mean?",
+       "hint": "Listen again to each word and its meaning. The Kiswahili word may help you.",
+       "kind": "choice",
+       "options": [
+        "copy from a book",
+        "keep a secret",
+        "show and explain to others"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-4",
+       "prompt": "An application is ...",
+       "context": "What do the new words mean?",
+       "hint": "Listen again to each word and its meaning. The Kiswahili word may help you.",
+       "kind": "choice",
+       "options": [
+        "a form to fill in",
+        "a practical use of an idea",
+        "a sentence frame"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 441.44,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 448.97,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 451.69,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 459.64,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 464.62,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 470.84,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 477.49,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What do the new words mean?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Use these words in your own report today.",
+      "Now think back to the six parts of a report.",
+      "Think for a moment.",
+      "Read each sentence on your screen, and choose the part of the report that it belongs to."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "A learner writes: We went to find out how Physics is used in our town. Which part of the report is this?",
+       "hint": "Think about the six parts, in order. What is each part for?",
+       "kind": "choice",
+       "options": [
+        "Title",
+        "Purpose",
+        "Conclusion",
+        "Place and date"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "A learner writes: We saw a jack and a welder. The jack lifts cars, and the welder joins metal. Which part is this?",
+       "hint": "Think about the six parts, in order. What is each part for?",
+       "kind": "choice",
+       "options": [
+        "What we learned",
+        "Purpose",
+        "Title",
+        "What we observed"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 493.42,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 497.5,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which part of the report?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "A good report gives the place, the date, the devices and their uses, the Physics, and a conclusion.",
+      "Devices and uses go under what we observed.",
+      "Now spot the mistake.",
+      "Read the statement on the slide.",
+      "Think for a moment.",
+      "Is the statement true or false?",
+      "And where does most of the wasted energy go?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "All the energy in a machine becomes useful work. True or false?",
+       "hint": "Think about a motor that has been running for an hour. What do you notice when you touch it, and when you listen?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Most of the energy that is wasted goes into ...",
+       "hint": "Think about a motor that has been running for an hour. What do you notice when you touch it, and when you listen?",
+       "kind": "choice",
+       "options": [
+        "light and colour",
+        "weight and size",
+        "heat and sound",
+        "water and air"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 512.46,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 512.61,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 523.73,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Spot the mistake: energy in machines"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Some energy is always wasted, mostly as heat and sound.",
+      "Now an exam question, worth four marks.",
+      "Explain two importances of Physics to the community, with examples.",
+      "Think for a moment.",
+      "Which answer would get four marks?",
+      "Choose on your screen."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Explain two importances of Physics to the community, with examples. Which answer would get four marks?",
+       "hint": "Look for an answer with two different importances, and an example from Physics for each.",
+       "kind": "choice",
+       "options": [
+        "Health: X-rays help doctors to find illness. Health: thermometers show a fever.",
+        "Health: hospitals are big buildings. Transport: roads are long and straight.",
+        "Health: X-rays and thermometers help doctors to find illness. Transport: vehicles use force and energy to move.",
+        "Health: Physics is useful. Transport: Physics is also useful."
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 540.65,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 540.8,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 547.98,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exam style: two importances of Physics"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A good answer gives two different importances, each with an example.",
+      "For example: health, with X-rays and thermometers.",
+      "And transport, with vehicles that use force and energy.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Give a one-minute talk on two devices from your poster: the place, what each does, and the Physics.",
+      "Pause the video now, and give your talk aloud.",
+      "Then press play.",
+      "Now a quick question.",
+      "At a garage, a welding machine joins two pieces of metal.",
+      "Think for a moment.",
+      "Choose the energy that the welding machine uses, and what it changes that energy into."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "At a garage, a welding machine joins two pieces of metal. Which energy does it use?",
+       "hint": "A welding machine is plugged in. Think about what it must do to the metal before two pieces can join.",
+       "kind": "choice",
+       "options": [
+        "Sound energy",
+        "Electrical energy",
+        "Energy from the wind",
+        "Energy from sunlight"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "The welding machine changes this energy mostly into ...",
+       "hint": "A welding machine is plugged in. Think about what it must do to the metal before two pieces can join.",
+       "kind": "choice",
+       "options": [
+        "heat",
+        "light",
+        "sound",
+        "movement"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 567.79,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 567.94,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 583.42,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 1: the welding machine"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "The welding machine uses electrical energy.",
+      "It changes it mostly into heat, which joins the metal.",
+      "Round two.",
+      "Which application of Physics matters most to our community?",
+      "Give one reason, using a Physics word.",
+      "Think for a moment.",
+      "Write the application that you think matters most, and one reason, using a Physics word."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "The application of Physics that matters most to your community",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "One reason, using a Physics word",
+       "kind": "write",
+       "model": "For example: the maize mill, because its motor uses electricity to grind food quickly; or the hospital X-ray, because it shows broken bones.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 618.96,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 619.11,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 627.27,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 2: the application that matters most"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "For example: the maize mill, because its motor uses electricity to grind food quickly.",
+      "Or the hospital X-ray, because it shows broken bones.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "In your exercise book, write a short report of five or six sentences on the place you studied: the place, two devices, what each does, the Physics involved, and which device matters most to people in our community, and why.",
+      "Pause the video now, and write.",
+      "Then press play.",
+      "Now type the main points of your report on your screen."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "The place you studied",
+       "context": "The big question: your field trip report",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "Two devices, and what each one does",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "The energy and the branch of Physics for each device",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "Which device matters most to your community, and why",
+       "kind": "write",
+       "model": "We studied a garage and a maize mill. The hydraulic jack lifts cars using pressure in oil (mechanics). The mill motor changes electrical energy into movement to grind maize (electricity and magnetism). The mill matters most, because every family needs flour, and it saves hours of hand grinding.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.56,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 648.71,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 660.0,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: your field trip report"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Let’s check your report.",
+      "Here is a model answer.",
+      "We studied a garage and a maize mill.",
+      "The hydraulic jack lifts cars using pressure in oil, which is mechanics.",
+      "The mill motor changes electrical energy into movement to grind maize, which is electricity and magnetism.",
+      "The mill matters most, because every family needs flour, and it saves hours of hand grinding.",
+      "Count four points: the place, two devices, the energy and branch, and which matters most.",
+      "How many of the four points did you write?",
+      "Choose the code that fits."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all four points are there",
+        "S one point is missing",
+        "R two or more points are missing"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 691.62,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 691.67,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 693.68,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Answer the five questions on your own, without looking at your notes.",
+      "Answer all five questions on your screen."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "1. Name two devices you recorded on your field trip (or two that you know).",
+       "kind": "write",
+       "model": "For example: a jack and a welder, or a grain mill and a thermometer.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C16-2",
+       "prompt": "2. What is the energy change in an electric grain mill?",
+       "kind": "choice",
+       "options": [
+        "Kinetic energy into electrical energy",
+        "Electrical energy into kinetic energy",
+        "Sound energy into electrical energy"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-3",
+       "prompt": "3. A mother in Tabora uses a clinical thermometer on her sick child. Which branch of Physics explains it?",
+       "kind": "choice",
+       "options": [
+        "Mechanics",
+        "Heat",
+        "Light",
+        "Waves and sound"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-4",
+       "prompt": "3. What happens to the liquid inside the thermometer when it gets hotter?",
+       "kind": "choice",
+       "options": [
+        "It expands and rises",
+        "It shrinks and falls",
+        "It stays the same"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-5",
+       "prompt": "4. A radio station in Dar es Salaam sends the news to phones and radios. Which two branches of Physics are involved?",
+       "kind": "choice",
+       "options": [
+        "Heat, and waves and sound",
+        "Electricity and magnetism, and mechanics",
+        "Electricity and magnetism, and waves and sound",
+        "Mechanics, and heat"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C16-6",
+       "prompt": "5. Your village can buy only one machine: a solar water pump or a maize mill. Which would help the community more? Give two reasons using Physics ideas.",
+       "kind": "write",
+       "model": "Either choice, with two reasons using energy, force or electricity. For example, the pump uses free solar energy to lift water for crops and people, and it saves long walks with buckets.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 734.49,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 738.74,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One: any two devices from your trip.",
+      "Two: electrical energy into kinetic energy.",
+      "Three: heat, because the liquid expands.",
+      "Four: electricity and magnetism, and waves and sound.",
+      "Five: either machine, with two reasons using energy, force or electricity.",
+      "For example, the pump uses solar energy to lift water for crops and people.",
+      "There are eight marks.",
+      "Seven or eight: you are ready for the next lesson.",
+      "Four to six: go over the Explain part again.",
+      "Fewer: ask your teacher for help.",
+      "For homework, read pages six to eleven again, and write two more applications of Physics at home: one in the kitchen, and one in transport.",
+      "Last of all, answer our big question.",
+      "What did our field trip teach us about Physics in real life?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s17-C17-1",
+       "prompt": "My answer",
+       "context": "What did our field trip teach us about Physics?",
+       "kind": "write",
+       "model": "Devices around us use energy and change it from one form to another, and some energy is always wasted as heat and sound. Physics applications improve health, transport, food production and communication.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 750.76,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 792.69,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What did our field trip teach us about Physics?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Physics is at work all around us.",
+      "Devices change energy, and some energy is always wasted.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 813.91,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photos: satellite dishes (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Satellite_dishes",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photos: hydraulic presses (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Hydraulic_presses",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Hydraulic press",
+   "url": "https://en.wikipedia.org/wiki/Hydraulic_press",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

@@ -1,0 +1,1414 @@
+{
+ "format": 1,
+ "code": "physics-L003",
+ "legacyId": "Physics L003",
+ "title": "Physics and other disciplines",
+ "subject": "Physics",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "How Physics links with Biology, Chemistry, Geography, Mathematics and Agriculture.",
+ "start": {
+  "kicker": "Form One Physics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How Physics links with Biology, Chemistry, Geography, Mathematics and Agriculture. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Physics Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 945.65
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Physics.",
+      "I will guide you through this lesson.",
+      "Today we see how Physics is connected to the other subjects we study.",
+      "You need your exercise book, a pencil and your Physics Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind.",
+      "How does Physics link with the other subjects we study?",
+      "By the end, you will know how Physics links with Biology, Chemistry, Geography, Mathematics and Agriculture.",
+      "You will write one Physics relationship as an equation.",
+      "And you will explain how Physics helps a farmer in Tanzania.",
+      "Now we Engage.",
+      "Look at the picture.",
+      "There is a lens, and a cell.",
+      "A biologist uses a microscope to see cells, which are far too small for our eyes.",
+      "Think about how a microscope works.",
+      "Think for a moment.",
+      "A microscope is used in Biology.",
+      "Where is the Physics in it?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Your idea",
+       "context": "Where is the Physics in a microscope?",
+       "kind": "write",
+       "model": "The lenses bend light so that very small things look big. Bending light is a Physics idea (light, or optics).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 22.83,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 39.58,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 58.83,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Where is the Physics in a microscope?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The lenses bend light, so that very small things look big.",
+      "Bending light is a Physics idea.",
+      "It belongs to the part of Physics called light, or optics.",
+      "So Biology uses the microscope, and the microscope uses Physics.",
+      "Here is a sentence frame to use all lesson:",
+      "Physics helps, blank, because, blank.",
+      "Say it aloud, twice.",
+      "Now a quick check on the same microscope.",
+      "Think for a moment.",
+      "Which Physics idea makes the microscope work?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "A microscope works because",
+       "context": "Which Physics idea makes a microscope work?",
+       "hint": "Think about what the glass parts do to what passes through them.",
+       "kind": "choice",
+       "options": [
+        "heat makes the glass grow",
+        "the lenses bend light",
+        "sound moves along the tube"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 85.55,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 85.7,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 104.01,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which Physics idea makes a microscope work?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The lenses bend light.",
+      "So we can say:",
+      "Physics helps Biology because the lenses of a microscope bend light.",
+      "Now we Explore.",
+      "Physics is in the middle.",
+      "Seven subjects will appear around it, one at a time.",
+      "For each one, ask yourself: what does it borrow from Physics?",
+      "First, Biology.",
+      "Chemistry.",
+      "Geography.",
+      "Mathematics.",
+      "Agriculture, which means farming.",
+      "Medicine.",
+      "And Engineering, which builds bridges, machines and railways.",
+      "A link can be an instrument, a machine or an idea.",
+      "Think for a moment.",
+      "Choose one subject.",
+      "Write two links between Physics and that subject."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Which subject did you choose?",
+       "kind": "choice",
+       "options": [
+        "Biology",
+        "Chemistry",
+        "Geography",
+        "Mathematics",
+        "Agriculture",
+        "Medicine",
+        "Engineering"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Link 1",
+       "context": "Two links between Physics and one subject",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Link 2",
+       "context": "Two links between Physics and one subject",
+       "kind": "write",
+       "model": "For example. Biology: the microscope (light) and the stethoscope (sound). Chemistry: heating, and pressure in a gas cylinder. Geography: rain gauges, barometers and seismometers. Mathematics: formulas and graphs. Agriculture: solar pumps, tractors and scales. Medicine: the thermometer and ultrasound. Engineering: bridges and the SGR train.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 133.5,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 133.65,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 143.85,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 157.44,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 159.79,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 161.27,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 163.31,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 165.32,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 168.29,
+         "src": "shots/s6_6.webp",
+         "n": 6
+        },
+        {
+         "t": 169.85,
+         "src": "shots/s6_7.webp",
+         "n": 6
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Two links between Physics and one subject"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Here are some links.",
+      "Biology: microscopes, and the stethoscope.",
+      "Chemistry: heating, and pressure, as in a cooking gas cylinder.",
+      "Geography: rain gauges, barometers and seismometers.",
+      "Mathematics: formulas and graphs.",
+      "Agriculture: solar pumps, tractors, and scales for the harvest.",
+      "Medicine: thermometers, and ultrasound to see a baby.",
+      "Engineering: bridges, and the SGR train.",
+      "You will meet these again in a moment.",
+      "This slide has two links under the video: weather-station photos, and a page about biophysics.",
+      "The weather instruments measure temperature, rainfall and wind.",
+      "That is Physics working for Geography.",
+      "Here is a short reading from the biophysics page, in my own words.",
+      "Biophysics uses the ideas and tools of Physics to study living things.",
+      "Biophysicists study how nerves carry signals, how muscles produce force, and how the heart pumps blood.",
+      "Doctors use Physics machines, such as X-ray, ultrasound and MRI scanners, to see inside the body.",
+      "Think for a moment.",
+      "What does biophysics study?",
+      "And which two machines do doctors use to see inside the body?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Biophysics uses the ideas and tools of Physics to study",
+       "hint": "Think about the first sentence of the reading, and about the machines in a hospital.",
+       "kind": "choice",
+       "options": [
+        "stars and planets",
+        "living things",
+        "the weather"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Which two machines do doctors use to see inside the body?",
+       "hint": "Think about the first sentence of the reading, and about the machines in a hospital.",
+       "kind": "choice",
+       "options": [
+        "a rain gauge and a wind vane",
+        "a tractor and a pump",
+        "an X-ray and an ultrasound scanner"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 192.49,
+         "src": "shots/s6_7.webp",
+         "n": 6
+        },
+        {
+         "t": 229.3,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A short reading: biophysics"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Biophysics studies living things, using the ideas and tools of Physics.",
+      "Two of the machines are the X-ray and the ultrasound scanner.",
+      "The third is the MRI scanner.",
+      "These machines link Physics with Medicine.",
+      "Now we Explain.",
+      "Open your Form One Physics Student’s Book at Chapter One.",
+      "Find the part called Connection between Physics and other disciplines, on pages four and five.",
+      "Read it, and look at the figures and the equation.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages four and five, then answer the questions on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Besides chemistry, biology and mathematics, the book says physics is also related to earth sciences such as",
+       "hint": "Read the heading Connection between Physics and other disciplines again, and look at the figures and the equation.",
+       "kind": "choice",
+       "options": [
+        "zoology and botany",
+        "geology and meteorology",
+        "algebra and geometry"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "In Figure 1.5, which instrument measures the direction of the wind?",
+       "hint": "Read the heading Connection between Physics and other disciplines again, and look at the figures and the equation.",
+       "kind": "choice",
+       "options": [
+        "rain gauge",
+        "thermometer",
+        "wind vane"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "In F = ke, the book says that k is",
+       "hint": "Read the heading Connection between Physics and other disciplines again, and look at the figures and the equation.",
+       "kind": "choice",
+       "options": [
+        "the force",
+        "a constant of proportionality",
+        "the extension"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 285.27,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 301.16,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Physics Student’s Book Form One",
+       "where": "Open your textbook at pages 4–5. Read them, then answer below.",
+       "look": "Find the part called Connection between Physics and other disciplines. See which subjects the book says Physics is related to. Look at the figures of instruments, and at the equation in the part on mathematics.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: Physics and other subjects"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "The book says that Physics is closely related to chemistry, biology and mathematics, and to earth sciences such as geology and meteorology.",
+      "In Figure 1.5, the wind vane measures the direction of the wind.",
+      "And in the equation F = ke, the letter k is a constant of proportionality.",
+      "Now see how each subject uses Physics.",
+      "Biology uses the microscope, which depends on light, and the stethoscope, which depends on sound.",
+      "Chemistry uses heat and pressure to change substances.",
+      "Geography uses weather instruments, and studies earthquakes and rivers.",
+      "Mathematics gives Physics its formulas and graphs.",
+      "It is the language of Physics.",
+      "Agriculture uses solar pumps and tractors, which depend on energy and force.",
+      "Medicine uses the thermometer and ultrasound.",
+      "Engineering uses forces to build bridges, and electric motors for the SGR train.",
+      "So Physics gives other subjects instruments and ideas."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 332.98,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 355.88,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 367.34,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 372.94,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 378.51,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 386.17,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 392.27,
+         "src": "shots/s8_6.webp",
+         "n": 8
+        },
+        {
+         "t": 395.92,
+         "src": "shots/s8_7.webp",
+         "n": 8
+        },
+        {
+         "t": 406.71,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now a closer look at one link:",
+      "Mathematics.",
+      "Physics writes its laws as equations, and draws them as graphs.",
+      "Here is a spring.",
+      "It stretches 1 centimetre for every 4 newtons of force, so k = 4 newtons per centimetre.",
+      "The letter k is called the spring constant.",
+      "Each dot is one reading.",
+      "4 newtons gives 1 centimetre, 8 newtons gives 2 centimetres, and so on.",
+      "The dots make a straight line.",
+      "In words: force is directly proportional to extension, which is how much longer the spring gets.",
+      "In symbols:",
+      "F = ke.",
+      "Now use it.",
+      "The extension is 6 centimetres.",
+      "So F = 4 × 6 = 24 newtons.",
+      "Now try a different spring.",
+      "Think for a moment.",
+      "A new spring stretches 2 centimetres for every 6 newtons.",
+      "What force stretches it by 5 centimetres?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A spring stretches 2 cm for every 6 N. What force stretches it by 5 cm? (in newtons)",
+       "hint": "Find k first, by dividing the force by the extension. Then multiply k by the new extension.",
+       "kind": "text",
+       "a": "(^|[^\\d,.])15(?!\\d)|fifteen",
+       "eg": "15 N. First k = 6 ÷ 2 = 3 N/cm. Then F = ke = 3 × 5 = 15 N.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 407.04,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 430.91,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 442.13,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 453.05,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A new spring: find the force"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "First find k.",
+      "6 ÷ 2 = 3, so k is 3 newtons per centimetre.",
+      "Then F = ke = 3 × 5 = 15 newtons.",
+      "Now six new words, with their Kiswahili names.",
+      "Say each one after me.",
+      "Discipline, taaluma: a subject, or field of study.",
+      "Biology, biolojia: the study of living things.",
+      "Chemistry, kemia: the study of substances and how they change.",
+      "Geography, jiografia: the study of the Earth, weather and places.",
+      "Mathematics, hisabati: the study of numbers, shapes and patterns.",
+      "Instrument, kifaa: a tool used to measure or observe.",
+      "Now some checks.",
+      "The first is about farming.",
+      "Think for a moment.",
+      "Which subject explains how a tractor pump lifts water for irrigation?",
+      "And which two ideas does it use?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "A tractor pump lifts water for irrigation. Which subject explains how?",
+       "hint": "Think about what a pump has to do to the water, and which subject studies that.",
+       "kind": "choice",
+       "options": [
+        "Biology only",
+        "Physics, which Agriculture uses",
+        "Geography only"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Which two ideas does the pump use?",
+       "hint": "Think about what a pump has to do to the water, and which subject studies that.",
+       "kind": "choice",
+       "options": [
+        "heat and expansion",
+        "light and sound",
+        "pressure and force"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 481.9,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 495.48,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 502.41,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 507.05,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 511.31,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 517.48,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 525.33,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 530.6,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 535.38,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which subject explains the irrigation pump?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Physics explains it, and Agriculture uses it.",
+      "The pump pushes the water upwards using pressure and force.",
+      "Check two.",
+      "Here is a statement that some people believe.",
+      "Think about it.",
+      "Think for a moment.",
+      "True or false?",
+      "Subjects are separate and do not use each other."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Subjects are separate and do not use each other.",
+       "hint": "Think about the instruments and ideas that one subject borrows from another.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 553.73,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 553.88,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 562.34,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Do subjects use each other?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Physics gives other subjects instruments and ideas: the microscope in Biology, weather instruments in Geography, and pumps in Agriculture.",
+      "Check three is an exam-style question, worth six marks.",
+      "Write your answer in your exercise book, then type it on your screen.",
+      "Think for a moment.",
+      "Explain how Physics is related to Biology, Geography and Mathematics."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "(a) How is Physics related to Biology?",
+       "kind": "write",
+       "model": "Physics gives Biology instruments, such as the microscope and the X-ray, and it explains heat transfer in living things.",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "(b) How is Physics related to Geography?",
+       "kind": "write",
+       "model": "Physics helps to explain the weather, earthquakes and rivers.",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C9-3",
+       "prompt": "(c) How is Physics related to Mathematics?",
+       "kind": "write",
+       "model": "Equations and graphs express physical laws, for example F = ke.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 584.14,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 584.29,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 596.87,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exam style: Physics and other subjects"
+    },
+    {
+     "id": "s11",
+     "type": "talk",
+     "narration": [
+      "Here are the mark points, two marks for each part.",
+      "Biology: instruments such as the microscope and the X-ray, and heat transfer in living things.",
+      "Geography: the weather, earthquakes and rivers.",
+      "Mathematics: equations and graphs express physical laws, for example F = ke.",
+      "Check each point against your answer.",
+      "At home, copy this question and answer into your exercise book."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 616.89,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 617.04,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 648.03,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "In round one, you link five subjects to Physics, like a web:",
+      "Biology, Chemistry, Geography, Mathematics and Agriculture.",
+      "You may draw it in your exercise book first.",
+      "Think for a moment.",
+      "Choose the best link for each of the five subjects."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Biology",
+       "context": "Round 1: one link for each subject",
+       "hint": "Think about the instrument, machine or idea that each subject borrows from Physics.",
+       "kind": "choice",
+       "options": [
+        "Weather instruments",
+        "The microscope or the stethoscope",
+        "Irrigation pumps and tractors",
+        "Formulas and graphs",
+        "Heating and pressure"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Chemistry",
+       "context": "Round 1: one link for each subject",
+       "hint": "Think about the instrument, machine or idea that each subject borrows from Physics.",
+       "kind": "choice",
+       "options": [
+        "Weather instruments",
+        "The microscope or the stethoscope",
+        "Irrigation pumps and tractors",
+        "Formulas and graphs",
+        "Heating and pressure"
+       ],
+       "a": 4,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Geography",
+       "context": "Round 1: one link for each subject",
+       "hint": "Think about the instrument, machine or idea that each subject borrows from Physics.",
+       "kind": "choice",
+       "options": [
+        "Weather instruments",
+        "The microscope or the stethoscope",
+        "Irrigation pumps and tractors",
+        "Formulas and graphs",
+        "Heating and pressure"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-4",
+       "prompt": "Mathematics",
+       "context": "Round 1: one link for each subject",
+       "hint": "Think about the instrument, machine or idea that each subject borrows from Physics.",
+       "kind": "choice",
+       "options": [
+        "Weather instruments",
+        "The microscope or the stethoscope",
+        "Irrigation pumps and tractors",
+        "Formulas and graphs",
+        "Heating and pressure"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-5",
+       "prompt": "Agriculture",
+       "context": "Round 1: one link for each subject",
+       "hint": "Think about the instrument, machine or idea that each subject borrows from Physics.",
+       "kind": "choice",
+       "options": [
+        "Weather instruments",
+        "The microscope or the stethoscope",
+        "Irrigation pumps and tractors",
+        "Formulas and graphs",
+        "Heating and pressure"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.51,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round 1: one link for each subject"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Biology: the microscope or the stethoscope.",
+      "Chemistry: heating and pressure.",
+      "Geography: weather instruments.",
+      "Mathematics: formulas and graphs.",
+      "Agriculture: irrigation pumps and tractors.",
+      "Round two is about a boda boda rider in Mbeya, and his speedometer.",
+      "Three subjects help him.",
+      "Think about what each one does.",
+      "Think for a moment.",
+      "He reads 60 kilometres per hour.",
+      "Which subjects are involved:",
+      "Physics, Mathematics and Geography?",
+      "And how?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Physics: what does the speedometer do?",
+       "hint": "Think about what each of the three subjects adds to the journey.",
+       "kind": "choice",
+       "options": [
+        "It measures rainfall",
+        "It measures speed",
+        "It measures temperature"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Mathematics: which formula gives speed?",
+       "hint": "Think about what each of the three subjects adds to the journey.",
+       "kind": "choice",
+       "options": [
+        "speed = time ÷ distance",
+        "speed = distance × time",
+        "speed = distance ÷ time"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Geography: what do we read from a map?",
+       "hint": "Think about what each of the three subjects adds to the journey.",
+       "kind": "choice",
+       "options": [
+        "The weight of the motorbike",
+        "The road distance between the towns",
+        "The age of the rider"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 673.15,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 673.3,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 690.91,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round 2: the boda boda speedometer"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Physics: the speedometer measures his speed.",
+      "Mathematics: speed = distance ÷ time.",
+      "Geography: the road distance between the towns, which we read from a map.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Work on your own, and show every step in your exercise book.",
+      "Mama Rehema farms maize near Morogoro.",
+      "A solar panel runs a pump that lifts 2,000 litres of water a day from her well.",
+      "She plans her planting from the radio weather forecast.",
+      "And she works out how many litres each of her 4 plots gets.",
+      "Part a: show how Physics connects with Agriculture, Geography and Mathematics on this farm.",
+      "Part b: calculate the litres per plot, and say which subject you used."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "(a) Show how Physics connects with Agriculture, Geography and Mathematics on this farm.",
+       "kind": "write",
+       "model": "Agriculture: the solar pump uses energy from the Sun to lift water for the maize (1). Geography: the weather forecast comes from Physics instruments that measure rain, temperature and wind (1). Mathematics: she calculates how much water each plot gets (1).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "(b) How many litres does each plot get? Say which subject you used.",
+       "kind": "text",
+       "a": "(^|[^\\d,.])500(?!\\d)|five hundred",
+       "eg": "2,000 ÷ 4 = 500 litres per plot, using Mathematics (1).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 721.67,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 721.82,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 737.26,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question: a farm near Morogoro"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is the model answer.",
+      "Check your work against it, in a different colour.",
+      "Part a has three marks.",
+      "Agriculture: the solar pump uses energy from the Sun to lift water for the maize.",
+      "Geography: the weather forecast comes from Physics instruments that measure rain, temperature and wind.",
+      "Mathematics: she calculates how much water each plot gets.",
+      "Part b has one mark.",
+      "2,000 ÷ 4 = 500 litres per plot, using Mathematics.",
+      "How many of the four marks did you earn?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the four marks did you earn?",
+       "kind": "choice",
+       "options": [
+        "All four",
+        "Three",
+        "Two",
+        "One or none"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 782.24,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 782.29,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 787.78,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 809.74,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Then you will have it next time.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do it on your own, and do not look back at your notes.",
+      "The marks are in brackets.",
+      "Answer the five questions on your screen.",
+      "Question four has two parts."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. Which pair of subjects are both connected to Physics?",
+       "kind": "choice",
+       "options": [
+        "Mathematics and Agriculture",
+        "History and Mathematics",
+        "Music and Geography"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. Which Physics instrument do biologists use to see cells?",
+       "kind": "choice",
+       "options": [
+        "A thermometer",
+        "A rain gauge",
+        "A microscope"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. A nurse at a Dodoma health centre takes a child’s temperature. Which subject and which instrument are involved?",
+       "kind": "choice",
+       "options": [
+        "Geography and the rain gauge",
+        "Medicine and the clinical thermometer",
+        "Mathematics and the microscope"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. A spring stretches 2 cm for every 10 N. Which relationship is correct?",
+       "kind": "choice",
+       "options": [
+        "Force is directly proportional to extension: F = ke",
+        "Force equals extension plus k",
+        "Force is inversely proportional to extension"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "4. Find the force for 5 cm (in newtons)",
+       "kind": "text",
+       "a": "(^|[^\\d,.])25(?!\\d)|twenty[- ]?five",
+       "eg": "25 N. k = 10 ÷ 2 = 5 N/cm, so F = ke = 5 × 5 = 25 N.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-6",
+       "prompt": "5. The Tanzania Meteorological Authority warns fishermen in Kigoma about strong winds on Lake Tanganyika. How do Physics and Geography work together?",
+       "kind": "choice",
+       "options": [
+        "Geography builds the instruments for the weather office, and Physics draws the lake on a map",
+        "Physics counts the fish in the lake, and Geography measures the size of the boats",
+        "Physics instruments measure the wind, and Geography uses the readings to forecast and warn"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 823.52,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 829.6,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one: any two connected subjects, for example Mathematics and Agriculture.",
+      "Question two: the microscope.",
+      "Question three:",
+      "Medicine, and the clinical thermometer.",
+      "Question four: force is directly proportional to extension, F = ke.",
+      "Here k = 5 newtons per centimetre, so for 5 centimetres, F = 5 × 5 = 25 newtons.",
+      "Question five:",
+      "Physics instruments measure wind speed and air pressure, and Geography uses these measurements to forecast the weather and warn people.",
+      "With seven or eight marks, you are ready for the next lesson.",
+      "With four to six, go over the Explain stage again.",
+      "With fewer, ask your teacher for help.",
+      "Now back to our guiding question.",
+      "Think about everything in this lesson.",
+      "Think for a moment.",
+      "How does Physics link with the other subjects we study?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "My answer",
+       "context": "How does Physics link with other subjects?",
+       "kind": "write",
+       "model": "Physics gives other subjects instruments and ideas: the microscope for Biology, weather instruments for Geography, pumps for Agriculture, and formulas and graphs for Mathematics.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 846.22,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 900.19,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How does Physics link with other subjects?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Physics gives other subjects instruments and ideas: the microscope for Biology, weather instruments for Geography, pumps for Agriculture, and formulas and graphs for Mathematics.",
+      "For homework, read pages four and five of your Student’s Book again.",
+      "Write one sentence each on how Physics helps Biology, Chemistry and Mathematics.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 915.6,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Pictures: microscopes (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Microscopes",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Pictures: weather stations (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Weather_stations",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Biophysics (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Biophysics",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

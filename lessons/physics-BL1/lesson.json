@@ -1,0 +1,1127 @@
+{
+ "format": 1,
+ "code": "physics-BL1",
+ "legacyId": "Physics BL1",
+ "title": "Orientation to Physics and baseline check",
+ "subject": "Physics",
+ "term": 1,
+ "week": 1,
+ "minutes": 13,
+ "lang": "en",
+ "about": "Floating and sinking, safety rules for a Physics room, your three competences and how the baseline check works.",
+ "start": {
+  "kicker": "Form One Physics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Floating and sinking, safety rules for a Physics room, your three competences and how the baseline check works. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. Bring your Physics Student’s Book if you have it. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 781.98
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Physics.",
+      "I will guide you through this lesson.",
+      "In Kiswahili, Physics is fizikia.",
+      "This is your first Physics lesson.",
+      "You will think about floating and sinking, make rules for a safe Physics room, meet your three competences, and hear how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "Your Physics Student’s Book helps too.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Physics lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about a stone and a piece of wood, and about safety rules.",
+      "Then you will meet your competences, see the year plan, hear how the baseline check works, and set a goal.",
+      "Keep one question in mind.",
+      "What is Physics, and how will I learn it this year?",
+      "By the end, you will know that Physics explains everyday things, and that you build three competences.",
+      "You will be able to name safe ways of working, say how the baseline check works, and set one goal for Physics.",
+      "Now we Engage.",
+      "Here is a basin of water, and a question on the slide.",
+      "In class, your teacher holds up a stone and a piece of dry wood.",
+      "Dry wood is wood with no water in it.",
+      "Imagine that both go into the water.",
+      "Think for a moment.",
+      "A stone and a piece of dry wood go into a basin of water.",
+      "What happens?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "A stone and a piece of dry wood go into a basin of water. What happens?",
+       "hint": "Think of a log on Lake Victoria, and of a stone that you throw into the lake.",
+       "kind": "choice",
+       "options": [
+        "Both of them float",
+        "The wood floats and the stone sinks",
+        "The stone floats and the wood sinks",
+        "Both of them sink"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 41.81,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 72.59,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 89.44,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 96.6,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Stone and wood in a basin of water"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The wood floats, and the stone sinks.",
+      "Did your idea match what happened?",
+      "Physics can explain this, and much more.",
+      "You will find out how, later this year.",
+      "Physics explains boats on Lake Victoria, boda boda motorbikes, solar panels and lightning."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 119.96,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 120.11,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 126.76,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 140.33,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "A Physics room is a laboratory, a room for experiments.",
+      "In Kiswahili, it is maabara.",
+      "It has water, glass and electricity, so it needs good rules.",
+      "A rule, in Kiswahili, is kanuni.",
+      "In class, your group agrees on three rules, and the class votes for the best five.",
+      "Here, you do it on your own.",
+      "Think about water, glass, electricity, and how we listen to each other.",
+      "Step one: think of three rules for a Physics room.",
+      "Step two: say them aloud.",
+      "Step three: pick the best one.",
+      "Step four: check that two of your rules are about safety.",
+      "A safety rule keeps people from getting hurt.",
+      "Now think about your best rule.",
+      "Think for a moment.",
+      "Write one rule that you think a Physics room needs."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "One rule that a Physics room needs",
+       "kind": "write",
+       "model": "Any sensible rule, for example: do not touch the apparatus until the teacher says so.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 140.81,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 173.48,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 179.35,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 182.4,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 185.83,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "A rule for a Physics room"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Good rules keep people safe, and help everyone to learn.",
+      "For example: enter the laboratory only when your teacher is there.",
+      "Listen when someone is speaking.",
+      "Clean up at the end of every lesson.",
+      "Is your rule like one of these?",
+      "Good.",
+      "Now let’s make two safety rules clear.",
+      "Imagine that your teacher puts some apparatus, the equipment for experiments, on your desk.",
+      "Then imagine that a glass beaker slips from your hand, and breaks.",
+      "Think for a moment.",
+      "What do you do before you touch the apparatus?",
+      "And what do you do after the beaker breaks?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Before you touch the apparatus, you…",
+       "hint": "Think about water, glass and electricity: who decides when it is safe to start, and who must know when something breaks?",
+       "kind": "choice",
+       "options": [
+        "Start at once, to save time",
+        "Wait until the teacher says you may",
+        "Ask a friend to touch it first"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "When the beaker breaks, you…",
+       "context": "Apparatus and a broken beaker",
+       "hint": "Think about water, glass and electricity: who decides when it is safe to start, and who must know when something breaks?",
+       "kind": "choice",
+       "options": [
+        "Pick up the pieces with your hands",
+        "Say nothing and move away",
+        "Tell the teacher at once"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 206.36,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 224.06,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Apparatus and a broken beaker"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Touch no apparatus until your teacher tells you that you may.",
+      "And report a breakage at once.",
+      "Glass cuts, so never pick it up with bare hands.",
+      "Now compare a Physics room with the other rooms in your school: a classroom, the library, the staff room.",
+      "Think about what is different.",
+      "Think for a moment.",
+      "Why does a Physics room need more rules than some other rooms?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Why does a Physics room need more rules than some other rooms?",
+       "hint": "Think about what is on the desks in a Physics room, and what could go wrong with it.",
+       "kind": "choice",
+       "options": [
+        "Because the room is bigger",
+        "Because Physics is a harder subject",
+        "Because we use water, glass, heat and electricity that can hurt us"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 250.02,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 250.17,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 262.25,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Why a Physics room needs more rules"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "We use water, glass, heat, electricity and moving objects.",
+      "Any of them can hurt someone who is careless.",
+      "So we follow the rules, and we stay safe.",
+      "Now we Explain.",
+      "Your Physics Student’s Book has nine chapters.",
+      "Open it at the contents page, and read the list.",
+      "Pause the video now, and look.",
+      "Then press play, and answer.",
+      "Which chapter would you like to read first?",
+      "And why did you choose it?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "The chapter you would like to read first",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Why you chose it",
+       "context": "Your Physics book: the chapter list",
+       "kind": "write",
+       "model": "Any honest reason, for example: I want to know how boats float.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 281.67,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 281.82,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 294.75,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 11
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Physics Student’s Book Form One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Find the contents page, the list of chapters. Read the chapter titles.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your Physics book: the chapter list"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Good choice.",
+      "Keep your book with you.",
+      "You will use it all year.",
+      "In Form One Physics, you build three competences.",
+      "A competence is something that you can do well.",
+      "Competence one is to apply Physics in daily life, for example to explain why a boat floats.",
+      "There are two more: to conduct experiments, and to evaluate and use information.",
+      "Let’s see if you can tell them apart.",
+      "Think for a moment.",
+      "You measure and time a swinging pendulum.",
+      "A pendulum is a weight that swings on a string.",
+      "Which competence are you building?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "You measure and time a swinging pendulum. Which competence are you building?",
+       "hint": "You test a pendulum with a stopwatch and a ruler. What kind of work is that?",
+       "kind": "choice",
+       "options": [
+        "Apply Physics in daily life",
+        "Conduct experiments",
+        "Evaluate and use information"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 318.54,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 324.67,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "A pendulum, a stopwatch and a ruler"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Competence two is to conduct experiments, for example measuring and timing a pendulum.",
+      "An experiment is a test that you do to find something out.",
+      "Let’s try another one.",
+      "Think for a moment.",
+      "You collect numbers in a table, and then you draw a graph.",
+      "Which competence are you building?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "You collect numbers in a table, and then you draw a graph. Which competence are you building?",
+       "hint": "Think about what you do with numbers after you have collected them.",
+       "kind": "choice",
+       "options": [
+        "Apply Physics in daily life",
+        "Conduct experiments",
+        "Evaluate and use information"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 362.54,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 362.69,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Numbers and a graph"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Competence three is to evaluate and use information, for example collecting data and drawing graphs.",
+      "Data means facts and numbers.",
+      "In Term Two, you also build a working device in class, such as a rain gauge or a hydraulic lift.",
+      "A rain gauge measures how much rain falls.",
+      "A hydraulic lift uses a liquid to lift heavy things.",
+      "Now our year at a glance.",
+      "You have three periods of Physics every week.",
+      "Weeks one to ten are the first part of Term One.",
+      "In Week 11, there is a mid-term test.",
+      "Weeks twelve to nineteen come next.",
+      "And in Weeks 20 and 21, there is the end-of-term exam.",
+      "Now think about how many Physics periods you have.",
+      "Think for a moment.",
+      "You have three Physics periods every week.",
+      "How many periods is that in ten weeks?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "You have 3 Physics periods every week. How many periods is that in 10 weeks?",
+       "hint": "That is 3 periods in one week. For 10 weeks, add 3 ten times, or multiply 3 by 10.",
+       "kind": "text",
+       "a": "^\\s*(30|thirty)\\s*(periods?)?\\s*$",
+       "eg": "30: three periods a week for ten weeks",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 387.68,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 387.83,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 399.85,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 416.27,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 422.88,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 427.98,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 431.04,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 435.01,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Physics periods in ten weeks"
+    },
+    {
+     "id": "s10",
+     "type": "talk",
+     "narration": [
+      "Three periods a week, for ten weeks.",
+      "Three times ten is thirty.",
+      "So you have thirty Physics periods before the mid-term test.",
+      "Now the baseline check.",
+      "You do it in class, on paper.",
+      "It has ten items, and it is out of twenty marks.",
+      "But it is not for marks that count in your report.",
+      "It tells your teacher what you already know from primary science, so that your teacher can plan for you.",
+      "You work alone and in silence, for 15 minutes, and you read every instruction.",
+      "If an item asks you to measure something, write the number and its unit.",
+      "A unit tells us what we measured in, for example seconds or litres.",
+      "If you do not know an answer, write not sure, and move on.",
+      "When your teacher says, Pens down, you turn your paper face down."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 455.6,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 466.21,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 516.09,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "In class, this is the check itself.",
+      "You do it on paper, so it is not shown here.",
+      "First, let’s see what you remember about how it works.",
+      "Think for a moment.",
+      "What is the baseline check for?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "What is the baseline check for?",
+       "hint": "Think about what your teacher needs to know before planning your lessons.",
+       "kind": "choice",
+       "options": [
+        "To give you a mark for your school report",
+        "To show your teacher what you already know from primary science",
+        "To find out who finishes first"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 516.57,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "What is the baseline check for?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It shows your teacher what you already know from primary science.",
+      "So you have nothing to fear.",
+      "Just show what you know.",
+      "Now think about a very hard item.",
+      "Think for a moment.",
+      "You do not know the answer to an item.",
+      "What do you do?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "You do not know the answer to an item. What do you do?",
+       "hint": "Think back to how the check tells you to deal with an item that you are not sure about.",
+       "kind": "choice",
+       "options": [
+        "Leave the space empty and wait",
+        "Write not sure and move on",
+        "Copy from your neighbour"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 536.58,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "An item you cannot answer"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Write not sure, and move on.",
+      "Do not leave the space empty, and do not spend all your time on one item.",
+      "Now think about a learner who times a swinging pendulum, and writes the number twelve.",
+      "Think for a moment.",
+      "What is missing from this answer?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "A learner times a swinging pendulum and writes: time = 12. What is missing?",
+       "hint": "A number alone does not say what was measured. What must go with it?",
+       "kind": "choice",
+       "options": [
+        "A drawing of the pendulum",
+        "The unit, for example seconds",
+        "The date"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 559.46,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "A timing result: what is missing?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The unit is missing.",
+      "Twelve what?",
+      "Twelve seconds.",
+      "A number alone does not tell us enough, so always write the unit.",
+      "Here are the 15 minutes.",
+      "At 0 minutes, you begin.",
+      "The check ends at 15 minutes.",
+      "Think about the time in between.",
+      "Think for a moment.",
+      "When 10 minutes have passed, how many minutes are left?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "The check lasts 15 minutes. How many minutes are left after 10 minutes?",
+       "hint": "Count on from 10 up to 15.",
+       "kind": "text",
+       "a": "^\\s*(5|five)\\s*(minutes?|mins?)?\\s*$",
+       "eg": "5 minutes: 15 minus 10",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 582.11,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 594.21,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Minutes left in the check"
+    },
+    {
+     "id": "s15",
+     "type": "talk",
+     "narration": [
+      "15 minus 10 leaves 5.",
+      "At 10 minutes, your teacher says, 5 minutes left.",
+      "At 15 minutes, it is pens down, and your teacher collects the papers.",
+      "Remember: work alone, write the unit, and show what you know."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 614.22,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 614.37,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 622.14,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 632.17,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "A goal is something you want to reach.",
+      "In Kiswahili, a goal is lengo.",
+      "Think about what you want to learn or do in Physics this year.",
+      "Then pause the video, and write your goal on a piece of paper or in your exercise book.",
+      "Begin with the words, In Physics this year, I want to.",
+      "Press play when you are ready to answer.",
+      "Finish the sentence.",
+      "In Physics this year, I want to, blank."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "In Physics this year I want to…",
+       "kind": "write",
+       "model": "A goal that says what you want to learn or do, for example: understand how electricity reaches my home.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 632.65,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Your goal for Physics"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Here is an example: understand how electricity reaches my home.",
+      "A good goal says what you want to learn or do.",
+      "Does yours?",
+      "Keep it safe.",
+      "Now the big question.",
+      "Work alone, and write your answer in your exercise book too.",
+      "A good answer has two points: one about the subject itself, and one about the way you learn it.",
+      "What is Physics about, and how will you learn it this year?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "What is Physics about?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C14-2",
+       "prompt": "How will you learn it this year?",
+       "kind": "write",
+       "model": "Physics explains everyday things such as boats, boda boda motorbikes, solar panels and lightning. I will learn it by applying Physics in daily life, conducting experiments, and evaluating and using information.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 665.68,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 665.83,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "The big question: what Physics is, how you learn it"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Compare your answer with this.",
+      "Physics explains everyday things, such as boats, boda boda motorbikes, solar panels and lightning.",
+      "You learn it by applying Physics in daily life, by conducting experiments, and by evaluating and using information.",
+      "Missing a point?",
+      "Add it now.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s18-C15-1",
+       "prompt": "1. Which sentence is true?",
+       "kind": "choice",
+       "options": [
+        "Physics is only about books",
+        "Physics explains everyday things, such as boats and lightning",
+        "Physics has nothing to do with daily life"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-2",
+       "prompt": "2. One of your three competences is to",
+       "kind": "choice",
+       "options": [
+        "Conduct experiments",
+        "Copy notes without thinking",
+        "Learn every formula by heart"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-3",
+       "prompt": "3. Which rule keeps you safe in a Physics room?",
+       "kind": "choice",
+       "options": [
+        "Try the apparatus before the teacher comes",
+        "Hide a broken beaker",
+        "Report every breakage or spill at once"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-4",
+       "prompt": "4. The baseline check is",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Graded, and it goes in your report",
+        "Not for marks: it shows your teacher what you already know",
+        "Only for the best learners"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C15-5",
+       "prompt": "5. One goal for Physics this year",
+       "kind": "write",
+       "model": "Any honest goal, for example: In Physics this year I want to understand how electricity reaches my home.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 698.2,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Question one:",
+      "Physics explains everyday things, such as boats and lightning.",
+      "Question two: one of your three competences is to conduct experiments.",
+      "Question three: report every breakage or spill at once.",
+      "Question four: the baseline check is not for marks.",
+      "It shows your teacher what you already know.",
+      "Question five: any honest goal is a good one.",
+      "Well done.",
+      "In class, you do the baseline check, and you follow the safety rules.",
+      "Next lesson, you start Chapter one, and ask the question:",
+      "What is Physics?",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 732.23,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        }
+       ],
+       "of": 11
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

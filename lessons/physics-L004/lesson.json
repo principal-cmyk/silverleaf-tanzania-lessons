@@ -1,0 +1,1449 @@
+{
+ "format": 1,
+ "code": "physics-L004",
+ "legacyId": "Physics L004",
+ "title": "Field trip: Physics at work in our community",
+ "subject": "Physics",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "A field trip you make on your own: six devices from a garage, a maize mill and a health centre, and the branch of Physics behind each one.",
+ "start": {
+  "kicker": "Form One Physics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "A field trip you make on your own: six devices from a garage, a maize mill and a health centre, and the branch of Physics behind each one. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Physics Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 878.2
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Physics.",
+      "I will guide you through this lesson.",
+      "Today is a field trip, with a difference: you make it on your own.",
+      "We look for Physics at work in garages, maize mills and health centres.",
+      "You need your exercise book, a pencil and your Physics Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind: where can we see Physics at work in our community?",
+      "By the end, you will record devices, and link each one to a branch of Physics.",
+      "You will also explain how a hydraulic jack works.",
+      "Now we Engage.",
+      "Look at the picture.",
+      "A jack lifts a whole car.",
+      "Think about your own town.",
+      "Think for a moment.",
+      "Where in your town could you see machines like these working?",
+      "Name two places."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Name two places in your town where you could see machines like these working.",
+       "kind": "write",
+       "model": "For example: a garage, a maize mill, a carpentry workshop or a hospital.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.17,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 42.81,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 53.55,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Machines in our town"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "You may have named a garage, a maize mill, a workshop or a hospital.",
+      "Physics is at work in all of them.",
+      "Here is a sentence frame to use all lesson:",
+      "At the, blank, I saw a, blank, that uses, blank.",
+      "Say it aloud, twice.",
+      "Now read the question on the slide.",
+      "Think for a moment.",
+      "A jack lifts a heavy car.",
+      "Which branch of Physics studies forces like this?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "A jack lifts a heavy car. Which branch of Physics studies forces like this?",
+       "hint": "Look at what the jack does to the car: it pushes it up. Which branch studies that kind of force?",
+       "kind": "choice",
+       "options": [
+        "Heat",
+        "Light",
+        "Mechanics",
+        "Waves and sound",
+        "Electricity and magnetism",
+        "Atomic physics"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 74.15,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 74.3,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 83.93,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which branch studies the jack?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Mechanics.",
+      "It studies forces, motion and pressure.",
+      "A jack pushes a heavy car up, so it belongs to mechanics.",
+      "Now we Explore.",
+      "A field trip is a planned visit to a real place, to learn from it.",
+      "First, the five rules on the slide.",
+      "Tell an adult where you are going.",
+      "Listen to the owner or guide.",
+      "Touch nothing without permission.",
+      "Walk, never run.",
+      "And ask questions politely.",
+      "A field trip also has jobs: leader, recorder, questioner, timekeeper, safety monitor and sketcher.",
+      "On your own, you do them all.",
+      "Now imagine that you are at a maize mill.",
+      "Think for a moment.",
+      "At the maize mill, the owner points to a line on the floor.",
+      "What should you do?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "At the maize mill, the owner points to a line on the floor. What should you do?",
+       "hint": "Read the five rules on the slide again. Which rule tells you to follow what the owner shows you?",
+       "kind": "choice",
+       "options": [
+        "Step over the line to see the belt more closely",
+        "Touch the machine gently while the owner is busy",
+        "Stand behind the line, and touch nothing",
+        "Run past the line to get a better view"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 116.18,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 116.33,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 127.72,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 152.68,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A safe observer"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Stand behind the line, and touch nothing.",
+      "The owner knows where the danger is.",
+      "Copy the five rules at the top of your observation sheet, and add: stand behind the line the owner shows.",
+      "Tick them before every visit.",
+      "Before you study the devices, read what your textbook says about Physics in hospitals and in industry.",
+      "Open your Form One Physics Student’s Book at page 7, to the part called In hospital.",
+      "Then turn to page 11, to the part called Industry.",
+      "Your turn.",
+      "Read pages 7 and 11, then answer the questions on your screen."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Which of these machines does the book name for hospitals?",
+       "hint": "Read pages 7 and 11 again, slowly. Find the headings In hospital and Industry, then read the lines under each one.",
+       "kind": "choice",
+       "options": [
+        "MRI scanner",
+        "Dialysis machine",
+        "ECG monitor",
+        "Ultrasound machine"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Which of these industries does the book name?",
+       "hint": "Read pages 7 and 11 again, slowly. Find the headings In hospital and Industry, then read the lines under each one.",
+       "kind": "choice",
+       "options": [
+        "Mining",
+        "Fishing",
+        "Construction",
+        "Tourism"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "Choose one instrument the book names under Industry. In your own words, write what it is used for.",
+       "hint": "Read pages 7 and 11 again, slowly. Find the headings In hospital and Industry, then read the lines under each one.",
+       "kind": "write",
+       "model": "A sawmill cuts wood, a crane lifts heavy loads, and a spanner is used on nuts and bolts.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 176.92,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 193.34,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Physics Student’s Book Form One",
+       "where": "Open your textbook at pages 7 and 11. Read them, then answer below.",
+       "look": "On page 7, read the part called In hospital. On page 11, read the part called Industry. Notice which machines and instruments the book names, and what it says about the people who use them.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: hospitals and industry"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The book names ultrasound machines, as well as X-ray machines, for hospitals.",
+      "People who work them must understand Physics.",
+      "For industry, it names sawmills, cranes and spanners.",
+      "So Physics is not only in laboratories.",
+      "Now we study six devices, from a garage, a maize mill and a health centre.",
+      "The table on the slide is your observation sheet.",
+      "Draw it in your exercise book, with four columns: device, what it does, the energy it uses, and its branch of Physics.",
+      "Fill in one row for each device.",
+      "Device one is a hydraulic jack, jeki ya haidroliki.",
+      "In a garage, a mechanic pumps the handle, and oil pushes a piston that lifts a car.",
+      "The mechanic’s push powers it.",
+      "Device two is an air compressor, pampu ya hewa.",
+      "It squeezes air into a tank, and blows it into tyres.",
+      "An electric motor powers it.",
+      "Device three is a maize mill motor and belt, mota ya mashine ya kusaga.",
+      "The motor turns a belt and pulleys, and they spin the grinding stones.",
+      "Electricity powers it.",
+      "Think for a moment.",
+      "Choose the branch of Physics for each device."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "1. The hydraulic jack",
+       "context": "Branches of devices one to three",
+       "hint": "Think about what makes each device work. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Heat",
+        "Mechanics",
+        "Light",
+        "Waves and sound",
+        "Electricity and magnetism",
+        "Atomic physics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "2. The air compressor",
+       "context": "Branches of devices one to three",
+       "hint": "Think about what makes each device work. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Atomic physics",
+        "Waves and sound",
+        "Heat",
+        "Light",
+        "Mechanics",
+        "Electricity and magnetism"
+       ],
+       "a": 4,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "3. The electric motor of the maize mill",
+       "hint": "Think about what makes each device work. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Light",
+        "Electricity and magnetism",
+        "Mechanics",
+        "Atomic physics",
+        "Heat",
+        "Waves and sound"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 218.39,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Branches of devices one to three"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The jack is mechanics, because a push moves the piston.",
+      "The compressor is mechanics too: it squeezes air to a higher pressure.",
+      "The mill motor is electricity and magnetism, and the belt and pulleys that it turns are mechanics.",
+      "Device four is a weighing scale, mizani.",
+      "A sack of maize pulls down on a spring, and a pointer shows the mass.",
+      "The weight of the load powers it.",
+      "Device five is a clinical thermometer, kipimajoto.",
+      "A nurse puts it under the tongue, and it shows the temperature of the body.",
+      "The heat of the body powers it.",
+      "Device six is an X-ray machine, mashine ya eksirei.",
+      "It sends X-rays through the body, to make a picture of the bones.",
+      "Electricity powers it.",
+      "Think for a moment.",
+      "Choose the branch of Physics for each device."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "4. The weighing scale",
+       "context": "Branches of devices four to six",
+       "hint": "Think about what each device measures or makes. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Waves and sound",
+        "Light",
+        "Electricity and magnetism",
+        "Mechanics",
+        "Heat",
+        "Atomic physics"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "5. The clinical thermometer",
+       "context": "Branches of devices four to six",
+       "hint": "Think about what each device measures or makes. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Mechanics",
+        "Atomic physics",
+        "Light",
+        "Electricity and magnetism",
+        "Waves and sound",
+        "Heat"
+       ],
+       "a": 5,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-3",
+       "prompt": "6. The X-ray machine",
+       "context": "Branches of devices four to six",
+       "hint": "Think about what each device measures or makes. Then choose the branch that studies it.",
+       "kind": "choice",
+       "options": [
+        "Atomic physics",
+        "Heat",
+        "Mechanics",
+        "Waves and sound",
+        "Light",
+        "Electricity and magnetism"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 311.13,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Branches of devices four to six"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "The scale is mechanics, because the load pulls on a spring.",
+      "The thermometer is heat.",
+      "The X-ray machine is atomic physics, because X-rays are radiation, and atomic physics studies atoms and radiation.",
+      "Under the video are two links for after the lesson.",
+      "You need the internet."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 373.76,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 389.16,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 395.59,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "The hydraulic jack has a small piston and a large piston.",
+      "Step one.",
+      "The mechanic pushes the small piston down.",
+      "Think about what is inside the jack.",
+      "Think for a moment.",
+      "The mechanic pushes the small piston down.",
+      "What does it push on, inside the jack?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "The mechanic pushes the small piston down. What does it push on, inside the jack?",
+       "hint": "Think about what is inside the jack, between the two pistons. What carries the push from one piston to the other?",
+       "kind": "choice",
+       "options": [
+        "The car",
+        "The big piston, directly",
+        "The oil",
+        "The ground"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 396.07,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 403.03,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Inside the jack"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "It pushes on the oil.",
+      "The oil cannot be squeezed into a smaller space, so it passes the push on to the big piston.",
+      "The big piston is much wider, so the oil pushes on it with a much bigger force, and the car lifts.",
+      "This is mechanics: force and pressure.",
+      "We calculate it in Term Two.",
+      "Now a worked example: one row of the observation sheet.",
+      "Follow the arrows.",
+      "The device is a maize mill.",
+      "It grinds maize.",
+      "It uses electricity.",
+      "Its branch is electricity and magnetism, with mechanics.",
+      "The motor is electricity and magnetism.",
+      "The belt turns the stones, and that is mechanics.",
+      "Now say it with the frame: at the maize mill, I saw a motor that uses electricity.",
+      "On a real visit, an expert’s time is short, so prepare your questions first.",
+      "For example: why is oil used in the jack?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 422.07,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 422.22,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 430.8,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 444.53,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 451.14,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 453.78,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 456.15,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 458.34,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 463.66,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 492.33,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Here are six new words, with their Kiswahili names.",
+      "Say each one aloud.",
+      "Field trip.",
+      "Ziara ya mafunzo.",
+      "A planned visit, to learn.",
+      "Observation.",
+      "Uchunguzi.",
+      "Careful watching and recording.",
+      "Application.",
+      "Matumizi.",
+      "A practical use of an idea.",
+      "Device.",
+      "Kifaa.",
+      "A tool or machine made for a purpose.",
+      "Workshop.",
+      "Karakana.",
+      "A place where things are made or repaired.",
+      "Garage.",
+      "Gereji.",
+      "A place where vehicles are repaired.",
+      "Now three quick checks.",
+      "The first is about getting ready for a visit.",
+      "Think for a moment.",
+      "Why should you prepare questions before a visit?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Why should you prepare questions before a visit?",
+       "hint": "Think about what you want to learn from the visit, and how long the person you visit can stay with you.",
+       "kind": "choice",
+       "options": [
+        "So that the expert has less to explain",
+        "So that you can touch the machines safely",
+        "To use the expert’s time well and get useful information",
+        "Because a visit is better when it is longer"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 492.81,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 499.56,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 505.79,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 511.54,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 517.9,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 525.0,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 531.61,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 539.4,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Why prepare questions?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "You prepare questions to use the expert’s time well, and to get useful information.",
+      "Now spot the mistake.",
+      "Think about the statement on the slide.",
+      "Think for a moment.",
+      "Is the statement true or false?",
+      "Then choose the best reason."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Is this statement true or false? Only big machines use Physics.",
+       "hint": "Think about the devices on your observation sheet, from the biggest to the simplest. What does each one need to work?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "Which is the best reason?",
+       "hint": "Think about the devices on your observation sheet, from the biggest to the simplest. What does each one need to work?",
+       "kind": "choice",
+       "options": [
+        "Big machines are made in factories",
+        "Small tools such as a spanner or a thermometer also use Physics",
+        "Small tools do not use force or heat",
+        "Physics only works in a laboratory"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 554.07,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 554.22,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 561.02,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Small tools, such as a spanner, a thermometer or scissors, also use Physics.",
+      "It is at work everywhere, not only in big machines.",
+      "Now an exam-style question.",
+      "Write your own answer in your exercise book first.",
+      "Then choose the answer that earns full marks.",
+      "Think for a moment.",
+      "Which answer would earn all three marks?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Mention three places in your community where Physics is applied, and give one device in each. Which answer earns all three marks?",
+       "hint": "Read the question again. Each mark needs a place and the right device for that place.",
+       "kind": "choice",
+       "options": [
+        "Garage, hospital, maize mill.",
+        "Hydraulic jack, X-ray machine, electric motor.",
+        "Garage: clinical thermometer. Hospital: grinding stones. Maize mill: X-ray machine.",
+        "Garage: hydraulic jack. Hospital: X-ray machine. Maize mill: electric motor."
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 577.74,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 577.89,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 590.97,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "An exam-style answer"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Each mark needs a place and a device together.",
+      "For example: garage, hydraulic jack.",
+      "Hospital, X-ray machine.",
+      "Maize mill, electric motor.",
+      "Copy this answer into your exercise book.",
+      "Now we Elaborate.",
+      "Round one: check your own observation sheet.",
+      "Each device needs a use, an energy and a branch.",
+      "Now check two rows written by another student.",
+      "Think for a moment.",
+      "Find the correct row for each device."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "The hydraulic jack: which row is correct? (use, energy, branch)",
+       "hint": "Check one part at a time: what the device does, the energy it uses, and its branch. All three parts must be right.",
+       "kind": "choice",
+       "options": [
+        "Lifts a car – electricity – heat",
+        "Lifts a car – the push of the mechanic – mechanics",
+        "Measures mass – the push of the mechanic – mechanics",
+        "Lifts a car – heat from the body – atomic physics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "The X-ray machine: which row is correct? (use, energy, branch)",
+       "hint": "Check one part at a time: what the device does, the energy it uses, and its branch. All three parts must be right.",
+       "kind": "choice",
+       "options": [
+        "Measures body heat – electricity – heat",
+        "Shows the bones – the push of the mechanic – mechanics",
+        "Shows the bones – heat from the body – light",
+        "Shows the bones – electricity – atomic physics"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 610.61,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 610.76,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 626.99,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round one: check the rows"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The jack lifts a car, uses the push of the mechanic, and belongs to mechanics.",
+      "The X-ray machine shows the bones, uses electricity, and belongs to atomic physics.",
+      "Correct any row on your sheet that is missing a part.",
+      "Round two is about a clinic in Kibaha.",
+      "Read the question on the slide.",
+      "Think for a moment.",
+      "Choose the branch for each device.",
+      "Then say which one the clinic could not work without, and why."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "1. The weighing scale",
+       "context": "Round two: a clinic in Kibaha",
+       "hint": "Think about what makes each device work, and what job it does.",
+       "kind": "choice",
+       "options": [
+        "Heat",
+        "Mechanics",
+        "Light",
+        "Waves and sound"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "2. The thermometer",
+       "context": "Round two: a clinic in Kibaha",
+       "hint": "Think about what makes each device work, and what job it does.",
+       "kind": "choice",
+       "options": [
+        "Atomic physics",
+        "Light",
+        "Heat",
+        "Electricity and magnetism"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "3. The solar fridge for vaccines",
+       "hint": "Think about what makes each device work, and what job it does.",
+       "kind": "choice",
+       "options": [
+        "Mechanics",
+        "Waves and sound",
+        "Electricity and heat",
+        "Atomic physics"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-4",
+       "prompt": "Which one could the clinic not work without? Say why.",
+       "hint": "Think about what makes each device work, and what job it does.",
+       "kind": "write",
+       "model": "Any choice with a reason. For example: the fridge, because vaccines spoil when they get warm.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 649.64,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 649.79,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 666.92,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round two: a clinic in Kibaha"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "The scale is mechanics.",
+      "The thermometer is heat.",
+      "The solar fridge is electricity and heat.",
+      "Any choice is fine, with a reason.",
+      "For example, the fridge, because vaccines spoil when warm.",
+      "Now the big question.",
+      "Work on your own.",
+      "Write your answer in your exercise book.",
+      "Then give your answers on the screen.",
+      "Think for a moment.",
+      "At Baraka Garage in Arusha, a mechanic lifts a 1,200 kilogram car with a small hydraulic jack.",
+      "First, choose the branch of Physics.",
+      "Second, explain how the jack lets a small push lift a heavy car.",
+      "Third, write one question you would ask the mechanic."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "1. Which branch of Physics explains how the jack lifts the car?",
+       "kind": "choice",
+       "options": [
+        "Heat",
+        "Light",
+        "Waves and sound",
+        "Mechanics",
+        "Electricity and magnetism",
+        "Atomic physics"
+       ],
+       "a": 3,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "2. Explain how the jack lets a small push lift a heavy car.",
+       "kind": "write",
+       "model": "The mechanic’s small push on the small piston squeezes the oil. The oil passes the pressure to the big piston, which gets a much larger force, enough to lift the car.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "3. Write one question you would ask the mechanic.",
+       "kind": "write",
+       "model": "Any sensible question. For example: Why is oil used and not water? Or: What is the heaviest car this jack can lift?",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 685.68,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 685.83,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 702.75,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: Baraka Garage"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Here is the model answer.",
+      "Add anything you missed, in a different colour.",
+      "First, mechanics.",
+      "That is one mark.",
+      "Second, the small push on the small piston squeezes the oil.",
+      "The oil passes the pressure to the big piston, which gets a much larger force, enough to lift the car.",
+      "That is two marks.",
+      "Third, any sensible question earns one mark.",
+      "For example, why is oil used and not water?",
+      "How many of the four marks did you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "How many of the four marks did you give yourself?",
+       "kind": "choice",
+       "options": [
+        "0 marks",
+        "1 mark",
+        "2 marks",
+        "3 marks",
+        "4 marks"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 739.05,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 739.1,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 745.11,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 748.96,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 763.2,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now.",
+      "That is how we learn.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look at your notes.",
+      "Read all five questions on the slide, then answer on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. Which pair names two places where you can see Physics at work?",
+       "kind": "choice",
+       "options": [
+        "A hydraulic jack and a spanner",
+        "A thermometer and an X-ray machine",
+        "A garage and a maize mill",
+        "Mechanics and heat"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. Which one is a safety rule for a field trip?",
+       "kind": "choice",
+       "options": [
+        "Run ahead, so that you see everything first",
+        "Touch the machines to feel how they work",
+        "Wander off to look at other machines",
+        "Touch nothing without permission"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. A fundi at a Mbeya workshop uses a spanner to loosen a tight nut. Which branch explains it, and why?",
+       "kind": "choice",
+       "options": [
+        "Heat: the spanner warms the nut",
+        "Light: the shiny spanner shows the nut",
+        "Mechanics: a push on the long handle gives a big turning effect on the nut",
+        "Electricity and magnetism: the spanner is a magnet that pulls the nut round"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. At a maize mill in Singida, a motor turns the grinding stones. Which energy does the motor use, and which branch explains the motor?",
+       "kind": "choice",
+       "options": [
+        "The push of a mechanic; mechanics",
+        "Heat from the body; heat",
+        "Sunlight; light",
+        "Electricity; electricity and magnetism"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. A TANESCO worker at a Dodoma substation wears rubber gloves and boots. How does Physics keep the worker safe?",
+       "kind": "choice",
+       "options": [
+        "Rubber is soft, so it takes the shock when the worker falls",
+        "Rubber makes the current flow faster, so it leaves the worker quickly",
+        "Rubber does not let current pass, so the current cannot flow through the worker to the ground",
+        "Rubber is heavy, so the worker stays on the ground"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 775.41,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 780.63,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one: a garage and a maize mill are places.",
+      "A jack is a device, and mechanics is a branch.",
+      "Question two: touch nothing without permission.",
+      "Question three: mechanics.",
+      "A push on the long handle gives a big turning effect on the nut.",
+      "Question four: the motor uses electricity, and belongs to electricity and magnetism.",
+      "Question five: rubber does not let current pass, so the current cannot flow through the worker to the ground.",
+      "With four or five right, you are ready for the next lesson.",
+      "Now back to our guiding question.",
+      "Think for a moment.",
+      "Where can we see Physics at work in our community?",
+      "Then say which two devices you will look for, at home or on your way to school."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "Where can we see Physics at work in our community?",
+       "kind": "write",
+       "model": "For example: garages, maize mills, health centres, workshops and homes.",
+       "mode": "write"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "Which two devices will you look for at home, or on your way to school? Write what you think each one does.",
+       "kind": "write",
+       "model": "Any two real devices, for example an electric iron or a bicycle pump, and what each one does.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 791.22,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 832.9,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Physics in our community"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Physics is at work in garages, mills, health centres and homes: in big machines, and in small tools.",
+      "For homework, read the applications part of Chapter One in your Student’s Book.",
+      "Then look for two devices at home, or on your way to school.",
+      "Add them to your sheet, with their use, energy and branch.",
+      "Stay safe.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 850.39,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photos: hydraulic presses (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Hydraulic_presses",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photos: hydraulic jacks (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/Category:Hydraulic_jacks",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Hydraulic jack",
+   "url": "https://en.wikipedia.org/wiki/Hydraulic_jack",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

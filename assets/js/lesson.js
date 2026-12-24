@@ -9,6 +9,7 @@
 (async function () {
   'use strict';
   const { $, el, read, write, rich } = K;
+  const lead = c => c + (/[.?!:]$/.test(c) ? ' ' : ': ');      // an instruction line in front of a question: "Exit ticket: ..." but not "... is it in?: ..."
   const STAGE = {}, STG = {};                                  // stage id -> name, and -> the stage itself (filled from the lesson)
   const MODE_LABEL = { predict: 'Your prediction', check: 'Check your understanding', apply: 'Apply it', quiz: 'Question', reflect: 'Think about it', write: 'In your own words' };
   const MEDIA = new Set(['slide', 'figure', 'gallery', 'video', 'link', 'book']);        // shown beside the text on a wide screen (unless they wait for the end of the voice)
@@ -306,7 +307,7 @@
     const card = el('section', 'card screen start'); card.id = 'screen';
     if (L.lang && L.lang !== 'en') card.lang = L.lang;
     const h2 = el('h2', '', L.title);
-    card.append(el('div', 'stagebanner', `${L.subject} · Form One · Term ${L.term}, Week ${L.week}`), h2);
+    card.append(el('div', 'stagebanner', `${L.subject} · Form\u00a0One · Term\u00a0${L.term}, Week\u00a0${L.week}`), h2);      // no line break inside "Term 1" or "Week 2" on a phone
     const st = L.start || {};
     (st.intro && st.intro.length ? st.intro : [L.about]).forEach((t, i) => { const p = el('p'); if (i === 0 && /read by an AI/i.test(t)) p.append(el('b', '', t)); else p.append(t); card.append(p); });
     card.append(el('p', 'muted', `${NS - 1} screens · ${QS.length} questions`));
@@ -789,8 +790,10 @@
     (sc.blocks || []).forEach(b => { const n = blockNode(b); if (inAside(b)) aside.append(n); else put(n); });
     grid.querySelectorAll('[data-at]').forEach(n => { if (autoplay && +n.dataset.at > 0) { n.hidden = true; revealNodes.push(n); } });
 
-    if (sc.type === 'ask') (sc.questions || []).forEach(q => {
+    if (sc.type === 'ask') (sc.questions || []).forEach((q, k, all) => {
       const n = put(questionNode(QBY[q.id], refresh, REVIEW ? 'review' : 'run'));
+      // the instruction of a group of questions ("Sort twelve topics into three branches") is the screen's heading, far above the questions on a phone: say it again on the first card of the group
+      if (q.context && !/^(Exit ticket|The big question)/.test(q.context) && (k === 0 || all[k - 1].context !== q.context)) n.prepend(el('p', 'qctx', q.context));
       if (autoplay) { n.dataset.at = AFTER; n.hidden = true; revealNodes.push(n); }       // the questions come when the voice has stopped
     });
     if (aside && rows) {                                       // two columns on a wide screen: the text column keeps its rows, the pictures span them
@@ -968,7 +971,7 @@
         card.append(el('h3', '', 'What to review'));
         const ul = el('ul', 'review');
         m.missed.forEach(id => {
-          const it = QBY[id], q = it.q, li = el('li'); if (q.context) li.append(el('b', '', q.context + ': ')); li.append(rich(q.prompt)); li.append(document.createElement('br'));
+          const it = QBY[id], q = it.q, li = el('li'); if (q.context) li.append(el('b', '', lead(q.context))); li.append(rich(q.prompt)); li.append(document.createElement('br'));
           const ans = answerText(q); if (ans) li.append(el('span', 'muted', 'Answer: ' + endStop(ans) + ' '));
           const r = el('button', 'btn small ghost', 'Go to that screen ›'); r.type = 'button'; r.setAttribute('aria-label', 'Go to that screen: ' + screenName(SCREENS[it.i])); r.addEventListener('click', () => goTo(it.i)); li.append(r);
           ul.append(li);
@@ -1006,7 +1009,7 @@
     QS.forEach(({ q }) => {
       const a = S.ans[q.id]; if (!a || !a.done) return;
       const tr = el('tr');
-      [(q.context ? q.context + ': ' : '') + String(q.prompt).replace(/\*\*/g, ''), valueText(q, a.val), answerText(q), a.res === 'right' || a.res === 'first' ? 'Right' : a.res === 'second' ? 'Right, second try' : a.res === 'shown' || a.res === 'wrong' ? 'Not right' : 'Saved'].forEach(x => tr.append(el('td', '', x)));
+      [(q.context ? lead(q.context) : '') + String(q.prompt).replace(/\*\*/g, ''), valueText(q, a.val), answerText(q), a.res === 'right' || a.res === 'first' ? 'Right' : a.res === 'second' ? 'Right, second try' : a.res === 'shown' || a.res === 'wrong' ? 'Not right' : 'Saved'].forEach(x => tr.append(el('td', '', x)));
       t.append(tr);
     });
     r.append(t);

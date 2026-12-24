@@ -1,0 +1,1003 @@
+{
+ "format": 1,
+ "code": "geography-BL1",
+ "legacyId": "Geography BL1",
+ "title": "Orientation to Geography and baseline check",
+ "subject": "Geography",
+ "term": 1,
+ "week": 1,
+ "minutes": 13,
+ "lang": "en",
+ "about": "What Geography studies, directions on a map, and how your baseline check works.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Geography studies, directions on a map, and how your baseline check works. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 779.4
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "In Kiswahili, Geography is Jiografia.",
+      "This is your first Geography lesson.",
+      "You will look at a map, think about directions, and hear how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Geography lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will look at a map and think about directions.",
+      "Then you will hear what a baseline check is for, and how the paper is set out.",
+      "At the end, you write a goal.",
+      "Keep one question in mind.",
+      "What do we already know about our Earth and our country?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 36.18,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 62.4,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end, you will know that Form One Geography studies the Earth, its features and how people use them.",
+      "You will know that the baseline check is not graded, and that you work on the paper alone and in silence, for 25 minutes.",
+      "You will also know the four main compass directions.",
+      "Then you will be able to give an example of how people use the Earth, say how the paper is set out, use directions to say where one place is from another, and write one goal for Geography.",
+      "Now we Engage.",
+      "Welcome to Geography.",
+      "This year, Geography takes us from our school compound, all the way to the solar system.",
+      "Before your teacher teaches you, they need to know what you already know.",
+      "So we begin with a map.",
+      "In Kiswahili, a map is ramani.",
+      "This is a simple map of Tanzania.",
+      "The green shape is the country.",
+      "The red dot is Dodoma, the capital city.",
+      "You do not need the numbers around the edge today.",
+      "Now think about the places that you know best.",
+      "Think for a moment.",
+      "Name one place in Tanzania that you know well."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "One place in Tanzania that you know well",
+       "kind": "write",
+       "model": "Any real place, for example your home town, a market or a park.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 62.58,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 97.59,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A place you know in Tanzania"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "A place that you know is a place that you can find on a map.",
+      "That is where Geography begins: with places, and with the people who use them.",
+      "Now a quick check about directions.",
+      "A compass shows four main directions: north, south, east and west.",
+      "In Kiswahili, a compass direction is mwelekeo wa dira.",
+      "On most maps, north is at the top.",
+      "South is at the bottom.",
+      "East is on the right.",
+      "And west is on the left.",
+      "Now think about Tanzania.",
+      "Dodoma is in the middle of the country.",
+      "The Indian Ocean is the sea along the edge of the country.",
+      "Think for a moment.",
+      "In which direction is the Indian Ocean from Dodoma?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "In which direction is the Indian Ocean from Dodoma?",
+       "hint": "Picture a map of Tanzania, with north at the top. Which side of the country has the coast?",
+       "kind": "text",
+       "a": "^(?!.*\\b(north|south|west)\\b).*\\beast(ern)?\\b",
+       "eg": "East: the coast of Tanzania is on the east side of the country.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 146.53,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 156.84,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Dodoma and the Indian Ocean"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The Indian Ocean is east of Dodoma.",
+      "The coast of Tanzania is on the east side of the country, and on a map, east is on the right.",
+      "Now let’s use directions to say where one place is from another.",
+      "North and south are opposites.",
+      "East and west are opposites too.",
+      "Think about two places on a map.",
+      "Think for a moment.",
+      "A school is north of a market.",
+      "In which direction is the market from the school?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "A school is north of a market. In which direction is the market from the school?",
+       "hint": "Draw a quick map with north at the top. Put the first place on it, then decide where the second place must go.",
+       "kind": "text",
+       "a": "^(?!.*\\b(north|east|west)\\b).*\\bsouth(ern)?\\b",
+       "eg": "South: north and south are opposites.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 200.97,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 201.12,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A school and a market"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The market is south of the school.",
+      "If one place is north of another, then the other place is south of it.",
+      "Here is today’s guiding question again.",
+      "What do we already know about our Earth and our country?",
+      "Keep it in mind.",
+      "You will answer it at the end of the lesson.",
+      "Let’s think about what Geography is.",
+      "Geography is the study of the Earth.",
+      "It looks at the features of the Earth, such as a hill, a beach or a forest.",
+      "A feature is a part of the land or the water.",
+      "Geography also looks at how people use these features.",
+      "A fisher uses a lake to catch fish.",
+      "Builders use sand from a river to build houses.",
+      "And Geography asks why.",
+      "Why is a feature where it is?",
+      "So Geography is not just memorising maps.",
+      "Now think about what Form One Geography studies.",
+      "Think for a moment.",
+      "What does Form One Geography study?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "What does Form One Geography study?",
+       "hint": "Think about the examples you just heard: a hill, a beach and a fisher at a lake.",
+       "kind": "choice",
+       "options": [
+        "Only the names of places on maps",
+        "Only what happened long ago",
+        "Only how to speak English",
+        "The Earth, its features and how people use them"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 236.04,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 243.68,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "What Geography studies"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Form One Geography studies the Earth, its features and how people use them.",
+      "Now let’s tell a feature from the way that people use it.",
+      "Think for a moment.",
+      "Which of these shows how people use a feature of the Earth?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Which of these shows how people use a feature of the Earth?",
+       "hint": "A feature is just there. Look for the choice in which people do something with it.",
+       "kind": "choice",
+       "options": [
+        "A mountain is very high",
+        "A lake is very deep",
+        "Farmers water their crops from a river",
+        "A forest has many trees"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 304.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A feature and its use"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Farmers use a river to water their crops.",
+      "The river is the feature, and watering crops is how people use it.",
+      "Just saying that a river is long does not show a use.",
+      "Now we Explore.",
+      "In class, you do a short check called a baseline.",
+      "In Kiswahili, a baseline check is tathmini ya awali.",
+      "A baseline is a check at the start of the year.",
+      "It shows what you know before the teaching begins.",
+      "The baseline has no marks for your report.",
+      "It tells your teacher what to teach first.",
+      "So you have nothing to fear.",
+      "Just show what you know.",
+      "You work alone, and you work in silence.",
+      "If you do not know an answer, leave it blank.",
+      "You lose nothing.",
+      "You use a pencil for the map, so that you can rub out a mistake.",
+      "Now we Explain.",
+      "First, let’s see what you remember about the baseline check.",
+      "Think for a moment.",
+      "What is the baseline check for?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "What is the baseline check for?",
+       "hint": "Think about when you do the check: at the start of the year, before the teaching begins.",
+       "kind": "choice",
+       "options": [
+        "To show your teacher what you already know",
+        "To give you a mark for your report",
+        "To find out who finishes first",
+        "To decide where you sit"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 326.05,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 338.97,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 384.34,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "What the baseline check is for"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It shows your teacher what you already know.",
+      "It does not count in your report.",
+      "Now let’s look at the paper.",
+      "It has three sections.",
+      "Section A has two maps: one of Tanzania, and one of the world.",
+      "Section B has seven short questions.",
+      "Section C is about your home region.",
+      "You write about it.",
+      "You have 25 minutes for the whole paper.",
+      "The questions are for class, so you do not see them here.",
+      "Now think about a question that is too hard for you.",
+      "Think for a moment.",
+      "You come to a question, and you do not know the answer.",
+      "What do you do?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "You come to a question, and you do not know the answer. What do you do?",
+       "hint": "Listen again to what the rules say about an answer that you do not know.",
+       "kind": "choice",
+       "options": [
+        "Copy from your neighbour",
+        "Leave it blank and move on",
+        "Stop writing and wait",
+        "Write a long answer about something else"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 397.06,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 404.05,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 415.89,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 419.03,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A question you cannot answer"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Leave it blank, and move on.",
+      "You lose nothing.",
+      "The baseline only shows what you know, so there is no need to copy.",
+      "Now imagine that you are in the middle of the paper.",
+      "Think for a moment.",
+      "During the paper, a friend whispers to you.",
+      "What do you do?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "During the paper, a friend whispers to you. What do you do?",
+       "hint": "Listen again to how you work on the paper.",
+       "kind": "choice",
+       "options": [
+        "Whisper the answer back",
+        "Show your paper to your friend",
+        "Swap papers with your friend",
+        "Keep working alone and in silence"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 446.03,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A whisper during the paper"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Keep working alone and in silence.",
+      "Your own answers show your teacher what you really know.",
+      "Now we Elaborate.",
+      "In class, this is the paper itself.",
+      "You do it on paper, so it is not shown here.",
+      "First, let’s see what you remember about how the paper is set out.",
+      "Think for a moment.",
+      "Which section has seven short questions?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Which section has seven short questions? Write A, B or C.",
+       "hint": "Listen again to the three sections, one after the other.",
+       "kind": "text",
+       "a": "^\\s*(section\\s*)?b\\s*\\.?\\s*$",
+       "eg": "Section B has seven short questions.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 469.82,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 476.79,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Which section has seven short questions?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Section B has seven short questions.",
+      "Section A has two maps, and Section C is about your home region.",
+      "The paper lasts 25 minutes.",
+      "Your teacher watches the clock, and tells you the time twice.",
+      "Think about how the minutes go by.",
+      "Think for a moment.",
+      "The paper lasts 25 minutes.",
+      "After 15 minutes have passed, how many minutes are left?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "The paper lasts 25 minutes. After 15 minutes have passed, how many minutes are left?",
+       "hint": "Take the minutes that have passed away from 25, or count on from 15 up to 25.",
+       "kind": "text",
+       "a": "^\\s*(10|ten)\\s*(minutes?|mins?)?\\s*$",
+       "eg": "10 minutes: 25 minus 15",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 500.63,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Minutes left in the paper"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "25 minus 15 leaves 10.",
+      "At 15 minutes, your teacher says, ten minutes left.",
+      "Make sure that you have tried Section C.",
+      "Try every section, even if you are not sure.",
+      "At 24 minutes, your teacher says, one minute.",
+      "Check that your name is on the paper.",
+      "Then your teacher says, pens down.",
+      "You stop writing, and you check your name once more.",
+      "Now we Evaluate.",
+      "First, think about the last minute of the paper.",
+      "Think for a moment.",
+      "Your teacher says, one minute left.",
+      "What do you check?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Your teacher says, one minute left. What do you check?",
+       "hint": "Think about what must be on every paper, so that your teacher knows whose it is.",
+       "kind": "choice",
+       "options": [
+        "That your name is on the paper",
+        "That your pencil is sharp",
+        "That your neighbour has finished",
+        "That the teacher is watching you"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 538.09,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 538.24,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 555.82,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 561.74,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 567.49,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "The last minute of the paper"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Check that your name is on the paper.",
+      "If your name is missing, your teacher does not know whose paper it is.",
+      "Here are four new words for your exercise book:",
+      "Geography, baseline, map and compass direction.",
+      "You heard each one in Kiswahili today.",
+      "Think for a moment.",
+      "In Kiswahili, which word means Geography?",
+      "And which word means map?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "In Kiswahili, Geography is",
+       "context": "Two Kiswahili words",
+       "hint": "Listen again to the Kiswahili words in the lesson.",
+       "kind": "choice",
+       "options": [
+        "ramani",
+        "Jiografia",
+        "dira",
+        "lengo"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "In Kiswahili, a map is",
+       "context": "Two Kiswahili words",
+       "hint": "Listen again to the Kiswahili words in the lesson.",
+       "kind": "choice",
+       "options": [
+        "tathmini ya awali",
+        "lengo",
+        "ramani",
+        "Jiografia"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 583.21,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Geography is Jiografia.",
+      "A baseline check is tathmini ya awali.",
+      "A map is ramani.",
+      "A compass direction is mwelekeo wa dira.",
+      "Copy all four words into your exercise book.",
+      "Now set a goal.",
+      "A goal is something that you want to reach.",
+      "In Kiswahili, a goal is lengo.",
+      "Think about what you want to be able to do in Geography this year.",
+      "Then pause the video, and write your goal in your exercise book.",
+      "Begin with the words, By the end of Form One I want to be able to.",
+      "Press play when you are ready to answer.",
+      "Finish the sentence.",
+      "By the end of Form One I want to be able to, blank, in Geography."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "By the end of Form One I want to be able to … in Geography",
+       "kind": "write",
+       "model": "A goal that says what you want to be able to do, for example: read a map of Tanzania.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 613.59,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Your goal for Geography"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is an example: read a map of Tanzania.",
+      "A good goal says what you want to be able to do.",
+      "Does yours?",
+      "Keep it safe.",
+      "Here is your homework.",
+      "Ask an adult at home to name the region, the district and the nearest river or hill to your home.",
+      "Write them in your exercise book.",
+      "Knowing your own area well is a good start for Geography.",
+      "Now the big question.",
+      "Work alone, and write your answer in your exercise book too.",
+      "A good answer has two points: what Geography studies, and how directions help us to say where a place is.",
+      "What do you already know about our Earth and our country?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "What does Geography study?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "How do the four main directions help us to say where a place is?",
+       "kind": "write",
+       "model": "Geography studies the Earth, its features and how people use them. North, south, east and west help us to say where one place is from another.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 666.37,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "The big question: our Earth and our country"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Compare your answer with this.",
+      "Geography studies the Earth, its features and how people use them.",
+      "The four main directions, north, south, east and west, help us to say where one place is from another.",
+      "Missing a point?",
+      "Add it now.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Form One Geography studies",
+       "kind": "choice",
+       "options": [
+        "Only the names of places on maps",
+        "Only the history of Africa",
+        "The Earth, its features and how people use them"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. The baseline check is",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Not graded: it shows your teacher what to teach first",
+        "Graded, and it goes in your report",
+        "Only for the best learners"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. A hill is east of a lake. In which direction is the lake from the hill?",
+       "kind": "choice",
+       "options": [
+        "North",
+        "South",
+        "East",
+        "West"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. You do the baseline paper",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "With a friend, for 10 minutes",
+        "Alone and in silence, for 25 minutes",
+        "In a group, for 25 minutes"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. One goal for Geography this year",
+       "kind": "write",
+       "model": "Any honest goal, for example: By the end of Form One I want to be able to read a map of Tanzania.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 711.15,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Question one:",
+      "Geography studies the Earth, its features and how people use them.",
+      "Question two: the baseline check is not graded.",
+      "It shows your teacher what to teach first.",
+      "Question three: if a hill is east of a lake, then the lake is west of the hill.",
+      "Question four: you do the baseline paper alone and in silence, for 25 minutes.",
+      "Question five: any honest goal is a good one.",
+      "Well done.",
+      "In class, you do the baseline check on paper, and you show what you know.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 738.47,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

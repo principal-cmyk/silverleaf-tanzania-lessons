@@ -1,0 +1,1370 @@
+{
+ "format": 1,
+ "code": "geography-L005",
+ "legacyId": "Geography L005",
+ "title": "Interrelationship between geographical phenomena",
+ "subject": "Geography",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "How one geographical phenomenon affects another, shown with Mount Kilimanjaro.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How one geographical phenomenon affects another, shown with Mount Kilimanjaro. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Geography Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 925.35
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how do geographical phenomena depend on each other?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will look at a picture, read a page of your book, and hear a short reading.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will read, build chains of cause and effect, and then take a short exit ticket.",
+      "By the end, you will be able to say what interrelationship means in Geography.",
+      "You will draw a chain of cause and effect with at least four links.",
+      "You will also give two Tanzanian examples of a physical feature affecting people, and one example of people changing a physical feature.",
+      "Now we Engage.",
+      "Look closely at the picture: the sun, a mountain with snow on top, a dark forest on its slope, a house, and farm fields in rows.",
+      "It reminds us of Mount Kilimanjaro, in Tanzania.",
+      "Just across the border, in Amboseli in Kenya, elephants walk with that mountain behind them.",
+      "You can find a photo of them in the links under the video.",
+      "Is there any link between the mountain and the elephants?",
+      "Think for a moment.",
+      "How might the mountain help the elephants?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Mount Kilimanjaro stands in Tanzania. Elephants live on the plain at its foot, in Amboseli in Kenya. How might the mountain help the elephants?",
+       "hint": "Think about where the rain and snow of a mountain go, and what elephants need every day.",
+       "kind": "choice",
+       "options": [
+        "There is no link, because they are in different countries",
+        "Its rivers and springs give them water and grass",
+        "Its snow falls on the plain and covers the grass"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.59,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 41.21,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 61.06,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The mountain and the elephants"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The mountain gives water.",
+      "Rain and melting snow feed springs and streams, and the water reaches the plain.",
+      "Water makes grass grow, so the elephants can drink and eat.",
+      "Use this pattern all lesson: one thing affects another, because of a reason.",
+      "The mountain affects the elephants, because its water gives them grass.",
+      "Say that aloud, twice.",
+      "Here is our guiding question: how do geographical phenomena depend on each other?",
+      "By the end of the lesson, you will be able to answer it.",
+      "Keep it in mind all lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 99.09,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 99.24,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 133.2,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 139.85,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 145.08,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Open your Student’s Book at page three, and find Figure 1.1.",
+      "It is a drawing of two circles that overlap.",
+      "Read the words in each circle, and in the middle part where they overlap.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Answer the questions on your screen, from what you read on page three."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Figure 1.1 shows two circles that overlap. What is the overlapping middle part about?",
+       "hint": "Look at Figure 1.1 again. Read the words inside each circle first, and then the words in the middle.",
+       "kind": "choice",
+       "options": [
+        "Which countries have the biggest mountains",
+        "How people and the environment affect each other",
+        "The names of the oceans of the world"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Which circle lists landforms, water features, plants and animals?",
+       "hint": "Look at Figure 1.1 again. Read the words inside each circle first, and then the words in the middle.",
+       "kind": "choice",
+       "options": [
+        "The Human circle",
+        "Neither circle",
+        "The Physical circle"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "Which circle is about where people live and work?",
+       "hint": "Look at Figure 1.1 again. Read the words inside each circle first, and then the words in the middle.",
+       "kind": "choice",
+       "options": [
+        "The Human circle",
+        "The Physical circle",
+        "Both circles are about this"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 145.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Geography Student’s Book Form One",
+       "where": "Open your textbook at page 3. Read it, then answer below.",
+       "look": "Find Figure 1.1, in the middle of the page: two circles that overlap. Read the words in each circle, and in the middle part where they overlap.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what does page 3 show?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The circles are called Physical and Human.",
+      "The Physical circle is about natural things, and the Human circle is about people.",
+      "The middle part is about how people and the environment affect each other.",
+      "That is the big idea of today’s lesson.",
+      "Now listen to a short reading, called The mountain that feeds a region.",
+      "Mount Kilimanjaro is 5,895 metres high.",
+      "Moist winds from the Indian Ocean rise up its southern slopes.",
+      "They cool down, and they bring rain.",
+      "Between about 1,800 metres and 2,800 metres, there is a thick forest.",
+      "Water from the forest feeds rivers and springs.",
+      "Below the forest, the volcanic soil is very fertile.",
+      "The Chagga people grow coffee and bananas on small farms, and sell their crops in Moshi.",
+      "The northern side, facing Kenya, is drier.",
+      "It gets less rain.",
+      "Now make a chain from cause to effect, with seven words: rain, river, forest, soil, farm, market and town.",
+      "Put them in order, with an arrow between each pair.",
+      "An arrow means leads to.",
+      "Think for a moment.",
+      "Write your chain, using all seven words."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Write your chain, using all seven words: rain, river, forest, soil, farm, market, town. Put an arrow or a dash between the words.",
+       "kind": "write",
+       "model": "For example: rain → river → forest and fertile soil → farm → market → town. Other chains are good if each arrow can be explained.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 175.61,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your chain of seven words"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Keep your chain.",
+      "There is more than one good chain, so we will check your arrows soon.",
+      "Under the video there are links: the photo of the elephants, a world climate map, and a reading about Geography.",
+      "Look at the climate map later, and find a place where farming would be hard.",
+      "Now a quick check.",
+      "Look at each arrow in your chain, and ask: does the first thing really lead to the second?",
+      "Think for a moment.",
+      "Here are three arrows: rain to river, soil to farm, and farm to rain.",
+      "Which one points the wrong way?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "In a chain from cause to effect, an arrow means leads to. Which of these arrows points the wrong way?",
+       "hint": "Read each arrow as leads to. Does the first thing really cause the second?",
+       "kind": "choice",
+       "options": [
+        "soil → farm",
+        "farm → rain",
+        "rain → river"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 266.11,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 272.49,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 284.76,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which arrow points the wrong way?"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "Farm to rain points the wrong way.",
+      "A farm does not make the rain fall.",
+      "Here is one good chain: rain, river, irrigation, farm, market, town.",
+      "Irrigation means bringing water to the fields.",
+      "Your chain may be different.",
+      "It is good if you can say why each arrow is there."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 306.57,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 313.55,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 328.83,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "First, five new words.",
+      "Say each word aloud, then listen to its meaning.",
+      "Interrelationship.",
+      "It has two parts: inter, which means between, and relationship.",
+      "In Kiswahili, uhusiano kati ya.",
+      "Climate.",
+      "Climate is the usual weather of a place over many years.",
+      "In Kiswahili, tabianchi.",
+      "Relief.",
+      "Relief is the shape and height of the land.",
+      "In Kiswahili, sura ya nchi.",
+      "Settlement.",
+      "A settlement is a place where people live, such as a village or a town.",
+      "In Kiswahili, makazi.",
+      "Soil.",
+      "Soil is the top layer of the ground, where plants grow.",
+      "In Kiswahili, udongo.",
+      "Now we follow a chain on Mount Kilimanjaro, one link at a time.",
+      "It starts with a high mountain.",
+      "That is relief, the shape and height of the land.",
+      "Remember this: if one thing changes, others change too.",
+      "The high mountain makes the slopes cool and wet.",
+      "That is climate.",
+      "A lot of rain falls on the southern slopes.",
+      "The rain feeds a forest, and the soil becomes fertile.",
+      "Farmers use that soil to grow coffee and bananas.",
+      "So many people settle on the slopes, because the farming is good.",
+      "Each link depends on the one before it.",
+      "If the mountain were lower, every link after it would change.",
+      "When geographical phenomena affect each other like this, we call it interrelationship.",
+      "Now spot it in an example.",
+      "Think for a moment.",
+      "Which of the three examples on your screen shows interrelationship?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "Which of these examples shows interrelationship?",
+       "hint": "Look for the example where one thing changes another. A fact about one thing alone is not a link.",
+       "kind": "choice",
+       "options": [
+        "Mount Kilimanjaro is the highest mountain in Africa",
+        "The town of Moshi has a big market by the road",
+        "Heavy rain fills a river, and farmers use the water"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 329.01,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 338.54,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 351.29,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 359.42,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 368.92,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 377.85,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 386.37,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 391.42,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 402.98,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 412.02,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 416.33,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 421.05,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which shows interrelationship?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is the one where rain fills a river, and farmers use the water.",
+      "One phenomenon affects another.",
+      "The other two are only facts about one thing.",
+      "Now relief and climate.",
+      "Think of the high slopes of Mount Kilimanjaro, and the flat land far below.",
+      "Compare the temperature, and compare the rain.",
+      "Think for a moment.",
+      "How is the climate on high land different from the climate on the flat land below?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Compare high land with flat land far below it. How is the climate on the high land different?",
+       "hint": "Think about the snow on top of Mount Kilimanjaro, and what the air is like there compared with the plain.",
+       "kind": "choice",
+       "options": [
+        "It is hotter and drier",
+        "It is cooler, and often wetter",
+        "It is exactly the same"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 452.32,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 463.86,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "High land and climate"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "High land is cooler, and it is often wetter.",
+      "Moist air that rises up a mountain cools, and its water falls as rain.",
+      "That is why Moshi, Arusha and the Southern Highlands are farming areas.",
+      "Cool, wet highlands are good for crops, and many people settle there.",
+      "So far, nature has changed things for people.",
+      "Now we turn it around: people can change nature too.",
+      "Imagine that people cut all the trees on a hill.",
+      "Then heavy rain falls on the bare hill.",
+      "Think for a moment.",
+      "What does the heavy rain do to the soil?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "People cut all the trees on a hill. Then heavy rain falls. What does the rain do to the soil?",
+       "hint": "Think about what tree roots do for the soil, and what happens when the roots are gone.",
+       "kind": "choice",
+       "options": [
+        "It makes the soil deeper",
+        "It turns the soil into rock",
+        "It washes the soil away"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 486.37,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 486.52,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 496.52,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 506.95,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 515.5,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Rain on a bare hill"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The rain washes the soil away.",
+      "We call this soil erosion.",
+      "Now the hill cannot hold the water, so the rivers that start there can dry up in the dry season.",
+      "Now spot the mistake.",
+      "Here is a statement: physical features affect people, but people cannot affect physical features.",
+      "Think for a moment.",
+      "Is that statement true or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Physical features affect people, but people cannot affect physical features. True or false?",
+       "hint": "Think back to the hill with no trees. Who started that chain of changes?",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "Which reason is best?",
+       "hint": "Think back to the hill with no trees. Who started that chain of changes?",
+       "kind": "choice",
+       "options": [
+        "People build dams and cut forests, which change the land",
+        "Mountains and rivers are far too big for anyone to change",
+        "Physical features never change, whatever people do to them"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 531.01,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 531.16,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 536.36,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 542.52,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake: people and nature"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "People change the land, the rivers and the plants.",
+      "They build dams, and they cut down forests.",
+      "The effect goes both ways.",
+      "Now an exam-style question, worth four marks: explain how relief influences human settlement.",
+      "Write your answer in your book first.",
+      "Think about highlands, steep slopes and flat plains.",
+      "Think for a moment.",
+      "What kind of settlement does each kind of land have?",
+      "Answer the three questions on your screen."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "(a) Cool, rainy highlands with fertile soil usually have …",
+       "hint": "For each kind of land, think about farming, rain, and how hard it is to build.",
+       "kind": "choice",
+       "options": [
+        "dense settlement, with many people",
+        "no people at all",
+        "only a few scattered homes"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "(b) Very steep slopes usually have …",
+       "hint": "For each kind of land, think about farming, rain, and how hard it is to build.",
+       "kind": "choice",
+       "options": [
+        "the densest settlement of all",
+        "few settlements",
+        "large towns and big markets"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-3",
+       "prompt": "(c) Why are flat plains good for settlement?",
+       "hint": "For each kind of land, think about farming, rain, and how hard it is to build.",
+       "kind": "choice",
+       "options": [
+        "They are always colder than the highlands",
+        "They have no soil, so nothing can grow",
+        "They are easy for building houses and roads"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 558.96,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 559.11,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 570.97,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: relief and settlement"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Cool, rainy, fertile highlands have dense settlement, because many people want to farm and live there.",
+      "Steep slopes have few settlements, because they are hard to build on and to farm.",
+      "Flat plains are easy for building houses and roads.",
+      "In an exam, give a reason for each point.",
+      "One more quick check.",
+      "Think about rivers, and the things that people do to them.",
+      "Think for a moment.",
+      "Which of these is a human activity that changes a river?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Which of these is a human activity that changes a river?",
+       "hint": "Look for something that people do, not something that nature does.",
+       "kind": "choice",
+       "options": [
+        "A long dry season",
+        "Rain falling on the mountain",
+        "Building a dam"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 600.37,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 600.52,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 620.58,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "People and a river"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "People build dams, they take water for irrigation, and they pollute rivers with waste.",
+      "All of these change a river.",
+      "Now we Elaborate.",
+      "Round one: draw a chain that starts with cutting trees on a hill.",
+      "Write each link in your book, with arrows.",
+      "Think for a moment.",
+      "Which of the three chains on your screen is in the right order?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Which chain is in the right order, from cause to effect, when people cut trees on a hill?",
+       "hint": "Check the order. Each arrow must lead from a cause to its effect, and the chain starts with cutting trees.",
+       "kind": "choice",
+       "options": [
+        "less water for farms and towns → dry rivers → erosion → bare soil → cutting trees",
+        "cutting trees → bare soil → erosion → muddy or dry rivers → less water for farms and towns",
+        "cutting trees → more rain → thicker forest → fertile soil → more farms"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 637.9,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 638.05,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 646.74,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 1: cutting trees"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Cutting trees leaves the soil bare.",
+      "The rain washes the soil away, and that is erosion.",
+      "Then the rivers fill with mud, or dry up.",
+      "In the end, farms and towns have less water.",
+      "Round two is a web.",
+      "Put Lake Victoria in the centre, and join four things to it with arrows: fish, transport, rain and towns.",
+      "On each arrow, write how the lake is linked.",
+      "Think for a moment.",
+      "Choose two of the four things, and say how each one is linked to Lake Victoria."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "First link: choose one of fish, transport, rain or towns, and say how it is linked to Lake Victoria.",
+       "kind": "write",
+       "model": "For example, fish: people fish in the lake, so Mwanza has a fishing industry.",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "Second link: choose a different one, and say how it is linked to Lake Victoria.",
+       "kind": "write",
+       "model": "For example, transport: ferries cross the lake, for example between Mwanza and Bukoba. Rain: water from the lake rises and falls as rain, which helps farming nearby. Towns: all of these help towns such as Mwanza and Musoma to grow.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 666.99,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 667.14,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 682.32,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 2: the Lake Victoria web"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is one example.",
+      "People fish in the lake, so Mwanza has a fishing industry.",
+      "Ferries cross the lake, for example between Mwanza and Bukoba.",
+      "Water from the lake rises and falls as rain, which helps farming nearby.",
+      "All of these help towns such as Mwanza and Musoma to grow.",
+      "Now the most important question of the lesson: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your book.",
+      "A flow chart can help.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "The letter S means a step is missing.",
+      "The letter R means go back and review.",
+      "Using Kilimanjaro as an example, show with a flow chart how relief affects climate, vegetation and human activities.",
+      "Fill in the five boxes of the flow chart on your screen."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "Using Kilimanjaro as an example, show how relief affects climate, vegetation and human activities. Box 1: the relief where your flow chart starts",
+       "kind": "text",
+       "a": "\\b(?:high|mountains?|highlands?|relief|height|altitude|elevat\\w*|slopes?|kilimanjaro|peak)\\b",
+       "eg": "A high mountain (Kilimanjaro)",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "Box 2: what this does to the climate",
+       "kind": "text",
+       "a": "\\b(?:cool\\w*|cold\\w*|wet\\w*|rain\\w*|humid\\w*|temperature\\w*|climate|moist\\w*|mist\\w*|cloud\\w*)\\b",
+       "eg": "Cool, wet slopes, with a lot of rain",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "Box 3: what this does to the plants and the soil",
+       "kind": "text",
+       "a": "\\b(?:forests?|fertile|fertility|soils?|vegetation|trees?|plants?|grass\\w*|crops?|green|woodland)\\b",
+       "eg": "Forest and fertile soil",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-4",
+       "prompt": "Box 4: what people do on the land",
+       "kind": "text",
+       "a": "\\b(?:coffee|bananas?|farm\\w*|crops?|agricultur\\w*|cultivat\\w*|grow\\w*|plant\\w*|harvest\\w*|tourism|trade|market\\w*)\\b",
+       "eg": "Coffee and banana farming",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-5",
+       "prompt": "Box 5: what this does to where people live",
+       "kind": "text",
+       "a": "\\b(?:settle\\w*|people|popul\\w*|dense\\w*|villages?|towns?|homes?|houses?|live\\w*|living|migrat\\w*|cities|city)\\b",
+       "eg": "Many people settle there: dense settlement",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 705.76,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 705.91,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 728.05,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 743.54,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 746.1,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 749.54,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): Kilimanjaro flow chart"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "Here is the chain: a high mountain, then cool, wet slopes, then forest and fertile soil, then coffee and banana farming, and last, dense settlement.",
+      "Each box leads to the next.",
+      "Relief changes the climate, the climate changes the plants and soil, and these decide what people do and where they live.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 766.88,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 766.93,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 769.07,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: what is interrelationship?",
+      "Two: how does relief affect climate?",
+      "Three: give one effect of deforestation.",
+      "Four: why are the slopes of Kilimanjaro densely settled?",
+      "Five: using Kilimanjaro as an example, show with a flow chart how relief affects climate, vegetation and human activities."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. What is interrelationship?",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*\\b(?:affect\\w*|influenc\\w*|effects?|depend\\w*|link\\w*|connect\\w*|relat\\w*|interact\\w*|change\\w*|cause\\w*|lead\\w*)\\b)(?=[\\s\\S]*\\b(?:phenomen\\w*|things?|features?|each other|one another|another|physical|human|nature|people)\\b)[\\s\\S]*$",
+       "eg": "The way geographical phenomena affect each other.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. How does relief affect climate?",
+       "kind": "text",
+       "a": "\\b(?:cool\\w*|cold\\w*|wet\\w*|rain\\w*|moist\\w*|cloud\\w*|temperature\\w*|lower)\\b",
+       "eg": "Higher areas are cooler and often wetter.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. Give one effect of deforestation.",
+       "kind": "text",
+       "a": "\\b(?:eros\\w*|soil\\w*|rivers?|dry\\w*|drought\\w*|rain\\w*|flood\\w*|habitat\\w*|wildlife|animals?|biodiversity|desert\\w*|landslide\\w*|water|climate|warming|oxygen|bare|carbon|temperature\\w*)\\b",
+       "eg": "Soil erosion, rivers drying, less rain or loss of habitat",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. Why are the slopes of Kilimanjaro densely settled?",
+       "kind": "text",
+       "a": "\\b(?:fertile|soils?|rain\\w*|farm\\w*|crops?|coffee|bananas?|water|volcanic|agricult\\w*|grow\\w*)\\b",
+       "eg": "Fertile volcanic soil and reliable rain for farming.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. Using Kilimanjaro as an example, show with a flow chart how relief affects climate, vegetation and human activities.",
+       "kind": "write",
+       "model": "High mountain → cool, wet slopes → forest and fertile soil → coffee and banana farming → dense settlement.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 803.96,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 808.17,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Let’s check your exit ticket.",
+      "One: interrelationship is the way geographical phenomena affect each other.",
+      "Two: higher areas are cooler, and often wetter.",
+      "Three: one effect of deforestation is soil erosion.",
+      "Rivers drying, less rain and loss of habitat are also correct.",
+      "Four: the slopes are densely settled because the volcanic soil is fertile and the rain is reliable, so farming is good.",
+      "Five: the chain from a high mountain to dense settlement, just as we checked it.",
+      "Each question is worth one mark.",
+      "With four or five marks, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, read page four of your Student’s Book, about the importance of Geography, and list three ways that Geography helps Tanzania.",
+      "Last of all, answer our big question.",
+      "How do geographical phenomena depend on each other?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "My answer",
+       "context": "How do geographical phenomena depend on each other?",
+       "kind": "write",
+       "model": "Geographical phenomena depend on each other, because a change in one causes changes in others. For example, a high mountain makes cool, wet slopes, which give forest and fertile soil, so farmers grow coffee and bananas and many people settle.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 843.13,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 843.18,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 845.59,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 851.5,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 856.05,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 865.82,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 873.77,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 894.12,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "How do geographical phenomena depend on each other?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "For example: geographical phenomena depend on each other, because a change in one causes changes in others.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 912.23,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 912.38,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Elephants at Amboseli with Mount Kilimanjaro behind (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Map: World climate map, Köppen classification (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Koppen_classification_world_map_1991-2020_-3C_borderless.png",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Geography, meaning, branches and history (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Geography",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Chart: Global land use for food production (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Global_land_use_for_food_production,_OWID_statistic.png",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

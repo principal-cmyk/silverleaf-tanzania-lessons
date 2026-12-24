@@ -1,0 +1,1367 @@
+{
+ "format": 1,
+ "code": "geography-L001",
+ "legacyId": "Geography L001",
+ "title": "What is Geography?",
+ "subject": "Geography",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "What Geography studies, and how to tell physical phenomena from human ones.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Geography studies, and how to tell physical phenomena from human ones. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Geography Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 905.13
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is Geography, and what does a geographer study?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also look at a picture from Morogoro, and read a page of your book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a picture, read a page of your book, learn what Geography means, sort things into groups, and then take a short exit ticket.",
+      "By the end, you will be able to say what Geography is.",
+      "You will sort things into two groups, and give examples from your own area.",
+      "You will also explain how one thing can affect another.",
+      "Now we Engage.",
+      "Look closely at this picture of the Uluguru Mountains, in Morogoro.",
+      "You can see the sun, a mountain, a forest, a house, a road, and fields in rows.",
+      "Choose five things from the picture, and list them in your book.",
+      "Think for a moment.",
+      "Look at your list.",
+      "What are the two kinds of things you listed?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "The things you listed fall into two kinds. Which two kinds?",
+       "hint": "Look at your list again. Ask who or what made each thing: the mountain, the forest, the house and the road.",
+       "kind": "choice",
+       "options": [
+        "Things made by nature and things made by people",
+        "Big things and small things",
+        "Old things and new things"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.22,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 47.22,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 60.97,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Two kinds of things in the picture"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "We can sort your list into two kinds: natural things, and things made by people.",
+      "The mountain, the forest and the sun were not made by people.",
+      "They are natural.",
+      "The house, the road and the fields were made by people.",
+      "Geography studies natural things, and things made by people.",
+      "Say that aloud, twice.",
+      "Here is our guiding question: what is Geography, and what does a geographer study?",
+      "By the end of the lesson, you will be able to answer it.",
+      "Keep it in mind all lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 91.4,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 91.55,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 117.93,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 124.19,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 129.43,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Open your Student’s Book at page one, and find the part called Concept of Geography.",
+      "Read it slowly, once.",
+      "Look for names, dates, and what the Greek words mean.",
+      "Also read the introduction, in the shaded box at the top of the page.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Answer the questions on your screen, from what you read on page one."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "According to your book, who first used the term geography?",
+       "hint": "Read the part called Concept of Geography again, slowly. Then read the introduction in the shaded box at the top of the page.",
+       "kind": "choice",
+       "options": [
+        "Aristotle",
+        "Eratosthenes",
+        "Archimedes"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "The two Greek words are joined to form geographia. What does geographia mean?",
+       "hint": "Read the part called Concept of Geography again, slowly. Then read the introduction in the shaded box at the top of the page.",
+       "kind": "choice",
+       "options": [
+        "Measuring the land",
+        "Drawing a map",
+        "Writing about the Earth"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "The introduction says we must understand geographical phenomena. Which of these does it name?",
+       "hint": "Read the part called Concept of Geography again, slowly. Then read the introduction in the shaded box at the top of the page.",
+       "kind": "choice",
+       "options": [
+        "Why they are there",
+        "Who discovered them first",
+        "How much money they make"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 129.76,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Geography Student’s Book Form One",
+       "where": "Open your textbook at page 1. Read it, then answer below.",
+       "look": "Read the part called Concept of Geography, and the introduction in the shaded box above it. Look for names, dates, what the Greek words mean, and what we must understand about geographical phenomena.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what does page 1 say?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The book says that a Greek philosopher called Eratosthenes first used the word geography, in 240 BC.",
+      "Two Greek words are joined to make geographia, which means writing about the Earth.",
+      "The introduction adds that we must understand how geographical phenomena happen, where they are found, why they are there, and how they change.",
+      "Now let us see what you took from the page.",
+      "Think for a moment.",
+      "Write a one-line definition of Geography, in your own words."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Write a one-line definition of Geography, in your own words.",
+       "kind": "write",
+       "model": "Geography is the study of the Earth, its people and how they interact.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 161.57,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your own definition of Geography"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Keep your line.",
+      "We will compare it with a model definition soon.",
+      "Next, sort ten things into two columns: made by nature, and made by people.",
+      "The ten things are: a mountain, a lake, rain, a maize farm, a road, a mine, a natural forest, a town, a river and a market.",
+      "Think for a moment.",
+      "How many of the ten things were made by nature?",
+      "Then choose the one that people made."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Mountain, lake, rain, maize farm, road, mine, natural forest, town, river, market. How many of these ten things were made by nature?",
+       "hint": "Take the ten things one at a time. For each one, ask: did nature make it, or did people?",
+       "kind": "text",
+       "a": "^\\D*\\b(5|five)\\b\\D*$",
+       "eg": "5: the mountain, the lake, the rain, the natural forest and the river",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Which one of these was made by people?",
+       "hint": "Take the ten things one at a time. For each one, ask: did nature make it, or did people?",
+       "kind": "choice",
+       "options": [
+        "The lake",
+        "The river",
+        "The mine"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 200.72,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sort ten things: nature or people?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Five were made by nature: the mountain, the lake, the rain, the natural forest and the river.",
+      "The other five were made by people.",
+      "Geographers have names for the two groups.",
+      "Things made by nature are called physical.",
+      "Things made by people are called human.",
+      "Under the video there are links: a picture of the Uluguru Mountains with sisal farms, a picture of a fishing boat on Lake Tanganyika, and a page of Form One Geography notes.",
+      "In each picture, ask yourself: what was made by nature, and what was made by people?",
+      "Your Student’s Book page one is in your own book.",
+      "Now a quick check, on one of the ten things.",
+      "Think about the maize farm.",
+      "Think for a moment.",
+      "Where do you put a maize farm, and why?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Where do you put a maize farm, and why?",
+       "hint": "Ask yourself: does a maize farm appear by itself, or does somebody have to make it?",
+       "kind": "choice",
+       "options": [
+        "Human, because people planted it",
+        "Physical, because it needs rain to grow",
+        "Physical, because it grows in the soil"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 236.45,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 257.53,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 281.07,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The maize farm"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "A maize farm is human, because people planted it.",
+      "The rain and the soil help the maize to grow, but without people there would be no farm.",
+      "Now we Explain.",
+      "First, five new words.",
+      "Say each word aloud, then listen to its meaning.",
+      "Geography.",
+      "In Kiswahili, Jiografia.",
+      "Phenomenon.",
+      "A phenomenon is a feature or an event that we can see on or near the Earth.",
+      "In Kiswahili, tukio, or kitu cha kijiografia.",
+      "The plural is phenomena.",
+      "Physical.",
+      "Physical means natural, made by nature.",
+      "In Kiswahili, asilia.",
+      "Human.",
+      "Human means made by people.",
+      "In Kiswahili, cha binadamu.",
+      "Environment.",
+      "The environment is everything around us.",
+      "In Kiswahili, mazingira.",
+      "Where does the word geography come from?",
+      "It comes from two Greek words.",
+      "The first is geo.",
+      "Geo means the Earth.",
+      "The second is graphein.",
+      "Graphein means to describe, or to write.",
+      "Now join them.",
+      "Geography means describing the Earth.",
+      "But our definition has more than the Earth.",
+      "Think for a moment.",
+      "Besides the Earth itself, what else does Geography study?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Geography describes the Earth. What else does it study?",
+       "hint": "Look back at the Morogoro picture. Besides the land, who or what else is in it?",
+       "kind": "choice",
+       "options": [
+        "Only maps and the names of countries",
+        "Only rocks, soil and minerals under the ground",
+        "Its people, and how they and the land affect each other"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 295.7,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 295.85,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 306.04,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 315.75,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 319.86,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 334.95,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 342.97,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 350.57,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 357.66,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 364.01,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 368.46,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 376.61,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What Geography studies"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Geography also studies the people on the Earth, and how the people and the land affect each other.",
+      "So our definition is this:",
+      "Geography is the study of the Earth’s surface, its physical features, the people on it, and how the two interact.",
+      "Say the definition aloud, twice.",
+      "A geographical phenomenon is any feature or event on or near the Earth’s surface.",
+      "Some are physical, and some are human.",
+      "Physical phenomena are natural.",
+      "Mount Kilimanjaro is one.",
+      "Human phenomena are made by people.",
+      "Roads are one.",
+      "Lake Victoria is physical, and markets are human.",
+      "Two more are coming: rainfall, and the Mwadui mine.",
+      "Think for a moment.",
+      "Is rainfall physical or human?",
+      "And what about the Mwadui mine?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Rainfall is a …",
+       "context": "Physical or human?",
+       "hint": "Think about where each one comes from: does it exist by itself, or did someone have to make it?",
+       "kind": "choice",
+       "options": [
+        "physical phenomenon, because nature makes it",
+        "human phenomenon, because it falls on farms",
+        "human phenomenon, because people measure it"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "The Mwadui mine is a …",
+       "context": "Physical or human?",
+       "hint": "Think about where each one comes from: does it exist by itself, or did someone have to make it?",
+       "kind": "choice",
+       "options": [
+        "physical phenomenon, because it is very big",
+        "human phenomenon, because people dug it",
+        "physical phenomenon, because it is in the ground"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 394.51,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 394.66,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 422.32,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 432.52,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 443.53,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Physical or human?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Rainfall is physical.",
+      "Nature makes the rain, not people.",
+      "It falls from the sky, but it happens near the Earth’s surface, so it is a geographical phenomenon.",
+      "The Mwadui mine is human, because people dug it.",
+      "A river is physical, and a maize farm is human.",
+      "You met the maize farm a moment ago.",
+      "Geographers ask three questions about any place or thing.",
+      "The first question is: where is it?",
+      "For example, where is Morogoro?",
+      "It is at the foot of the Uluguru Mountains.",
+      "The second question is: why is it there?",
+      "For example, why are there sisal fields near Morogoro?",
+      "The land is flat and warm.",
+      "The third question is: how does it affect people?",
+      "For example, how does the mountain affect people?",
+      "Its rivers water farms, and they also send water to Dar es Salaam.",
+      "Say the three questions aloud, twice.",
+      "Now spot the mistake.",
+      "Some statements sound right, but hide a mistake.",
+      "A forest planted by the Forestry Department is a physical phenomenon.",
+      "True or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "A forest planted by the Forestry Department is a physical phenomenon. True or false?",
+       "hint": "Think about who put the trees there. Is that the same as a forest that grows by itself?",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "Which reason is best?",
+       "hint": "Think about who put the trees there. Is that the same as a forest that grows by itself?",
+       "kind": "choice",
+       "options": [
+        "Trees are alive, so it is a physical phenomenon",
+        "It is very large, so it is a physical phenomenon",
+        "People planted it, so it is a human phenomenon"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 462.45,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 462.6,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 478.06,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 485.45,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 490.09,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 499.86,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 512.65,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 534.06,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake: a planted forest"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "People planted that forest, so it is a human phenomenon.",
+      "A natural forest, which grows by itself, is physical.",
+      "Now an exam-style question, worth three marks.",
+      "Write your answer in your book first.",
+      "Define the term Geography, and give two examples of physical phenomena."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "(a) Which is the best definition of Geography?",
+       "hint": "For (a), think back to the slide called Geo plus graphein. For (b), think of things that nature made.",
+       "kind": "choice",
+       "options": [
+        "The study of the stars, the Sun and the other planets",
+        "The study of past kings, wars and old buildings",
+        "The study of the Earth’s surface, its features and its people"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "(b) Give two examples of physical phenomena.",
+       "hint": "For (a), think back to the slide called Geo plus graphein. For (b), think of things that nature made.",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b[\\s\\S]*\\b(?:mount\\w*|hills?|valleys?|plateaus?|plains?|rivers?|streams?|lakes?|seas?|oceans?|waterfalls?|swamps?|deserts?|islands?|beach\\w*|coasts?|cliffs?|caves?|volcano\\w*|rain\\w*|wind\\w*|clouds?|snow|ice|sun\\w*|weather|climate|storms?|thunder\\w*|lightning|floods?|dew|fog|mist|forests?|trees?|grass\\w*|soil|rocks?|stones?|sand|bays?|gorges?|ridges?|dunes?|escarpments?|glaciers?|springs?|ponds?|waters?)\\b)[\\s\\S]*$",
+       "eg": "Mountains and rivers (lakes, rainfall, valleys and wind are also correct)",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 548.56,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 548.71,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 558.64,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: 3 marks"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Geography is the study of the Earth’s surface, its features, and how people interact with them.",
+      "Two physical phenomena are mountains and rivers.",
+      "Lakes and rainfall would also be correct.",
+      "In an exam, write the definition first, and then your two examples.",
+      "Now see if you can match a question to its type.",
+      "You have met all three.",
+      "Which geography question is this:",
+      "Why is the town by the lake?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Which of the three geographer’s questions is: Why is the town by the lake?",
+       "hint": "Read the question slowly. What is it really asking about? Match it to one of the three questions you met in this lesson.",
+       "kind": "choice",
+       "options": [
+        "Where is it?",
+        "Why is it there?",
+        "How does it affect people?"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 571.51,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 571.66,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 589.81,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which geography question is it?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It is the second question:",
+      "Why is it there?",
+      "It asks us to explain a place, or a location.",
+      "Now we Elaborate.",
+      "Round one is a sorting task: classify twelve words as physical or human, and write P or H beside each.",
+      "The words are: hill, bus stand, river, borehole, rain, school, valley, rice farm, wind, bridge, natural forest, and market.",
+      "Take your time.",
+      "Think for a moment.",
+      "How many of the twelve words are physical?",
+      "Then answer the two questions about groups of words."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Hill, bus stand, river, borehole, rain, school, valley, rice farm, wind, bridge, natural forest, market. How many of these twelve words are physical?",
+       "hint": "Take the words one at a time. For each word, ask whether nature made it or people did. Then count the ones nature made.",
+       "kind": "text",
+       "a": "^\\D*\\b(6|six)\\b\\D*$",
+       "eg": "6 physical (hill, river, rain, valley, wind, natural forest) and 6 human",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "Which group has only physical phenomena?",
+       "hint": "Take the words one at a time. For each word, ask whether nature made it or people did. Then count the ones nature made.",
+       "kind": "choice",
+       "options": [
+        "River, bridge, rain",
+        "Hill, valley, wind",
+        "Rain, school, market"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-3",
+       "prompt": "Which group has only human phenomena?",
+       "hint": "Take the words one at a time. For each word, ask whether nature made it or people did. Then count the ones nature made.",
+       "kind": "choice",
+       "options": [
+        "Borehole, rice farm, wind",
+        "Market, valley, school",
+        "Bus stand, school, bridge"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 601.85,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 602.0,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 611.55,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 1: twelve words"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Six are physical: hill, river, rain, valley, wind and natural forest.",
+      "Six are human: bus stand, borehole, school, rice farm, bridge and market.",
+      "Round two is about your own area.",
+      "Draw a phenomena web.",
+      "Put one physical feature from your home area in the centre.",
+      "Join three human activities to it with arrows.",
+      "On each arrow, write how the feature helps the activity.",
+      "Which physical feature did you choose?",
+      "Name three human activities that use it, and say how it helps each one."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "The physical feature at the centre of your web (near your home or school)",
+       "kind": "write",
+       "model": "For example: River Ruvu, Mount Meru, Lake Victoria, or a hill near home.",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Three human activities that use it, and how the feature helps each one",
+       "kind": "write",
+       "model": "For example, for the River Ruvu: irrigating vegetables (it gives water), fishing (fish live in it), brick making (clay on its banks).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 649.94,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 650.09,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 664.32,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 2: your own phenomena web"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here is one example.",
+      "In the centre is the River Ruvu.",
+      "Its water is used to irrigate vegetables.",
+      "Fish live in it, so people fish.",
+      "And the clay on its banks is used to make bricks.",
+      "Now the most important question of the lesson: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your book.",
+      "A labelled diagram can help.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "The letter S means a step is missing.",
+      "The letter R means go back and review.",
+      "Look back at the Uluguru picture.",
+      "Name one physical phenomenon and one human phenomenon in it.",
+      "Then explain how the physical one affects the human one."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Using the Uluguru picture from the start of the lesson, name one physical phenomenon.",
+       "kind": "text",
+       "a": "\\b(?:mount\\w*|uluguru|hills?|slopes?|rain\\w*|rivers?|streams?|forests?|trees?|sun\\w*|clouds?|valleys?|soil|land|weather|climate|water)\\b",
+       "eg": "The Uluguru Mountains (or the forest, the rain or the rivers)",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "Name one human phenomenon in the picture.",
+       "kind": "text",
+       "a": "\\b(?:farm\\w*|fields?|sisal|crops?|plantations?|roads?|houses?|homes?|huts?|villages?|towns?|buildings?|plots?|path\\w*|irrigation|market\\w*|school\\w*|shamba\\w*|cultivat\\w*|plant\\w*|estates?)\\b",
+       "eg": "Sisal farming (or the fields, the road or the houses)",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "Explain how the physical one affects the human one.",
+       "kind": "write",
+       "model": "The slopes and the rain from the mountains decide where crops can be grown, so the mountains affect the sisal farms.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 690.71,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 690.86,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 705.39,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 721.23,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 723.79,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 727.23,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): the Uluguru picture"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "For example: the physical phenomenon is the Uluguru Mountains, and the human phenomenon is sisal farming.",
+      "The slopes and the rain from the mountains decide where crops can be grown.",
+      "So the mountains affect the farms.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 744.28,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 744.33,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 746.47,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: what does geo mean?",
+      "Two: define Geography.",
+      "Three: is Lake Victoria a physical or a human phenomenon?",
+      "Four: give one human phenomenon in your school area.",
+      "Five: using the Uluguru picture, name one physical and one human phenomenon, and explain how the physical one affects the human one."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. What does geo mean?",
+       "kind": "text",
+       "a": "\\bearth\\b",
+       "eg": "The Earth",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. Define Geography.",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*(?:earth|surface|planet|world|land|physical|environment|surroundings))(?=[\\s\\S]*(?:people|human|man\\b|life|societ|activit|farm|settle|population))[\\s\\S]*$",
+       "eg": "The study of the Earth’s surface, its features, people and their interaction.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. Is Lake Victoria a physical or a human phenomenon?",
+       "kind": "choice",
+       "options": [
+        "It is a physical phenomenon",
+        "It is a human phenomenon"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Give one human phenomenon in your school area. Which of these is one?",
+       "kind": "choice",
+       "options": [
+        "A hill behind the school",
+        "Rain on the school roof",
+        "The school classrooms"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. Using the Uluguru picture, name one physical and one human phenomenon, and explain how the physical one affects the human one.",
+       "kind": "write",
+       "model": "For example: physical, the Uluguru Mountains; human, sisal farming; the slopes and rain from the mountains decide where crops can be grown.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 768.27,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 772.33,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Let’s check your exit ticket.",
+      "One: geo means the Earth.",
+      "Two:",
+      "Geography is the study of the Earth’s surface, its features, its people, and how they interact.",
+      "Three:",
+      "Lake Victoria is a physical phenomenon.",
+      "Four: any human phenomenon will do, for example a road, a classroom, a farm, a market or a borehole.",
+      "Five: for example, the physical phenomenon is the Uluguru Mountains, and the human phenomenon is sisal farming.",
+      "The slopes and rain from the mountains decide where crops can be grown.",
+      "Each question is worth one mark.",
+      "With four or five marks, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, read page two of your Student’s Book, the part called The branches of Geography.",
+      "Then write five geographical phenomena that you see on your way home, and mark each one P for physical, or H for human.",
+      "Last of all, answer our big question.",
+      "What is Geography, and what does a geographer study?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "My answer",
+       "context": "What is Geography, and what does a geographer study?",
+       "kind": "write",
+       "model": "Geography is the study of the Earth, its people and how they interact. A geographer asks where things are, why they are there, and how they affect people.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 806.81,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 806.86,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 809.27,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 812.02,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 820.53,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 824.82,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 834.28,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 862.85,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What is Geography, and what does a geographer study?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "Geography is the study of the Earth, its people and how they interact.",
+      "A geographer asks where things are, why they are there, and how they affect people.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 888.12,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 888.27,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Uluguru Mountains with sisal plantations, Morogoro (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Mt_Uluguru_and_Sisal_plantations.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: a fishing boat on Lake Tanganyika, Kigoma (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Fishing_boat_in_Kagongo_Ward.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Form One Geography notes, Topic 1: Introduction to Geography",
+   "url": "https://darasahuru.ac.tz/topic-1-introduction-to-geography-geography-notes-form-one-new-curriculum/",
+   "outlet": "darasahuru.ac.tz",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

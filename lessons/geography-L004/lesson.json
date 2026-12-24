@@ -1,0 +1,1616 @@
+{
+ "format": 1,
+ "code": "geography-L004",
+ "legacyId": "Geography L004",
+ "title": "Branches of Geography",
+ "subject": "Geography",
+ "term": 1,
+ "week": 2,
+ "minutes": 17,
+ "lang": "en",
+ "about": "The branches of Geography: physical, human and practical, and what each one studies.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "The branches of Geography: physical, human and practical, and what each one studies. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Geography Student’s Book (you will read pages two and three). The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 990.46
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how do geographers divide their subject?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will guess, read, learn, practise, and then take a short exit ticket.",
+      "By the end, you will know the branches of Geography, and what each one studies.",
+      "You will draw the Geography tree, and sort topics into the right branch.",
+      "You will also explain which branches are needed to study floods in the Rufiji valley.",
+      "Now we Engage.",
+      "Look closely at the diagram.",
+      "Geography is in the middle, and three boxes are joined to it.",
+      "The boxes say: rocks and rivers, farms and markets, and maps and photographs.",
+      "Imagine that Geography is a tree.",
+      "A tree has branches.",
+      "What might the branches of Geography be?",
+      "Think for a moment.",
+      "Which branch of Geography do you think studies mountains?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which branch of Geography do you think studies mountains? Write your best guess.",
+       "kind": "write",
+       "model": "Physical geography, the branch that studies natural features such as mountains",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 23.76,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 38.54,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 55.41,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which branch studies mountains?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "That branch is called physical geography.",
+      "It studies natural things, such as mountains, rivers and rain.",
+      "Here is a sentence frame to use all lesson: blank geography studies blank.",
+      "For example: physical geography studies mountains.",
+      "Say it aloud, twice.",
+      "Here is our guiding question: how do geographers divide their subject?",
+      "By the end of the lesson, you will be able to answer it.",
+      "Keep it in mind all lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 91.21,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 91.36,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 119.6,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 125.84,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 131.08,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 4)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Open your Student’s Book at page two, and find the heading Branches of Geography.",
+      "Read from that heading to the top of page three.",
+      "Read slowly, once.",
+      "Then look at Figure one point one, on page three.",
+      "Look for the names of the branches, and for what each one studies.",
+      "Notice what the figure shows where its two circles meet.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Answer the questions on your screen, from what you read on pages two and three."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "According to your book, Geography has two major branches. Which two?",
+       "hint": "Look again at the part called Branches of Geography on page two, and at Figure 1.1 on page three.",
+       "kind": "choice",
+       "options": [
+        "Physical geography and practical geography",
+        "Physical geography and human geography",
+        "Human geography and practical geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "The book says both major branches need skills and techniques. Which part of Geography covers these?",
+       "hint": "Look again at the part called Branches of Geography on page two, and at Figure 1.1 on page three.",
+       "kind": "choice",
+       "options": [
+        "Human geography",
+        "Physical geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "In Figure 1.1 the two circles overlap. What is the overlap about?",
+       "hint": "Look again at the part called Branches of Geography on page two, and at Figure 1.1 on page three.",
+       "kind": "choice",
+       "options": [
+        "How people and the environment affect each other",
+        "Where the oldest maps are kept",
+        "Which rocks are the oldest"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 131.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Geography Student’s Book Form One",
+       "where": "Open your textbook at pages 2–3. Read them, then answer below.",
+       "look": "Read from the heading Branches of Geography on page two to the top of page three, then look at Figure 1.1 on page three. Look for the names of the branches, what each one studies, and what the figure shows where its two circles meet.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: the branches of Geography"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The book says that Geography has two major branches: physical geography and human geography.",
+      "Both of them need skills and techniques.",
+      "The book calls these skills practical geography.",
+      "In Figure one point one, the two circles overlap.",
+      "The overlap is about how people and the environment affect each other.",
+      "Now sort twelve topics into three columns: physical, human and practical.",
+      "Use what you have just read.",
+      "If you are not sure, make your best guess.",
+      "The topics are: soils, climate, population, fishing, map reading, rivers, towns, surveying, vegetation, mining, transport and photographs.",
+      "Think for a moment.",
+      "Choose a branch for each of the twelve topics."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Soils",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Climate",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "Population",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-4",
+       "prompt": "Fishing",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-5",
+       "prompt": "Map reading",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-6",
+       "prompt": "Rivers",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-7",
+       "prompt": "Towns",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-8",
+       "prompt": "Surveying",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-9",
+       "prompt": "Vegetation",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-10",
+       "prompt": "Mining",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-11",
+       "prompt": "Transport",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s04-C3-12",
+       "prompt": "Photographs",
+       "context": "Sort twelve topics into three branches",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 172.21,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sort twelve topics into three branches"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Physical geography has soils, climate, rivers and vegetation.",
+      "These are natural.",
+      "Human geography has population, fishing, towns and transport.",
+      "These are about people, and what people do.",
+      "Practical geography has map reading, surveying and photographs.",
+      "These are skills that geographers use to study the other two.",
+      "One topic is left out of those columns: mining.",
+      "We will look at it again in a moment.",
+      "Under the video there are links: a diagram of the branches of Geography, a world map from fifteen seventy-two, and some Wikipedia pages to read.",
+      "The map was made by Ortelius.",
+      "Making maps is a skill of practical geography.",
+      "You need the internet for the links, so look at them after the lesson.",
+      "Now a quick check, on one of the twelve topics.",
+      "Think about mining.",
+      "Think for a moment.",
+      "Which branch does mining belong to, and why?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Which branch of Geography studies mining?",
+       "hint": "Ask yourself who does the work in mining. Then look again at what each branch studies.",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Why does mining belong there?",
+       "hint": "Ask yourself who does the work in mining. Then look again at what each branch studies.",
+       "kind": "choice",
+       "options": [
+        "Mining needs a map to find the minerals",
+        "Minerals come from nature",
+        "Mining is an economic activity done by people"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 233.4,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 265.53,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 287.87,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Where does mining go?"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "Mining belongs to human geography, because it is an economic activity.",
+      "People dig out the minerals to earn a living.",
+      "The minerals come from nature, but the mining is done by people.",
+      "Now we Explain.",
+      "First, five new words.",
+      "Say each word aloud, then listen to its meaning.",
+      "Physical geography.",
+      "In Kiswahili, jiografia asilia.",
+      "It is the study of natural features and processes.",
+      "Human geography.",
+      "In Kiswahili, jiografia ya binadamu.",
+      "It is the study of people and their activities.",
+      "Practical geography.",
+      "In Kiswahili, jiografia ya vitendo.",
+      "It is the set of skills that geographers use.",
+      "Climatology.",
+      "In Kiswahili, elimu ya hali ya hewa.",
+      "It is the study of weather and climate.",
+      "Cartography.",
+      "In Kiswahili, uchoraji ramani.",
+      "It is the making of maps."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 304.17,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 304.32,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 317.7,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 327.41,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 336.23,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 348.88,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 359.79,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 368.57,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 376.45,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Now we build the tree of Geography.",
+      "Geography is at the top.",
+      "The first main branch is physical geography.",
+      "It studies natural features and processes, such as mountains, rivers and weather.",
+      "The second main branch is human geography.",
+      "It studies people and their activities, such as where people live.",
+      "The third part is practical geography.",
+      "It is the set of skills that geographers use to study the other two."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 376.63,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 381.06,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 391.53,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 399.89,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 408.6,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "Each branch has smaller parts, called sub-branches.",
+      "Physical geography has five sub-branches.",
+      "Geomorphology studies landforms, such as mountains and valleys.",
+      "Climatology studies weather and climate.",
+      "Hydrology studies water.",
+      "Pedology studies soils.",
+      "And biogeography studies plants and animals, and where they live.",
+      "Human geography includes population, settlement, agriculture, industry, transport and trade.",
+      "Practical geography includes map reading, map making, which is called cartography, surveying, reading photographs, and fieldwork.",
+      "Geographers use all three together.",
+      "Now copy the tree, with its sub-branches, into your exercise book.",
+      "Pause the video if you need more time."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 408.93,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 413.11,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 464.88,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Now let us use all three branches together.",
+      "The Rufiji is a great river in Tanzania.",
+      "In the rainy season, it can flood the valley.",
+      "A team wants to study these floods.",
+      "First, the river and the rain.",
+      "Rain falls, the river rises, and the water spreads over the land.",
+      "These are natural, so this is physical geography.",
+      "Next, the farms and villages.",
+      "People live and farm in the valley, and floods can harm them.",
+      "People and their activities are studied in human geography.",
+      "Last, the maps of the flood area.",
+      "Maps show how far the water reaches.",
+      "Making and reading maps are skills, so this is practical geography.",
+      "A good study of floods needs all three branches.",
+      "You will meet this example again at the end.",
+      "Now try a different case.",
+      "Dodoma is a dry part of Tanzania, and many people get their water from boreholes.",
+      "A planner must choose where to drill a new borehole.",
+      "Think about what the planner has to study, and which skills the planner needs.",
+      "Think for a moment.",
+      "Which two branches of Geography would the planner use most, to find where water lies under the ground?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s09-C5-1",
+       "prompt": "A planner in Dodoma must choose where to drill a borehole. Which two branches would the planner use most, to find where water lies under the ground?",
+       "hint": "Think about what the planner must study under the ground, and which skills help to find the best place.",
+       "kind": "choice",
+       "options": [
+        "Human geography and practical geography",
+        "Physical geography and practical geography",
+        "Physical geography and human geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 465.06,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 479.15,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 491.48,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 503.26,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A borehole in Dodoma"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The planner studies the rocks and the water under the ground.",
+      "That is physical geography.",
+      "Then the planner uses maps and surveying to find the best place to drill.",
+      "That is practical geography.",
+      "Human geography helps to decide where people need water, but it cannot show where the water is.",
+      "Now spot the mistake.",
+      "Some statements sound right, but they hide a mistake.",
+      "Think for a moment.",
+      "Map reading is part of human geography, because people read maps.",
+      "Is that true or false?",
+      "And where does map reading belong?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s10-C6-1",
+       "prompt": "Map reading is part of human geography, because people read maps. Is this true or false?",
+       "hint": "People do read maps. But look again at the three parts of the tree, and decide which part map reading fits.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C6-2",
+       "prompt": "Where does map reading belong?",
+       "hint": "People do read maps. But look again at the three parts of the tree, and decide which part map reading fits.",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 552.64,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 573.39,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake: map reading"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "People do read maps, but that does not make map reading human geography.",
+      "Map reading is a skill, so it belongs to practical geography.",
+      "Now an exam-style question, worth six marks.",
+      "Write your answer in your exercise book first.",
+      "Say what each branch studies, and give an example.",
+      "Think for a moment.",
+      "Outline the major branches of Geography.",
+      "Six marks."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s11-C7-1",
+       "prompt": "Physical geography studies …",
+       "context": "Exam style: the major branches",
+       "hint": "Look again at the tree you copied into your book. Each branch has its own short description beside it.",
+       "kind": "choice",
+       "options": [
+        "people and their activities",
+        "natural features and processes",
+        "skills such as map work"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C7-2",
+       "prompt": "Human geography studies …",
+       "context": "Exam style: the major branches",
+       "hint": "Look again at the tree you copied into your book. Each branch has its own short description beside it.",
+       "kind": "choice",
+       "options": [
+        "natural features and processes",
+        "skills such as map work",
+        "people and their activities"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C7-3",
+       "prompt": "Practical geography is …",
+       "context": "Exam style: the major branches",
+       "hint": "Look again at the tree you copied into your book. Each branch has its own short description beside it.",
+       "kind": "choice",
+       "options": [
+        "the study of the weather only",
+        "the skills geographers use, such as map work and surveying",
+        "the study of towns only"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 596.31,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 596.46,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 606.21,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: the major branches"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A full answer names all three branches, and says what each one studies.",
+      "Physical geography studies natural features and processes, for example climatology.",
+      "Human geography studies people and their activities, for example population.",
+      "And practical geography is the skills, for example map work, surveying and photographs.",
+      "Now a quick check on the sub-branches.",
+      "Think back to the list you copied into your book.",
+      "Think for a moment.",
+      "Which of the choices on your screen is a sub-branch of physical geography?",
+      "And which sub-branch studies soils?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s12-C8-1",
+       "prompt": "Which one of these is a sub-branch of physical geography?",
+       "hint": "Look again at the list you copied for physical geography, and at what each name studies.",
+       "kind": "choice",
+       "options": [
+        "Settlement",
+        "Hydrology",
+        "Surveying"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C8-2",
+       "prompt": "Which sub-branch studies soils?",
+       "hint": "Look again at the list you copied for physical geography, and at what each name studies.",
+       "kind": "choice",
+       "options": [
+        "Pedology",
+        "Climatology",
+        "Biogeography"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 629.91,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 630.06,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 653.16,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sub-branches of physical geography"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Physical geography has five sub-branches: geomorphology, climatology, hydrology, pedology and biogeography.",
+      "Pedology is the one that studies soils.",
+      "Now we Elaborate.",
+      "Round one is a sorting task.",
+      "Choose a branch for each of eight topics: physical, human or practical.",
+      "The eight topics are: earthquakes, tourism, drawing a sketch map, wind, Kariakoo market, measuring rainfall with a rain gauge, migration of people to towns, and Lake Rukwa.",
+      "Take your time.",
+      "Think for a moment.",
+      "Choose a branch for each of the eight topics."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s13-C9-1",
+       "prompt": "Earthquakes",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-2",
+       "prompt": "Tourism",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-3",
+       "prompt": "Drawing a sketch map",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-4",
+       "prompt": "Wind",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-5",
+       "prompt": "Kariakoo market",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-6",
+       "prompt": "Measuring rainfall with a rain gauge",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-7",
+       "prompt": "Migration of people to towns",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-8",
+       "prompt": "Lake Rukwa",
+       "context": "Round 1: eight topics",
+       "hint": "Take the topics one at a time. Ask: is it a natural feature or event, an activity of people, or a skill for studying the Earth?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 675.12,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 675.27,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 689.02,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 1: eight topics"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Physical geography has earthquakes, wind and Lake Rukwa.",
+      "These are natural.",
+      "Human geography has tourism, Kariakoo market, and the migration of people to towns.",
+      "These are about people.",
+      "Practical geography has drawing a sketch map, and measuring rainfall with a rain gauge.",
+      "Both are skills.",
+      "Rainfall itself is natural, but measuring it with a gauge is a skill.",
+      "Round two is about your own school.",
+      "Plan a mini-study of it, and think about the three branches.",
+      "Think for a moment.",
+      "Write one question about your school for each branch: physical, human and practical."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s14-C10-1",
+       "prompt": "A physical geography question about your school",
+       "kind": "write",
+       "model": "For example: what type of soil is in the school farm?",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C10-2",
+       "prompt": "A human geography question about your school",
+       "kind": "write",
+       "model": "For example: where do our learners come from?",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C10-3",
+       "prompt": "A practical geography question about your school",
+       "kind": "write",
+       "model": "For example: can we draw a map of the school compound?",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 724.48,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 724.63,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 753.19,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 2: a mini-study of your school"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are some examples.",
+      "A physical question: what type of soil is in the school farm?",
+      "A human question: where do our learners come from?",
+      "And a practical question: can we draw a map of the school compound?",
+      "Check that each of your questions matches its branch.",
+      "Now the most important question of the lesson: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "A labelled diagram can help.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "The letter S means a step is missing.",
+      "The letter R means go back and review.",
+      "A team is studying floods in the Rufiji valley.",
+      "Name the branch of Geography that would study the river and rain, the farms and villages, and the maps of the flood area."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s15-C11-1",
+       "prompt": "(a) Which branch of Geography would study the river and rain?",
+       "kind": "text",
+       "a": "\\bphysical\\b",
+       "eg": "Physical geography",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C11-2",
+       "prompt": "(b) Which branch would study the farms and villages?",
+       "kind": "text",
+       "a": "\\bhuman\\b",
+       "eg": "Human geography",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C11-3",
+       "prompt": "(c) Which branch would study the maps of the flood area?",
+       "kind": "text",
+       "a": "\\bpractical\\b",
+       "eg": "Practical geography",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 774.98,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 775.13,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 796.19,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 812.54,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 815.1,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 818.54,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): Rufiji floods"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "The river and the rain are natural, so the branch is physical geography.",
+      "The farms and villages are about people, so the branch is human geography.",
+      "And the maps of the flood area are a skill, so the branch is practical geography.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s16-C12-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 834.8,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 834.85,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 836.99,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Answer all five questions on your own.",
+      "One: name the three branches of Geography.",
+      "Two: which branch studies population?",
+      "Three: which branch studies climate?",
+      "Four: what is cartography?",
+      "Five: a team is studying floods in the Rufiji valley.",
+      "Name the branch of Geography that would study the river and rain, the farms and villages, and the maps of the flood area."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s17-C13-1",
+       "prompt": "1. Name the three branches of Geography.",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*\\bphysical)(?=[\\s\\S]*\\bhuman)(?=[\\s\\S]*\\bpractical)[\\s\\S]*$",
+       "eg": "Physical, human and practical geography",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C13-2",
+       "prompt": "2. Which branch studies population?",
+       "kind": "choice",
+       "options": [
+        "Physical geography",
+        "Human geography",
+        "Practical geography"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C13-3",
+       "prompt": "3. Which branch studies climate?",
+       "kind": "choice",
+       "options": [
+        "Human geography",
+        "Practical geography",
+        "Physical geography"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C13-4",
+       "prompt": "4. What is cartography?",
+       "kind": "choice",
+       "options": [
+        "Map making",
+        "The study of towns and trade",
+        "The study of rivers and lakes"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C13-5",
+       "prompt": "5. A team is studying floods in the Rufiji valley. Name the branch of Geography that would study (a) the river and rain, (b) the farms and villages, (c) the maps of the flood area.",
+       "kind": "text",
+       "a": "physical[\\s\\S]*human[\\s\\S]*practical",
+       "eg": "(a) physical geography, (b) human geography, (c) practical geography",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 860.72,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 864.93,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Let’s check your exit ticket.",
+      "One: the three branches are physical geography, human geography and practical geography.",
+      "Two: population is studied in human geography.",
+      "Three: climate belongs to physical geography.",
+      "Four: cartography is map making.",
+      "It is part of practical geography.",
+      "Five: the river and rain are physical geography, the farms and villages are human geography, and the maps are practical geography.",
+      "Each question is worth one mark.",
+      "With four or five marks, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, read page three of your Student’s Book.",
+      "Then list two ways that rain affects farming in your home area.",
+      "Last of all, answer our guiding question.",
+      "Think for a moment.",
+      "How do geographers divide their subject?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s18-C14-1",
+       "prompt": "My answer",
+       "context": "How do geographers divide their subject?",
+       "kind": "write",
+       "model": "Geography has two main branches, physical geography and human geography. Practical geography is a third part: the skills that geographers use.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 900.45,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 900.5,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 902.91,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 910.08,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 914.07,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 918.15,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 924.21,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 950.15,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "How do geographers divide their subject?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "Geography has two main branches, physical geography and human geography.",
+      "Practical geography is a third part: the skills that geographers use.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 972.79,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 972.94,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Diagram: the branches of Geography (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:BranchesOfGeography.png",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Map: Ortelius world map of 1572, one of the first atlases (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Theatrum_Orbis_Terrarum,_by_Abraham_Ortelius,_World,_1572.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Physical geography (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Physical_geography",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Human geography (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Human_geography",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Cartography, the science of map making (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Cartography",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

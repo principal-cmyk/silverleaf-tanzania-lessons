@@ -1,0 +1,1342 @@
+{
+ "format": 1,
+ "code": "geography-L002",
+ "legacyId": "Geography L002",
+ "title": "Field observation around the school",
+ "subject": "Geography",
+ "term": 1,
+ "week": 1,
+ "minutes": 13,
+ "lang": "en",
+ "about": "How to observe landforms, vegetation and human activities, and record them in a field table and a sketch.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How to observe landforms, vegetation and human activities, and record them in a field table and a sketch. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil, a hard book to lean on and your Form One Geography Student’s Book. You will go outside for about ten minutes during the lesson.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 786.53
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "Today you will be a geographer.",
+      "You will go outside and look at the land, the plants and the people around your school.",
+      "You need your exercise book, a pencil, a hard book to lean on, and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "In Explore, you will go outside.",
+      "By the end, you will know what field observation is, and how to record it in a field table.",
+      "You will know the safety rules, and draw a labelled sketch of a view.",
+      "And you will explain how a landform, vegetation and a human activity are connected.",
+      "Now we Engage.",
+      "Today you are the geographer, and you will look at a real place.",
+      "Look at this picture.",
+      "There is a hill, some trees, a house, a road and a farm.",
+      "Imagine that you are standing here, with a notebook.",
+      "Think for a moment.",
+      "For each feature in the picture, what will you record in your notebook?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "For each feature in the picture, what will you record in your notebook?",
+       "kind": "write",
+       "model": "What it is, where it is, what it looks like, and how people use it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 26.61,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 37.81,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 55.29,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What will you record?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "For each feature, you record four things: what it is, where it is, what it looks like, and how people use it.",
+      "Use this sentence to say what you see:",
+      "I can see a, blank, which is a, blank, phenomenon.",
+      "For example, I can see a hill, which is a physical phenomenon.",
+      "Say it aloud, twice.",
+      "Before you go outside, listen to the safety rules.",
+      "One: stay with your group, or tell an adult where you are going.",
+      "Two: keep to the path.",
+      "Three: do not touch unknown plants or animals.",
+      "Four: walk, do not run.",
+      "Five: come back on time.",
+      "Say them to yourself.",
+      "Think for a moment.",
+      "Our guiding question is: what geography can we see around our school?",
+      "By the end of the lesson, you will be able to answer it."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 83.36,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 83.51,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 140.45,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 146.77,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 151.05,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "You will do this part outside.",
+      "Your Student’s Book asks for the same thing, so we start there.",
+      "Open your Student’s Book at page two, and find Activity 1.3.",
+      "Read what it asks you to do, and what you must observe.",
+      "Then read what the page says about landforms.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read page two, then answer the questions on your screen."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Activity 1.3 sends you to ...",
+       "hint": "Read page 2 again, slowly. Activity 1.3 is in a box at the top of the right-hand column. The landforms are named in the paragraph about physical geography.",
+       "kind": "choice",
+       "options": [
+        "a museum in a town",
+        "a nearby area of your school or home",
+        "a national park far away",
+        "the school library"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "It asks you to observe features of four kinds: ...",
+       "hint": "Read page 2 again, slowly. Activity 1.3 is in a box at the top of the right-hand column. The landforms are named in the paragraph about physical geography.",
+       "kind": "choice",
+       "options": [
+        "physical, political, religious and military",
+        "natural, social, medical and legal",
+        "physical, social, economic and cultural"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "The page says that landforms include ...",
+       "hint": "Read page 2 again, slowly. Activity 1.3 is in a box at the top of the right-hand column. The landforms are named in the paragraph about physical geography.",
+       "kind": "choice",
+       "options": [
+        "mountains, valleys and plateaus",
+        "farms, roads and markets",
+        "schools, shops and houses"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 151.38,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Geography Student’s Book Form One",
+       "where": "Open your textbook at page 2. Read it, then answer below.",
+       "look": "Find Activity 1.3 in the right-hand column. Read where it sends you and what kinds of features you must observe. Then read what the page says about landforms.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: Activity 1.3"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Activity 1.3 sends you to a nearby area of your school or home.",
+      "There you observe physical, social, economic and cultural features.",
+      "The page names landforms such as mountains, valleys and plateaus.",
+      "Near a school, they are usually smaller: a hill, a slope or flat land.",
+      "In the next lesson, you will sort what you find.",
+      "Here is your plan.",
+      "Draw a field table in your exercise book, with four columns: feature, where it is, what it looks like, and how people use it.",
+      "You have about ten minutes: two minutes to walk out, five minutes at your point, and two minutes to walk back.",
+      "Find at least four features and five human activities, and draw a quick sketch of the view.",
+      "If it is raining, look from a doorway, or use the Uluguru photograph in the links under the video.",
+      "Pause the video now, and go outside.",
+      "When you come back, tell me how many features and activities you recorded."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "How many features did you record in your field table?",
+       "kind": "choice",
+       "options": [
+        "Fewer than four",
+        "Four or five",
+        "Six or more"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "How many human activities did you list?",
+       "kind": "choice",
+       "options": [
+        "Fewer than five",
+        "Five",
+        "Six or more"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 186.04,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your field walk"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Welcome back.",
+      "Did you find at least four features and five activities?",
+      "If not, look again later.",
+      "A small slope, a gully or a stream is a feature too, not only a mountain.",
+      "Keep your table.",
+      "You will use it for the rest of the lesson.",
+      "Now a quick check.",
+      "Look at your field table, and choose one row.",
+      "Think for a moment.",
+      "Type one row of your field table: the feature, where it is, what it looks like, and how people use it."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Feature",
+       "context": "One row of your table",
+       "kind": "write",
+       "model": "slope",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Where it is",
+       "context": "One row of your table",
+       "kind": "write",
+       "model": "behind the dormitory",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "What it looks like",
+       "context": "One row of your table",
+       "kind": "write",
+       "model": "gentle, covered with grass",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-4",
+       "prompt": "How people use it",
+       "context": "One row of your table",
+       "kind": "write",
+       "model": "grazing goats",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 251.09,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 271.22,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One row of your table"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "A good row has all four boxes filled: the feature, the place, the description and the use.",
+      "Fill any empty box now.",
+      "Now we Explain.",
+      "Here are five new words, with their Kiswahili names.",
+      "Say each one aloud.",
+      "Field observation, uchunguzi wa eneo: studying features where they are, and recording carefully.",
+      "Landform, umbo la ardhi: a shape of the land, such as a hill, a valley or a slope.",
+      "Vegetation, uoto: the plants of a place, natural like grass, or planted like crops.",
+      "Human activity, shughuli za binadamu: what people do, such as farming or trading.",
+      "Field notebook, daftari la uwandani: where you record what you see.",
+      "A good field table has four columns: feature, location, description, and use by people.",
+      "Here is a model row.",
+      "The feature is a slope.",
+      "The location is behind the dormitory.",
+      "The description is gentle, covered with grass.",
+      "And the use is grazing goats.",
+      "Here is another.",
+      "A stream, east of the farm.",
+      "It is narrow, clear and flowing, and people use it for watering vegetables.",
+      "Compare these rows with your own table.",
+      "Your turn.",
+      "A road runs in front of the school gate.",
+      "Which column does each note belong in?",
+      "In front of the gate.",
+      "Gravel, dusty.",
+      "Transport to the market."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "A road runs in front of the school gate. Where does the note “in front of the gate” go?",
+       "hint": "Location says where. Description says what it looks like. Use says what people do with it.",
+       "kind": "choice",
+       "options": [
+        "the Use by people column",
+        "the Location column",
+        "the Feature column",
+        "the Description column"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Where does the note “gravel, dusty” go?",
+       "hint": "Location says where. Description says what it looks like. Use says what people do with it.",
+       "kind": "choice",
+       "options": [
+        "the Feature column",
+        "the Use by people column",
+        "the Description column",
+        "the Location column"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-3",
+       "prompt": "Where does the note “transport to the market” go?",
+       "hint": "Location says where. Description says what it looks like. Use says what people do with it.",
+       "kind": "choice",
+       "options": [
+        "the Description column",
+        "the Location column",
+        "the Feature column",
+        "the Use by people column"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 289.27,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 289.42,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 299.61,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 307.57,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 316.65,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 325.28,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 332.39,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 342.91,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 349.85,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 358.44,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A new row: the road"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "In front of the gate is the location.",
+      "Gravel, dusty is the description.",
+      "And transport to the market is the use by people.",
+      "Now a good sketch.",
+      "It is a quick outline of the view.",
+      "There are four steps.",
+      "One: draw a frame, to show the edge of your view.",
+      "Two: add the horizon line, where the land meets the sky.",
+      "Far things go near the top, and near things go near the bottom.",
+      "The Amboseli photograph, in the links under the video, shows this well.",
+      "Three: label the main features, such as this hill and forest.",
+      "Four: add a title, and an arrow for the direction you faced.",
+      "Your turn.",
+      "A hill is far away, and a road is close to you.",
+      "Where does each one go on your sketch?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A hill is far away. On your sketch, you draw it ...",
+       "hint": "Picture a photograph of a road that leads to a far hill. Which of the two sits nearer the bottom edge of the photograph?",
+       "kind": "choice",
+       "options": [
+        "near the top of the frame",
+        "near the bottom of the frame",
+        "outside the frame"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "A road is close to you. You draw it ...",
+       "hint": "Picture a photograph of a road that leads to a far hill. Which of the two sits nearer the bottom edge of the photograph?",
+       "kind": "choice",
+       "options": [
+        "near the top of the frame",
+        "outside the frame",
+        "near the bottom of the frame"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 400.17,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 411.3,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 416.3,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 421.65,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 437.47,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 442.73,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Far and near on a sketch"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The far hill goes near the top.",
+      "The close road goes near the bottom.",
+      "Finish your own sketch for homework.",
+      "What do you need for field observation?",
+      "A small field kit.",
+      "A pencil.",
+      "Use your eyes and ears, and record carefully.",
+      "Your field table, on a hard book.",
+      "Do not touch unknown things.",
+      "A sketch frame, for your outline view.",
+      "And your own eyes and ears.",
+      "Now spot the mistake.",
+      "Decide if this sentence is right.",
+      "Think for a moment.",
+      "Do you agree?",
+      "Fieldwork means just walking outside."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Do you agree? Fieldwork means just walking outside.",
+       "hint": "Think about what you did on your own field walk, besides walking.",
+       "kind": "choice",
+       "options": [
+        "I agree",
+        "I disagree"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Why?",
+       "hint": "Think about what you did on your own field walk, besides walking.",
+       "kind": "choice",
+       "options": [
+        "Any walk outside counts, even if you do not look or write anything",
+        "Fieldwork is planned, observed and recorded",
+        "Fieldwork means playing games outside"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 456.86,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 466.71,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 472.4,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 478.76,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 484.22,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 487.92,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 490.58,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Just a walk?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "Fieldwork is planned, observed and recorded.",
+      "You plan what to look for, observe with your eyes and ears, and write down what you find.",
+      "Now an exam question, worth three marks.",
+      "Think about what you carried on your walk.",
+      "State three tools a student needs for field observation."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Which three things does a student need for field observation?",
+       "hint": "Think about what you carried on your own walk, and what you used to record what you saw.",
+       "kind": "choice",
+       "options": [
+        "A cooking pot, a spoon and a plate",
+        "A football, a rope and a whistle",
+        "A notebook or field table, a pencil and a sketch board",
+        "A hoe, a bucket and a radio"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 506.05,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 506.2,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 517.12,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Three tools for fieldwork"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "A notebook or field table, a pencil, and a sketch frame or board.",
+      "A compass or a camera can help too.",
+      "Another check.",
+      "Think about your sketch.",
+      "Why do we draw a sketch?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "We draw a sketch to ...",
+       "context": "Why draw a sketch?",
+       "hint": "Think about what a table of words cannot show you.",
+       "kind": "choice",
+       "options": [
+        "make the field table longer",
+        "record the shape and position of features, to explain later",
+        "avoid looking at the land"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 529.24,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 529.39,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 537.59,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why draw a sketch?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A sketch records the shape and position of features, so that we can explain them later.",
+      "A table of words cannot show that.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Look at your field table again, and add any feature or activity you missed.",
+      "Each activity depends on a feature.",
+      "Try three links now.",
+      "Think for a moment.",
+      "Which feature does each activity depend on?",
+      "Cutting firewood.",
+      "Watering the school garden.",
+      "Selling snacks to people who pass by."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Cutting firewood depends on the ...",
+       "hint": "For each activity, ask what it needs from the land.",
+       "kind": "choice",
+       "options": [
+        "forest",
+        "stream",
+        "road"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Watering the school garden depends on the ...",
+       "hint": "For each activity, ask what it needs from the land.",
+       "kind": "choice",
+       "options": [
+        "road",
+        "forest",
+        "stream"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-3",
+       "prompt": "Selling snacks to people who pass by depends on the ...",
+       "hint": "For each activity, ask what it needs from the land.",
+       "kind": "choice",
+       "options": [
+        "stream",
+        "road",
+        "forest"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 542.77,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 542.92,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 551.41,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which feature does each activity need?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Firewood comes from the forest.",
+      "Garden water comes from the stream.",
+      "And snack sellers need the road, where people pass.",
+      "Link each of your own activities to a feature in the same way.",
+      "For example, grazing goats link to a grass slope.",
+      "Round two.",
+      "Think about the people in your area, and what they need every day.",
+      "Think for a moment.",
+      "Choose the three features that matter most to people in your area, and say why."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Which three features matter most to people in your area, and why?",
+       "kind": "write",
+       "model": "For example: the stream, because it gives water for gardens and animals; the flat land, because it gives space for farms and buildings; and the road, because it gives transport to the market.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 578.55,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 578.7,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 597.94,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The three most important features"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "For example, the stream gives water, the flat land gives space for farms, and the road gives transport to the market.",
+      "Your area may differ.",
+      "Give a reason for each.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own.",
+      "These codes show how to mark your answer.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means ask your teacher.",
+      "Describe one landform, one type of vegetation and one human activity from your field walk.",
+      "Then explain how they are connected."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Describe one landform, one type of vegetation and one human activity from your field walk.",
+       "kind": "write",
+       "model": "The landform is the flat land near the stream. The vegetation is vegetables, which are planted. The human activity is growing vegetables.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Explain how they are connected.",
+       "kind": "write",
+       "model": "The flat land near the stream has rich soil, and the stream gives water, so people grow vegetables there.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 615.3,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 615.45,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 627.68,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 636.49,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 639.05,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 641.8,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: your field walk"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "Here is a model answer.",
+      "The flat land near the stream has rich soil, so people grow vegetables there, using water from the stream.",
+      "It names a landform, a type of vegetation and a human activity, and it links them.",
+      "Your own answer will differ, because you saw a different place.",
+      "But it needs all three parts, and a link.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R ask your teacher"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 653.37,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 653.42,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 655.56,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "1. Which of these is a landform you might see near a school?",
+       "kind": "choice",
+       "options": [
+        "A field of maize",
+        "A kiosk by the road",
+        "A gentle slope",
+        "A grazing goat"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "2. Which one is natural vegetation?",
+       "kind": "choice",
+       "options": [
+        "Maize planted in rows",
+        "A hedge planted round a house",
+        "Grass and bush that grow by themselves"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "3. Which two are both human activities?",
+       "kind": "choice",
+       "options": [
+        "Rainfall and wind",
+        "Hills and valleys",
+        "Farming and trading",
+        "Grass and bush"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "4. Which is a fieldwork safety rule?",
+       "kind": "choice",
+       "options": [
+        "Touch plants to find out what they are",
+        "Run to the observation point",
+        "Leave the group when you finish early",
+        "Stay with your group and keep to the path"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-5",
+       "prompt": "5. Which answer connects a landform, a type of vegetation and a human activity?",
+       "kind": "choice",
+       "options": [
+        "There is a hill, there is grass, and there are goats",
+        "The flat land by the stream has rich soil, so people grow vegetables there",
+        "The stream is a human activity because people use it"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 686.65,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 689.47,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now check your answers.",
+      "One: a hill, a slope, a valley, flat land or a river bank.",
+      "Two: maize and trees are planted.",
+      "Grass and bush are natural.",
+      "Three: farming, trading, building, grazing and transport.",
+      "Four: stay with the group, keep to the paths, or do not touch unknown plants or animals.",
+      "Five: a good answer names all three, and links them, like the model answer.",
+      "Give yourself one mark for each correct answer.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, go over the weakest part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, finish your field table, and draw your own sketch neatly in your exercise book.",
+      "Use a frame, a horizon line, labels, a title and an arrow.",
+      "Read page two of your Student’s Book again.",
+      "Your teacher will check your sketch at the start of the next lesson.",
+      "Last of all, answer our guiding question.",
+      "What geography can we see around our school?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "What geography can we see around our school?",
+       "kind": "write",
+       "model": "We can see landforms, such as slopes and hills, and vegetation, natural and planted. We can also see human activities, such as farming, grazing and trading, which depend on them.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 699.73,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 699.78,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 702.33,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 709.27,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 715.31,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 719.78,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 726.25,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 745.6,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Geography around our school"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Say your answer aloud, in one sentence.",
+      "We can see landforms and vegetation, and human activities that depend on them.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 773.52,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 773.67,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Uluguru Mountains with sisal plantations, Morogoro (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Mt_Uluguru_and_Sisal_plantations.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Elephants at Amboseli with Mount Kilimanjaro behind (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Elephants_at_Amboseli_national_park_against_Mount_Kilimanjaro.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Form One Geography notes, Topic 1: Introduction to Geography",
+   "url": "https://darasahuru.ac.tz/topic-1-introduction-to-geography-geography-notes-form-one-new-curriculum/",
+   "outlet": "darasahuru.ac.tz",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

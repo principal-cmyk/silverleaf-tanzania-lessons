@@ -1,0 +1,1332 @@
+{
+ "format": 1,
+ "code": "geography-L003",
+ "legacyId": "Geography L003",
+ "title": "Sorting our field observations",
+ "subject": "Geography",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Sorting what we see around school into physical and human features, and showing how they are linked.",
+ "start": {
+  "kicker": "Form One Geography",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Sorting what we see around school into physical and human features, and showing how they are linked. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil, a ruler and your Form One Geography Student’s Book. If you have them, keep the field tables and sketches from your last lesson ready. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 874.9
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Geography.",
+      "I will guide you through this lesson.",
+      "Today we sort what we see around our school into two groups, and find out how the groups are linked.",
+      "You will need your exercise book, a pencil, a ruler and your Geography Student’s Book.",
+      "Keep your field tables from the last lesson ready, if you have them.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look, sort, read, draw and answer.",
+      "By the end, you will be able to sort what you see into physical and human features, and draw a sketch map with a key.",
+      "You will also explain how a physical feature affects what people do.",
+      "Now we Engage.",
+      "A boat is floating on Lake Tanganyika, near the town of Kigoma.",
+      "Many boats like this are on the lake every day.",
+      "Look at the question on your screen.",
+      "Think for a moment.",
+      "Why are the boats there?",
+      "Choose the best answer."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Why are the boats there?",
+       "hint": "Think about what the boats are used for, and what they need in order to do that job.",
+       "kind": "choice",
+       "options": [
+        "The boats make the lake",
+        "The lake gives fish, and people use boats to catch them",
+        "The boats would be there even if there was no lake"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 30.12,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 41.82,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 53.55,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Boats on Lake Tanganyika"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The lake gives fish, and people use boats to catch them.",
+      "The lake is physical, because nature made it.",
+      "The boats and the fishing are human, because people made the boats and do the fishing.",
+      "So a human activity can depend on a physical feature.",
+      "The lake helps people to catch fish.",
+      "Say that aloud, twice.",
+      "Here is today’s guiding question: how are the physical and human features around our school connected?",
+      "By the end of the lesson, you will be able to answer it."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 77.73,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 77.88,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 105.45,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 113.03,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 117.46,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Records from a field walk must be organised before we can explain them.",
+      "Take out your field tables.",
+      "If you do not have them, look around your home or school, and write down what you see.",
+      "Draw a chart with two columns, physical and human.",
+      "Physical means natural.",
+      "Human means made by people.",
+      "Copy every feature into the right column.",
+      "Then draw an arrow from each physical feature to the human activity that needs it, and write how it helps.",
+      "For example, draw an arrow from flat land to a sisal farm, and write: good for farming.",
+      "Pause the video now, and make your chart.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "For each of the four features on your screen, choose physical or human."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "A market kiosk: physical or human?",
+       "hint": "For each feature, ask: did nature make it, or did people?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "A gentle slope: physical or human?",
+       "hint": "For each feature, ask: did nature make it, or did people?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "Red soil: physical or human?",
+       "hint": "For each feature, ask: did nature make it, or did people?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-4",
+       "prompt": "A murram road: physical or human?",
+       "hint": "For each feature, ask: did nature make it, or did people?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 117.64,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sort four features"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "A gentle slope and red soil are physical, because nature made them.",
+      "A market kiosk and a murram road are human, because people built them.",
+      "Is every feature on your chart in the right column?",
+      "Under the video, there are links to two photos and a page of notes.",
+      "Now let us see what your own textbook says.",
+      "Open your Geography Student’s Book at page 2, in Chapter One.",
+      "Read the part called Branches of Geography, including the activity box about a place near your school or home.",
+      "Then look at Figure 1.1 on page 3.",
+      "Look for what the activity box asks you to make, what Figure 1.1 lists under Physical, and what it shows in the middle.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages 2 and 3, then answer the questions on your screen."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "One activity box on page 2 sends you to a place near your school or home to observe the features. What does it ask you to make next?",
+       "hint": "Look again at the activity box on page 2, and at the two circles and the middle part of Figure 1.1 on page 3.",
+       "kind": "choice",
+       "options": [
+        "A sketch map with a key",
+        "A table that sorts the features into physical and human geography",
+        "A report on the weather"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Which of these does Figure 1.1 list under Physical?",
+       "hint": "Look again at the activity box on page 2, and at the two circles and the middle part of Figure 1.1 on page 3.",
+       "kind": "choice",
+       "options": [
+        "Where people live and work",
+        "Roads and markets",
+        "Water features"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "What does Figure 1.1 show in the middle, where the two circles meet?",
+       "hint": "Look again at the activity box on page 2, and at the two circles and the middle part of Figure 1.1 on page 3.",
+       "kind": "choice",
+       "options": [
+        "How people and the environment interact",
+        "Practical geography",
+        "Landforms, plants and animals"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 173.48,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 186.18,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Geography Student’s Book Form One",
+       "where": "Open your textbook at pages 2–3. Read them, then answer below.",
+       "look": "Read the part called Branches of Geography on page 2, including the activity box about a place near your school or home. Then look at Figure 1.1 on page 3. Look for what the activity box asks you to make, what Figure 1.1 lists under Physical, and what it shows in the middle, where the two circles meet.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: pages 2 and 3"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The activity box asks you to make a table that sorts the features into physical and human.",
+      "That is just like your chart.",
+      "Figure 1.1 lists landforms, water features, plants and animals as physical.",
+      "In the middle, it names the interaction between people and the environment.",
+      "That is today’s big idea.",
+      "Now a quick check on your arrows.",
+      "Think for a moment.",
+      "Here are three arrows.",
+      "Which one is drawn correctly?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Which arrow is drawn correctly?",
+       "hint": "An arrow starts at the physical feature and ends at the human activity, and the words on it say how the feature helps.",
+       "kind": "choice",
+       "options": [
+        "Vegetable garden → stream: the garden makes the stream",
+        "Stream → vegetable garden: water for the crops",
+        "Road → market: they are near each other"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 231.93,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 258.91,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "An arrow on your chart"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The correct arrow goes from the stream to the vegetable garden, with the words: water for the crops.",
+      "An arrow starts at the physical feature, ends at the human activity, and says how it helps.",
+      "Now we Explain.",
+      "Here are five new words, with their Kiswahili meaning.",
+      "Say each one two times.",
+      "A physical phenomenon is tukio asilia.",
+      "Say it twice.",
+      "A human phenomenon is tukio la binadamu.",
+      "Say it twice.",
+      "A relationship is a link between two things.",
+      "It is uhusiano.",
+      "Say it twice.",
+      "A sketch map is ramani ya mchoro.",
+      "Say it twice.",
+      "A key is ufunguo.",
+      "Say it twice.",
+      "Now we sort.",
+      "Remember: geographical phenomena are features or events on or near the Earth’s surface.",
+      "Physical phenomena are natural.",
+      "A hill is physical, and so is a stream.",
+      "Nobody made them.",
+      "Now think about the other group.",
+      "Think for a moment.",
+      "Which of these is a human phenomenon?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Which of these is a human phenomenon?",
+       "hint": "Ask yourself: did people make it, or was it there already?",
+       "kind": "choice",
+       "options": [
+        "A rocky hill",
+        "A vegetable garden",
+        "Rainfall on a slope"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 272.67,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 272.82,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 286.7,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 295.44,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 305.46,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 315.99,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 328.99,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 339.47,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 348.18,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 359.31,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which is human?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "A vegetable garden is human.",
+      "People dig it, plant it and look after it.",
+      "Human phenomena are made by people.",
+      "A school is human, and so is a farm.",
+      "Roads, buildings, wells and markets are human too.",
+      "Now we see how people use physical features.",
+      "Think for a moment.",
+      "A school is going to build new classrooms.",
+      "Which kind of land suits best?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "A school is going to build new classrooms. Which kind of land suits best?",
+       "hint": "Think about where it is easiest to put up walls and a roof.",
+       "kind": "choice",
+       "options": [
+        "A deep stream",
+        "Flat land",
+        "A steep, rocky slope"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 379.62,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 379.77,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 398.78,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Where to build"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "A stream gives water for gardens.",
+      "Flat land is used for farms and buildings.",
+      "It is easy to build on, so it suits new classrooms.",
+      "A slope helps rain water to drain away.",
+      "That is why the gardens are near the stream.",
+      "Now compare your chart with a model chart.",
+      "It has four arrows.",
+      "Stream to vegetable garden, for water.",
+      "Red soil to maize farm, because the soil is fertile.",
+      "Flat land to classrooms, because it is easy to build on.",
+      "Grass slope to grazing goats, for food.",
+      "Add any link that your chart missed.",
+      "Now we learn about sketch maps.",
+      "A sketch map is a simple drawing of a place.",
+      "It has a frame, a box around the drawing.",
+      "It shows where features are, compared with each other.",
+      "It is not drawn to exact scale.",
+      "It has a title, and a north arrow in a top corner.",
+      "And it has a key.",
+      "The key gives a small symbol for each feature.",
+      "Here, a triangle is a hill, a wavy line is a stream, and a small square is a school.",
+      "Now spot the mistake.",
+      "Read the statement on your screen.",
+      "Think for a moment.",
+      "Human phenomena have nothing to do with physical ones.",
+      "True or false?",
+      "Then choose the best reason."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Human phenomena have nothing to do with physical ones. True or false?",
+       "hint": "Think about a farmer and a fisherman. What does each of them need from nature?",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Which reason is best?",
+       "hint": "Think about a farmer and a fisherman. What does each of them need from nature?",
+       "kind": "choice",
+       "options": [
+        "Human phenomena only happen in towns",
+        "Most human activities depend on physical features, such as water, land and soil",
+        "Physical features are found only far from people"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 413.0,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 413.15,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 416.09,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 424.96,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 428.79,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 458.58,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 465.71,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 469.56,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 478.24,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 482.14,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 497.5,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Most human activities depend on physical features.",
+      "Farmers need soil and rain, and fishermen need a lake or the sea.",
+      "Now an exam-style question, worth 4 marks.",
+      "Write your answer in your exercise book first.",
+      "Then answer on the screen.",
+      "For part a, choose the sentence that says how the two kinds of phenomena are different.",
+      "For part b, choose the pair that gives one example of each."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "(a) Which sentence says how physical and human phenomena are different?",
+       "hint": "For part (a), think about who made each kind. For part (b), check that each example fits its group.",
+       "kind": "choice",
+       "options": [
+        "Physical phenomena are made by people, and human phenomena are natural",
+        "Physical phenomena are natural, and human phenomena are made by people",
+        "Physical phenomena are small, and human phenomena are large"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "(b) Which pair gives one example of each?",
+       "hint": "For part (a), think about who made each kind. For part (b), check that each example fits its group.",
+       "kind": "choice",
+       "options": [
+        "Physical: a school. Human: a hill",
+        "Physical: a road. Human: a river",
+        "Physical: a river. Human: a road"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 517.64,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 517.79,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 528.78,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: 4 marks"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "For part a, physical phenomena are natural, and human phenomena are made by people.",
+      "For part b, a river is physical, and a road is human.",
+      "Other examples are right too.",
+      "One more quick check, about sketch maps.",
+      "Think for a moment.",
+      "What goes in the top corner of a sketch map?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "What goes in the top corner of a sketch map?",
+       "hint": "Think back to the picture of the sketch map. What was in its top right corner?",
+       "kind": "choice",
+       "options": [
+        "The key",
+        "A north arrow",
+        "A scale bar"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 550.84,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 550.99,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 564.77,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A corner of the map"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A north arrow goes in the top corner.",
+      "It shows which way is north.",
+      "The title goes at the top too.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Draw a sketch map of your field route, or of your school, with everything a sketch map needs.",
+      "Use simple symbols.",
+      "For example, a wavy line is a stream, two parallel lines are a road, a small square is a building, a dotted area is a farm, and a circle with a dot is a well.",
+      "Pause the video now, and draw your map.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Answer the two questions about sketch maps on your screen."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "On a sketch map, a wavy line stands for a stream. Which part of the map tells the reader this?",
+       "hint": "Think about how a reader finds out what a symbol means. And think about what a sketch map is for.",
+       "kind": "choice",
+       "options": [
+        "The north arrow",
+        "The frame",
+        "The key"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Must a sketch map be drawn to exact scale?",
+       "hint": "Think about how a reader finds out what a symbol means. And think about what a sketch map is for.",
+       "kind": "choice",
+       "options": [
+        "Yes, every distance must be exact",
+        "No, it only shows where features are compared with each other",
+        "Yes, but only for the school"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 576.65,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 576.8,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 584.42,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 1: check your sketch map"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Now check your map.",
+      "It should show the school, the route and the main features that you saw, with every symbol explained in a key.",
+      "The key tells the reader what a symbol means.",
+      "And a sketch map is not drawn to exact scale.",
+      "Round two.",
+      "Look at your chart, and say aloud what it shows, for one minute.",
+      "Think for a moment.",
+      "Choose one human feature from your chart.",
+      "Why is it there?",
+      "Write one sentence, and use the word because."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Choose one human feature from your chart. Why is it there? Write one sentence with the word because.",
+       "kind": "write",
+       "model": "For example: the vegetable gardens are beside the stream because they need water every day.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 622.64,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 622.79,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 638.26,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 2: why is it there?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is an example.",
+      "The vegetable gardens are beside the stream because they need water every day.",
+      "Your own example is right too, if it names a human feature and the physical feature that it needs.",
+      "Now the most important question: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "These codes show what a good answer needs.",
+      "A tick means that everything is correct.",
+      "The code S means that a step is missing.",
+      "The code R means go back and review that part of the lesson.",
+      "Pause the video now, and write your answer.",
+      "Then press play, and type it.",
+      "Choose one physical feature and one human feature from your field walk.",
+      "Explain how the physical feature affects the human activity."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "(a) One physical feature from your field walk",
+       "kind": "write",
+       "model": "For example: the slope near the school.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "(b) One human feature that uses it",
+       "kind": "write",
+       "model": "For example: houses, and farms in the flat valley below.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "(c) Explain how the physical feature affects the human activity.",
+       "kind": "write",
+       "model": "The slope near the school drains water quickly, so people built houses on it and farm the flat valley below.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 660.22,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 660.37,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 674.32,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 683.59,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 689.34,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 692.59,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): two features"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Let us check your answer.",
+      "Here is one example.",
+      "The slope near the school drains water quickly, so people built houses on it, and farm the flat valley below.",
+      "It names a physical feature and two human activities, and says how the slope affects them.",
+      "Your own answer is right too, if it does the same.",
+      "Now mark your own answer, in a different colour.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ everything is correct",
+        "S a step is missing",
+        "R go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 712.68,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 712.73,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 716.76,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do it on your own, without looking at your notes.",
+      "One: is a borehole physical or human?",
+      "Two: is a stream physical or human?",
+      "Three: what does a key on a sketch map do?",
+      "Four: give one link between a physical feature and a human activity.",
+      "Five: choose two features from your field walk, and explain how the physical one affects the human one."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "1. Is a borehole physical or human?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "2. Is a stream physical or human?",
+       "kind": "choice",
+       "options": [
+        "Physical, because nature made it",
+        "Human, because people made it"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "3. What does a key on a sketch map do?",
+       "kind": "choice",
+       "options": [
+        "It shows which way is north",
+        "It explains what each symbol means",
+        "It shows the real distance between places"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "4. Which one is a link between a physical feature and a human activity?",
+       "kind": "choice",
+       "options": [
+        "A road leads to a market",
+        "A school has many classrooms",
+        "A stream gives water for a vegetable garden"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-5",
+       "prompt": "5. Choose two features from your field walk (one physical, one human). Explain how the physical feature affects the human activity.",
+       "kind": "write",
+       "model": "For example: the slope near the school drains water quickly, so people built houses on it and farm the flat valley below.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 743.23,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 747.44,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now check your answers.",
+      "One: a borehole is human.",
+      "People drill it.",
+      "Two: a stream is physical.",
+      "Nature made it.",
+      "Three: a key explains what each symbol means.",
+      "Four: for example, a stream gives water for washing, or flat land is used for a farm.",
+      "Any true link is right.",
+      "Five: for example, the slope near the school drains water quickly, so people built houses on it.",
+      "Your own answer is right too, if it follows the same pattern.",
+      "Each question is worth one mark.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, review the weakest part.",
+      "With fewer, ask your teacher for help.",
+      "For homework, read Branches of Geography, on page 2 of your Student’s Book, and look at Figure 1.1.",
+      "Write the three branch names.",
+      "Last of all, our guiding question.",
+      "Say your answer aloud in one sentence.",
+      "Then write it on your screen.",
+      "How are the physical and human features around our school connected?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "How are the physical and human features around our school connected?",
+       "kind": "write",
+       "model": "Human activities depend on physical features. For example, people farm where there is water and good soil, fish where there is a lake, and build on flat land. People can also change physical features, for example by cutting trees for a farm.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 779.75,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 779.8,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 782.35,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 786.81,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 791.85,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 797.45,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 806.2,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 829.7,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 843.1,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Our big question: how are they connected?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Human activities depend on physical features.",
+      "For example, people farm where there is water and good soil.",
+      "But the link works both ways.",
+      "Cutting trees for a farm leaves the soil open to the rain, and the rain can wash it away.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 853.76,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: a fishing boat on Lake Tanganyika, Kigoma (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Fishing_boat_in_Kagongo_Ward.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Uluguru Mountains with sisal plantations, Morogoro (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Mt_Uluguru_and_Sisal_plantations.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Form One Geography notes, Topic 1: Introduction to Geography",
+   "url": "https://darasahuru.ac.tz/topic-1-introduction-to-geography-geography-notes-form-one-new-curriculum/",
+   "outlet": "darasahuru.ac.tz",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

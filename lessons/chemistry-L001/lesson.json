@@ -1,0 +1,1388 @@
+{
+ "format": 1,
+ "code": "chemistry-L001",
+ "legacyId": "Chemistry L001",
+ "title": "What is Chemistry? The chemistry in materials around us",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 1,
+ "minutes": 14,
+ "lang": "en",
+ "about": "What Chemistry is, and how raw materials become the products around us.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Chemistry is, and how raw materials become the products around us. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Chemistry Student’s Book: you will read pages 1 and 8. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 834.42
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is Chemistry?",
+      "In Kiswahili, Chemistry is kemia.",
+      "You need your exercise book, a pencil, and your Chemistry Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will sort ten things, read your book, practise, and take an exit ticket.",
+      "Keep one question in mind.",
+      "What is Chemistry, and where do we see it around us?",
+      "By the end, you will know that everything around us is made of matter, and that a raw material is changed into a product.",
+      "You will know that Chemistry also keeps things from spoiling.",
+      "You will draw a chain from a raw material to a product, and explain why Chemistry is everywhere, with three examples from Tanzania.",
+      "At the end, you will answer one big question.",
+      "Now we Engage.",
+      "Imagine a table with ten things on it: soap, salt, chalk, a plastic bottle, cooking oil, paper, a mango, sugar, cement and a stone.",
+      "Some come straight from nature.",
+      "Others were changed by people, using Chemistry.",
+      "Think for a moment.",
+      "Which of the ten things did Chemistry help to make?",
+      "Write your list."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "The things that you think Chemistry helped to make",
+       "kind": "write",
+       "model": "Eight of the ten: soap, salt, chalk, a plastic bottle, cooking oil, paper, sugar and cement. The mango and the stone come straight from nature.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 24.4,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 46.22,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 71.37,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which of the ten things did Chemistry help to make?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Here is the answer, on your screen.",
+      "Eight of the ten were made using Chemistry.",
+      "Only the mango and the stone come straight from nature.",
+      "In Kiswahili, soap is sabuni, salt is chumvi, sugar is sukari, and cement is saruji.",
+      "Salt may surprise you.",
+      "It is taken from sea water, and cleaned.",
+      "Here is our guiding question.",
+      "What is Chemistry, and where do we see it around us?",
+      "Here is a sentence frame to help you answer it:",
+      "Chemistry helped to make, blank, from, blank.",
+      "Now say the whole frame aloud, twice.",
+      "Now a quick check.",
+      "Look back at the ten things on the table.",
+      "Think for a moment.",
+      "Name one thing on the table that Chemistry helped to make."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing from the table",
+       "context": "Name one thing that Chemistry helped to make",
+       "hint": "Think about the ten things on the table. Which ones were changed by people, and which come straight from nature?",
+       "kind": "text",
+       "a": "soap|salt|chalk|plastic|bottle|oil|paper|sugar|cement",
+       "eg": "Soap, salt, chalk, a plastic bottle, cooking oil, paper, sugar or cement.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 102.12,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 102.27,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 127.1,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 133.72,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 140.71,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 149.4,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Name one thing that Chemistry helped to make"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Soap and salt are good answers, and so are the other six made things.",
+      "The mango and the stone grew naturally.",
+      "Now we Explore.",
+      "For each of the ten things, decide: is it natural, or made through Chemistry?",
+      "If it was made, think about its raw material.",
+      "A raw material is the natural material that a product is made from.",
+      "In Kiswahili, a raw material is malighafi, and a product is bidhaa.",
+      "Here is a word bank: oil and an alkali, sea water, limestone, clay, crude oil, seeds, wood, sugarcane and gypsum.",
+      "Pause the video now, and sort the ten things in your book.",
+      "Then press play.",
+      "Which raw material is each of these made from?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "A plastic bottle is made from",
+       "hint": "Use the word bank. Think about what each product looks like and where it comes from.",
+       "kind": "choice",
+       "options": [
+        "sea water",
+        "crude oil",
+        "sugarcane"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Paper is made from",
+       "context": "Raw materials: match each product",
+       "hint": "Use the word bank. Think about what each product looks like and where it comes from.",
+       "kind": "choice",
+       "options": [
+        "limestone",
+        "sand",
+        "wood from trees"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Cement is made from",
+       "context": "Raw materials: match each product",
+       "hint": "Use the word bank. Think about what each product looks like and where it comes from.",
+       "kind": "choice",
+       "options": [
+        "limestone and clay",
+        "wood from trees",
+        "sunflower seeds"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 164.35,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 164.5,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 174.07,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Raw materials: match each product"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Let us check.",
+      "Soap is made from oil and an alkali.",
+      "Salt is taken from sea water.",
+      "Chalk comes from limestone or gypsum.",
+      "A plastic bottle comes from crude oil.",
+      "Cooking oil is pressed from sunflower or palm seeds.",
+      "Paper is made from wood pulp.",
+      "The mango is natural.",
+      "Sugar comes from sugarcane: the juice is boiled, and the sugar forms crystals.",
+      "Cement is made from limestone and clay, heated in a kiln.",
+      "The stone is natural.",
+      "Under the video there are three extra links: a video from GS Academy, called, What is Chemistry?",
+      "Branches of Chemistry Explained; a picture of handmade soap; and a Wikipedia page about household chemicals.",
+      "You need the internet for them, so look at them after the lesson.",
+      "Now another quick check.",
+      "Think back to the soap.",
+      "Think for a moment.",
+      "Which raw materials are used to make soap?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Soap is made from",
+       "context": "Which raw materials make soap?",
+       "hint": "Look back at the table you sorted in Explore. The answer has two parts.",
+       "kind": "text",
+       "a": "(oil|fat).*(alkali|caustic|soda|lye|hydroxide|potash)|(alkali|caustic|soda|lye|hydroxide|potash).*(oil|fat)",
+       "eg": "Oil or fat, and an alkali such as caustic soda.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 218.35,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 218.5,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 227.16,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 234.51,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 240.4,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 248.22,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 256.33,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 278.02,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which raw materials make soap?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Soap is made from oils or fats, and an alkali.",
+      "A common alkali is caustic soda.",
+      "Now we Explain.",
+      "First, we use your Student’s Book.",
+      "Open your Student’s Book at page one.",
+      "Chapter One is called, Introduction to Chemistry.",
+      "Find what the book says Chemistry is, and what matter is.",
+      "Then turn to page eight.",
+      "Read about the manufacturing industries, and the food and beverage industries.",
+      "Find products made from raw materials, and chemicals that keep food from spoiling.",
+      "Your turn.",
+      "Read pages one and eight, then answer the questions on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "On page 1, matter is",
+       "context": "Textbook: what do pages 1 and 8 say?",
+       "hint": "Read the pages again. Page 1 is about what Chemistry and matter are. Page 8 has two parts: one on products, one on food.",
+       "kind": "choice",
+       "options": [
+        "anything that is alive",
+        "anything that has mass and takes up space",
+        "anything that can be seen"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Which of these does page 8 name as a product made from raw materials?",
+       "hint": "Read the pages again. Page 1 is about what Chemistry and matter are. Page 8 has two parts: one on products, one on food.",
+       "kind": "choice",
+       "options": [
+        "rubber",
+        "mangoes",
+        "stones"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "Which of these does page 8 name as a chemical that preserves food?",
+       "hint": "Read the pages again. Page 1 is about what Chemistry and matter are. Page 8 has two parts: one on products, one on food.",
+       "kind": "choice",
+       "options": [
+        "sand",
+        "chalk",
+        "common salt"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 292.25,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 292.4,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 300.21,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Chemistry Student’s Book Form One",
+       "where": "Open your textbook at pages 1, 8. Read them, then answer below.",
+       "look": "Page 1: find what the book says Chemistry is, and what matter is. Page 8: read the parts on manufacturing industries and on food and beverage industries.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what do pages 1 and 8 say?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Matter is anything that has mass and takes up space.",
+      "Chemistry studies matter.",
+      "Page eight says that raw materials are processed chemically into products, such as cement, plastic containers, fabrics, rubber and paper.",
+      "It also says that chemicals such as common salt preserve food, so that it lasts longer.",
+      "Key point one.",
+      "Chemistry studies what materials are made of, what they are like, and how they change.",
+      "Key point two.",
+      "Every product has a raw material, a process, and a useful product.",
+      "Think about sugar.",
+      "A farmer in Morogoro grows sugarcane.",
+      "How does the cane become sugar?",
+      "Think for a moment.",
+      "What happens to sugarcane before it becomes sugar?",
+      "Write the steps you think of."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "What happens to sugarcane before it becomes sugar?",
+       "kind": "write",
+       "model": "The cane is crushed to get its juice. The juice is boiled, and the sugar forms crystals.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 340.85,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "From sugarcane to sugar"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Here is the chain.",
+      "First, the raw material: sugarcane.",
+      "Then the process.",
+      "The cane is crushed, the juice is boiled, and the sugar is crystallised.",
+      "That means it forms small, hard crystals.",
+      "And the product: sugar.",
+      "Kilombero Sugar, in Morogoro, does exactly this.",
+      "Here are more chains from Tanzania.",
+      "Think about three raw materials: limestone with clay, sand, and sunflower seeds.",
+      "Think for a moment.",
+      "Which useful product does each raw material become?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Limestone and clay become",
+       "context": "What does each raw material become?",
+       "hint": "Think about where each raw material comes from, and what people make from it.",
+       "kind": "choice",
+       "options": [
+        "glass",
+        "cement",
+        "soap"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Sand becomes",
+       "context": "What does each raw material become?",
+       "hint": "Think about where each raw material comes from, and what people make from it.",
+       "kind": "choice",
+       "options": [
+        "sugar",
+        "paper",
+        "glass"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-3",
+       "prompt": "Sunflower seeds become",
+       "context": "What does each raw material become?",
+       "hint": "Think about where each raw material comes from, and what people make from it.",
+       "kind": "choice",
+       "options": [
+        "cooking oil",
+        "chalk",
+        "salt"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 398.92,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 399.07,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 406.02,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 417.41,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 424.99,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What does each raw material become?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Limestone is heated with clay, and ground.",
+      "That makes cement.",
+      "Oil and an alkali are mixed and heated.",
+      "That makes soap.",
+      "Sand is melted at a very high heat.",
+      "That makes glass.",
+      "Sunflower seeds are pressed and refined.",
+      "That makes cooking oil.",
+      "The steps are always the same: raw material, change, useful product.",
+      "Say them aloud, twice.",
+      "Chemistry also keeps things from spoiling: fish, food, and timber, which is wood for building.",
+      "Fish is salted and dried.",
+      "This takes away the water that germs need.",
+      "Food is sealed in cans, so that germs cannot spoil it.",
+      "Timber is treated with a preservative, so that rot and insects cannot spoil it.",
+      "So Chemistry makes things, and it makes them last longer.",
+      "That is key point three.",
+      "Now spot the mistake.",
+      "Think about the mango on the table.",
+      "Think for a moment.",
+      "A mango from a tree is a chemical product made in a factory.",
+      "True or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "A mango from a tree is a chemical product made in a factory.",
+       "hint": "Think about whether it grew in nature, or was changed by people using Chemistry.",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 444.7,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 444.85,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 449.58,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 454.6,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 458.9,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 463.24,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 478.64,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 486.66,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 493.29,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 498.37,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 503.95,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 510.66,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "True or false: the mango"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The mango grew naturally, and no factory made it.",
+      "Chemistry studies the mango, but Chemistry did not make it.",
+      "Now an exam question.",
+      "Write your answer in your exercise book.",
+      "Name two products made through Chemistry in Tanzania, and give the raw material of each.",
+      "Four marks."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "First product and its raw material",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "Second product and its raw material",
+       "kind": "write",
+       "model": "For example: sugar from sugarcane, and cement from limestone. Also right: cooking oil from sunflower seeds, or soap from oil and an alkali.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 526.71,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 526.86,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 536.08,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two products and their raw materials"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "For example: sugar from sugarcane, and cement from limestone.",
+      "Cooking oil from sunflower seeds, and soap from oil and an alkali, are also right.",
+      "Give yourself one mark for each product, and one for each raw material.",
+      "Now we Elaborate.",
+      "Round one has three questions.",
+      "Each asks for a raw material and a use.",
+      "In class you work with a partner.",
+      "Today you work alone.",
+      "Think for a moment.",
+      "Choose the raw material and the use for paper, for cement, and for cooking oil."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Paper is made from, and used for",
+       "hint": "Think back to the table in Explore, and to the chains in Explain.",
+       "kind": "choice",
+       "options": [
+        "sand, for making windows",
+        "wood from trees, for writing and packaging",
+        "sea water, for flavouring food"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Cement is made from, and used for",
+       "hint": "Think back to the table in Explore, and to the chains in Explain.",
+       "kind": "choice",
+       "options": [
+        "limestone and clay, for building",
+        "sugarcane, for sweetening tea",
+        "crude oil, for making bottles"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "Cooking oil is made from, and used for",
+       "hint": "Think back to the table in Explore, and to the chains in Explain.",
+       "kind": "choice",
+       "options": [
+        "wood, for making furniture",
+        "limestone, for building",
+        "sunflower seeds, for cooking"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 549.54,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 549.69,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 565.98,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 1: raw material and use"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Paper is made from wood.",
+      "We use it for writing and packaging.",
+      "Cement is made from limestone and clay.",
+      "We use it for building.",
+      "Cooking oil is made from sunflower seeds.",
+      "We use it for cooking.",
+      "Round two.",
+      "Choose one product from Tanzania.",
+      "In your exercise book, draw its chain: raw material, process, product, use.",
+      "Pause the video now, and draw it.",
+      "Then press play.",
+      "Write your chain: the raw material, the process, the product, and its use."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Raw material",
+       "context": "Your own chain from Tanzania",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Process",
+       "context": "Your own chain from Tanzania",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "Product",
+       "context": "Your own chain from Tanzania",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-4",
+       "prompt": "Use",
+       "context": "Your own chain from Tanzania",
+       "kind": "write",
+       "model": "For example: sea water; drying in the sun in salt pans at Bagamoyo; salt; food, and preserving food.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 591.32,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 591.47,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 595.58,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 600.79,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 606.46,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Your own chain from Tanzania"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Well done.",
+      "Now think about food that must stay fresh for a long time.",
+      "Think for a moment.",
+      "Give one way that Chemistry helps food last longer."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "One way that Chemistry helps food last longer",
+       "hint": "Think back to key point three, and the things that Chemistry keeps from spoiling.",
+       "kind": "text",
+       "a": "salt|\\bdr(y|ied|ying)\\b|smok|\\bcan(s|ned|ning)?\\b|\\btins?\\b|preserv",
+       "eg": "Salting, drying, smoking, canning or adding preservatives.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 627.9,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "One way to keep food fresh"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is one example chain.",
+      "Sea water is dried by the sun in salt pans at Bagamoyo, and salt is left.",
+      "People use salt in food, and to preserve it.",
+      "And to keep food fresh, people use salting, drying, smoking, canning, or adding preservatives.",
+      "Now the Ultimate Assessment Question, the big question.",
+      "Work alone, and write your answer in your exercise book.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "S means you need support.",
+      "Use the frame:",
+      "Chemistry helped to make, blank, from, blank.",
+      "R means redo it.",
+      "Pause the video now, and write your answer.",
+      "Then press play.",
+      "Pick one product made in Tanzania.",
+      "Name its raw material, the change it goes through, and why people need it."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "A product made in Tanzania",
+       "context": "The big question: a product made in Tanzania",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "Its raw material",
+       "context": "The big question: a product made in Tanzania",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "The change it goes through",
+       "context": "The big question: a product made in Tanzania",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-4",
+       "prompt": "Why people need it",
+       "context": "The big question: a product made in Tanzania",
+       "kind": "write",
+       "model": "For example, sugar from Kilombero: its raw material is sugarcane; the cane is crushed, and the juice is boiled and crystallised to give sugar; people need it for energy, and for drinks and sweets.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 642.83,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 642.98,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 656.67,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 663.06,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 675.52,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 678.08,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 685.3,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: a product made in Tanzania"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "Here is a model answer.",
+      "Sugar from Kilombero: its raw material is sugarcane.",
+      "The cane is crushed, and the juice is boiled and crystallised.",
+      "People need sugar for energy, and for drinks and sweets.",
+      "Your product may be different.",
+      "A good answer has three points: the raw material, the change, and why people need it.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three points",
+        "Two points",
+        "One point or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 702.61,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 702.66,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 704.8,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "1. Two things at home that were made through Chemistry",
+       "kind": "choice",
+       "options": [
+        "A mango and a stone",
+        "Soap and cooking oil",
+        "Rainwater and sand"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "2. A raw material is",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "a natural material used to make a product",
+        "a product that is ready to sell",
+        "a machine in a factory"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-3",
+       "prompt": "3. The raw material for sugar",
+       "kind": "text",
+       "a": "cane",
+       "eg": "Sugarcane",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-4",
+       "prompt": "4. One way that Chemistry keeps food fresh",
+       "kind": "choice",
+       "options": [
+        "Cutting it into small pieces",
+        "Washing it in plain water",
+        "Salting it or sealing it in cans"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-5",
+       "prompt": "5. Why is Chemistry everywhere? Give three examples from Tanzania",
+       "kind": "write",
+       "model": "All things are made of matter, and Chemistry makes, changes or preserves many of them. For example: sugar from sugarcane at Kilombero, cement from limestone at Tanga, dried fish from Lake Victoria, and salt from sea water at Bagamoyo.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 732.56,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 736.81,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Question one: any two things such as soap, sugar, cooking oil, plastic, paint or medicine.",
+      "Question two: a natural material used to make a product.",
+      "Question three: sugarcane.",
+      "Question four: salting or drying fish, canning, or adding preservatives.",
+      "Question five: all things are made of matter, and Chemistry makes, changes or preserves many of them.",
+      "Then give three local examples, such as sugar from Kilombero, cement from Tanga, dried fish, or salt from Bagamoyo.",
+      "One mark for the idea, and one for each example.",
+      "Count your correct answers.",
+      "Four or five: you are ready for the next lesson.",
+      "Fewer: go over the Explain part again, or ask your teacher.",
+      "For homework, read pages one and eight of your Student’s Book again.",
+      "At home, list five things made using Chemistry, and the raw material of each.",
+      "Last of all, answer our guiding question.",
+      "What is Chemistry, and where do we see it around us?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "What is Chemistry, and where do we see it around us?",
+       "kind": "write",
+       "model": "Chemistry is the science of what materials are made of and how they change. We see it in soap, sugar, cement and preserved food.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 747.76,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 747.91,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 756.12,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 761.1,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 763.86,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 770.46,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 801.12,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What is Chemistry, and where do we see it?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Chemistry is the science of what materials are made of, and how they change.",
+      "We see it in soap, sugar, cement and preserved food.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 820.11,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 820.26,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "aAyifZDDffc",
+   "start": 0,
+   "title": "▶ What is Chemistry? Branches of Chemistry Explained (GS Academy)",
+   "url": "https://www.youtube.com/watch?v=aAyifZDDffc"
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: bars of handmade soap",
+   "url": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Household chemicals (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Household_chemicals",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

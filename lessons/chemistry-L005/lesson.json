@@ -1,0 +1,1394 @@
+{
+ "format": 1,
+ "code": "chemistry-L005",
+ "legacyId": "Chemistry L005",
+ "title": "Applications of chemistry at home",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "How chemistry keeps us fed, clean and healthy at home: food, cleaning, medicines and cosmetics, and how to store household chemicals safely.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How chemistry keeps us fed, clean and healthy at home: food, cleaning, medicines and cosmetics, and how to store household chemicals safely. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Chemistry Student’s Book: you will read pages 7, 8, 10 and 11. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 856.24
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how does Chemistry work for us at home, every day?",
+      "You need your exercise book, a pencil, and your Chemistry Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "By the end, you will know how Chemistry is used at home: in food, cleaning, medicines and cosmetics.",
+      "You will explain how soap removes grease, and state three rules for storing household chemicals safely.",
+      "At the end, you will answer one big question.",
+      "Now we Engage.",
+      "Imagine a basket from my kitchen and bathroom.",
+      "Every item in it was made, or tested, by a chemist.",
+      "Now, a demonstration.",
+      "A plate has cooking oil on it.",
+      "We wipe it with water only.",
+      "The oil stays on the plate.",
+      "Now we wipe it with soapy water.",
+      "This time, the oil lifts off.",
+      "Think for a moment.",
+      "What did the soap do that water could not?",
+      "Write what you think."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Write what you think the soap did",
+       "kind": "write",
+       "model": "The soap lifted the oil off the plate. It grips the grease and mixes it with the water, so the oil can be washed away.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 23.06,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 33.1,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 53.11,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 70.25,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 73.8,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What did the soap do that water could not?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Keep your idea, because you will test it soon.",
+      "In Kiswahili, soap is sabuni.",
+      "Here is our guiding question.",
+      "How does Chemistry work for us at home every day?",
+      "And here is a sentence frame to help you:",
+      "At home, Chemistry helps me to, blank.",
+      "Now say the whole frame aloud, twice.",
+      "Now a quick check.",
+      "Think back to the plate and the oil.",
+      "Think for a moment.",
+      "Choose the best answer.",
+      "What happened to the oil when soap was added?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "What happened to the oil when soap was added?",
+       "hint": "Think about what the soap did to the oil before the plate was rinsed.",
+       "kind": "choice",
+       "options": [
+        "The soap turned the oil into water",
+        "The soap gripped the oil and mixed it with water, so it washed away",
+        "The soap made the oil heavier, so it sank into the plate"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 90.62,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 98.41,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 104.77,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 111.31,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 120.0,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What happened to the oil when soap was added?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The soap gripped the grease and mixed it with water, so the grease could be washed away.",
+      "Soon you will see how.",
+      "Now we Explore.",
+      "Imagine my home basket.",
+      "It holds eight things: salt, sugar, a bar of soap, toothpaste, body lotion, paracetamol tablets, a bottle of bleach, and a picture of a can of kerosene.",
+      "Kerosene is a fuel, so it stays outside our four groups.",
+      "Sort the other seven into four groups: food, cleaning, medicine and cosmetic.",
+      "In Kiswahili, medicine is dawa, and cosmetics are vipodozi.",
+      "Pause the video now, and sort the products in your book.",
+      "Then press play.",
+      "Choose the group for each product on your screen."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Sugar is",
+       "context": "Which group does each product belong to?",
+       "hint": "Think about what each product is used for.",
+       "kind": "choice",
+       "options": [
+        "a medicine",
+        "a food",
+        "a cosmetic",
+        "a cleaning product"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Bleach is",
+       "context": "Which group does each product belong to?",
+       "hint": "Think about what each product is used for.",
+       "kind": "choice",
+       "options": [
+        "a cleaning product",
+        "a food",
+        "a cosmetic",
+        "a medicine"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Paracetamol is",
+       "context": "Which group does each product belong to?",
+       "hint": "Think about what each product is used for.",
+       "kind": "choice",
+       "options": [
+        "a cosmetic",
+        "a food",
+        "a cleaning product",
+        "a medicine"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Body lotion is",
+       "context": "Which group does each product belong to?",
+       "hint": "Think about what each product is used for.",
+       "kind": "choice",
+       "options": [
+        "a food",
+        "a medicine",
+        "a cosmetic",
+        "a cleaning product"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 135.29,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 135.44,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 143.03,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which group does each product belong to?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Salt and sugar are food.",
+      "Soap and bleach are cleaning products.",
+      "Paracetamol is a medicine.",
+      "Toothpaste and body lotion are cosmetics.",
+      "They are for personal care.",
+      "Under the video there are three links: two pictures, and a Wikipedia page.",
+      "Look at them after the lesson.",
+      "Now the labels.",
+      "Every product has a safety warning.",
+      "Listen carefully.",
+      "Salt and sugar say:",
+      "Keep dry.",
+      "The soap says:",
+      "Avoid contact with eyes.",
+      "The toothpaste says:",
+      "Do not swallow.",
+      "The body lotion says:",
+      "For external use only.",
+      "The paracetamol says:",
+      "Do not exceed the stated dose.",
+      "Keep out of reach of children.",
+      "The bleach says:",
+      "Irritant.",
+      "Do not mix with other cleaners.",
+      "Keep out of reach of children.",
+      "The kerosene says:",
+      "Flammable.",
+      "Keep away from flames.",
+      "Do not store in drink bottles.",
+      "Pause the video now, and write each warning in your book.",
+      "Then press play.",
+      "Which two labels warn us to keep the product away from children?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Which two labels say: keep out of reach of children?",
+       "hint": "Listen to the labels again. Each product has its own warning.",
+       "kind": "choice",
+       "options": [
+        "Salt and sugar",
+        "Bleach and paracetamol",
+        "Soap and body lotion",
+        "Bleach and sugar"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 192.13,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 192.28,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 195.3,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 199.39,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 202.02,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 208.76,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 216.48,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which two labels say: keep out of reach of children?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The bleach and the paracetamol.",
+      "Every label has a warning, so always read it.",
+      "Now we Explain.",
+      "First, your Student’s Book.",
+      "Open your Student’s Book at page seven, and find the part called Medicines.",
+      "Look for the chemical products used to prevent and treat disease.",
+      "On page eight, read about the food and beverage industries.",
+      "Look for chemicals that preserve food.",
+      "On pages ten and eleven, read about home care products and cosmetics.",
+      "Pause the video now, and read the four pages.",
+      "Then press play.",
+      "Your turn.",
+      "Read pages seven, eight, ten and eleven, then answer on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Page 7: besides medicines, the chemical products used in medicine include",
+       "hint": "Read the page named in each part again. The answer is written there.",
+       "kind": "choice",
+       "options": [
+        "detergents",
+        "vaccines",
+        "fertilisers"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Page 8: a chemical named as a food preservative",
+       "hint": "Read the page named in each part again. The answer is written there.",
+       "kind": "choice",
+       "options": [
+        "citric acid",
+        "caustic soda",
+        "detergent powder"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "Pages 10 and 11: a cosmetic named in the book",
+       "hint": "Read the page named in each part again. The answer is written there.",
+       "kind": "choice",
+       "options": [
+        "air fresheners",
+        "disinfectants",
+        "lipsticks"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 277.33,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 277.48,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 283.67,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Chemistry Student’s Book Form One",
+       "where": "Open your textbook at pages 7, 8, 10 and 11. Read them, then answer below.",
+       "look": "Page 7: find the chemical products used for preventing and treating disease. Page 8: find the chemicals named as food preservatives. Pages 10 and 11: find the home care products and the cosmetics.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: what do pages 7, 8, 10 and 11 say?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Page seven: vaccines and medicines are made by chemical processes, and are found in pharmacies.",
+      "Page eight: common salt, citric acid and sodium benzoate preserve food.",
+      "Pages ten and eleven: soaps and detergents clean the home, and lotions and lipsticks are cosmetics.",
+      "Key point one is food.",
+      "Chemistry preserves food so that it lasts longer, and it changes food when we cook.",
+      "Salt, sugar, vinegar and canning keep food from spoiling.",
+      "In Kiswahili, a preservative is kihifadhi.",
+      "Key point two is cleaning.",
+      "Soap and detergents lift grease and dirt.",
+      "A detergent is washing powder, or sabuni ya unga.",
+      "Key point three is medicines and cosmetics.",
+      "Medicines are made and tested by chemists.",
+      "Paracetamol relieves pain and fever, but too much damages the liver.",
+      "Doses are measured for each person.",
+      "Cosmetics, such as toothpaste and lotion, are also chemical mixtures.",
+      "Key point four is safety.",
+      "Read the label, and keep the product in its original container.",
+      "Now two worked examples.",
+      "First, salt.",
+      "Salt is food, and it also preserves fish and meat.",
+      "Germs need water to grow, and salt draws water out of the fish.",
+      "Fish can also be dried in the sun.",
+      "Think for a moment.",
+      "Why does drying keep fish from spoiling?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Why does drying keep fish from spoiling?",
+       "hint": "Think about what germs need in order to grow.",
+       "kind": "choice",
+       "options": [
+        "It adds salt to the fish",
+        "It takes away the water that germs need",
+        "It makes the fish taste better"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 328.0,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 351.33,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 369.86,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 380.18,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 395.59,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 400.93,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 408.67,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Why does drying keep fish from spoiling?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Drying takes away the water that germs need, just as salt does.",
+      "Now soap.",
+      "A soap particle has two ends.",
+      "One end likes water.",
+      "The other end grips grease.",
+      "Oil and water do not mix.",
+      "Think for a moment.",
+      "How can a particle with these two ends help oil and water to mix?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "How does a soap particle help oil and water mix?",
+       "hint": "Think about what each end of the soap particle does.",
+       "kind": "choice",
+       "options": [
+        "Each end pushes the oil away",
+        "It melts the oil into water",
+        "One end holds the oil and the other end holds the water"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 434.49,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "How does a soap particle help oil and water mix?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Here is a soap particle.",
+      "The head likes water, and the long tail grips grease.",
+      "The tails hold on to the oil, and the heads hold on to the water.",
+      "So the grease is lifted off and rinsed away.",
+      "Water alone cannot do this.",
+      "Our second worked example is a bleach label.",
+      "Use three steps: product, use, safety rule.",
+      "The product is bleach.",
+      "Its use is cleaning and whitening.",
+      "It can burn the skin and eyes, and it is poisonous if swallowed.",
+      "The label says:",
+      "Keep out of reach of children.",
+      "Do not mix with other cleaners.",
+      "Now the safety rule.",
+      "Think for a moment.",
+      "How should we store a bottle of bleach at home?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "How should we store a bottle of bleach?",
+       "hint": "Think about who must not reach it, and what must not be near it.",
+       "kind": "choice",
+       "options": [
+        "In an empty juice bottle on the kitchen table",
+        "In its own bottle, up high, away from food and children",
+        "On the floor next to the cooking pots",
+        "Mixed with other cleaners in a bucket"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 461.72,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 461.87,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 468.73,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 480.45,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "How should we store a bottle of bleach?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "We store it high, out of the reach of children.",
+      "We keep it in its original bottle, with its label.",
+      "And we keep it away from food.",
+      "Now spot the mistake.",
+      "Everything around us is made of matter, and Chemistry studies matter.",
+      "Think for a moment.",
+      "Natural herbal products cannot harm anyone, because they have no chemicals.",
+      "True or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Natural herbal products cannot harm anyone, because they have no chemicals.",
+       "hint": "Think about what you have learned in this lesson about products and safety.",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 516.09,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 516.24,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 520.07,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 523.74,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 526.87,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Spot the mistake: natural herbal products"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "All products contain chemicals, and some herbs are poisonous in large amounts.",
+      "Natural does not always mean safe.",
+      "Now an exam question.",
+      "Write your answer in your exercise book.",
+      "Mention four ways Chemistry is applied at home, and give an example of each.",
+      "Four marks.",
+      "Which answer would get four marks?",
+      "Choose on your screen."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Four ways chemistry is applied at home, each with an example",
+       "hint": "Think about the four uses at home, and which product fits each use.",
+       "kind": "choice",
+       "options": [
+        "Food: soap. Cleaning: salt. Medicine: lotion. Cosmetics: paracetamol.",
+        "Food: salt. Cleaning: soap. Medicine: paracetamol. Cosmetics: lotion.",
+        "Food: sugar. Cleaning: bleach. Medicine: lotion. Cosmetics: salt."
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 547.41,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 547.56,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 558.74,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Which answer would get four marks?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "For example: food, with salt.",
+      "Cleaning, with soap.",
+      "Medicine, with paracetamol.",
+      "Cosmetics, with lotion.",
+      "One mark for each way and its example.",
+      "Now we Elaborate.",
+      "Round one has three questions.",
+      "Work alone.",
+      "Think for a moment.",
+      "Choose the right answer for bleach, for paracetamol, and for keeping food fresh."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Bleach: its use, its danger and how to store it",
+       "hint": "Think back to the bleach label, the medicine label, and how fish is kept fresh.",
+       "kind": "choice",
+       "options": [
+        "Flavouring food; harmless; keep it next to the sugar",
+        "Cleaning; harmless to swallow; keep it in a juice bottle",
+        "Cleaning; burns skin and eyes; keep it in its own bottle, up high"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Paracetamol: its use, its danger and how to store it",
+       "hint": "Think back to the bleach label, the medicine label, and how fish is kept fresh.",
+       "kind": "choice",
+       "options": [
+        "Relieves pain and fever; too much damages the liver; keep it locked away from children",
+        "Cleans clothes; harmless; keep it in a low cupboard",
+        "Cooks food; burns the skin; keep it in the sun"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "One way chemistry helps to keep food fresh",
+       "hint": "Think back to the bleach label, the medicine label, and how fish is kept fresh.",
+       "kind": "choice",
+       "options": [
+        "Washing it with soap",
+        "Salting or drying it",
+        "Mixing it with bleach"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 580.25,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 580.4,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 595.84,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 1: bleach, paracetamol and food"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Bleach cleans and whitens.",
+      "It burns skin and eyes, and it is poisonous if swallowed.",
+      "Keep it in its original container, high, away from food and children.",
+      "Paracetamol relieves pain and fever.",
+      "An overdose damages the liver.",
+      "Keep it in a locked box, out of the reach of children.",
+      "To preserve food, we use salting, sugaring, smoking, drying or canning.",
+      "Round two.",
+      "Again, work alone.",
+      "Think for a moment.",
+      "Choose the right answer for the poster rules, for sharing medicines, and for the expiry date."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Which three rules belong on a home safety poster?",
+       "hint": "Think about who could be harmed, and what could go wrong.",
+       "kind": "choice",
+       "options": [
+        "Pour chemicals into drink bottles to save space; store them on the floor; mix cleaners to make them stronger",
+        "Throw away the labels; keep chemicals beside the food; share medicines with friends",
+        "Keep chemicals in labelled, original containers; store them high, away from food and children; never use drink bottles"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Why should medicines never be shared?",
+       "hint": "Think about who could be harmed, and what could go wrong.",
+       "kind": "choice",
+       "options": [
+        "Medicines are too expensive to share",
+        "The dose may be wrong for the other person, and that can harm them",
+        "Shared medicines lose their label"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C12-3",
+       "prompt": "Why should we never use a medicine after its expiry date?",
+       "hint": "Think about who could be harmed, and what could go wrong.",
+       "kind": "choice",
+       "options": [
+        "It may not work, or it may be harmful",
+        "It is too cold to swallow",
+        "It becomes stronger every day"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 614.53,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 614.68,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 628.59,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 639.91,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 646.16,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Round 2: a poster, sharing and expiry dates"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Three rules for a safety poster: keep chemicals in labelled, original containers.",
+      "Store them high or locked away from food and children.",
+      "Never put them in drink bottles.",
+      "Never share medicines, because a wrong dose or a wrong medicine can harm.",
+      "And never use a medicine after its expiry date: it may not work, or it may be harmful.",
+      "Now the big question.",
+      "Write your answer in your exercise book.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "S means you need support.",
+      "Use the frame:",
+      "At home, Chemistry helps me to, blank.",
+      "R means redo it.",
+      "Pause the video now, and write your answer.",
+      "Then press play.",
+      "Mama Neema keeps kerosene in a soda bottle next to the drinking water.",
+      "Explain the danger, and give two safer ways to store it."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "The danger of kerosene in a soda bottle next to the drinking water",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "A first safer way to store it",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "A second safer way to store it",
+       "kind": "write",
+       "model": "Kerosene in a soda bottle can be mistaken for a drink and swallowed, especially by children, and that causes poisoning. Next to the drinking water it can also contaminate it, and it is flammable. Safer: keep it in its original, labelled container with a tight lid; store it high or locked away from food, water, children and flames.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 662.86,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 663.01,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 676.0,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 687.81,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 697.47,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 700.03,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 707.08,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: Mama Neema and the kerosene"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "Here is a model answer.",
+      "Kerosene in a soda bottle can be mistaken for a drink and swallowed, especially by children, and that causes poisoning.",
+      "Next to the drinking water, it can also contaminate it, and it is flammable.",
+      "Safer: keep it in its original, labelled container with a tight lid, and store it high or locked away from food, water, children and flames.",
+      "A good answer has three points: the danger, and two safer ways.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three points",
+        "Two points",
+        "One point or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 726.27,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 726.32,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 728.46,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Answer the five questions on your own.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "1. Two examples of chemistry in food",
+       "kind": "choice",
+       "options": [
+        "Washing clothes, and cleaning dishes",
+        "Salting fish, and cooking",
+        "Treating fever, and treating pain"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "2. How soap removes grease",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "It melts the grease into the water",
+        "It makes the grease heavier, so it sinks",
+        "Its tails grip the grease and its heads hold the water, so the grease is rinsed away"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-3",
+       "prompt": "3. Name one cosmetic",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "lotion|tooth|hair|lip|deodorant|perfume|cream|foundation|make.?up|powder|vaseline|jelly|shampoo|pomade|mascara|nail|spray|gel",
+       "eg": "For example body lotion, toothpaste, a deodorant, lipstick or hair oil.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-4",
+       "prompt": "4. Why must bleach be kept away from children?",
+       "kind": "choice",
+       "options": [
+        "It is too heavy for children to lift",
+        "It is poisonous, and it burns the skin and eyes",
+        "It spoils when children touch it"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-5",
+       "prompt": "5. Why is a soda bottle a bad container for kerosene?",
+       "kind": "write",
+       "model": "Someone may drink it by mistake. Kerosene is poisonous, and it can also catch fire or spoil the drinking water.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 766.38,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 770.78,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Question one: any two examples such as salt, sugar, cooking, vinegar or canned food.",
+      "Question two: soap grips the grease and mixes it with water, so it can be washed away.",
+      "Question three: any cosmetic, such as lotion, toothpaste, deodorant or hair oil.",
+      "Question four: bleach is poisonous, and it burns skin and eyes.",
+      "Question five: someone may drink it by mistake.",
+      "Count your correct answers.",
+      "Four or five: you are ready for the next lesson.",
+      "Fewer: go over the Explain part again.",
+      "For homework, read pages seven, eight, ten and eleven again.",
+      "At home, list five chemical products, the use of each, and how to store each one safely.",
+      "Last of all, answer our guiding question.",
+      "How does Chemistry work for us at home every day?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "Finish the sentence: At home, chemistry helps me to ...",
+       "kind": "write",
+       "model": "Chemistry keeps us fed, clean and healthy at home, and household chemicals must be stored safely.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 781.18,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 781.33,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 789.84,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 796.83,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 805.08,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 810.96,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 824.01,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "How does chemistry work for us at home?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Chemistry keeps us fed, clean and healthy at home, and household chemicals must be stored safely.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 844.94,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 845.09,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picture: bars of handmade soap (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: household chemical products (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:USMC-07664.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Household chemicals (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Household_chemicals",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

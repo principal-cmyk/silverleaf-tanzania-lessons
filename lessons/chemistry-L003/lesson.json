@@ -1,0 +1,1519 @@
+{
+ "format": 1,
+ "code": "chemistry-L003",
+ "legacyId": "Chemistry L003",
+ "title": "Branches of chemistry",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Organic, inorganic, physical and analytical chemistry, and what each one studies.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Organic, inorganic, physical and analytical chemistry, and what each one studies. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Chemistry Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 901.75
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "Today we study four branches of chemistry: organic, inorganic, physical and analytical.",
+      "You need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind.",
+      "How do chemists divide their huge subject into smaller parts?",
+      "By the end, you will know what each of the four branches studies.",
+      "You will sort eight activities into the branches, and explain which branch a water-testing laboratory uses.",
+      "Now we Engage.",
+      "A chemist studies materials and how they change.",
+      "But chemistry is so big that no one chemist studies everything.",
+      "Imagine four things on a table: a plastic bottle, an iron nail, a pressure cooker and a blood test form.",
+      "Think for a moment.",
+      "Why would four different chemists study these four things?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Why would four different chemists study a plastic bottle, an iron nail, a pressure cooker and a blood test form?",
+       "kind": "write",
+       "model": "Each one is a different part of chemistry: the bottle is made of carbon compounds, the nail is a metal, the pressure cooker is about speed and energy, and a blood test finds out what is in a sample and how much.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 22.21,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 36.71,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 50.73,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Four items, four chemists"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A plastic bottle is made of carbon compounds.",
+      "One chemist studies those.",
+      "An iron nail is a metal.",
+      "A different chemist studies metals.",
+      "A pressure cooker cooks food faster.",
+      "A third chemist studies that.",
+      "A blood test asks what is in the blood, and how much.",
+      "A fourth chemist studies that.",
+      "Chemistry is so big that chemists divide it into branches, just as a tree has branches.",
+      "Which chemist studies each thing?",
+      "You will find out today.",
+      "This is today’s guiding question: how do chemists divide their huge subject into smaller parts?",
+      "Here is a sentence frame to use all lesson:",
+      "This belongs to, blank, chemistry because, blank.",
+      "Say it aloud, twice.",
+      "Now a quick check.",
+      "Think about the four things you have just heard about.",
+      "Think for a moment.",
+      "Which of these items is made of carbon compounds?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which item is made of carbon compounds?",
+       "hint": "Think about which item the chemist who studies carbon compounds would look at.",
+       "kind": "choice",
+       "options": [
+        "The iron nail",
+        "The plastic bottle",
+        "The pressure cooker"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 81.05,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 81.2,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 87.3,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 92.7,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 98.22,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 105.67,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 117.61,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 125.74,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 133.77,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 141.53,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which item is made of carbon compounds?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "It is the plastic bottle.",
+      "Plastics are made from carbon compounds.",
+      "Now we Explore.",
+      "You will sort eight activity cards into four branches: organic, inorganic, physical and analytical.",
+      "If you are not sure, use your best guess.",
+      "Here are the cards.",
+      "Card one: making soap from palm oil.",
+      "Card two: testing borehole water for fluoride.",
+      "Card three: refining gold from Geita ore.",
+      "Card four: studying how fast milk sours on a hot day.",
+      "Card five: making plastic buckets.",
+      "Card six: measuring the amount of fluoride in toothpaste.",
+      "Card seven: making fertiliser salts, such as ammonium sulfate.",
+      "Card eight: measuring the heat given out when charcoal burns.",
+      "Choose a branch for each of the eight cards."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Card 1: making soap from palm oil",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Card 2: testing borehole water for fluoride",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 3,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Card 3: refining gold from Geita ore",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Card 4: studying how fast milk sours on a hot day",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-5",
+       "prompt": "Card 5: making plastic buckets",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-6",
+       "prompt": "Card 6: measuring the amount of fluoride in toothpaste",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 3,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-7",
+       "prompt": "Card 7: making fertiliser salts, such as ammonium sulfate",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s03-C3-8",
+       "prompt": "Card 8: measuring the heat given out when charcoal burns",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 155.82,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 155.97,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 161.39,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Sort the eight activity cards"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Here are the answers.",
+      "Organic: cards one and five, soap and plastic buckets.",
+      "Both are made from carbon compounds.",
+      "Inorganic: cards three and seven, gold from ore and fertiliser salts.",
+      "Gold is a metal, and ammonium sulfate is a salt.",
+      "Physical: cards four and eight, how fast milk sours and heat from burning charcoal.",
+      "Both are about speed or energy.",
+      "Analytical: cards two and six, testing borehole water and fluoride in toothpaste.",
+      "Both find out what is in a sample, and how much.",
+      "Under the video there are four extra links: a video from GS Academy about the branches of chemistry, a picture of an analytical chemistry laboratory, and two Wikipedia pages.",
+      "You need the internet for them, so look at them after the lesson.",
+      "Another quick check.",
+      "Think about the cards you have just sorted.",
+      "Think for a moment.",
+      "Which branch does testing borehole water belong to, and why?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Which branch does testing borehole water belong to?",
+       "hint": "Think about what the test is trying to find out.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry",
+        "Inorganic chemistry"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Why?",
+       "hint": "Think about what the test is trying to find out.",
+       "kind": "write",
+       "model": "It finds out what is in the water, and how much.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 215.31,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 215.46,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 224.24,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 234.6,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 244.47,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 256.73,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 274.02,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Where does the borehole test belong?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Analytical chemistry.",
+      "It finds out what is in the water, and how much.",
+      "Now we Explain.",
+      "Open your Form One Chemistry Student’s Book at Chapter One, page one, and read pages one and two.",
+      "On page one, find the sentence that says what chemistry deals with.",
+      "On page two, find the paragraph that lists the areas of chemistry.",
+      "Count them, and notice what the book says about each one.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages one and two, then answer the questions on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "How many areas of chemistry does the list on page 2 name?",
+       "hint": "Find the paragraph on page 2 that lists the areas of chemistry. Count the names, then read what the book says about each one.",
+       "kind": "choice",
+       "options": [
+        "Four",
+        "Five",
+        "Six",
+        "Seven"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Which area does the book connect with living things?",
+       "hint": "Find the paragraph on page 2 that lists the areas of chemistry. Count the names, then read what the book says about each one.",
+       "kind": "choice",
+       "options": [
+        "Biochemistry",
+        "Analytical chemistry",
+        "Chemical engineering"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-3",
+       "prompt": "Which area does the book connect with improving production?",
+       "hint": "Find the paragraph on page 2 that lists the areas of chemistry. Count the names, then read what the book says about each one.",
+       "kind": "choice",
+       "options": [
+        "Inorganic chemistry",
+        "Chemical engineering",
+        "Biochemistry"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-4",
+       "prompt": "In your own words: what does the book say that one of today’s four branches deals with?",
+       "hint": "Find the paragraph on page 2 that lists the areas of chemistry. Count the names, then read what the book says about each one.",
+       "kind": "write",
+       "model": "Any one branch, briefly. For example: analytical chemistry is about the instruments and methods used to find out what a sample contains and how much; organic chemistry is about organic compounds; inorganic chemistry is about inorganic compounds.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 290.64,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 290.79,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 296.89,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Chemistry Student’s Book Form One",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below.",
+       "look": "Read page 1 to see what chemistry deals with. Then, on page 2, find the paragraph that lists the areas of chemistry. Count the areas, and see what the book says about each one.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: the areas of chemistry"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The book names six areas of chemistry.",
+      "Today we study four.",
+      "The other two are biochemistry, the chemistry of living things, and chemical engineering, which is about designing and improving how products are made.",
+      "Now look at the definition on the slide.",
+      "Chemistry deals with the composition, structure and properties of matter.",
+      "Composition is what something is made of.",
+      "Structure is how it is arranged.",
+      "Properties are how it behaves.",
+      "Now the four branches, with their Kiswahili names.",
+      "A branch is tawi.",
+      "Organic chemistry, or ogania.",
+      "It studies carbon compounds, such as those in food, fuels, plastics and medicines.",
+      "Inorganic chemistry, or isiyo ogania.",
+      "It studies substances that are mainly not made of carbon: metals, salts, minerals and acids.",
+      "Physical chemistry, or kemia fizikia.",
+      "It studies energy, and the speed and conditions of chemical changes.",
+      "Analytical chemistry, or kemia uchanganuzi.",
+      "It finds out what substances are in a sample, and how much.",
+      "To name a branch, use three steps: branch, what it studies, example.",
+      "Say them aloud, twice.",
+      "Physical chemistry asks how fast, how hot and how much energy.",
+      "Some learners think it is the same as physics.",
+      "Here is an example from the kitchen.",
+      "A pressure cooker cooks beans much faster than an ordinary pot.",
+      "Think for a moment.",
+      "Why does food cook faster in a pressure cooker?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Why does food cook faster in a pressure cooker?",
+       "hint": "Think about what the higher pressure does inside the pot.",
+       "kind": "choice",
+       "options": [
+        "The pot is made of thicker metal",
+        "The food is nearer to the fire",
+        "The higher pressure raises the temperature"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 334.95,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 354.02,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 372.43,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 378.46,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 389.3,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 400.09,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 408.07,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 417.79,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 431.41,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 441.99,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why does food cook faster in a pressure cooker?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Cooking faster is about speed, and speed is a question for physical chemistry.",
+      "Higher pressure gives a higher temperature, so the food cooks faster.",
+      "Physical chemistry is still chemistry.",
+      "It is not the same as physics.",
+      "Now two worked examples.",
+      "First: testing borehole water for fluoride.",
+      "We want to know what is in the water, and how much fluoride there is.",
+      "That is analytical chemistry.",
+      "Second: making plastic buckets.",
+      "Plastics are made from carbon compounds, so this is organic chemistry.",
+      "Now say it as a sentence:",
+      "This belongs to, blank, chemistry because, blank.",
+      "For example:",
+      "This belongs to analytical chemistry because it finds out what is in the water.",
+      "Now it is your turn.",
+      "Think for a moment.",
+      "Finish the sentence for studying how fast milk sours on a hot day.",
+      "This belongs to, blank, chemistry because, blank."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Studying how fast milk sours on a hot day belongs to",
+       "hint": "Look for the key words in the activity, and think about which branch studies them.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Physical chemistry",
+        "Inorganic chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "because",
+       "context": "Use the sentence frame",
+       "hint": "Look for the key words in the activity, and think about which branch studies them.",
+       "kind": "write",
+       "model": "it is about the speed of a change.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.18,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 460.33,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 466.67,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 477.98,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 489.29,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 492.27,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 499.8,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Use the sentence frame"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It belongs to physical chemistry, because it is about the speed of a change.",
+      "Now spot the mistake.",
+      "Here is a statement that some people believe.",
+      "Think for a moment.",
+      "True or false?",
+      "Organic chemistry means chemistry of foods grown without fertiliser."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Organic chemistry means chemistry of foods grown without fertiliser.",
+       "hint": "Think about what the word organic means in chemistry.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 532.1,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 537.76,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Does organic mean no fertiliser?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "In chemistry, organic means to do with carbon compounds.",
+      "It does not mean food grown without fertiliser.",
+      "Now an exam-style question, like those in Necta, the national examination.",
+      "Read the four jobs on the slide, and think about which branch each one needs.",
+      "Think for a moment.",
+      "Name the branch of chemistry for each: testing water quality, making plastics, extracting metals from ores, and studying how temperature affects cooking."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "(i) Testing water quality",
+       "context": "Name the branch for each job",
+       "hint": "Think about what each job is trying to find out or to make.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "(ii) Making plastics",
+       "context": "Name the branch for each job",
+       "hint": "Think about what each job is trying to find out or to make.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-3",
+       "prompt": "(iii) Extracting metals from ores",
+       "hint": "Think about what each job is trying to find out or to make.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-4",
+       "prompt": "(iv) Studying how temperature affects cooking",
+       "hint": "Think about what each job is trying to find out or to make.",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry",
+        "Inorganic chemistry",
+        "Physical chemistry",
+        "Analytical chemistry"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 557.72,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 557.87,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 569.34,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Name the branch for each job"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Testing water quality is analytical chemistry.",
+      "Making plastics is organic.",
+      "Extracting metals from ores is inorganic.",
+      "And studying how temperature affects cooking is physical.",
+      "Now we Elaborate.",
+      "Round one has three practice questions.",
+      "Think about your own home, and about the food that you cook.",
+      "Think for a moment.",
+      "Give one example from your home of organic chemistry.",
+      "Give one example of inorganic chemistry.",
+      "And which branch studies how fast ugali cooks at different heats?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "1. One example from your home of organic chemistry",
+       "hint": "Think about how fast, how hot and how much energy.",
+       "kind": "write",
+       "model": "Any carbon-based product, for example cooking oil, kerosene, sugar, plastic or soap.",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "2. One example from your home of inorganic chemistry",
+       "hint": "Think about how fast, how hot and how much energy.",
+       "kind": "write",
+       "model": "For example salt, iron sheets, cement or an aluminium pot.",
+       "mode": "write"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "3. Which branch studies how fast ugali cooks at different heats?",
+       "hint": "Think about how fast, how hot and how much energy.",
+       "kind": "choice",
+       "options": [
+        "Analytical chemistry",
+        "Organic chemistry",
+        "Physical chemistry",
+        "Inorganic chemistry"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 595.8,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 595.95,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 612.42,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Round one: three questions"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Organic examples are cooking oil, kerosene, sugar, plastic and soap.",
+      "All of them are carbon compounds.",
+      "Inorganic examples are salt, iron sheets, cement and an aluminium pot.",
+      "How fast ugali cooks at different heats is a question for physical chemistry.",
+      "Round two has two questions.",
+      "Think about analytical chemistry first: what it means, one example, and one career that uses it.",
+      "Think for a moment.",
+      "Write the meaning of analytical chemistry, one example, and one career that uses it."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Meaning of analytical chemistry",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "One example",
+       "context": "Analytical chemistry box",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "One career that uses it",
+       "context": "Analytical chemistry box",
+       "kind": "write",
+       "model": "It finds out what is in a sample and how much. For example, testing borehole water or blood. A career: laboratory technician or quality-control chemist.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 640.56,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 640.71,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 649.11,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 655.93,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 662.3,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Analytical chemistry box"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Analytical chemistry finds out what is in a sample, and how much.",
+      "An example is testing borehole water or blood.",
+      "A career is a laboratory technician, or a quality-control chemist at the Tanzania Bureau of Standards.",
+      "Now the second question.",
+      "A chemist is making a new malaria medicine.",
+      "Think about which branch the chemist uses most.",
+      "Think for a moment.",
+      "Which branch would a chemist making a new malaria medicine use most, and why?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Which branch would a chemist making a new malaria medicine use most?",
+       "hint": "Think about what medicines are made of.",
+       "kind": "choice",
+       "options": [
+        "Analytical chemistry",
+        "Physical chemistry",
+        "Inorganic chemistry",
+        "Organic chemistry"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Why?",
+       "hint": "Think about what medicines are made of.",
+       "kind": "write",
+       "model": "Medicines are carbon compounds. (Analytical chemistry helps too, to test that the medicine is pure.)",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 683.26,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 683.41,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which branch for the malaria medicine?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Organic chemistry, because medicines are carbon compounds.",
+      "Analytical chemistry helps too, to test that the medicine is pure.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Work on your own.",
+      "Write your answer in your exercise book.",
+      "Then choose the branch on your screen, and type your explanation.",
+      "A laboratory in Mwanza tests whether Lake Victoria water contains too much lead.",
+      "Which branch of chemistry is this?",
+      "Explain your choice."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Which branch of chemistry is this?",
+       "kind": "choice",
+       "options": [
+        "Inorganic chemistry",
+        "Analytical chemistry",
+        "Organic chemistry",
+        "Physical chemistry"
+       ],
+       "a": 1,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "Explain your choice",
+       "context": "The big question: Lake Victoria",
+       "kind": "write",
+       "model": "Analytical chemistry, because the laboratory is finding out whether lead is present in the lake water and how much of it there is, using instruments and methods to identify and measure substances.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 721.09,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 721.24,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 731.88,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question: Lake Victoria"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "After the model answer, you will mark your own work with a code.",
+      "A tick means that everything is correct.",
+      "S means support: use the sentence frame, This belongs to, blank, chemistry because, blank.",
+      "R means redo: write your answer again in your book.",
+      "Here is the model answer.",
+      "Check yours against it.",
+      "Point one: the branch is analytical chemistry.",
+      "Point two: the laboratory finds out whether lead is in the lake water, and how much.",
+      "Point three: it uses instruments and methods to identify and measure substances.",
+      "If one of your points is missing, add it now, in a different colour.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One",
+        "None yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 757.48,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 757.63,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 765.07,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 773.8,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 778.99,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 783.73,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, you have it now for next time.",
+      "Now we Evaluate.",
+      "This is the exit ticket.",
+      "Alone and in silence, answer the five questions.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "1. Which branch studies carbon compounds?",
+       "kind": "choice",
+       "options": [
+        "Inorganic chemistry",
+        "Organic chemistry",
+        "Physical chemistry"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "2. Which branch studies metals and salts?",
+       "kind": "choice",
+       "options": [
+        "Analytical chemistry",
+        "Physical chemistry",
+        "Inorganic chemistry"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-3",
+       "prompt": "3. What does analytical chemistry do?",
+       "kind": "choice",
+       "options": [
+        "It finds out what is in a sample and how much",
+        "It studies energy and the speed of change",
+        "It studies carbon compounds only"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-4",
+       "prompt": "4. Which one is an example of physical chemistry?",
+       "kind": "choice",
+       "options": [
+        "Making plastic buckets",
+        "Testing soil for nutrients",
+        "Studying how fast ugali cooks at different heats"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C15-5",
+       "prompt": "5. Testing soil for fertiliser needs belongs to which branch? Why?",
+       "kind": "choice",
+       "options": [
+        "Organic chemistry, because it makes new carbon compounds",
+        "Analytical chemistry, because it finds out which nutrients are in the soil and how much",
+        "Physical chemistry, because it studies how fast plants grow"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 810.38,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 814.35,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Question one: organic chemistry.",
+      "Question two: inorganic chemistry.",
+      "Question three: analytical chemistry finds out what substances are in a sample, and how much.",
+      "Question four: an example of physical chemistry is the speed of cooking, or the energy in fuels.",
+      "Question five: analytical chemistry, because it finds out which nutrients are in the soil, and how much.",
+      "Now back to the guiding question.",
+      "Think about everything in this lesson.",
+      "Think for a moment.",
+      "How do chemists divide their huge subject into smaller parts?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "How do chemists divide their huge subject into smaller parts?",
+       "kind": "write",
+       "model": "Chemists divide chemistry into organic, inorganic, physical and analytical chemistry. Each one studies a different part of matter.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 828.44,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 828.59,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 832.05,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 835.97,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 843.78,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 850.58,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 858.85,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "How do chemists divide chemistry?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Chemists divide chemistry into organic, inorganic, physical and analytical chemistry.",
+      "Each one studies a different part of matter.",
+      "For homework, read pages one and two again.",
+      "Write the definitions of the four branches in your exercise book, each with one Tanzanian example.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 875.5,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 875.65,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "aAyifZDDffc",
+   "start": 0,
+   "title": "▶ What is Chemistry? Branches of Chemistry Explained (GS Academy)",
+   "url": "https://www.youtube.com/watch?v=aAyifZDDffc"
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: an analytical chemistry laboratory (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Gas_Chromatography_Laboratory.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Organic chemistry (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Organic_chemistry",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Analytical chemistry (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

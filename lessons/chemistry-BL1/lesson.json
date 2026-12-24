@@ -1,0 +1,1302 @@
+{
+ "format": 1,
+ "code": "chemistry-BL1",
+ "legacyId": "Chemistry BL1",
+ "title": "Orientation to Chemistry and baseline check",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 1,
+ "minutes": 14,
+ "lang": "en",
+ "about": "What Chemistry is, our laboratory promise and how your baseline check works.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What Chemistry is, our laboratory promise and how your baseline check works. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. The baseline check itself is done on paper in class, so nothing from it is shown here. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 864.97
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "In Kiswahili, Chemistry is kemia.",
+      "This is your first Chemistry lesson.",
+      "You will find out what Chemistry is, how we learn it, and how we stay safe in the laboratory.",
+      "You will also hear how your baseline check works.",
+      "You do the check itself in class, on paper, so no question from it is shown here.",
+      "You need your exercise book and a pen or pencil.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will look and listen, learn our laboratory promise, and hear how the baseline check works.",
+      "Then you will write a Chemistry goal.",
+      "Keep one question in mind.",
+      "What is Chemistry, and how will you learn it this year?",
+      "By the end, you will know that Form One Chemistry has three periods a week and five topics.",
+      "You will know the five stages of every lesson.",
+      "And you will know that nobody touches chemicals without the teacher’s permission.",
+      "You will also know that the baseline check is not graded.",
+      "It shows your teacher what you already know.",
+      "You will be able to name two things in your home that were made using chemistry.",
+      "You will copy the laboratory promise into your notebook, and sign it.",
+      "And you will write a goal that begins, By June I will.",
+      "In class, you will sit the baseline check on your own.",
+      "Now we Engage.",
+      "Look at these three things: a bar of soap, a packet of salt and a bottle of clean water.",
+      "You may use all three every day.",
+      "Have you ever wondered about them?",
+      "Think for a moment.",
+      "Where do you think soap, salt and clean water come from?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Soap, salt and clean water: where does each one come from?",
+       "kind": "write",
+       "model": "Soap is made from oil and an alkali. Salt is taken from sea water. Clean water has been cleaned by chemists.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 35.1,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 62.54,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 103.87,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Where do soap, salt and water come from?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Soap is made from oil and an alkali.",
+      "An alkali is a kind of chemical.",
+      "In Kiswahili, soap is sabuni.",
+      "Salt is taken from sea water.",
+      "In Kiswahili, salt is chumvi.",
+      "Clean water was cleaned by chemists.",
+      "A chemist is a scientist who studies materials and how they change.",
+      "All three came from chemistry!",
+      "This year you will find out how.",
+      "Here is a sentence to remember:",
+      "Chemistry is in my soap.",
+      "Say it aloud, twice.",
+      "Now we change it:",
+      "Chemistry is in my, blank.",
+      "Finish the sentence aloud, with your own example.",
+      "Look around your home.",
+      "What could you use?",
+      "Think for a moment.",
+      "Finish the sentence twice, with two different things from your home.",
+      "Chemistry is in my, blank.",
+      "Chemistry is also in my, blank."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Chemistry is in my…",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s02-C2-2",
+       "prompt": "Chemistry is also in my…",
+       "context": "Chemistry is in my…",
+       "kind": "write",
+       "model": "Any two things from home, for example: toothpaste and medicine.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 127.79,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 127.94,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 137.57,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 143.72,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 151.51,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 156.59,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 168.01,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 171.84,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Chemistry is in my…"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Well done.",
+      "Chemistry is in the things we wash with, eat, wear and use at home.",
+      "That is why we study it.",
+      "Now a quick check.",
+      "Think about the things around you.",
+      "Think for a moment.",
+      "Name one thing around you that was made in a factory."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "One thing around you that was made in a factory",
+       "kind": "write",
+       "model": "Any made object, for example a book, a chair, chalk or a school uniform.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 193.24,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 201.34,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "One thing made in a factory"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Many answers are right.",
+      "A book, a chair, chalk, a school uniform: all of them were made in a factory.",
+      "Now we Explore.",
+      "This year, you will study Chemistry in five topics.",
+      "You have three periods a week.",
+      "Before you meet them, think about what interests you.",
+      "Think for a moment.",
+      "What would you like to find out about Chemistry this year?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "I would like to find out…",
+       "context": "What would you like to find out?",
+       "kind": "write",
+       "model": "Any honest answer.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 216.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 216.56,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 226.23,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What would you like to find out?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Topic one is Introduction to Chemistry.",
+      "Topic two is Laboratory skills.",
+      "You learn to work safely in the laboratory.",
+      "Topic three is Matter.",
+      "This topic is about the materials all around you.",
+      "Topic four is Elements, compounds and mixtures.",
+      "It is about what materials are made of.",
+      "Topic five is The Periodic Table.",
+      "It is a chart of the elements.",
+      "Now check that you know them.",
+      "Which one of these is not one of the five topics?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Which one is not a Chemistry topic?",
+       "hint": "Think about the five topics you have just met.",
+       "kind": "choice",
+       "options": [
+        "Matter",
+        "The Periodic Table",
+        "Plant nutrition",
+        "Laboratory skills"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 248.64,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 248.79,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 252.26,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 259.28,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 265.23,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 272.86,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which one is not a Chemistry topic?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Plant nutrition is not on our list.",
+      "The other three are all Chemistry topics.",
+      "Every Chemistry lesson follows the same five stages.",
+      "You saw them on the menu at the start.",
+      "Can you put them in order?",
+      "Think for a moment.",
+      "Which list shows the five stages in the right order?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Put the five stages in order",
+       "hint": "Think back to the menu at the start of the lesson.",
+       "kind": "choice",
+       "options": [
+        "Explore, Engage, Explain, Evaluate, Elaborate",
+        "Engage, Explain, Explore, Elaborate, Evaluate",
+        "Engage, Explore, Explain, Elaborate, Evaluate"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 284.35,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 291.19,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Put the five stages in order"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "First, Engage.",
+      "We start with a hook and the guiding question.",
+      "Second, Explore.",
+      "You do a task.",
+      "In class, you often do it in groups.",
+      "Third, Explain.",
+      "The key ideas are taught, from your book.",
+      "Fourth, Elaborate.",
+      "You practise, and then you answer the big question alone.",
+      "Fifth, Evaluate.",
+      "You answer an exit ticket, alone.",
+      "So every lesson ends with a five-question exit ticket.",
+      "You answer it alone, and it shows what you have learned.",
+      "Now the most important rules of all.",
+      "A laboratory is a room where we do experiments.",
+      "In Kiswahili, it is maabara.",
+      "A laboratory is exciting, but it can be dangerous.",
+      "So everyone makes the same promise.",
+      "In Kiswahili, a promise is ahadi.",
+      "Before you hear it, think about what it should say.",
+      "Think for a moment.",
+      "Write one rule that you think a school laboratory needs."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "One rule that a school laboratory needs",
+       "kind": "write",
+       "model": "Any sensible safety rule, for example: do not touch chemicals without permission.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 309.06,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 309.21,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 315.71,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 322.55,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 328.87,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 336.81,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 342.74,
+         "src": "shots/s8_6.webp",
+         "n": 8
+        },
+        {
+         "t": 350.87,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A rule for a laboratory"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Line one.",
+      "I will enter the laboratory only with my teacher’s permission.",
+      "Permission, in Kiswahili, is ruhusa.",
+      "Line two.",
+      "I will never taste or smell a chemical directly.",
+      "Line three.",
+      "I will not touch chemicals or apparatus unless my teacher allows me.",
+      "Apparatus means the equipment we use.",
+      "Line four.",
+      "I will report every accident, spill or breakage at once.",
+      "Line five.",
+      "I will wash my hands before I leave the laboratory.",
+      "Now say the whole promise aloud, one line at a time.",
+      "Say it aloud, twice.",
+      "Now a quick check.",
+      "Think back to the promise that you have just heard.",
+      "Think for a moment.",
+      "What must you do before touching any chemical?",
+      "And which one of these breaks the laboratory promise?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Before you touch any chemical, you must…",
+       "hint": "Think back to the five lines of the laboratory promise.",
+       "kind": "choice",
+       "options": [
+        "Smell it, to find out what it is",
+        "Ask the teacher for permission",
+        "Wash your hands first"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-2",
+       "prompt": "Which one breaks the laboratory promise?",
+       "hint": "Think back to the five lines of the laboratory promise.",
+       "kind": "choice",
+       "options": [
+        "Reporting a spill at once",
+        "Washing your hands before you leave",
+        "Smelling a chemical directly"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 386.08,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 386.23,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 394.87,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 400.24,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 410.65,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 416.24,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 433.91,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Before touching a chemical"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "You must ask the teacher for permission.",
+      "Nobody touches chemicals without it.",
+      "The promise also says never to taste or smell a chemical directly.",
+      "So smelling a chemical directly breaks the promise.",
+      "Under the video there are three links, if you want to learn more.",
+      "One is a video called, What is Chemistry?",
+      "Branches of Chemistry Explained, from GS Academy.",
+      "One is a picture of a school chemistry laboratory.",
+      "And one is a Wikipedia page about Chemistry.",
+      "You need the internet for them.",
+      "They are extra, so you can look at them after the lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 452.72,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 452.87,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 468.09,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 494.45,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "In class, you will do a baseline check.",
+      "In Kiswahili, a baseline check is kipimo cha awali.",
+      "The paper has three sections, twenty marks and twenty minutes.",
+      "Think about the reason for it.",
+      "Think for a moment.",
+      "What is a baseline check for?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "What is a baseline check for?",
+       "hint": "Think back to the goals, and to the title of the slide.",
+       "kind": "choice",
+       "options": [
+        "To give you a mark for your report",
+        "To choose who sits at the front",
+        "To show your teacher what you already know"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 494.78,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What is a baseline check for?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Section A has eight marks.",
+      "Section B has eight marks too.",
+      "Section C has four marks.",
+      "Eight plus eight plus four makes twenty.",
+      "And remember: the check is not graded.",
+      "It will not go in your report.",
+      "It shows your teacher what you already know, so that your teacher can help you.",
+      "Here are the three steps for the check.",
+      "Think about the step called Answer.",
+      "Think for a moment.",
+      "How do you work during the baseline check?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "How do you work during the check?",
+       "hint": "Think back to the three steps for the check.",
+       "kind": "choice",
+       "options": [
+        "Alone and in silence",
+        "With a partner, quietly",
+        "In a group, sharing answers"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 518.36,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 518.51,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 522.07,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 525.82,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 532.16,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 542.4,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How do you work during the check?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Step one, Read.",
+      "Read each question carefully.",
+      "Step two, Answer.",
+      "You answer alone and in silence.",
+      "Step three, Check.",
+      "Check your answers before time is up.",
+      "Now say the three steps aloud:",
+      "Read, Answer, Check.",
+      "Say them aloud, twice.",
+      "Now another quick check.",
+      "Think about what you have just heard.",
+      "Think for a moment.",
+      "True or false?",
+      "The baseline check goes in your school report."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "The baseline check goes in your school report.",
+       "hint": "Think about what the check is for.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 557.3,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 557.45,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 563.2,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 568.89,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 585.96,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Does the check go in your report?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "talk",
+     "narration": [
+      "False.",
+      "The check will not go in your report.",
+      "It shows your teacher what you already know.",
+      "Now we Elaborate.",
+      "This is the longest stage, and in class it is the check itself.",
+      "You do it on paper, so it is not shown here.",
+      "Your teacher gives you the paper.",
+      "When your teacher says, you turn it over.",
+      "You work alone, and in silence.",
+      "Your teacher will call the time at ten minutes, and again at eighteen minutes.",
+      "At twenty minutes, it is pens down.",
+      "When your teacher says, Pens down, you stop writing.",
+      "You pass your paper to the front, and your teacher collects the papers.",
+      "Remember the three steps:",
+      "Read, Answer, Check.",
+      "And remember that the check is not graded.",
+      "It only shows what you know."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 601.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 601.8,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 608.56,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 627.07,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 638.17,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 655.02,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "Now you look ahead.",
+      "This is the big question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your notebook.",
+      "Write your Chemistry goal for Term One, and say how you will reach it.",
+      "A goal, in Kiswahili, is lengo.",
+      "Use the frame.",
+      "By June I will, blank, in Chemistry.",
+      "I will reach it by, blank.",
+      "A good answer has two points: what you want to achieve, and how you will reach it.",
+      "Pause the video now, and write your goal in your notebook.",
+      "Then press play, and answer.",
+      "Write your goal.",
+      "By June I will, blank, in Chemistry.",
+      "I will reach it by, blank."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "By June I will… in Chemistry",
+       "context": "The big question: your Chemistry goal",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "I will reach it by…",
+       "context": "The big question: your Chemistry goal",
+       "kind": "write",
+       "model": "A goal that says what you want to achieve and how you will reach it. For example: By June I will explain the five topics of Chemistry. I will reach it by reading my notes every week and asking questions in class.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 655.35,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question: your Chemistry goal"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here is an example.",
+      "By June I will explain the five topics of Chemistry.",
+      "I will reach it by reading my notes every week, and asking questions in class.",
+      "Now compare.",
+      "Did you say what you want to achieve?",
+      "And did you say how you will reach it?",
+      "How many of the two points did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the two points did you write?",
+       "kind": "choice",
+       "options": [
+        "Both points",
+        "One point",
+        "No points yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 703.22,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Mark your own goal"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, do not worry.",
+      "Add it now, in a different colour.",
+      "Last, you make the laboratory promise your own.",
+      "Copy it into your notebook.",
+      "Here are two of the five lines.",
+      "I will enter the laboratory only with my teacher’s permission.",
+      "And, I will report every accident, spill or breakage at once.",
+      "Find the line that says, Signed.",
+      "Write your name there, and write today’s date next to it.",
+      "In class, your teacher gives you a small copy to stick in, but here you copy it yourself.",
+      "Pause the video now, and do it.",
+      "Then press play, and answer.",
+      "Have you copied the promise, signed it and written the date?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Have you copied the promise, signed it and written the date?",
+       "kind": "choice",
+       "options": [
+        "Yes, I copied it and signed it",
+        "Not yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 726.26,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 733.01,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 751.69,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Copy and sign the promise"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Keep that promise every time you work in a laboratory.",
+      "It keeps you and your friends safe.",
+      "Now we are back at the guiding question on the slide.",
+      "Think about everything in this lesson.",
+      "Think for a moment.",
+      "What is Chemistry, and how will you learn it this year?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "What is Chemistry, and how will you learn it this year?",
+       "kind": "write",
+       "model": "Chemistry is the science of the materials around us. You learn it with the five lesson stages, five topics and a safe laboratory promise.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 775.11,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 783.6,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What is Chemistry?"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Chemistry is the science of the materials around us.",
+      "You learn it with the five lesson stages, five topics and a safe laboratory promise.",
+      "Now the exit ticket.",
+      "Answer the five questions on your own first.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "1. Every lesson ends with",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "A group game",
+        "An exit ticket that you answer alone",
+        "A spelling test"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "2. You spill a chemical in the laboratory. You",
+       "kind": "choice",
+       "options": [
+        "Report it at once",
+        "Wipe it up and say nothing",
+        "Wait until the end of the lesson"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-3",
+       "prompt": "3. The baseline check is",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Graded, and goes in your report",
+        "Only for the best learners",
+        "Not graded: it shows what you already know"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-4",
+       "prompt": "4. One of the five Chemistry topics",
+       "kind": "choice",
+       "options": [
+        "Plant nutrition",
+        "The Periodic Table",
+        "The solar system"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-5",
+       "prompt": "5. Two things in your home that were made using chemistry",
+       "kind": "write",
+       "model": "Any two things from home, for example: toothpaste and medicine.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 799.62,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 799.77,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Question one: every lesson ends with an exit ticket that you answer alone.",
+      "Question two: you report a spill at once.",
+      "Question three: the baseline check is not graded.",
+      "It shows what you already know.",
+      "Question four:",
+      "The Periodic Table is one of the five topics.",
+      "Plant nutrition is not.",
+      "Question five: any two things at home that were made using chemistry, such as toothpaste and medicine.",
+      "Well done.",
+      "In class, remember the three steps:",
+      "Read, Answer, Check.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 821.81,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "aAyifZDDffc",
+   "start": 0,
+   "title": "▶ What is Chemistry? Branches of Chemistry Explained (GS Academy)",
+   "url": "https://www.youtube.com/watch?v=aAyifZDDffc"
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: a school chemistry laboratory",
+   "url": "https://commons.wikimedia.org/wiki/File:At_Manchester_2023_2023_006.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Chemistry (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chemistry",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

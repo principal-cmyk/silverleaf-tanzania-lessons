@@ -1,0 +1,1382 @@
+{
+ "format": 1,
+ "code": "chemistry-L002",
+ "legacyId": "Chemistry L002",
+ "title": "Meaning of chemistry and reasons for studying it",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "What chemistry is, five reasons to study it, and the careers that use it.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What chemistry is, five reasons to study it, and the careers that use it. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Chemistry Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 870.9
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "In Kiswahili, chemistry is kemia.",
+      "Today you will find out what chemistry means, and why every Form One learner should study it.",
+      "You need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will read your Student’s Book twice, match careers to the chemistry they use, and answer a big question.",
+      "Keep one question in mind.",
+      "Why should every Form One learner study chemistry?",
+      "By the end, you will know what chemistry is, why we study it, and which careers use it.",
+      "You will write its meaning from memory, and match five careers to the chemistry they use.",
+      "At the end, you will answer a question about a village with dirty drinking water.",
+      "Now we Engage.",
+      "Look at this small packet.",
+      "It is called ORS, which stands for oral rehydration salts.",
+      "Inside are salt and sugar.",
+      "You mix them with clean water.",
+      "A child with bad diarrhoea loses a lot of water, and this drink can save the child’s life.",
+      "A pharmacist worked out exactly how much salt and sugar to put in the packet.",
+      "Think for a moment.",
+      "What did the pharmacist need to know?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What the pharmacist needed to know",
+       "kind": "write",
+       "model": "The right amounts of salt and sugar, and how they behave in water.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.98,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 53.49,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 72.31,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 82.87,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "What did the pharmacist need to know?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The exact amounts matter.",
+      "If they are wrong, the drink can do harm instead of good.",
+      "So she needed to know the right amounts, and how salt and sugar behave in water.",
+      "Knowing about materials like this is chemistry.",
+      "Here is the guiding question for the whole lesson.",
+      "Why should every Form One learner study chemistry?",
+      "Here is a sentence frame to help you.",
+      "I study chemistry so that I can, blank.",
+      "Think for a moment.",
+      "Finish the sentence.",
+      "I study chemistry so that I can, blank."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "I study chemistry so that I can…",
+       "kind": "write",
+       "model": "Any honest ending, for example: make useful things, keep water clean, work safely or become a pharmacist.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 110.37,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 110.52,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 116.93,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 125.38,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 134.72,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "I study chemistry so that I can"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Many answers are good, and you will meet more reasons.",
+      "Now say your sentence aloud, twice.",
+      "Now a quick check.",
+      "Think back to the packet of ORS.",
+      "What did the pharmacist need to know about the salt and sugar?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "What did the pharmacist need to know about the salt and sugar?",
+       "hint": "Think about how the packet could save a child’s life, and what could go wrong if it were made carelessly.",
+       "kind": "choice",
+       "options": [
+        "The price of salt and sugar",
+        "The right amounts, and how they behave in water",
+        "The colour of the packet"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 152.68,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 152.83,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 165.01,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Salt and sugar in the packet"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "She needed to know the right amounts, and how the salt and sugar behave in water.",
+      "Now we Explore.",
+      "Here are three people with three problems.",
+      "Bwana Juma stored his maize, but weevils are eating it.",
+      "The Mollel family drinks dirty water from a pond.",
+      "And Mama Rehema’s cooking oil smells bad after two weeks.",
+      "Think for a moment.",
+      "How could chemistry help each person?",
+      "For each one, write one idea."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Bwana Juma: weevils eat his maize",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "The Mollel family: dirty pond water",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C4-3",
+       "prompt": "Mama Rehema: cooking oil that smells bad",
+       "kind": "write",
+       "model": "Bwana Juma: dry the maize well and store it in hermetic bags. The Mollel family: filter the water, then boil it or add chlorine, and test it. Mama Rehema: keep the oil in a cool, dark, closed container.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 174.67,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 174.82,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 180.48,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Three problems, three ideas"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "For Bwana Juma: dry the maize well, then store it in hermetic bags, which keep out air and moisture.",
+      "For the Mollel family: filter the water, then boil it or add chlorine to kill the germs.",
+      "Chlorine is sold as Water Guard.",
+      "For Mama Rehema: keep the oil in a cool, dark, closed container.",
+      "Preservatives slow down the spoiling.",
+      "Every idea uses knowledge about materials.",
+      "That is chemistry at work.",
+      "Under the video there are three links for extra learning, including a video from GS Academy.",
+      "You need the internet, so look at them after the lesson.",
+      "Now another quick check.",
+      "Think about the three people.",
+      "Which person could chemistry help by using a water purifier, or chlorine?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Which person could chemistry help by using a water purifier, or chlorine?",
+       "hint": "Think back to the three problems, and to what each person needed.",
+       "kind": "choice",
+       "options": [
+        "The Mollel family",
+        "Mama Rehema",
+        "Bwana Juma"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 209.33,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 209.48,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 218.86,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 229.23,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 242.17,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 252.03,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Who could use a water purifier?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The Mollel family.",
+      "A water purifier or chlorine takes out or kills the germs, so the water is safe to drink.",
+      "Now we Explain.",
+      "First, you read.",
+      "Open your Student’s Book at page one, and find Concept of chemistry.",
+      "Under Task 1.1, there is a short paragraph about chemistry.",
+      "Look for the book’s own words about matter, and for the end of its first sentence.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read page one, then answer the questions on your screen."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "What does your book say matter is?",
+       "hint": "Read the paragraph under Task 1.1 again.",
+       "kind": "choice",
+       "options": [
+        "Anything that is alive",
+        "Anything that you can see",
+        "Anything that has mass and occupies space"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Chemistry deals with the composition, structure and properties of matter, and…",
+       "hint": "Read the paragraph under Task 1.1 again.",
+       "kind": "choice",
+       "options": [
+        "the changes that matter undergoes",
+        "the names of all chemicals",
+        "the people who make medicines"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 263.23,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 263.38,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 272.36,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Chemistry Student’s Book Form One",
+       "where": "Open your textbook at page 1. Read it, then answer below.",
+       "look": "Under Task 1.1, find the paragraph about chemistry. Look for what the book says matter is, and for how its first sentence ends.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: page one"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The book says that matter is anything that has mass and occupies space.",
+      "Stones, water and air are all matter.",
+      "In Kiswahili, matter is maada.",
+      "The first sentence ends with, and the changes that matter undergoes.",
+      "So chemistry also studies how matter changes.",
+      "Now the three key words.",
+      "Composition is what a substance is made of.",
+      "In Kiswahili, muundo.",
+      "Structure is how it is arranged.",
+      "In Kiswahili, muundo wa ndani.",
+      "Properties is how it looks and behaves, for example its colour or its melting point.",
+      "In Kiswahili, sifa.",
+      "So chemistry deals with the composition, structure and properties of matter.",
+      "Say that aloud, twice.",
+      "Now back to the guiding question.",
+      "Here are five reasons for studying chemistry.",
+      "One.",
+      "To make products, such as soap, medicines and cement.",
+      "Two.",
+      "To solve problems, such as clean water, food storage and health.",
+      "Three.",
+      "To use chemicals safely.",
+      "At home we use bleach, kerosene and fertiliser, and they can harm us if we use them wrongly.",
+      "Four.",
+      "To protect the environment, by keeping harmful chemicals out of our water, soil and air.",
+      "The fifth reason is careers.",
+      "First, read your Student’s Book again.",
+      "Open it at page three.",
+      "At the top of the page, find the jobs that people who study chemistry may do, and the places where chemists work.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read the top of page three, then answer the questions on your screen."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Which of these jobs does your book list?",
+       "hint": "Read the paragraph at the top of page three again.",
+       "kind": "choice",
+       "options": [
+        "Bus driver",
+        "Environmentalist",
+        "Football referee"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Which of these is a place where your book says chemists find work?",
+       "hint": "Read the paragraph at the top of page three again.",
+       "kind": "choice",
+       "options": [
+        "Banks",
+        "Airports",
+        "Research centres"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-3",
+       "prompt": "One job from the list that you would like to do",
+       "hint": "Read the paragraph at the top of page three again.",
+       "kind": "write",
+       "model": "Any job from the list, for example pharmacist, nurse or chemical engineer.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 303.14,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 329.79,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 334.89,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 342.67,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 363.89,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 370.38,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 376.05,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 382.21,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 392.2,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 20
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Chemistry Student’s Book Form One",
+       "where": "Open your textbook at page 3. Read it, then answer below.",
+       "look": "At the top of the page, find the jobs that a person who studies chemistry may do, and the places where chemists find work.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: careers"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Five.",
+      "Careers.",
+      "Your book lists jobs such as medical doctor, pharmacist, nurse, chemical analyst, laboratory technician, researcher, chemical engineer, teacher and environmentalist.",
+      "In Kiswahili, a career is taaluma.",
+      "Chemists find work in hospitals, research centres, testing laboratories, schools and many industries.",
+      "Here is a worked example.",
+      "A village has dirty drinking water.",
+      "There are three ways to help.",
+      "One.",
+      "Filter the water, to take out the dirt.",
+      "Two.",
+      "Boil it, or add chlorine, to kill the germs.",
+      "Three.",
+      "A laboratory tests it, to be sure it is safe.",
+      "Remember these steps for the big question.",
+      "Now, spot the mistake.",
+      "Read the sentence on the screen.",
+      "Chemistry is only useful for people who will work in laboratories.",
+      "Do you agree?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Chemistry is only useful for people who will work in laboratories. Do you agree?",
+       "hint": "Think about all the people in the lesson, and about your own home.",
+       "kind": "choice",
+       "options": [
+        "Yes, I agree",
+        "No, I do not agree"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 426.33,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 426.48,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 451.21,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 460.38,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 465.26,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 470.77,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 478.93,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Chemistry only for laboratories?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "The sentence is false.",
+      "Farmers, cooks, nurses and families all use chemistry every day.",
+      "Chemistry is not only for people in laboratories.",
+      "Now an exam-style question, worth five marks, in two parts.",
+      "Write your answer in your exercise book, then type it on your screen.",
+      "Part a.",
+      "Define chemistry.",
+      "Part b.",
+      "Give three reasons why chemistry is important to Tanzanian society."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "(a) Define chemistry",
+       "context": "Exam style: define and give reasons",
+       "hint": "Use the book’s own words from page one, and the three key words from earlier in the lesson.",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*compos)(?=[\\s\\S]*structur)(?=[\\s\\S]*propert)",
+       "eg": "A branch of science that deals with the composition, structure and properties of matter.",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "(b) Three reasons why chemistry is important to Tanzanian society",
+       "hint": "Use the book’s own words from page one, and the three key words from earlier in the lesson.",
+       "kind": "write",
+       "model": "Any three: make useful products; solve problems such as water, food and health; use chemicals safely; protect the environment; careers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 489.49,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 489.64,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 501.32,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exam style: define and give reasons"
+    },
+    {
+     "id": "s10",
+     "type": "talk",
+     "narration": [
+      "Part a is worth two marks: chemistry is a branch of science that deals with the composition, structure and properties of matter.",
+      "Part b is worth three marks, one for each good reason, such as making products, solving problems, safety, the environment, or careers."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 522.19,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 522.34,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 541.14,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "Round one is about careers and their work.",
+      "Read column A, and then column B.",
+      "Pause the video now, and match them in your exercise book.",
+      "Then press play, and answer.",
+      "Match each career in column A to its use of chemistry in column B."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "(i) Pharmacist",
+       "context": "Match the careers",
+       "hint": "Read each description of the work, and think about who does it.",
+       "kind": "choice",
+       "options": [
+        "a, runs factories",
+        "b, advises farmers",
+        "c, prepares medicines",
+        "d, separates metals from rock",
+        "e, tests samples"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "(ii) Laboratory technician",
+       "context": "Match the careers",
+       "hint": "Read each description of the work, and think about who does it.",
+       "kind": "choice",
+       "options": [
+        "a, runs factories",
+        "b, advises farmers",
+        "c, prepares medicines",
+        "d, separates metals from rock",
+        "e, tests samples"
+       ],
+       "a": 4,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-3",
+       "prompt": "(iii) Agricultural officer",
+       "context": "Match the careers",
+       "hint": "Read each description of the work, and think about who does it.",
+       "kind": "choice",
+       "options": [
+        "a, runs factories",
+        "b, advises farmers",
+        "c, prepares medicines",
+        "d, separates metals from rock",
+        "e, tests samples"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-4",
+       "prompt": "(iv) Chemical engineer",
+       "context": "Match the careers",
+       "hint": "Read each description of the work, and think about who does it.",
+       "kind": "choice",
+       "options": [
+        "a, runs factories",
+        "b, advises farmers",
+        "c, prepares medicines",
+        "d, separates metals from rock",
+        "e, tests samples"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-5",
+       "prompt": "(v) Mining engineer",
+       "context": "Match the careers",
+       "hint": "Read each description of the work, and think about who does it.",
+       "kind": "choice",
+       "options": [
+        "a, runs factories",
+        "b, advises farmers",
+        "c, prepares medicines",
+        "d, separates metals from rock",
+        "e, tests samples"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 541.47,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Match the careers"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "A pharmacist prepares medicines.",
+      "That is c.",
+      "A laboratory technician tests blood and water samples.",
+      "That is e.",
+      "An agricultural officer advises farmers on fertiliser and pesticide.",
+      "That is b.",
+      "A chemical engineer runs factories that make products such as cement.",
+      "That is a.",
+      "And a mining engineer separates gold and other metals from rock.",
+      "That is d.",
+      "Round two is about your own community.",
+      "Look at question one.",
+      "Think of a problem that people around you have.",
+      "Think for a moment.",
+      "Write one problem in your community, and one chemistry-based way to solve it."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "One problem in your community",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "A chemistry-based way to solve it",
+       "kind": "write",
+       "model": "For example: rusting roofs, protected with paint or galvanised sheets; malaria, reduced with treated mosquito nets.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 568.15,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 568.3,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 601.18,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "A problem in your community"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here are two examples.",
+      "Rusting roofs can be protected with paint, or with a coating of zinc, called galvanising.",
+      "Malaria can be reduced with mosquito nets treated with insecticide.",
+      "Now look at question two.",
+      "Think for a moment.",
+      "Give two reasons for studying chemistry."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Reason one",
+       "context": "Two reasons to study chemistry",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Reason two",
+       "context": "Two reasons to study chemistry",
+       "kind": "write",
+       "model": "Any two: make useful products; solve problems such as water, food and health; use chemicals safely; protect the environment; careers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 622.24,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 622.39,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Two reasons to study chemistry"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Any two of these are right: making useful products, solving problems, working safely, protecting the environment, or careers.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "You work alone.",
+      "It is about a village with dirty drinking water.",
+      "If you are stuck, use this frame:",
+      "First, blank.",
+      "Then, blank.",
+      "This is because, blank.",
+      "Pause the video now, and write your answer in your exercise book.",
+      "Then press play, and type it.",
+      "Your village has dirty drinking water, and many people get sick.",
+      "Explain how knowledge of chemistry can help to solve this problem."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Explain how knowledge of chemistry can help a village with dirty drinking water",
+       "kind": "write",
+       "model": "Chemistry helps: let the dirt settle and filter the water; kill germs by boiling it or adding chlorine; test the water in a laboratory to show that it is safe. Learning chemistry also teaches people to keep water sources clean and away from latrines.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 649.56,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 649.71,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 658.71,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "The big question: dirty water"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see a model answer.",
+      "Compare it with your own, and give yourself a code.",
+      "A tick means everything was right.",
+      "The letter S means you need support.",
+      "Use the frame, and try again.",
+      "The letter R means redo.",
+      "Here is the question again.",
+      "Compare your answer with the model answer.",
+      "Chemistry helps.",
+      "We can remove dirt by letting the water settle, and then filtering it.",
+      "We kill germs by boiling the water, or adding chlorine.",
+      "And laboratory testing shows when the water is safe.",
+      "Learning chemistry also teaches people to keep water sources clean, and away from latrines.",
+      "Did your answer have the three steps?",
+      "Remove the dirt, kill the germs, and test the water.",
+      "Think for a moment.",
+      "Which code do you give your own answer?",
+      "A tick, S or R."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "Which code do you give your own answer?",
+       "kind": "choice",
+       "options": [
+        "A tick: everything was right",
+        "S: I need support",
+        "R: I will redo it"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 693.11,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 700.42,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 703.22,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 709.59,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 712.15,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 717.68,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Give your answer a code"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If you chose S or R, do not worry.",
+      "Read the model answer again, and add what you missed, in a different colour.",
+      "Now we Evaluate.",
+      "This is the exit ticket.",
+      "Answer the five questions on your own, in your exercise book.",
+      "Pause the video now, and write your answers.",
+      "Then press play, and type them.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Define chemistry",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "^(?=[\\s\\S]*compos)(?=[\\s\\S]*structur)(?=[\\s\\S]*propert)",
+       "eg": "A branch of science that deals with the composition, structure and properties of matter.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. What does properties mean?",
+       "kind": "choice",
+       "options": [
+        "What a substance is made of",
+        "How a substance looks and behaves",
+        "How a substance is arranged"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. Which of these is a reason for studying chemistry?",
+       "kind": "choice",
+       "options": [
+        "To use chemicals safely",
+        "To avoid all chemicals",
+        "To stop making useful products"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Which of these is a career that needs chemistry?",
+       "kind": "choice",
+       "options": [
+        "Bus conductor",
+        "Football referee",
+        "Pharmacist"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. One way that chemistry can help a farmer",
+       "kind": "write",
+       "model": "Choosing fertilisers and pesticides, testing the soil, or storing crops.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 762.58,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 771.6,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one.",
+      "Chemistry is a branch of science that deals with the composition, structure and properties of matter.",
+      "Question two.",
+      "Properties means how a substance looks and behaves, for example its colour or its melting point.",
+      "Question three.",
+      "One reason is to use chemicals safely.",
+      "Others are making products, solving problems, and careers.",
+      "Question four.",
+      "Pharmacists, doctors, nurses, engineers and teachers all need chemistry.",
+      "Question five.",
+      "Chemistry helps a farmer to choose fertilisers and pesticides, test the soil, and store crops.",
+      "Now we are back at the guiding question.",
+      "Think about everything in this lesson, and about the sentence you wrote at the start.",
+      "Why should every Form One learner study chemistry?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "Why should every Form One learner study chemistry?",
+       "kind": "write",
+       "model": "To make useful products, to solve problems such as dirty water, to stay safe, and to prepare for careers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 792.45,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 792.6,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 803.89,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 813.58,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 822.79,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 830.17,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 838.95,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Why study chemistry?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "We study chemistry to make useful products, to solve problems such as dirty water, to stay safe, and to prepare for careers.",
+      "For homework, read pages one and three of your Student’s Book.",
+      "Write the definition of chemistry, and five careers that need it.",
+      "Well done."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 853.18,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 853.33,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        }
+       ],
+       "of": 20
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "aAyifZDDffc",
+   "start": 0,
+   "title": "▶ What is Chemistry? Branches of Chemistry Explained (GS Academy)",
+   "url": "https://www.youtube.com/watch?v=aAyifZDDffc"
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: a pharmacist advising a customer",
+   "url": "https://commons.wikimedia.org/wiki/File:Man_consults_with_pharmacist_%282%29.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Chemistry (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Chemistry",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

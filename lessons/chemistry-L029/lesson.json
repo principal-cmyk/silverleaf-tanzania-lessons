@@ -1,0 +1,1570 @@
+{
+ "format": 1,
+ "code": "chemistry-L029",
+ "legacyId": "Chemistry L029",
+ "title": "The Bunsen burner",
+ "subject": "Chemistry",
+ "term": 1,
+ "week": 10,
+ "minutes": 13,
+ "lang": "en",
+ "about": "Its parts, and luminous and non-luminous flames.",
+ "start": {
+  "kicker": "Form One Chemistry",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Its parts, and luminous and non-luminous flames. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil.",
+   "Never light a Bunsen burner on your own. Only in the laboratory, with your teacher.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 773.31
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Chemistry.",
+      "I will guide you through this lesson.",
+      "Today's lesson is the Bunsen burner: its parts, and luminous and non-luminous flames.",
+      "You will need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Answer the question, and then the lesson will go on.",
+      "Let's begin.",
+      "Here is our journey, in five steps.",
+      "First we Engage: we think about flames.",
+      "Next we Explore: we learn to light a burner safely, and we observe the flames.",
+      "Then we Explain: we name the parts of the burner.",
+      "After that we Elaborate: you practise.",
+      "Last, we Evaluate, with a short exit ticket.",
+      "Our big question today is this: why does a flame change colour?",
+      "By the end of this lesson, you will know that a flame is a zone of burning gases that produces heat and light.",
+      "You will know the parts of a Bunsen burner, and its two kinds of flame: luminous and non-luminous.",
+      "You will be able to label six parts of the burner, list three differences between the two flames, explain how to light a burner safely, and explain why we heat with the non-luminous flame.",
+      "Look at these two flames.",
+      "One is a candle flame.",
+      "The other is a Bunsen burner flame.",
+      "Think about a cooking pot at home.",
+      "Over a yellow kerosene flame, the bottom of the pot turns black with soot.",
+      "Over a blue gas flame, there is no soot.",
+      "Why?",
+      "The word luminous means giving out light.",
+      "Is a candle flame luminous or non-luminous?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Is a candle flame luminous or non-luminous?",
+       "hint": "Luminous means giving out light.",
+       "kind": "choice",
+       "options": [
+        "Luminous",
+        "Non-luminous"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.88,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 62.66,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 90.0,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Is a candle flame luminous or non-luminous?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A candle flame is yellow and gives out light.",
+      "So it is luminous.",
+      "Our guiding question today is: why does a flame change colour?",
+      "Here is a sentence frame for today:",
+      "\"When the air hole is something, the flame is something.\" We will fill it in as we learn.",
+      "Say the sentence frame aloud, twice.",
+      "Why do you think a flame changes colour?",
+      "Write your first idea.",
+      "There is no wrong answer yet."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "My first idea",
+       "context": "Why do you think a flame changes colour?",
+       "kind": "write",
+       "model": "It depends on the air supply.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 120.45,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 120.6,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 126.86,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 132.35,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 142.95,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why do you think a flame changes colour?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "A Bunsen burner is used to heat things in the laboratory.",
+      "Before we light it, think carefully.",
+      "Gas is dangerous if it comes out before there is a flame ready to burn it.",
+      "What should you do first: turn on the gas, or close the air hole and light the match?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "What should you do first?",
+       "hint": "Gas must never come out before there is a flame ready to burn it.",
+       "kind": "choice",
+       "options": [
+        "Turn on the gas",
+        "Close the air hole and light the match"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 161.75,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 161.8,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What should you do first?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "First, close the air hole and light the match.",
+      "Only then turn on the gas.",
+      "Now we Explore.",
+      "Here is the order for lighting a Bunsen burner.",
+      "This is very important.",
+      "Never light a Bunsen burner on your own.",
+      "Only light one in the laboratory, when your teacher is with you.",
+      "Tie back long hair, and keep loose clothing away from the flame.",
+      "Step one: check that the gas tap is off, and that the rubber tube is joined.",
+      "Step two: close the air hole by turning the collar.",
+      "The air hole is closed.",
+      "What comes next: strike the match, or turn on the gas?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "The air hole is closed. What comes next?",
+       "hint": "If the gas came out first, it would collect in the air.",
+       "kind": "choice",
+       "options": [
+        "Strike the match",
+        "Turn on the gas"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 180.24,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 180.39,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 187.08,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 208.78,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 214.04,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The air hole is closed. What comes next?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Step three: strike the match.",
+      "Step four: turn on the gas tap.",
+      "Step five: bring the lit match to the top of the barrel, from the side.",
+      "The burner lights with a yellow flame.",
+      "Step six: open the air hole slowly, and watch the flame turn blue.",
+      "You have finished heating.",
+      "How do you put the flame out safely?",
+      "Do you blow it out, close the air hole, or turn off the gas at the tap?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "How do you put the flame out safely?",
+       "hint": "The flame only stops safely when no more gas comes out.",
+       "kind": "choice",
+       "options": [
+        "Blow it out",
+        "Close the air hole",
+        "Turn off the gas at the tap"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 225.22,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 225.37,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 228.35,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 231.99,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 240.04,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "How do you put the flame out safely?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Step seven: at the end, turn the gas off at the tap.",
+      "Never blow out a Bunsen flame.",
+      "Now let us compare the two flames.",
+      "In the laboratory, you would light a burner with your teacher and record what you see.",
+      "Make a prediction.",
+      "When the air hole is closed, what colour is the flame?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Predict: with the air hole closed, the flame is …",
+       "hint": "With the air hole closed there is little air, like a candle flame.",
+       "kind": "choice",
+       "options": [
+        "yellow",
+        "blue"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 258.19,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        },
+        {
+         "t": 258.34,
+         "src": "shots/s7_7.webp",
+         "n": 7
+        },
+        {
+         "t": 266.86,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Predict: with the air hole closed, the flame is …"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Colour: with the air hole closed, the luminous flame is yellow.",
+      "With the air hole open, the non-luminous flame is blue.",
+      "Sound: the luminous flame is quiet.",
+      "The non-luminous flame makes a roaring noise.",
+      "Soot: hold a white porcelain dish with tongs in the yellow flame, and it turns black with soot.",
+      "In the blue flame, there is no soot.",
+      "Which flame do you think is hotter: the yellow one, or the blue one?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Which flame is hotter?",
+       "hint": "Which flame on a gas cooker heats food faster?",
+       "kind": "choice",
+       "options": [
+        "The yellow flame",
+        "The blue flame"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 280.86,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 281.01,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 289.99,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 298.79,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which flame is hotter?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Hotness: the blue, non-luminous flame is hotter.",
+      "Air hole: closed for the luminous flame, and open for the non-luminous flame.",
+      "After this lesson, you can watch two short videos and read about the Bunsen burner.",
+      "The links are under this video.",
+      "Let's check your memory.",
+      "What did you see on the dish held in the yellow flame?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "What did you see on the dish held in the yellow flame?",
+       "hint": "Think of the bottom of a pot over a yellow flame.",
+       "kind": "choice",
+       "options": [
+        "Black soot",
+        "Water drops",
+        "Nothing"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 314.29,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 314.44,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 320.44,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 325.97,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 334.89,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "What did you see on the dish held in the yellow flame?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "You saw black soot.",
+      "Soot is carbon that has not burned.",
+      "Now we Explain.",
+      "Look at this Bunsen burner.",
+      "It has six parts.",
+      "As each name appears, label it in your own drawing.",
+      "In Kiswahili, we call the Bunsen burner Burna ya Bunsen.",
+      "Before we name the parts, think.",
+      "Which part do you turn to let more or less air in: the barrel, the collar, or the base?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Which part lets more or less air in when you turn it?",
+       "hint": "It is a ring near the bottom of the tube.",
+       "kind": "choice",
+       "options": [
+        "the barrel",
+        "the collar",
+        "the base"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 341.97,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 342.12,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 348.15,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Which part lets more or less air in when you turn it?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The barrel, also called the chimney, is the tall tube where gas and air mix.",
+      "The collar is the ring near the bottom, and you turn it.",
+      "In Kiswahili, Kola.",
+      "The air hole lets air in.",
+      "The collar opens it and closes it.",
+      "In Kiswahili, Tundu la hewa.",
+      "The gas inlet is where the gas comes in, through the rubber tube.",
+      "The jet is a tiny opening inside, at the bottom of the barrel.",
+      "The gas shoots up from it.",
+      "The base is wide and heavy, so the burner does not fall over.",
+      "Here are the two flames side by side.",
+      "With the air hole closed, the flame is luminous.",
+      "In Kiswahili, Yenye mwanga.",
+      "With the air hole open, it is non-luminous.",
+      "In Kiswahili, Isiyo na mwanga.",
+      "Colour: yellow for the luminous flame, blue for the non-luminous flame.",
+      "Sound: quiet, and roaring.",
+      "Soot: black soot, and none.",
+      "Heat: less hot, and hotter.",
+      "Air hole: closed, and open.",
+      "Why does the blue flame leave no soot?",
+      "Is it because it has enough oxygen, or because it has less gas?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Why does the blue flame leave no soot?",
+       "hint": "Opening the air hole lets more air in. What in air helps things burn?",
+       "kind": "choice",
+       "options": [
+        "It has enough oxygen",
+        "It has less gas"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 373.75,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 373.9,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 379.84,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 386.91,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 394.69,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 399.95,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 408.1,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 412.91,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 430.48,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 435.63,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 439.3,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 442.59,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 445.82,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why does the blue flame leave no soot?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It has enough oxygen, so the gas burns completely.",
+      "When there is too little oxygen, some carbon does not burn, and it becomes soot.",
+      "Let's go through the lighting steps again.",
+      "Say them with me.",
+      "Close the air hole.",
+      "Then strike the match.",
+      "Turn on the gas, and bring the match to the top of the barrel.",
+      "Open the air hole slowly.",
+      "Remember: close, match, gas, open slowly.",
+      "Now spot the mistake.",
+      "A student says, \"The yellow flame is the hottest, because it is the brightest.\" Is this true or false?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "“The yellow flame is the hottest because it is the brightest.” True or false?",
+       "hint": "Brighter does not mean hotter. Which flame has enough oxygen?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 457.88,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 467.92,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 473.74,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 475.95,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 478.0,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 482.6,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 490.83,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "“The yellow flame is the hottest because it is the brightest.” True or false?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "The blue, non-luminous flame is hotter, even though the yellow flame is brighter.",
+      "Now an exam question, like the ones NECTA can ask.",
+      "Give three differences between a luminous and a non-luminous flame.",
+      "It is worth three marks."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Difference 1",
+       "context": "Give three differences between the two flames. (3 marks)",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Difference 2",
+       "context": "Give three differences between the two flames. (3 marks)",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-3",
+       "prompt": "Difference 3",
+       "context": "Give three differences between the two flames. (3 marks)",
+       "kind": "write",
+       "model": "Any three of: colour, soot, heat, noise, air supply.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 502.44,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 502.59,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 511.06,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Give three differences between the two flames. (3 marks)"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "You could name colour, soot, heat, noise and air supply.",
+      "Check that each difference compares both flames.",
+      "Now we Elaborate.",
+      "It is time to practise.",
+      "Look at the numbered drawing.",
+      "Name parts one to six."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "1",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "2",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 4,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "3",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 5,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C13-4",
+       "prompt": "4",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C13-5",
+       "prompt": "5",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C13-6",
+       "prompt": "6",
+       "context": "Name the numbered parts 1 to 6.",
+       "hint": "Start with what you can see: the heavy bottom is the base, and the tall tube is the barrel.",
+       "kind": "choice",
+       "options": [
+        "base",
+        "gas inlet",
+        "jet",
+        "barrel",
+        "collar",
+        "air hole"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 523.83,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 523.98,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 532.05,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Name the numbered parts 1 to 6."
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "One is the barrel, or chimney.",
+      "Two is the collar.",
+      "Three is the air hole.",
+      "Four is the jet.",
+      "Five is the gas inlet.",
+      "Six is the base.",
+      "Why do we light the match before turning on the gas?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "Why light the match before turning on the gas?",
+       "hint": "Think what happens if gas fills the air and then you strike a match.",
+       "kind": "choice",
+       "options": [
+        "So gas does not collect in the air and explode",
+        "So the flame is yellow",
+        "To save gas"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 542.5,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 542.65,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why light the match before turning on the gas?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "So that gas does not collect in the air, and explode when the match is struck.",
+      "Here is practice round two.",
+      "Compare the two flames: their colour, soot, heat and sound."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Colour",
+       "context": "Compare the two flames.",
+       "hint": "The luminous flame has the air hole closed: yellow, sooty, less hot and quiet.",
+       "kind": "choice",
+       "options": [
+        "luminous yellow, non-luminous blue",
+        "luminous blue, non-luminous yellow"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "Soot",
+       "context": "Compare the two flames.",
+       "hint": "The luminous flame has the air hole closed: yellow, sooty, less hot and quiet.",
+       "kind": "choice",
+       "options": [
+        "luminous none, non-luminous black soot",
+        "luminous black soot, non-luminous none"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C15-3",
+       "prompt": "Heat",
+       "context": "Compare the two flames.",
+       "hint": "The luminous flame has the air hole closed: yellow, sooty, less hot and quiet.",
+       "kind": "choice",
+       "options": [
+        "luminous less hot, non-luminous very hot",
+        "luminous very hot, non-luminous less hot"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C15-4",
+       "prompt": "Sound",
+       "context": "Compare the two flames.",
+       "hint": "The luminous flame has the air hole closed: yellow, sooty, less hot and quiet.",
+       "kind": "choice",
+       "options": [
+        "luminous roaring, non-luminous quiet",
+        "luminous quiet, non-luminous roaring"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 561.9,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 562.05,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 568.38,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Compare the two flames."
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Colour: yellow, and blue.",
+      "Soot: black soot on the dish, and no soot.",
+      "Heat: less hot, and very hot.",
+      "Sound: quiet, and roaring.",
+      "Why do cooking pots turn black over a kerosene lamp flame?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s16-C16-1",
+       "prompt": "Why do cooking pots turn black over a kerosene lamp flame?",
+       "hint": "A yellow flame has too little air. What does it leave behind?",
+       "kind": "choice",
+       "options": [
+        "Too little air: the fuel burns incompletely and gives soot",
+        "Too much air: the fuel burns too fast",
+        "The flame paints the pot"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 576.8,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 576.95,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why do cooking pots turn black over a kerosene lamp flame?"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "There is too little air, so the fuel burns incompletely and gives soot, which is carbon, just like the luminous flame.",
+      "Now the most important question of the lesson, the Ultimate Assessment Question.",
+      "Work alone, in silence, and take about three minutes.",
+      "Explain why chemists heat with the non-luminous flame and not the luminous flame.",
+      "Give two reasons."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s17-C17-1",
+       "prompt": "Reason 1",
+       "context": "The big question: why do chemists heat with the non-luminous flame? Give two reasons.",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C17-2",
+       "prompt": "Reason 2",
+       "context": "The big question: why do chemists heat with the non-luminous flame? Give two reasons.",
+       "kind": "write",
+       "model": "(1) It is hotter, so it heats faster. (2) It burns completely and gives no soot, so the apparatus stays clean and results are not spoilt.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 595.95,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 596.1,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 605.11,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "The big question: why do chemists heat with the non-luminous flame? Give two reasons."
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Before we look at the model answer, here are the codes for marking your own work.",
+      "A tick means all correct.",
+      "S means you need the sentence frame to help you.",
+      "R means redo it, and ask your teacher for help.",
+      "Here is the question again, with a model answer.",
+      "Chemists use the non-luminous flame because, first, it is hotter, so it heats faster; and second, it burns completely and gives no soot, so the apparatus stays clean and the results are not spoilt.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C18",
+     "questions": [
+      {
+       "id": "s18-C18-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S I need the sentence frame",
+        "R redo and ask my teacher"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 625.36,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 631.7,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 633.88,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 637.14,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 641.62,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 646.18,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mark your own work"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "This is your exit ticket.",
+      "Work alone, with no help.",
+      "Question one: what is a flame?",
+      "Question two: which flame forms when the air hole is closed?",
+      "Question three: what colour is the non-luminous flame?",
+      "Question four: which flame leaves soot?",
+      "Question five: why is the non-luminous flame hotter?"
+     ],
+     "cp": "C19",
+     "questions": [
+      {
+       "id": "s19-C19-1",
+       "prompt": "1. What is a flame?",
+       "kind": "text",
+       "a": "burn\\w*\\s+gas|gas\\w*.{0,20}burn",
+       "eg": "A zone of burning gases producing heat and light.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C19-2",
+       "prompt": "2. Which flame forms when the air hole is closed?",
+       "kind": "choice",
+       "options": [
+        "luminous",
+        "non-luminous"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C19-3",
+       "prompt": "3. What colour is the non-luminous flame?",
+       "kind": "choice",
+       "options": [
+        "yellow",
+        "blue",
+        "red"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C19-4",
+       "prompt": "4. Which flame leaves soot?",
+       "kind": "choice",
+       "options": [
+        "luminous",
+        "non-luminous"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C19-5",
+       "prompt": "5. Why is the non-luminous flame hotter?",
+       "kind": "choice",
+       "options": [
+        "It has enough oxygen for complete burning",
+        "It has more gas",
+        "It is brighter"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 666.39,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 666.44,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "Let's check your answers.",
+      "One: a flame is a zone of burning gases producing heat and light.",
+      "Two: the luminous flame.",
+      "Three: blue.",
+      "Four: the luminous flame.",
+      "Five: it has enough oxygen for complete burning.",
+      "Count your correct answers.",
+      "If you got four or five, you are ready for the next lesson.",
+      "If you got two or three, go over the two flames again.",
+      "If you got one or none, watch the Explain part again, and ask your teacher for help.",
+      "Here is your homework.",
+      "Read your Form One Student's Book, pages 58 to 65, and draw a labelled Bunsen burner with its two flames.",
+      "Now, our big question from the start: why does a flame change colour?",
+      "Write your answer."
+     ],
+     "cp": "C20",
+     "questions": [
+      {
+       "id": "s20-C20-1",
+       "prompt": "My answer",
+       "context": "Why does a flame change colour?",
+       "kind": "write",
+       "model": "It changes with the air supply: little air gives a yellow flame, plenty of air a blue one.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 695.82,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 698.6,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 704.87,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 707.59,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 709.69,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 713.19,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 735.22,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Why does a flame change colour?"
+    },
+    {
+     "id": "s21",
+     "type": "talk",
+     "narration": [
+      "A flame changes colour with the air supply.",
+      "That is why chemists heat with the hot, sootless, non-luminous flame.",
+      "Well done.",
+      "Remember: only light a Bunsen burner in the laboratory, with your teacher.",
+      "Goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 753.85,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 754.0,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "1p4GDlfzJ5E",
+   "start": 0,
+   "title": "▶ How to light a Bunsen burner",
+   "url": "https://www.youtube.com/watch?v=1p4GDlfzJ5E"
+  },
+  {
+   "kind": "video",
+   "id": "egQH8e9ZO9Y",
+   "start": 0,
+   "title": "▶ Types of flames",
+   "url": "https://www.youtube.com/watch?v=egQH8e9ZO9Y"
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Bunsen burner",
+   "url": "https://en.wikipedia.org/wiki/Bunsen_burner",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Student's Book, Chapter 3",
+   "url": "https://fliphtml5.com/rwbnv/sjnn/Chemistry_Form_One/68",
+   "outlet": "fliphtml5.com",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

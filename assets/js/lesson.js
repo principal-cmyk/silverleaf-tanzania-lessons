@@ -188,7 +188,7 @@
     rail.append(ol);
   }
   function keepInView(b) {                                     // scroll the list itself (not the page) so the current screen shows
-    if (!rail.offsetParent) return;
+    if (!rail.getClientRects().length) return;
     const r = rail.getBoundingClientRect(), x = b.getBoundingClientRect();
     if (x.top < r.top + 36) rail.scrollTop -= (r.top + 36 - x.top);
     else if (x.bottom > r.bottom - 12) rail.scrollTop += (x.bottom - r.bottom + 12);
@@ -216,14 +216,47 @@
     const to = e.key === 'Home' ? 0 : e.key === 'End' ? list.length - 1 : Math.max(0, Math.min(list.length - 1, at + (e.key === 'ArrowDown' ? 1 : -1)));
     railItems.forEach(it => { it.b.tabIndex = -1; }); list[to].tabIndex = 0; list[to].focus(); keepInView(list[to]);
   });
-  const railBtn = $('#here');                                  // on a phone or tablet the list opens from the top bar
-  function openRail(on) {
-    rail.classList.toggle('open', on); railBtn.setAttribute('aria-expanded', String(on));
-    if (on) { const t = railItems.find(it => it.b.tabIndex === 0); if (t) { keepInView(t.b); t.b.focus(); } }
+  const railBtn = $('#here');                                  // on a phone the list opens from the top bar
+  /* On a wide screen the list stays out of the way: it slides in when the cursor touches the left edge (or the tab there) and
+     slides out when the cursor leaves. A click, a tap or the keyboard "pins" it open until the learner picks a screen, presses Escape or clicks elsewhere. */
+  const wide = window.matchMedia ? matchMedia('(min-width:1000px)') : { matches: false, addEventListener() {} };
+  const edge = el('div', 'rail-edge'), tab = el('button', 'rail-tab');
+  tab.type = 'button'; tab.setAttribute('aria-controls', 'rail'); tab.setAttribute('aria-expanded', 'false');
+  tab.append(el('span', 'rt-t', 'Lesson screens')); edge.setAttribute('aria-hidden', 'true');
+  rail.before(edge, tab);
+  let pinned = false, wait = 0;
+  const isOpen = () => rail.classList.contains('open');
+  function setRail(on, focus) {
+    clearTimeout(wait);
+    rail.classList.toggle('open', on); railBtn.setAttribute('aria-expanded', String(on)); tab.setAttribute('aria-expanded', String(on));
+    if (!on) { pinned = false; return; }
+    const t = railItems.find(it => it.b.tabIndex === 0); if (t) { keepInView(t.b); if (focus) t.b.focus(); }
   }
-  function closeRail(refocus) { if (!rail.classList.contains('open')) return; openRail(false); if (refocus) railBtn.focus(); }
-  railBtn.addEventListener('click', () => openRail(!rail.classList.contains('open')));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape' && rail.classList.contains('open')) { e.preventDefault(); closeRail(true); } });
+  const openRail = on => setRail(on, true);
+  function closeRail(refocus) {
+    if (!isOpen()) return;
+    const inside = rail.contains(document.activeElement);
+    setRail(false);
+    if (refocus && inside) (wide.matches ? tab : railBtn).focus();
+  }
+  const later = (fn, ms) => { clearTimeout(wait); wait = setTimeout(fn, ms); };
+  const byMouse = e => e.pointerType === 'mouse' && wide.matches;
+  [edge, tab].forEach(n => {
+    n.addEventListener('pointerenter', e => { if (!byMouse(e)) return; if (isOpen()) clearTimeout(wait); else later(() => setRail(true, false), 120); });
+    n.addEventListener('pointerleave', e => {
+      if (!byMouse(e) || (e.relatedTarget && rail.contains(e.relatedTarget))) return;
+      if (!isOpen()) clearTimeout(wait); else if (!pinned) later(() => setRail(false), 350);
+    });
+  });
+  rail.addEventListener('pointerenter', e => { if (byMouse(e)) clearTimeout(wait); });
+  rail.addEventListener('pointerleave', e => { if (byMouse(e) && isOpen() && !pinned && !(e.relatedTarget && tab.contains(e.relatedTarget))) later(() => setRail(false), 350); });
+  tab.addEventListener('click', () => { if (isOpen() && pinned) closeRail(false); else { setRail(true, true); pinned = true; } });
+  railBtn.addEventListener('click', () => openRail(!isOpen()));
+  document.addEventListener('pointerdown', e => { if (wide.matches && isOpen() && !rail.contains(e.target) && !tab.contains(e.target)) closeRail(false); });
+  const leaves = e => { if (wide.matches && isOpen() && e.relatedTarget && !rail.contains(e.relatedTarget) && e.relatedTarget !== tab) closeRail(false); };
+  rail.addEventListener('focusout', leaves); tab.addEventListener('focusout', leaves);
+  wide.addEventListener('change', () => closeRail(false));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && isOpen()) { e.preventDefault(); closeRail(true); } });
 
   const setOff = (b, off) => b.setAttribute('aria-disabled', off ? 'true' : 'false');
   function syncNav(i) {                                        // the top bar buttons follow the same rules as the ones under the screen

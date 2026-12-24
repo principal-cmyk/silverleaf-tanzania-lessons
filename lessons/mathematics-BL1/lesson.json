@@ -1,0 +1,1287 @@
+{
+ "format": 1,
+ "code": "mathematics-BL1",
+ "legacyId": "Mathematics BL1",
+ "title": "Welcome to Form One Maths",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 1,
+ "minutes": 14,
+ "lang": "en",
+ "about": "Our routines, your book and showing your working.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Our routines, your book and showing your working. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil, a pen and a ruler. A slate or a spare sheet of paper helps.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 812.06
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "start",
+   "name": "Start",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "This is your first Maths lesson, and it is about how we work together.",
+      "You will learn our routines, and you will try each one yourself.",
+      "You need your exercise book, a pencil, a pen and a ruler.",
+      "A slate or a spare sheet of paper helps too.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Every Maths lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will compare two pages, meet four routines, set out a page and practise.",
+      "Keep one question in mind.",
+      "How will you work, so that you can show what you know?",
+      "By the end, you will know our routines and how to set out a page in your book.",
+      "You will also know why your working matters as much as your answer.",
+      "NECTA examiners are the people who mark your national exams.",
+      "They give marks for a good method.",
+      "Look at the two pages, A and B.",
+      "A NECTA examiner marks 10,000 papers.",
+      "Which page will get the marks, and why?",
+      "Think for a moment.",
+      "Which page will get the marks?",
+      "Choose the page, and say why."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "The page that gets the marks",
+       "context": "Which page will get the marks?",
+       "hint": "Think about what an examiner can follow on each page.",
+       "kind": "choice",
+       "options": [
+        "Page A (on the left)",
+        "Page B (on the right)"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "Why? Give one reason",
+       "context": "Which page will get the marks?",
+       "hint": "Think about what an examiner can follow on each page.",
+       "kind": "write",
+       "model": "It has the date, code and heading, shows every step and ends with a check.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 31.27,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 55.08,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 72.4,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 83.65,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Which page will get the marks?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Page B gets the marks.",
+      "It has the date, the code and a heading.",
+      "It shows every step, and it ends with a check.",
+      "Page A has an answer, but the examiner cannot follow how it was found.",
+      "Here is a sentence to remember all year.",
+      "Good working shows every step so that anyone can follow my thinking.",
+      "Now say that sentence aloud, twice.",
+      "If you agree that the model page earns more marks, put your thumb up.",
+      "Then say why.",
+      "Think for a moment.",
+      "The model page shows the steps, the date and the heading.",
+      "It is neat, and it ends with a check.",
+      "Next, our four routines.",
+      "In class you will practise them with others.",
+      "Today, picture yourself doing each one.",
+      "Routine one is the entry warm-up.",
+      "Come in quietly, sit down and open your book to a new page.",
+      "Write the date, the code and the heading, and start the warm-up within one minute.",
+      "Routine two is book layout.",
+      "The date goes top right, and the code goes top left.",
+      "Underline your heading, leave a margin of 3 centimetres, put each step on its own line, and end with a check.",
+      "Routine three is Show me.",
+      "Write your answer on your slate and hold it up so your teacher can see it.",
+      "Keep it still while your teacher counts to five.",
+      "Routine four is the exit ticket.",
+      "In the last five minutes, you answer five short questions alone, in silence.",
+      "Your teacher uses it to plan what comes next."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 94.75,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 94.9,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 111.31,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 128.94,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 141.06,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 150.88,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 161.75,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 175.92,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 190.38,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 201.3,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 213.91,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "The first key point is how to set out a page.",
+      "Have your book and your ruler ready.",
+      "Before I show you, what do you remember from the book layout card?",
+      "Where do you write the date and the lesson code?",
+      "And how wide is the working margin?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "The date and the lesson code",
+       "context": "Where do the date and the lesson code go?",
+       "hint": "Think back to the book layout card.",
+       "kind": "choice",
+       "options": [
+        "Date on the left, code on the right",
+        "Date on the right, code on the left",
+        "Both at the bottom of the page"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Width of the working margin, in centimetres",
+       "hint": "Think back to the book layout card.",
+       "kind": "text",
+       "a": "^\\s*(3|three)\\s*(cm|centimet(re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "3 cm",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 214.24,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Where do the date and the lesson code go?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The date goes on the right.",
+      "Write today's date now.",
+      "The lesson code goes on the left.",
+      "For this lesson, write BL1.",
+      "It helps you to find the page when you revise.",
+      "Write a heading and underline it with your ruler.",
+      "Our heading is Routines and layout.",
+      "Rule a margin of 3 centimetres on the right, for your rough working.",
+      "Now add 125 and 375.",
+      "Put each step on its own line, and mark your answer clearly.",
+      "You get 500.",
+      "You found that 125 + 375 = 500.",
+      "Which calculation checks it?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Which calculation checks 125 + 375 = 500?",
+       "hint": "A check for an addition works backwards from the answer.",
+       "kind": "choice",
+       "options": [
+        "500 + 375 = 875",
+        "500 − 375 = 125",
+        "375 − 125 = 250"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 236.23,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 236.38,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 241.05,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 252.12,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 261.27,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 267.01,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Which calculation checks 125 + 375 = 500?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Take 375 away from 500.",
+      "You get 125, the number you started with.",
+      "So the answer is right.",
+      "The second key point is the Show me signal.",
+      "Do you remember what to do?",
+      "Your teacher says, Show me.",
+      "What do you do?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Your teacher says “Show me”. What do you do?",
+       "hint": "Think back to the Show me card.",
+       "kind": "choice",
+       "options": [
+        "Put your hand up and wait",
+        "Write on your slate, hold it up and keep it still",
+        "Whisper the answer to a friend"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 287.32,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 287.47,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        },
+        {
+         "t": 297.72,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Your teacher says “Show me”. What do you do?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "First, write your answer on your slate.",
+      "Then hold it up, so your teacher can see it.",
+      "Keep it up while your teacher counts to five.",
+      "Thumbs up means yes, or I agree.",
+      "Cold-call means your teacher chooses who answers.",
+      "There are no hands up, so everyone gets an answer ready.",
+      "Now try it yourself.",
+      "Get your slate or paper.",
+      "Show me 7 × 8."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Your answer",
+       "context": "Show me: 7 × 8",
+       "hint": "Think of seven groups of eight.",
+       "kind": "text",
+       "a": "^\\s*(56|fifty[- ]?six)\\s*\\.?\\s*$",
+       "eg": "56",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 307.71,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 307.86,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 311.3,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 314.83,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 318.64,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 322.15,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Show me: 7 × 8"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The answer is 56.",
+      "Did your page show it clearly?",
+      "The third key point is the shape of every Maths lesson.",
+      "First, Engage: a question that shows why the topic matters.",
+      "Second, Explore: you try it first.",
+      "Third, Explain: your teacher shows you how.",
+      "Fourth, Elaborate: you practise, with harder questions.",
+      "Fifth, Evaluate: the exit ticket.",
+      "The exit ticket tells you and your teacher what to do next.",
+      "Secure means you are ready.",
+      "Developing means you need more practice.",
+      "Not yet means you need some help.",
+      "Here are the four routines again.",
+      "Say each name before you see it.",
+      "One: book set up.",
+      "Two: warm-up.",
+      "Three:",
+      "Show me.",
+      "Four: exit ticket.",
+      "Copy these four names inside the front cover of your book.",
+      "Your teacher may mark your work with codes.",
+      "A tick means all correct.",
+      "The letter S means a step is missed.",
+      "The letter L means the date, the code or the heading is missing.",
+      "The letter R means your teacher will teach it again.",
+      "Now check what you know about the stages and the codes.",
+      "Which stage comes after Explain?",
+      "And if your page has no date and no heading, which code will your teacher write?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "The stage that comes after Explain",
+       "hint": "Say the five stages in order. For the code, think about what is missing from the page.",
+       "kind": "choice",
+       "options": [
+        "Engage",
+        "Elaborate",
+        "Evaluate"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "No date and no heading: which code?",
+       "hint": "Say the five stages in order. For the code, think about what is missing from the page.",
+       "kind": "choice",
+       "options": [
+        "S",
+        "R",
+        "L"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 338.65,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 338.8,
+         "src": "shots/s8_6.webp",
+         "n": 8
+        },
+        {
+         "t": 344.53,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 349.43,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 355.36,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 361.45,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 367.08,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 371.65,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 374.93,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 390.23,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 395.53,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 397.33,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 400.21,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 404.83,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 411.33,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 429.98,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Check yourself: the stages and the codes"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Elaborate comes after Explain.",
+      "The code is L, for layout.",
+      "Now we Elaborate.",
+      "Round one is a game.",
+      "I call a routine, and you do it.",
+      "Have your slate or paper ready.",
+      "Show me 9 × 6."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "Your answer",
+       "context": "Show me: 9 × 6",
+       "hint": "Think of nine groups of six.",
+       "kind": "text",
+       "a": "^\\s*(54|fifty[- ]?four)\\s*\\.?\\s*$",
+       "eg": "54",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 445.99,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 446.14,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 453.28,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Show me: 9 × 6"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "The answer is 54.",
+      "Now listen.",
+      "Put your thumb up if this is right, and down if it is wrong.",
+      "Thumbs up if 90 − 37 = 53."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Thumbs up or down: 90 − 37 = 53",
+       "hint": "Check it by adding 37 to the answer.",
+       "kind": "choice",
+       "options": [
+        "Thumbs up: it is right",
+        "Thumbs down: it is wrong"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 466.72,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 466.87,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Thumbs up or down: 90 − 37 = 53"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Thumbs up.",
+      "You can check it, because 53 + 37 = 90.",
+      "The last call is silent working.",
+      "Silent working.",
+      "Find 25 × 4 on your slate or paper."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Your answer",
+       "context": "Silent working: 25 × 4",
+       "hint": "Double 25, then double the result.",
+       "kind": "text",
+       "a": "^\\s*(100|(one|a) hundred)\\s*\\.?\\s*$",
+       "eg": "100",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 481.21,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 481.36,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Silent working: 25 × 4"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "The answer is 100.",
+      "Four lots of 25 make one hundred.",
+      "Round two is a question to think about.",
+      "Is it ever all right to write only the answer?",
+      "Is it ever OK to write only the answer?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "Is it ever OK to write only the answer?",
+       "hint": "Think about when someone needs to see how you got there.",
+       "kind": "choice",
+       "options": [
+        "No, never",
+        "Yes, in a quick mental quiz",
+        "Yes, in an exam, if the answer is right"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 498.76,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 498.91,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 505.88,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Is it ever OK to write only the answer?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "In a quick mental quiz, yes.",
+      "In an exam or in homework, no.",
+      "A method mark is a mark for a correct step.",
+      "Your working earns it, and it also shows where you went wrong.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "What do you need on your desk, and in your exercise book, at the start of every Maths lesson?",
+      "And why does the working matter as much as the answer?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "What do you need on your desk and on your book page?",
+       "kind": "write",
+       "model": "On my desk: exercise book, pen or pencil, ruler and slate. On my page: date, code, heading and margin.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "Why does the working matter as much as the answer?",
+       "kind": "write",
+       "model": "Working earns method marks, and it shows where a mistake started.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 517.67,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 517.82,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 531.98,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "The big question: your desk, your book, your working"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "These are the codes for your answer.",
+      "A tick means all correct.",
+      "The letter S means a step is missed.",
+      "The letter L means the layout is missing.",
+      "The letter R means you need to learn it again.",
+      "Now check your answer against this one.",
+      "On your desk: your exercise book, a pen or pencil, a ruler and your slate.",
+      "On your page: the date, the code, a heading and a margin.",
+      "Working earns method marks.",
+      "It also helps you and your teacher to find where a mistake started.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missed",
+        "L layout missing",
+        "R learn it again"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 554.32,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 554.47,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 559.8,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 563.55,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 567.39,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 571.67,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 575.76,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 587.1,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Here are five practice questions.",
+      "Copy them into your book and try each one.",
+      "You can finish them at home.",
+      "For question one, write the five stages in a circle, with arrows.",
+      "In question two, set out 125 + 375 = 500 with full working.",
+      "In question four, write two sentences.",
+      "Say what you were good at in primary Maths, and which topic was hardest.",
+      "Now let us check question three and question five.",
+      "Set out 7 × 12 = 84 in your book.",
+      "Which calculation is a check?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Which calculation checks 7 × 12 = 84?",
+       "hint": "A multiplication is checked by dividing.",
+       "kind": "choice",
+       "options": [
+        "12 ÷ 7 = 84",
+        "84 − 12 = 72",
+        "84 ÷ 7 = 12"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 599.49,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 603.73,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Which calculation checks 7 × 12 = 84?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "The check is 84 ÷ 7 = 12.",
+      "Division undoes multiplication, so the answer is right.",
+      "Mama Neema sells 24 mandazi at 200 shillings each.",
+      "How much money does she take?",
+      "Then choose a way to check it."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "Money she takes, in shillings",
+       "hint": "Multiply the number of mandazi by the price of one.",
+       "kind": "text",
+       "a": "^\\s*(tzs|tshs?|shs?)?\\s*\\.?\\s*4[\\s,.]?800\\s*(tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "24 × 200 = 4,800 shillings",
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "A way to check it",
+       "context": "Mama Neema sells 24 mandazi at TZS 200 each",
+       "hint": "Multiply the number of mandazi by the price of one.",
+       "kind": "choice",
+       "options": [
+        "4,800 ÷ 200 = 24",
+        "200 ÷ 24 = 4,800",
+        "4,800 − 200 = 24"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 645.08,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Mama Neema sells 24 mandazi at TZS 200 each"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "She takes 24 × 200 = 4,800 shillings.",
+      "To check, divide.",
+      "4,800 ÷ 200 = 24, which is the number of mandazi.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "Read all five questions, and set out your work neatly in your book.",
+      "One: name three things you must bring to every Maths lesson.",
+      "Two: name the five stages of a lesson in order.",
+      "Three: set out 48 ÷ 6 = 8 in your book, and notice where you put the date.",
+      "Four:",
+      "Juma wrote only the answer, but Asha showed a check.",
+      "Whose work earns more marks?",
+      "Five: write one Maths goal for this term, with evidence from primary school."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. Three things to bring to every Maths lesson",
+       "kind": "choice",
+       "options": [
+        "an exercise book, a pencil and a ruler",
+        "a phone, a ball and a pencil",
+        "only a calculator"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. The five stages, in order",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Engage, Explain, Explore, Elaborate, Evaluate",
+        "Engage, Explore, Explain, Elaborate, Evaluate",
+        "Explore, Engage, Explain, Evaluate, Elaborate"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. You set out 48 ÷ 6 = 8. Where did you put the date?",
+       "kind": "choice",
+       "options": [
+        "Top left",
+        "Top right",
+        "At the bottom"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "4. Whose work earns more marks?",
+       "kind": "choice",
+       "options": [
+        "Juma, because it is shorter",
+        "Asha, because she shows her check",
+        "Both earn the same"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "5. One Maths goal for this term, with your evidence",
+       "kind": "write",
+       "model": "For example: I will practise adding fractions, because I often got fraction questions wrong in primary school.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 664.86,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 679.44,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One: your exercise book, a pen or pencil, and a ruler.",
+      "Two:",
+      "Engage, Explore, Explain, Elaborate, Evaluate.",
+      "Three: the date goes on the right and the code on the left.",
+      "Then come the heading, your working and a clear answer.",
+      "Four:",
+      "Asha, because she shows her check, so anyone can follow her thinking.",
+      "Five: a good goal names one topic or habit, and gives evidence, such as a mark or a mistake from primary school.",
+      "Give yourself one mark for each.",
+      "With four or five marks, you are Secure.",
+      "With two or three, watch the book layout part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, cover your exercise book, and write your name, form and subject on it.",
+      "Bring a ruler, a pencil and a pen to every lesson.",
+      "How will you work in Maths, so that you can show what you know?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "My answer",
+       "context": "How will you work so that you can show what you know?",
+       "kind": "write",
+       "model": "I follow the five stages and the routines, show my full working and check it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 725.24,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 779.97,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "How will you work so that you can show what you know?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Follow the same five stages and the same routines, show your full working, and check it.",
+      "Your next lesson is the baseline assessment.",
+      "It helps your teacher to plan your lessons.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 795.17,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 795.32,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

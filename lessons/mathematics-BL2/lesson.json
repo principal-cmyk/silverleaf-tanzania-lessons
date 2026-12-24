@@ -1,0 +1,807 @@
+{
+ "format": 1,
+ "code": "mathematics-BL2",
+ "legacyId": "Mathematics BL2",
+ "title": "Get ready for your baseline",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 1,
+ "minutes": 7,
+ "lang": "en",
+ "about": "Why you sit it, the rules and good habits.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Why you sit it, the rules and good habits. About 7 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. The test itself is done on paper in class.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 432.31
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Soon you will sit your baseline assessment.",
+      "You do it in class, on paper.",
+      "This short lesson helps you to get ready.",
+      "It does not show you any question from the test.",
+      "You only need your exercise book and a pencil.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Here is the plan for the day of the test.",
+      "You hear why you sit it, and you hear the rules.",
+      "You write your name and stream, and you hear two tips.",
+      "Then you work alone for 25 minutes, and you hand in your paper.",
+      "Keep one question in mind.",
+      "What can you already do in Maths, and what do you need to strengthen?",
+      "A baseline shows where you start.",
+      "It is used to plan your lessons and your support groups, not to rank you.",
+      "Writing what you tried, even when you are stuck, shows your teacher where the gap is.",
+      "On the day you will work alone, show your working, and say how sure you felt.",
+      "Think about athletes at the start of a season.",
+      "Their coach wants to know what they can do now.",
+      "So they take a fitness test.",
+      "Then the coach plans.",
+      "The baseline is your fitness test for Maths.",
+      "Will your baseline marks go on your school report?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Will the baseline go on your school report?",
+       "hint": "Think of the coach and the fitness test.",
+       "kind": "choice",
+       "options": [
+        "Yes, it goes on your report",
+        "No, it is used to plan your lessons"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.41,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 54.57,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 74.72,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 82.23,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 84.75,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Will the baseline go on your school report?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "No, they will not.",
+      "The baseline is not for your report.",
+      "It helps your teacher to plan your lessons, so that you get better training.",
+      "Here are the rules for the day.",
+      "Rule one: work in silence.",
+      "Where will you write your working on the day?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Where will you write your working?",
+       "hint": "Your teacher wants to see how you think, on the paper itself.",
+       "kind": "choice",
+       "options": [
+        "In the space on the paper",
+        "On the back of your hand",
+        "Nowhere: write only answers"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 95.12,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 95.27,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 106.28,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 108.72,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Where will you write your working?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Rule two: show your working in the space on the paper.",
+      "Rule three: attempt every question.",
+      "That means have a try, even if you are not sure.",
+      "Now guess.",
+      "How many sections will the paper have?",
+      "Think for a moment.",
+      "Rule four: after each section, circle a face to show how sure you felt.",
+      "There are five sections, A to E.",
+      "Now look at what the paper covers.",
+      "There are five sections and 40 marks in all.",
+      "Section A is whole numbers, with 8 marks.",
+      "Section B is fractions and decimals, with 10 marks.",
+      "Section C is integers and the number line, with 6 marks.",
+      "Section D is measurement and percentages, with 8 marks.",
+      "Section E is problem solving, with 8 marks.",
+      "On the day, write your name and stream.",
+      "Then look through all the questions for one minute, and do not start until your teacher says so.",
+      "Which section do you feel most sure about?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "My section",
+       "context": "Which section do you feel most sure about?",
+       "kind": "choice",
+       "options": [
+        "A: whole numbers",
+        "B: fractions and decimals",
+        "C: integers and number line",
+        "D: measurement and percentages",
+        "E: problem solving"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 116.08,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 116.23,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 121.07,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 137.8,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 146.09,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 153.04,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 157.46,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 162.44,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 167.71,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 172.97,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Which section do you feel most sure about?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Good to know.",
+      "On the day, you will circle that section on your paper.",
+      "Here are two tips to remember.",
+      "Tip one: show your working, even for easy questions.",
+      "It shows how you think.",
+      "Tip two is about being stuck.",
+      "You are stuck on a question.",
+      "What should you do?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "You are stuck on a question. What should you do?",
+       "hint": "Do not waste time, and do not leave it empty.",
+       "kind": "choice",
+       "options": [
+        "Sit and wait until you know",
+        "Write what you tried, move on and come back",
+        "Ask the person next to you"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 191.94,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 199.13,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 202.25,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "You are stuck on a question. What should you do?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Write what you tried, move on, and come back at the end.",
+      "What you tried shows your teacher where the gap is.",
+      "On the day you have 25 minutes, and your teacher writes the finish time on the board.",
+      "Before the four steps, can you remember two numbers?",
+      "How many sections have marks, and how many marks are there in all?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Sections that have marks",
+       "context": "The paper: sections and marks",
+       "hint": "The sections were named with letters, starting at A.",
+       "kind": "text",
+       "a": "^\\s*(5|five)(\\s*sections?)?\\s*\\.?\\s*$",
+       "eg": "5 sections, A to E",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Marks in all",
+       "context": "The paper: sections and marks",
+       "hint": "The sections were named with letters, starting at A.",
+       "kind": "text",
+       "a": "^\\s*(40|forty)(\\s*marks?)?\\s*\\.?\\s*$",
+       "eg": "40 marks",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 215.01,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 215.16,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 223.38,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "The paper: sections and marks"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "There are five sections with marks, and 40 marks in all.",
+      "Now here are the four steps.",
+      "One: read the question carefully.",
+      "Two: work it out.",
+      "Three: check your answer.",
+      "Four: rate how sure you are, after every section.",
+      "You show how sure you are with a face.",
+      "You have read a question and worked it out.",
+      "What do you do next?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "You have worked out an answer. What next?",
+       "hint": "Think of the four steps: the third one comes after work.",
+       "kind": "choice",
+       "options": [
+        "Rub out your working",
+        "Check it, and rate at the end of the section",
+        "Wait for the teacher to mark it"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 241.06,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 248.43,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 252.08,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 254.69,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 257.23,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 261.8,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "You have worked out an answer. What next?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Check your answer.",
+      "Then, at the end of each section, circle a face.",
+      "A big smile means you are sure.",
+      "A small smile means you are not sure.",
+      "A worried face means you guessed.",
+      "Be honest.",
+      "Your teacher needs to know where you guessed.",
+      "Work in silence, and your teacher will tell you the time.",
+      "Your teacher tells you when five minutes are left.",
+      "Until then, work steadily.",
+      "In those last five minutes, check your answers and circle your faces.",
+      "Then answer Section F.",
+      "Write one sentence about which question was hardest for you, and why.",
+      "It is not marked.",
+      "You guessed an answer.",
+      "Which face do you circle?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "You guessed an answer. Which face do you circle?",
+       "hint": "The face should show how you really felt.",
+       "kind": "choice",
+       "options": [
+        "The big smile",
+        "The small smile",
+        "The worried face"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 272.06,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 277.95,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 281.02,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 284.28,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 296.42,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 300.61,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 303.46,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "You guessed an answer. Which face do you circle?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Circle the worried face.",
+      "It is honest, and it helps your teacher.",
+      "At the end, you put your pen down and pass your paper to the end of the row.",
+      "What should you check before you hand in your paper?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "What do you check before you hand in?",
+       "hint": "Think of what is on the paper apart from the answers.",
+       "kind": "choice",
+       "options": [
+        "Only your name",
+        "Name and stream, your faces and Section F",
+        "The answers of the person next to you"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 324.28,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 331.07,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "What do you check before you hand in?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Check that your name and stream are on the paper.",
+      "Check that all five faces are circled.",
+      "And check Section F.",
+      "In your next lesson, you get your paper back.",
+      "For homework there is nothing to write.",
+      "Just bring a pencil, a pen and a ruler to the test.",
+      "Now think.",
+      "What can you already do in Maths, and what do you need to strengthen?",
+      "Which parts of primary Maths do you feel ready for, and which need more practice?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Parts of primary Maths I feel ready for",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "Parts I want to strengthen",
+       "context": "What are you ready for, and what needs practice?",
+       "kind": "write",
+       "model": "An honest answer names real topics, for example: I am ready for whole numbers, and I want to practise percentages.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 340.2,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 340.35,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 344.1,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 347.19,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 353.82,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "What are you ready for, and what needs practice?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The baseline will show what you can already do, and what you will strengthen.",
+      "Every honest answer is useful.",
+      "One: what is the baseline used for?",
+      "Two: how long do you have for the paper?",
+      "Three: what do you do after each section?",
+      "Four: what do you do if you are stuck?",
+      "Five: write one thing you will do to get ready."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "1. The baseline is used to",
+       "context": "Ready check",
+       "kind": "choice",
+       "options": [
+        "choose the best learners",
+        "plan lessons and give help",
+        "give a report card mark"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "2. Time for the paper, in minutes",
+       "kind": "text",
+       "a": "^\\s*(25|twenty[- ]?five)(\\s*min(ute)?s?)?\\s*\\.?\\s*$",
+       "eg": "25 minutes",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "3. After each section you",
+       "context": "Ready check",
+       "kind": "choice",
+       "options": [
+        "circle a face to show how sure you felt",
+        "hand in that page",
+        "check it with a friend"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s10-C10-4",
+       "prompt": "4. If you are stuck you",
+       "context": "Ready check",
+       "kind": "choice",
+       "options": [
+        "wait for help",
+        "leave the whole section",
+        "write what you tried and move on"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s10-C10-5",
+       "prompt": "5. One thing you will do to get ready",
+       "kind": "write",
+       "model": "For example: I will sleep well and bring my pencil, pen and ruler.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 374.78,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 374.93,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Ready check"
+    },
+    {
+     "id": "s11",
+     "type": "talk",
+     "narration": [
+      "One: to plan your lessons and give you the right help.",
+      "Two:",
+      "25 minutes.",
+      "Three: circle a face.",
+      "Four: write what you tried, move on, and come back.",
+      "Five: a good plan is to sleep well and pack your pencil, pen and ruler.",
+      "Do your best, and be honest.",
+      "Good luck, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 403.57,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

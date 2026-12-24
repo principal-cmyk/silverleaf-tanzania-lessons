@@ -1,0 +1,1819 @@
+{
+ "format": 1,
+ "code": "mathematics-L002",
+ "legacyId": "Mathematics L002",
+ "title": "Branches of Mathematics",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 2,
+ "minutes": 13,
+ "lang": "en",
+ "about": "Arithmetic, algebra, geometry and statistics.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Arithmetic, algebra, geometry and statistics. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Maths book (or its online copy). You need the internet for a 4-minute video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 787.76
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Today we meet the branches of Mathematics.",
+      "You will need your exercise book, a pencil and your textbook.",
+      "When the video stops, it is your turn.",
+      "We have five steps.",
+      "Our big question is this.",
+      "Why is Mathematics divided into branches, and how do they work together?",
+      "By the end, you will name the branches, say what each one studies, and solve a problem that needs more than one.",
+      "Think about the Busisi Bridge in Mwanza.",
+      "Before the builders started, engineers did a lot of Mathematics.",
+      "They measured the length of the bridge.",
+      "They needed the angle of each support.",
+      "They counted the bags of cement.",
+      "Is all of this the same Mathematics?",
+      "Think for a moment.",
+      "No.",
+      "They also made a chart of the costs, from data.",
+      "Mathematics has branches that work together.",
+      "Name one thing the engineers must calculate.",
+      "Think for a moment.",
+      "A length.",
+      "An angle.",
+      "A number of bags.",
+      "A cost.",
+      "Or a time.",
+      "They do not all use the same branch."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 18.06,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 27.47,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 34.58,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 44.5,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 47.08,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 50.2,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 60.78,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 69.05,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 78.41,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 79.86,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 81.77,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 84.05,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 85.52,
+         "src": "shots/s5_5.webp",
+         "n": 5
+        },
+        {
+         "t": 91.01,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Welcome"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Each card belongs to one of four branches: arithmetic, algebra, geometry or statistics.",
+      "Look for a clue.",
+      "A letter?",
+      "A shape?",
+      "A list of data?",
+      "Or only numbers?",
+      "Choose a branch for each card on your screen."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "Area of a 9 m by 7 m floor",
+       "context": "Sort the cards: which branch?",
+       "hint": "Look for a clue: a letter, a shape, a list of data, or only numbers.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C1-2",
+       "prompt": "Mean rainfall 4, 10, 7 mm",
+       "context": "Sort the cards: which branch?",
+       "hint": "Look for a clue: a letter, a shape, a list of data, or only numbers.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C1-3",
+       "prompt": "Solve 2y = 18",
+       "context": "Sort the cards: which branch?",
+       "hint": "Look for a clue: a letter, a shape, a list of data, or only numbers.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C1-4",
+       "prompt": "Add 1,250 + 3,780",
+       "context": "Sort the cards: which branch?",
+       "hint": "Look for a clue: a letter, a shape, a list of data, or only numbers.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 91.34,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Sort the cards: which branch?"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "The floor is a shape, so the first card is geometry.",
+      "The rainfall is data, so it is statistics.",
+      "Solving 2y = 18 is algebra, and so is 3x + 5 = 20, because a letter stands for a number.",
+      "Adding known numbers is arithmetic.",
+      "Under the video there are links to a photo of a class, and a page about many more branches."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 114.34,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 114.49,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 118.77,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 122.88,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 133.92,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 137.39,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 144.15,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Write the heading in your book:",
+      "Branches of Mathematics.",
+      "The first is arithmetic.",
+      "The second is algebra.",
+      "The third is geometry.",
+      "And the fourth is statistics.",
+      "In Kiswahili: hesabu, aljebra, jiometri and takwimu.",
+      "Now read what your textbook says about the branches.",
+      "Open pages 1 and 2 of your Form One book, or use the link on your screen.",
+      "Look for the name of the letters in algebra, and where the word geometry comes from.",
+      "Your turn.",
+      "Read, then answer the questions on your screen."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s04-C2-1",
+       "prompt": "The symbols or letters used in algebra are called",
+       "hint": "Look under the headings Algebra and Geometry on page 2.",
+       "kind": "text",
+       "a": "variab",
+       "eg": "variables",
+       "mode": "check"
+      },
+      {
+       "id": "s04-C2-2",
+       "prompt": "They stand for quantities with",
+       "hint": "Look under the headings Algebra and Geometry on page 2.",
+       "kind": "choice",
+       "options": [
+        "one fixed value",
+        "no fixed value",
+        "a value of zero"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C2-3",
+       "prompt": "In the word geometry, “geo” and “metry” mean",
+       "hint": "Look under the headings Algebra and Geometry on page 2.",
+       "kind": "choice",
+       "options": [
+        "earth and measurement",
+        "shape and size",
+        "line and angle"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 144.48,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 151.07,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 153.7,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 156.24,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 158.67,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        }
+       ],
+       "of": 24
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Mathematics for Secondary Schools, Form One (Tanzania Institute of Education)",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below. The online book opens at its cover; its numbers are 7 higher than the printed pages, so page 1 is number 8 there.",
+       "look": "Read the part called Branches of Mathematics.",
+       "at": 100000000,
+       "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/8/"
+      }
+     ],
+     "title": "Textbook: what does page 2 say?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The letters in algebra are called variables.",
+      "They stand for quantities with no fixed value.",
+      "In Greek, geo means earth, and metry means measurement.",
+      "Key point one.",
+      "Arithmetic uses known numbers: add, subtract, multiply and divide.",
+      "Work out these three sums in your book, then type your answers."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s05-C3-1",
+       "prompt": "345 × 12",
+       "context": "Work out three sums",
+       "hint": "For 345 × 12, work out 345 × 10 and 345 × 2, then add them.",
+       "kind": "text",
+       "a": "^\\s*(?:4[\\s,]?140)\\s*\\s*\\.?\\s*$",
+       "eg": "4,140",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C3-2",
+       "prompt": "1,250 + 3,780",
+       "context": "Work out three sums",
+       "hint": "For 345 × 12, work out 345 × 10 and 345 × 2, then add them.",
+       "kind": "text",
+       "a": "^\\s*(?:5[\\s,]?030)\\s*\\s*\\.?\\s*$",
+       "eg": "5,030",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C3-3",
+       "prompt": "9,000 ÷ 6",
+       "context": "Work out three sums",
+       "hint": "For 345 × 12, work out 345 × 10 and 345 × 2, then add them.",
+       "kind": "text",
+       "a": "^\\s*(?:1[\\s,]?500)\\s*\\s*\\.?\\s*$",
+       "eg": "1,500",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 191.45,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 204.71,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Work out three sums"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "345 × 12 = 4,140.",
+      "1,250 + 3,780 = 5,030.",
+      "And 9,000 ÷ 6 = 1,500.",
+      "In Kiswahili, arithmetic is hesabu.",
+      "Key point two.",
+      "Algebra uses letters for numbers we do not know yet, or for any number.",
+      "Look at this one:",
+      "x + 9 = 20.",
+      "What number is x?",
+      "Type your answer."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "x is",
+       "context": "Find x in x + 9 = 20",
+       "hint": "Which number do you add to 9 to get 20?",
+       "kind": "text",
+       "a": "^\\s*(?:x\\s*=\\s*)?(?:11|eleven)\\s*\\.?\\s*$",
+       "eg": "x = 11",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 217.77,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 217.92,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 225.4,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 234.77,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 243.39,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 250.79,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Find x in x + 9 = 20"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Subtract 9 from both sides, and x = 11.",
+      "Now watch Rob, from Math Antics, explain what algebra is.",
+      "Listen for what is unknown in arithmetic, and whether one letter can stand for two numbers in the same problem.",
+      "Your turn.",
+      "Watch the video on your screen, then answer the questions below it."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "In arithmetic, the only unknown thing was",
+       "hint": "Watch again from where Rob writes 1 + 2 = x.",
+       "kind": "choice",
+       "options": [
+        "the numbers in the question",
+        "the answer to the problem",
+        "the plus sign"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-2",
+       "prompt": "A statement that two things are equal is called (one word)",
+       "hint": "Watch again from where Rob writes 1 + 2 = x.",
+       "kind": "text",
+       "a": "equation",
+       "eg": "an equation",
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-3",
+       "prompt": "In x + x = 10, can the first x be 6 and the second x be 4?",
+       "hint": "Watch again from where Rob writes 1 + 2 = x.",
+       "kind": "choice",
+       "options": [
+        "Yes, because 6 + 4 = 10",
+        "No, one letter stands for one number in a problem"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-4",
+       "prompt": "Finding the unknown values is called",
+       "hint": "Watch again from where Rob writes 1 + 2 = x.",
+       "kind": "choice",
+       "options": [
+        "solving the equation",
+        "drawing the equation",
+        "naming the letters"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 259.93,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 260.08,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 24
+      },
+      {
+       "kind": "video",
+       "id": "NybHckSEQBI",
+       "start": 6,
+       "end": 264,
+       "title": "Math Antics: What is Algebra?",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: what did Rob say about algebra?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "In arithmetic, only the answer is unknown.",
+      "A statement that two things are equal is an equation, and finding the unknown is solving it.",
+      "In one problem, the same letter always stands for the same number.",
+      "Key point three.",
+      "Geometry studies shape, size and position.",
+      "Here is a floor that is 9 metres long and 7 metres wide.",
+      "What is the perimeter of this floor, the distance all the way around it, in metres?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Perimeter in metres",
+       "context": "The perimeter of the floor",
+       "hint": "Add all four sides: 9, 7, 9 and 7.",
+       "kind": "text",
+       "a": "^\\s*(?:32|thirty[- ]two)\\s*(?:m|metres?|meters?)?\\s*\\.?\\s*$",
+       "eg": "32 m",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 285.38,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 302.03,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 307.89,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The perimeter of the floor"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Add 9 and 7, then double it:",
+      "32 metres.",
+      "Trigonometry, which studies the sides and angles of triangles, grows out of geometry.",
+      "You will meet it in Form Two.",
+      "Key point four.",
+      "Statistics collects data and makes sense of it.",
+      "Here is some data.",
+      "First, 12.",
+      "Then 15.",
+      "Then 18.",
+      "And 15 again.",
+      "To find the mean, we share the total equally.",
+      "To find the mean of these numbers, what total do you get, and what number do you divide by?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "The total of 12, 15, 18 and 15",
+       "hint": "Add the four numbers. Then count how many there are.",
+       "kind": "text",
+       "a": "^\\s*(?:60|sixty)\\s*\\s*\\.?\\s*$",
+       "eg": "60",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "Divide the total by",
+       "context": "Before the mean: total and count",
+       "hint": "Add the four numbers. Then count how many there are.",
+       "kind": "text",
+       "a": "^\\s*(?:4|four)\\s*\\s*\\.?\\s*$",
+       "eg": "4, because there are four numbers",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 319.07,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 319.22,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 335.69,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 341.81,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 345.73,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 348.1,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 349.76,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Before the mean: total and count"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The total is 60, and there are four numbers.",
+      "So the mean is 60 ÷ 4 = 15.",
+      "Real problems often need more than one branch.",
+      "Baraka wants a wire fence around his shamba, 20 metres by 15 metres, at 1,500 shillings a metre.",
+      "First, read for clues.",
+      "A rectangle is a shape, and a fence goes all the way around.",
+      "So we need the perimeter.",
+      "That is geometry:",
+      "70 metres.",
+      "Next, the cost, which is arithmetic:",
+      "70 × 1,500 = 105,000 shillings.",
+      "Last, check it.",
+      "At 1,000 shillings a metre it would be 70,000, and at 2,000 it would be 140,000.",
+      "Our answer is in between.",
+      "Here are four steps for such problems.",
+      "One: read for clues.",
+      "Two: name the branch for each step.",
+      "Three: solve each step.",
+      "Four: check the answer.",
+      "Your teacher may mark with codes: a tick, or S for a missing step, B for the wrong branch, and R to learn it again.",
+      "Check yourself on the mean height of Form One learners.",
+      "Which branch do you use to find it?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "The mean height of Form One learners",
+       "hint": "You collect many heights, then find one typical value.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 362.83,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 362.98,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 372.28,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 385.48,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 392.53,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 399.23,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 407.78,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 421.97,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 425.99,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 429.81,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 433.4,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 436.43,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 438.94,
+         "src": "shots/s14_5.webp",
+         "n": 14
+        },
+        {
+         "t": 448.59,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Which branch: the mean height?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is statistics.",
+      "First we measure the heights.",
+      "Then we find the mean.",
+      "Collecting data and finding the mean is statistics.",
+      "Now spot the mistake.",
+      "Someone says: any problem with numbers is arithmetic.",
+      "Is this true or false?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "True or false?",
+       "hint": "Think about the area of a plot. It uses numbers too.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 456.13,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 456.28,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 461.2,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 464.77,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 469.07,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "“Any problem with numbers is arithmetic.”"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The sum 345 × 12 is arithmetic.",
+      "But the area of a 12 metre by 8 metre plot is geometry, because the main idea is a shape.",
+      "Here is an exam question about a garden fence.",
+      "Read it, and write your solution in your book.",
+      "Type the perimeter and the cost.",
+      "Then choose the branch for each step."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Perimeter of the garden, in metres",
+       "hint": "Add the four sides, then multiply by the price of one metre.",
+       "kind": "text",
+       "a": "^\\s*(?:48|forty[- ]eight)\\s*(?:m|metres?|meters?)?\\s*\\.?\\s*$",
+       "eg": "48 m",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Finding the perimeter is",
+       "context": "The garden fence: cost and branches",
+       "hint": "Add the four sides, then multiply by the price of one metre.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Cost of the fence, in shillings",
+       "hint": "Add the four sides, then multiply by the price of one metre.",
+       "kind": "text",
+       "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:120[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "TZS 120,000, because 48 × 2,500 = 120,000",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-4",
+       "prompt": "Finding the cost is",
+       "context": "The garden fence: cost and branches",
+       "hint": "Add the four sides, then multiply by the price of one metre.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 480.16,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 480.31,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 486.72,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 495.79,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The garden fence: cost and branches"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here is the answer.",
+      "Step one, the perimeter: add 15 and 9, then double it, to get 48 metres.",
+      "That is geometry.",
+      "Step two, the cost:",
+      "48 × 2,500 = 120,000 shillings.",
+      "That is arithmetic.",
+      "Now we Elaborate.",
+      "In round one, name the branch of each problem.",
+      "Choose a branch for each problem on your screen."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "7,860 − 2,995",
+       "context": "Round 1: name the branch",
+       "hint": "Only numbers? A letter? A shape or angle? Data to collect?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "The area of a triangle",
+       "context": "Round 1: name the branch",
+       "hint": "Only numbers? A letter? A shape or angle? Data to collect?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "2y = 18",
+       "context": "Round 1: name the branch",
+       "hint": "Only numbers? A letter? A shape or angle? Data to collect?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-4",
+       "prompt": "The commonest shoe size",
+       "context": "Round 1: name the branch",
+       "hint": "Only numbers? A letter? A shape or angle? Data to collect?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-5",
+       "prompt": "The angle between two roads",
+       "context": "Round 1: name the branch",
+       "hint": "Only numbers? A letter? A shape or angle? Data to collect?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 510.01,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 510.16,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 512.24,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 522.18,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 533.89,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Round 1: name the branch"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The first is arithmetic: only known numbers.",
+      "The triangle is geometry.",
+      "2y = 18 is algebra.",
+      "The commonest shoe size is statistics.",
+      "The angle between two roads is geometry.",
+      "Round two is the Switcher.",
+      "A square has a perimeter of 36 centimetres.",
+      "Use an equation to find its side.",
+      "How long is one side of the square?",
+      "And which branch, or branches, did you use?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Length of one side, in cm",
+       "context": "A square with perimeter 36 cm",
+       "hint": "A square has four equal sides, so 4s = 36.",
+       "kind": "text",
+       "a": "^\\s*(?:9|nine)\\s*(?:cm|centimetres?|centimeters?)?\\s*\\.?\\s*$",
+       "eg": "9 cm, because 36 ÷ 4 = 9",
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "Which branch did you use?",
+       "hint": "A square has four equal sides, so 4s = 36.",
+       "kind": "choice",
+       "options": [
+        "geometry only",
+        "algebra only",
+        "both geometry and algebra"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 544.38,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 544.53,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 549.44,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 551.98,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 555.2,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 558.56,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        },
+        {
+         "t": 562.19,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "A square with perimeter 36 cm"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "A square has four equal sides, so 4s = 36.",
+      "That is algebra.",
+      "So each side is 9 centimetres.",
+      "The square is a shape, so we use both geometry and algebra.",
+      "Now the Ultimate Assessment Question.",
+      "Show every step in your book.",
+      "These codes show what a good answer needs.",
+      "Tick: all correct.",
+      "S: a step is missed.",
+      "B: wrong branch.",
+      "R: ask your teacher.",
+      "Which branches does Baraka need, and for which steps?",
+      "Then type the total cost."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "Which branches does he need, and for which steps? Show every step.",
+       "kind": "write",
+       "model": "Geometry for the perimeter: 2 × (20 + 15) = 70 m. Arithmetic for the cost: 70 × 1,500 = TZS 105,000.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "The total cost of the wire, in shillings",
+       "kind": "text",
+       "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:105[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "TZS 105,000",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 579.34,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 579.49,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 586.84,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 594.78,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 603.61,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 605.91,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 608.68,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 611.29,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The big question (UAQ): Baraka’s shamba"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let's check your answer.",
+      "Geometry gives the perimeter, 70 metres.",
+      "Arithmetic gives the cost, 105,000 shillings.",
+      "Algebra can give one rule for any rectangle: add the length and the width, then double.",
+      "And arithmetic multiplies 70 by 1,500.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missed",
+        "B wrong branch",
+        "R ask for help"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 621.37,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 621.42,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 623.96,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 631.77,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 639.71,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If a step is missing, add it to your answer now.",
+      "Here are five practice questions.",
+      "Write your answers in your book.",
+      "Do questions one, two and three."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. The branch for 7,860 − 2,995",
+       "hint": "Look for the clue in each one. In number 3, three times m is 27.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. The branch for drawing a triangle",
+       "hint": "Look for the clue in each one. In number 3, three times m is 27.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. The branch for 3m = 27",
+       "context": "Practice 1 to 3",
+       "hint": "Look for the clue in each one. In number 3, three times m is 27.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "3. The value of m",
+       "context": "Practice 1 to 3",
+       "hint": "Look for the clue in each one. In number 3, three times m is 27.",
+       "kind": "text",
+       "a": "^\\s*(?:m\\s*=\\s*)?(?:9|nine)\\s*\\.?\\s*$",
+       "eg": "m = 9",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 649.66,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 653.71,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Practice 1 to 3"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one is arithmetic.",
+      "Question two is geometry, because we draw a shape.",
+      "Question three is algebra, and m = 9, because 3 × 9 = 27.",
+      "Now do questions four and five."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "4. The branch",
+       "context": "Practice 4 and 5: marks and tiles",
+       "hint": "For 4, add the marks and divide by 4. For 5, find the area first, not the perimeter.",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "4. The mean mark",
+       "context": "Practice 4 and 5: marks and tiles",
+       "hint": "For 4, add the marks and divide by 4. For 5, find the area first, not the perimeter.",
+       "kind": "text",
+       "a": "^\\s*(?:15|fifteen)\\s*\\s*\\.?\\s*$",
+       "eg": "15, because 60 ÷ 4 = 15",
+       "mode": "check"
+      },
+      {
+       "id": "s18-C16-3",
+       "prompt": "5. Area of the floor, in square metres",
+       "hint": "For 4, add the marks and divide by 4. For 5, find the area first, not the perimeter.",
+       "kind": "text",
+       "a": "^\\s*(?:63|sixty[- ]three)\\s*(?:m2|m²|square metres?|square meters?|sq\\.? ?m)?\\s*\\.?\\s*$",
+       "eg": "63 m² (geometry)",
+       "mode": "check"
+      },
+      {
+       "id": "s18-C16-4",
+       "prompt": "5. Cost of the tiles, in shillings",
+       "hint": "For 4, add the marks and divide by 4. For 5, find the area first, not the perimeter.",
+       "kind": "text",
+       "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:1[\\s,.]?575[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "TZS 1,575,000 (arithmetic)",
+       "mode": "check"
+      },
+      {
+       "id": "s18-C16-5",
+       "prompt": "5. The branches of the two steps",
+       "hint": "For 4, add the marks and divide by 4. For 5, find the area first, not the perimeter.",
+       "kind": "choice",
+       "options": [
+        "area: arithmetic, cost: geometry",
+        "area: geometry, cost: arithmetic",
+        "both steps: algebra"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 663.54,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Practice 4 and 5: marks and tiles"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Question four is statistics.",
+      "The total is 60, and 60 ÷ 4 = 15, so the mean is 15.",
+      "In question five, the area is 9 × 7 = 63 square metres.",
+      "That step is geometry.",
+      "The cost is 63 × 25,000 = 1,575,000 shillings.",
+      "That step is arithmetic.",
+      "Now your exit ticket.",
+      "Do not look back at your notes.",
+      "Answer all five questions on your screen.",
+      "For question four, think of a problem about shape or size, at home or school."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s19-C17-1",
+       "prompt": "1. Name four branches of Mathematics.",
+       "kind": "text",
+       "a": "^(?=.*arith)(?=.*alg)(?=.*geo)(?=.*stat)|^(?=.*arith)(?=.*alg)(?=.*geo)(?=.*trig)|^(?=.*arith)(?=.*alg)(?=.*geo)(?=.*calc)|^(?=.*arith)(?=.*alg)(?=.*stat)(?=.*trig)|^(?=.*arith)(?=.*alg)(?=.*stat)(?=.*calc)|^(?=.*arith)(?=.*alg)(?=.*trig)(?=.*calc)|^(?=.*arith)(?=.*geo)(?=.*stat)(?=.*trig)|^(?=.*arith)(?=.*geo)(?=.*stat)(?=.*calc)|^(?=.*arith)(?=.*geo)(?=.*trig)(?=.*calc)|^(?=.*arith)(?=.*stat)(?=.*trig)(?=.*calc)|^(?=.*alg)(?=.*geo)(?=.*stat)(?=.*trig)|^(?=.*alg)(?=.*geo)(?=.*stat)(?=.*calc)|^(?=.*alg)(?=.*geo)(?=.*trig)(?=.*calc)|^(?=.*alg)(?=.*stat)(?=.*trig)(?=.*calc)|^(?=.*geo)(?=.*stat)(?=.*trig)(?=.*calc)",
+       "eg": "any four of arithmetic, algebra, geometry, statistics, trigonometry, calculus",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-2",
+       "prompt": "2. Which branch studies shapes and angles?",
+       "kind": "choice",
+       "options": [
+        "arithmetic",
+        "algebra",
+        "geometry",
+        "statistics"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-3",
+       "prompt": "3. (a) 345 × 12, (b) find x if x + 9 = 20, (c) the mean of 4 marks",
+       "kind": "choice",
+       "options": [
+        "algebra, arithmetic, statistics",
+        "arithmetic, algebra, statistics",
+        "arithmetic, statistics, algebra"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-4",
+       "prompt": "4. Your own example of a problem about shape or size, at home or school",
+       "kind": "write",
+       "model": "Any problem about shape, size, angle or position, such as the area of a classroom floor.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s19-C17-5",
+       "prompt": "5. Baraka’s problem: which steps are right?",
+       "kind": "choice",
+       "options": [
+        "arithmetic: 70 m, then geometry: TZS 105,000",
+        "geometry: 300 m, then arithmetic: TZS 450,000",
+        "geometry: 70 m, then arithmetic: TZS 105,000"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 683.34,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 715.83,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "One: any four of arithmetic, algebra, geometry, statistics, trigonometry and calculus.",
+      "Two: geometry.",
+      "Three: arithmetic, algebra, then statistics.",
+      "Four: any question about shape, size, angle or position.",
+      "Five: geometry gives 70 metres, and arithmetic gives 105,000 shillings.",
+      "For homework, write one problem from home for each of the four branches.",
+      "Also finish any practice questions you missed.",
+      "Why is Mathematics divided into branches, and how do they work together?"
+     ],
+     "cp": "C18",
+     "questions": [
+      {
+       "id": "s20-C18-1",
+       "prompt": "Why is Mathematics divided into branches, and how do they work together?",
+       "kind": "write",
+       "model": "Each branch studies its own kind of problem. Real problems often need more than one branch, such as geometry for a perimeter and then arithmetic for a cost.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 733.21,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 761.16,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Why does Mathematics have branches?"
+    },
+    {
+     "id": "s21",
+     "type": "talk",
+     "narration": [
+      "Mathematics has branches that work together.",
+      "Each studies its own kind of problem, and many real problems need more than one.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 775.38,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        },
+        {
+         "t": 775.53,
+         "src": "shots/s24_1.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "📖 Textbook: Form One Mathematics, pages 1 and 2 (number 8 online)",
+   "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/8/",
+   "outlet": "fliphtml5.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: the Busisi Bridge being built in Mwanza",
+   "url": "https://commons.wikimedia.org/wiki/File:Busisi_Bridge_construction_in_progress_in_mwanza_region_%28Tanzania%29.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: a Mathematics class at the board",
+   "url": "https://commons.wikimedia.org/wiki/File:Math_Class_in_School.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: lists of mathematics topics",
+   "url": "https://en.wikipedia.org/wiki/Lists_of_mathematics_topics",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

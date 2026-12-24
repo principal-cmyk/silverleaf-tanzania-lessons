@@ -1,0 +1,1323 @@
+{
+ "format": 1,
+ "code": "mathematics-BL3",
+ "legacyId": "Mathematics BL3",
+ "title": "Learning from mistakes",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 1,
+ "minutes": 12,
+ "lang": "en",
+ "about": "Sort your mistakes, correct them and set a target.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Sort your mistakes, correct them and set a target. About 12 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pencil. You need the internet for a 3-minute video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 733.99
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Everyone makes mistakes in Maths.",
+      "Today you learn how to use them.",
+      "You do not need a marked paper for this lesson.",
+      "You only need your exercise book and a pencil.",
+      "You will also watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a mistake, sort mistakes, watch corrections, practise, and then take an exit ticket.",
+      "The big question is this.",
+      "How can mistakes help me learn?",
+      "By the end, you will know three kinds of mistake.",
+      "A careless error is a slip in a method you know.",
+      "A method error is a wrong step, or a missing step.",
+      "A concept error means that you have misunderstood an idea.",
+      "You will also learn that a correction must show the working, and that a good check uses the opposite operation.",
+      "Look at this answer.",
+      "Many learners write it.",
+      "They start with one half.",
+      "Then they add one fifth.",
+      "And they write two sevenths.",
+      "Something has gone wrong.",
+      "Here is a sentence for today: mistakes show me what to learn next.",
+      "Say that sentence aloud, twice.",
+      "One half plus one fifth is not two sevenths.",
+      "What kind of mistake is this?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What kind of mistake is 1/2 + 1/5 = 2/7?",
+       "hint": "Think about what the bottom number of a fraction tells you.",
+       "kind": "choice",
+       "options": [
+        "Careless: a small slip",
+        "A misunderstanding of what the bottom number means",
+        "It is not a mistake"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 29.23,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 50.79,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 75.76,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 80.22,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 82.66,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 85.51,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "What kind of mistake is 1/2 + 1/5 = 2/7?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "This is a misunderstanding.",
+      "The learner does not yet see what the bottom number of a fraction means.",
+      "Let us look closely at what the learner did.",
+      "They added the top numbers:",
+      "1 + 1.",
+      "Then they added the bottom numbers:",
+      "2 + 5.",
+      "Is it OK to add the bottom numbers?",
+      "Say why."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "My answer",
+       "context": "Is it OK to add the bottom numbers?",
+       "hint": "Are a half and a fifth the same size?",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C2-2",
+       "prompt": "Why?",
+       "hint": "Are a half and a fifth the same size?",
+       "kind": "write",
+       "model": "The bottom number tells you the size of the parts. The parts must be the same size before you add them.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 110.41,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 117.74,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 121.85,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 125.97,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Is it OK to add the bottom numbers?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "The bottom number tells you how big the parts are.",
+      "A half and a fifth are not the same size.",
+      "The parts must be the same size before you add them.",
+      "Before we go on, watch a short video from Khan Academy.",
+      "It is about three minutes long.",
+      "You can turn on subtitles if they help.",
+      "Listen for three things: what the speaker compares your brain with, when your brain grows the most, and what you should do after a wrong answer.",
+      "Your turn.",
+      "Watch the video on your screen, then answer the questions below it."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "The speaker says your brain is like",
+       "hint": "Watch again from the middle: listen for muscles, struggle and wrong answers.",
+       "kind": "choice",
+       "options": [
+        "a box that fills up",
+        "a muscle",
+        "a computer that never changes"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Your brain grows the most when you",
+       "hint": "Watch again from the middle: listen for muscles, struggle and wrong answers.",
+       "kind": "choice",
+       "options": [
+        "get every question right",
+        "do only the easy questions",
+        "get a question wrong and look at why"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Name one thing that helps your brain to grow",
+       "hint": "Watch again from the middle: listen for muscles, struggle and wrong answers.",
+       "kind": "write",
+       "model": "Struggling with hard things, using your brain a lot, or looking again at why you got something wrong.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 136.99,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 137.14,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        }
+       ],
+       "of": 16
+      },
+      {
+       "kind": "video",
+       "id": "WtKJrB5rOKs",
+       "start": 0,
+       "end": 186,
+       "title": "Khan Academy: Growing your mind",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: what does it say about mistakes?"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "The speaker says your brain is like a muscle.",
+      "It gets stronger when it struggles.",
+      "The video says it grows the most when you get a question wrong, and then look at why.",
+      "So a mistake is not the end.",
+      "It is a chance to learn."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 176.16,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 195.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Sort your mistakes into three piles.",
+      "The letter C means careless.",
+      "Your method was right, but you made a small slip.",
+      "Ask yourself: would I get it right if I did it slowly?",
+      "The letter M means method.",
+      "You chose the wrong steps.",
+      "The letter K means knowledge.",
+      "You are not sure what the idea means.",
+      "Give your reason first, then the letter.",
+      "Think of one mistake you made in Maths.",
+      "Which pile is it, and why?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Which letter fits it?",
+       "kind": "choice",
+       "options": [
+        "C careless",
+        "M method",
+        "K knowledge"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "The mistake, and why it is that letter",
+       "kind": "write",
+       "model": "For example: I wrote 8 + 7 = 14. It is careless, because I know how to add and I rushed.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 195.74,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 201.59,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 213.46,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 219.54,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "One mistake of your own: which pile?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "There is no wrong choice here.",
+      "An honest label shows you what to practise.",
+      "Now we Explain.",
+      "Key point one is a careless mistake.",
+      "A learner writes that 34 × 26 = 864.",
+      "34 × 26 is not 864.",
+      "What is the right answer?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Right answer",
+       "context": "34 × 26 is not 864. What is the right answer?",
+       "hint": "Split 26 into 20 and 6.",
+       "kind": "text",
+       "a": "^\\s*884\\s*\\.?\\s*$",
+       "eg": "884",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 236.63,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 243.19,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 248.26,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "34 × 26 is not 864. What is the right answer?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Rework it slowly.",
+      "First, 34 × 20 = 680.",
+      "Next, 34 × 6 = 204.",
+      "The learner forgot to carry here.",
+      "Now add:",
+      "680 + 204 = 884.",
+      "You found 884.",
+      "Which calculation checks it?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Which calculation checks 34 × 26 = 884?",
+       "hint": "Use the opposite of multiplying.",
+       "kind": "choice",
+       "options": [
+        "884 + 26 = 910",
+        "884 ÷ 26 = 34",
+        "884 − 34 = 850"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 261.29,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 261.44,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 268.28,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 276.18,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Which calculation checks 34 × 26 = 884?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The check is 884 ÷ 26 = 34.",
+      "Dividing is the opposite of multiplying, so the answer is right.",
+      "Key point two is a method mistake.",
+      "A learner writes that 6,000 − 2,458 = 4,458.",
+      "Look closely at each digit.",
+      "What did the learner do wrong?",
+      "And what is the right answer?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "The learner",
+       "context": "6,000 − 2,458 = 4,458: what went wrong?",
+       "hint": "Look at the digits in the ones column, then regroup.",
+       "kind": "choice",
+       "options": [
+        "took the small digit from the big digit in each column",
+        "added the two numbers",
+        "wrote the numbers in the wrong order"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "The right answer",
+       "context": "6,000 − 2,458 = 4,458: what went wrong?",
+       "hint": "Look at the digits in the ones column, then regroup.",
+       "kind": "text",
+       "a": "^\\s*3[\\s,.]?542\\s*\\.?\\s*$",
+       "eg": "3,542, because 3,542 + 2,458 = 6,000",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 290.05,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 290.2,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 300.89,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 304.08,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "6,000 − 2,458 = 4,458: what went wrong?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "In each column, the learner took the small digit from the big digit.",
+      "That is the wrong method.",
+      "We must regroup, or borrow.",
+      "The right answer is 3,542.",
+      "Check it by adding:",
+      "3,542 + 2,458 = 6,000.",
+      "Now go back to our first sum.",
+      "How many tenths are one half?",
+      "How many tenths are one fifth?",
+      "Then add them."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "One half = how many tenths?",
+       "hint": "Cut the whole into ten equal parts and count.",
+       "kind": "text",
+       "a": "^\\s*(5|five)(\\s*tenths?|\\s*/\\s*10)?\\s*\\.?\\s*$",
+       "eg": "5 tenths",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "One fifth = how many tenths?",
+       "hint": "Cut the whole into ten equal parts and count.",
+       "kind": "text",
+       "a": "^\\s*(2|two)(\\s*tenths?|\\s*/\\s*10)?\\s*\\.?\\s*$",
+       "eg": "2 tenths",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-3",
+       "prompt": "So the sum is",
+       "context": "Add one half and one fifth",
+       "hint": "Cut the whole into ten equal parts and count.",
+       "kind": "text",
+       "a": "^\\s*(7\\s*/\\s*10|seven\\s+tenths|0\\.7)\\s*\\.?\\s*$",
+       "eg": "7/10",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 319.9,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 320.05,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 326.28,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 333.75,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Add one half and one fifth"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "One half is five tenths, and one fifth is two tenths.",
+      "Together they make seven tenths.",
+      "Key point three is a concept mistake, so we go back to the idea.",
+      "Look at the bar.",
+      "The whole bar is one.",
+      "One half is five tenths of it.",
+      "One fifth is two tenths of it.",
+      "We can only add parts when they are the same size.",
+      "So the answer is seven tenths.",
+      "Here is how to fix a mistake, in four steps.",
+      "Step one: find the error.",
+      "Step two: label it C, M or K.",
+      "Step three: correct it, and show your working.",
+      "Step four: write your target.",
+      "Your teacher may mark with codes.",
+      "A tick means all correct.",
+      "The letter W means working is missing.",
+      "The letter I means you did not check with the opposite operation.",
+      "The letter R means you will be taught again.",
+      "You know how to multiply well, but you were in a hurry, and you forgot to carry a 1.",
+      "Which letter is it?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "You forgot to carry a 1: which letter?",
+       "hint": "You know the method well. What happened?",
+       "kind": "choice",
+       "options": [
+        "C: careless",
+        "M: method",
+        "K: knowledge"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 353.79,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 362.08,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 368.19,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 374.54,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 385.44,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 390.28,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 392.89,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 397.85,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 401.53,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 404.8,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "You forgot to carry a 1: which letter?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is C, for careless.",
+      "You knew the method, and you made a slip.",
+      "Now we Elaborate.",
+      "Here are three mistakes.",
+      "Label each one.",
+      "Choose C, M or K for each of the three mistakes on the screen."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "0.7 × 0.3 = 2.1",
+       "context": "Label three mistakes: C, M or K",
+       "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
+       "kind": "choice",
+       "options": [
+        "C careless",
+        "M method",
+        "K knowledge"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "−5 + 9 = −14",
+       "context": "Label three mistakes: C, M or K",
+       "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
+       "kind": "choice",
+       "options": [
+        "C careless",
+        "M method",
+        "K knowledge"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-3",
+       "prompt": "300 + 400 = 800",
+       "context": "Label three mistakes: C, M or K",
+       "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
+       "kind": "choice",
+       "options": [
+        "C careless",
+        "M method",
+        "K knowledge"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 428.86,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 435.26,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Label three mistakes: C, M or K"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "The first one is M: the decimal places are wrong.",
+      "The right answer is 0.21.",
+      "The second is K: the learner moved the wrong way on the number line.",
+      "The right answer is 4.",
+      "The third is C: a small slip.",
+      "The right answer is 700.",
+      "Now it is your turn to work out four answers.",
+      "Show full working in your book.",
+      "Work out all four on the screen, and type your answers."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "6,000 − 2,458",
+       "context": "Work out four answers",
+       "hint": "Check each one: add back, or think about the size of the answer.",
+       "kind": "text",
+       "a": "^\\s*3[\\s,.]?542\\s*\\.?\\s*$",
+       "eg": "3,542",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "0.7 × 0.3",
+       "context": "Work out four answers",
+       "hint": "Check each one: add back, or think about the size of the answer.",
+       "kind": "text",
+       "a": "^\\s*0?\\.21\\s*\\.?\\s*$",
+       "eg": "0.21",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-3",
+       "prompt": "−5 + 9",
+       "context": "Work out four answers",
+       "hint": "Check each one: add back, or think about the size of the answer.",
+       "kind": "text",
+       "a": "^\\s*\\+?\\s*(4|four)\\s*\\.?\\s*$",
+       "eg": "4",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-4",
+       "prompt": "25% of 60,000",
+       "context": "Work out four answers",
+       "hint": "Check each one: add back, or think about the size of the answer.",
+       "kind": "text",
+       "a": "^\\s*(tzs|tshs?|shs?)?\\s*15[\\s,.]?000\\s*(/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "15,000",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 449.72,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 449.87,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 459.2,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 466.73,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 473.09,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Work out four answers"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "First, 6,000 − 2,458 = 3,542.",
+      "Check it:",
+      "3,542 + 2,458 = 6,000.",
+      "Second, 0.7 × 0.3 = 0.21.",
+      "Third, −5 + 9 = 4.",
+      "Fourth, 25% of 60,000 is 15,000.",
+      "You can check it:",
+      "15,000 × 4 = 60,000.",
+      "Here is a story problem.",
+      "A school buys 35 chairs at 40,000 shillings each.",
+      "It has already paid 600,000 shillings.",
+      "A learner says that 2,000,000 shillings are still owed.",
+      "The learner made a mistake.",
+      "What do all the chairs cost?",
+      "What is still owed?",
+      "Then choose a check."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Cost of all the chairs, in shillings",
+       "hint": "Find the cost of all the chairs first, then take away what is paid.",
+       "kind": "text",
+       "a": "^\\s*(tzs|tshs?|shs?)?\\s*1[\\s,.]?400[\\s,.]?000\\s*(/=|/-|=|shillings?)?\\s*\\.?\\s*$",
+       "eg": "35 × 40,000 = 1,400,000",
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "Money still owed, in shillings",
+       "hint": "Find the cost of all the chairs first, then take away what is paid.",
+       "kind": "text",
+       "a": "^\\s*(tzs|tshs?|shs?)?\\s*800[\\s,.]?000\\s*(/=|/-|=|shillings?)?\\s*\\.?\\s*$",
+       "eg": "1,400,000 − 600,000 = 800,000",
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "A check",
+       "context": "35 chairs and a deposit",
+       "hint": "Find the cost of all the chairs first, then take away what is paid.",
+       "kind": "choice",
+       "options": [
+        "800,000 − 600,000 = 200,000",
+        "800,000 + 600,000 = 1,400,000",
+        "1,400,000 + 600,000 = 2,000,000"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 485.11,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 485.26,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 501.83,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 508.82,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 514.82,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 526.34,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "35 chairs and a deposit"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The learner added, but we must subtract.",
+      "First, all the chairs cost 35 × 40,000.",
+      "That is 1,400,000 shillings.",
+      "Take away the 600,000 already paid.",
+      "The school still owes TZS 800,000.",
+      "Check:",
+      "800,000 + 600,000 = 1,400,000.",
+      "In class, your teacher may put you in one of three learning groups, after the baseline.",
+      "Extension is for learners who are secure in 4 or 5 sections.",
+      "Core is for learners who are secure in 2 or 3 sections.",
+      "Support is for learners who are secure in 0 or 1 section.",
+      "The groups change, so no group is for ever.",
+      "What one thing will make the biggest difference to your Maths this term?",
+      "And how do you know?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "My target",
+       "context": "The one thing that will help your Maths most",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "How I know (my evidence)",
+       "context": "The one thing that will help your Maths most",
+       "kind": "write",
+       "model": "For example: I will practise adding fractions, because I added the bottom numbers in my last work.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 549.93,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 550.08,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 559.9,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 564.06,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 578.32,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 585.5,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 592.42,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 597.12,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "The one thing that will help your Maths most"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "A good target names one topic or habit.",
+      "Your evidence can be a mistake you remember, or a question you found hard.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: what do the letters C, M and K stand for?",
+      "Two: correct 168 ÷ 12 = 13.",
+      "Three: label this mistake C, M or K:",
+      "0.9 × 0.2 = 1.8.",
+      "Four: correct one third plus one fifth equals two eighths.",
+      "Five: write your action plan, with your evidence."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "1. C, M and K stand for",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "correct, mistake, keep",
+        "careless, method, knowledge",
+        "copy, mark, know"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "2. Correct 168 ÷ 12 = 13",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "^\\s*(14|fourteen)\\s*\\.?\\s*$",
+       "eg": "14, because 14 × 12 = 168",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "3. 0.9 × 0.2 = 1.8 is which mistake?",
+       "kind": "choice",
+       "options": [
+        "C: careless",
+        "M: method",
+        "K: knowledge"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "4. Correct 1/3 + 1/5 = 2/8",
+       "context": "Exit ticket",
+       "kind": "text",
+       "a": "^\\s*(8\\s*/\\s*15|eight\\s+fifteenths)\\s*\\.?\\s*$",
+       "eg": "5/15 + 3/15 = 8/15",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-5",
+       "prompt": "5. My action plan, with my evidence",
+       "kind": "write",
+       "model": "For example: I will practise subtraction with regrouping for ten minutes, twice a week, because I often make that mistake.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 612.69,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 622.43,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "One: careless, method and knowledge.",
+      "Two: the answer is 14.",
+      "Check it:",
+      "14 × 12 = 168.",
+      "Three: it is M, because of the decimal places.",
+      "The right answer is 0.18.",
+      "Four: one third is five fifteenths, and one fifth is three fifteenths.",
+      "So the answer is eight fifteenths.",
+      "Five: a good plan names a target and your evidence for it.",
+      "With four correct answers, you are ready for the next lesson.",
+      "With two or three, go over the four steps again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, finish your action plan, and stick it inside the front cover of your book.",
+      "Then finish correcting the five questions.",
+      "How can mistakes help you learn?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "My answer",
+       "context": "How can mistakes help you learn?",
+       "kind": "write",
+       "model": "They show me what to learn next: I label them, correct them with working, check them and set a target.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 661.3,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 709.97,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "How can mistakes help you learn?"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Mistakes show me what to learn next.",
+      "So label them, correct them with working, check them and set a target.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 722.83,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 722.98,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

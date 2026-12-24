@@ -1,0 +1,2079 @@
+{
+ "format": 1,
+ "code": "mathematics-L061",
+ "legacyId": "Mathematics L061",
+ "title": "The Cartesian plane",
+ "subject": "Mathematics",
+ "term": 2,
+ "week": 13,
+ "minutes": 20,
+ "lang": "en",
+ "about": "Axes, origin and quadrants.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Axes, origin and quadrants. About 20 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and a ruler. Graph paper helps.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1185.71
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Today's lesson is the Cartesian plane: axes, origin and quadrants.",
+      "You will need your exercise book, a pencil and a ruler.",
+      "Graph paper is good too, if you have it.",
+      "You will learn at your own speed.",
+      "When the video stops, it is your turn.",
+      "Answer the question, and then the lesson will go on.",
+      "Are you ready?",
+      "Let's begin.",
+      "Here is our journey.",
+      "There are five steps.",
+      "First we Engage: we think about where someone sits.",
+      "Next we Explore: you find points on a grid.",
+      "Then we Explain: we name the parts of the plane.",
+      "After that we Elaborate: you practise harder questions.",
+      "Last, we Evaluate, with a short exit ticket.",
+      "Our big question today is this: how do we describe exact positions on a flat surface?",
+      "Keep this question in your mind.",
+      "At the end, you will answer it."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 34.85,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 74.85,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end of this lesson, you will know that the plane has a horizontal x-axis and a vertical y-axis, and that they meet at the origin, (0, 0).",
+      "You will know that we write a point as (x, y): across first, then up or down.",
+      "And you will know the four quadrants and their signs.",
+      "You will show this by labelling a grid, writing the coordinates of points, saying which quadrant or axis a point is on, and explaining why (2, 5) and (5, 2) are different points.",
+      "Look at this picture of a classroom.",
+      "The board and the teacher's table are at the front.",
+      "The desks are in six columns and four rows.",
+      "Row 1 is at the front.",
+      "Here is a puzzle.",
+      "A visitor has come to see Asha.",
+      "Soon we will see Asha's desk.",
+      "What would you need to say, so that the visitor finds exactly that desk?",
+      "Think about it.",
+      "Here is Asha.",
+      "Asha sits in column 4, row 1.",
+      "Did you notice?",
+      "We used two numbers: one for how far across, and one for which row.",
+      "Now think about your own classroom.",
+      "Write down where you sit, using two numbers: your column, then your row."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "My column number and row number",
+       "kind": "coord",
+       "variant": "pair",
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 75.18,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 108.11,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 121.02,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 138.14,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Where do you sit?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Maps use grids too.",
+      "Here is a town map, like a map of part of Dodoma.",
+      "Each square is 1 kilometre.",
+      "The bus stand is our starting point.",
+      "We call it (0, 0).",
+      "Find the market.",
+      "From the bus stand, we first go 3 squares west.",
+      "West is to the left.",
+      "Then we go 2 squares north.",
+      "North is up.",
+      "Again, two numbers give us an exact place.",
+      "Atlas maps often use a letter and a number.",
+      "In mathematics we use two numbers, and they can be negative.",
+      "You will see how.",
+      "Look at this grid.",
+      "We want to describe where a point is, using two numbers.",
+      "Which comes first in a pair: across, or up?",
+      "Across comes first!",
+      "Now you decide.",
+      "To reach the point (4, 1) from zero, what do you do?",
+      "Do you go 4 across and then 1 up, or 1 across and then 4 up?",
+      "Choose your answer."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "How do you get from zero to the point (4, 1)?",
+       "hint": "Across comes first, so the first number tells you how far across.",
+       "kind": "choice",
+       "options": [
+        "4 across, then 1 up",
+        "1 across, then 4 up"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 160.73,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 160.78,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 177.39,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 179.34,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 185.94,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 204.25,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 215.26,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "How do you get from zero to the point (4, 1)?"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "Watch the path.",
+      "We start at zero.",
+      "We go 4 across, then 1 up.",
+      "We reach the point (4, 1).",
+      "Now say it aloud with me:",
+      "\"Across 4, up 1: the point is (4, 1).\"",
+      "Once more:",
+      "\"Across 4, up 1: the point is (4, 1).\""
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 234.39,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 234.54,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 260.77,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "In class, we can draw this grid on the floor and stand on the points.",
+      "Today, use your finger on the screen, or draw this grid in your book, from −5 to 5 on both axes.",
+      "The four parts of the grid are called quadrants.",
+      "We number them 1, 2, 3 and 4.",
+      "Watch where each point lands.",
+      "Always go across first, then up or down.",
+      "Point (2, 3).",
+      "Start at zero.",
+      "Go 2 to the right, then 3 up.",
+      "This is quadrant 1, the top right.",
+      "Point (−4, 2).",
+      "A negative x means go left.",
+      "Go 4 left, then 2 up.",
+      "This is quadrant 2, the top left.",
+      "Now you try.",
+      "Find (−1, −3) with your finger.",
+      "Then find (4, −2).",
+      "Which quadrant is each point in?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s05-C3-1",
+       "prompt": "(−1, −3)",
+       "context": "Find each point. Which quadrant is it in?",
+       "hint": "Go across first: negative means left, positive means right. Then go up or down.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C3-2",
+       "prompt": "(4, −2)",
+       "context": "Find each point. Which quadrant is it in?",
+       "hint": "Go across first: negative means left, positive means right. Then go up or down.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 261.1,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 290.78,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 301.78,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Find each point. Which quadrant is it in?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Let's check.",
+      "(−1, −3):",
+      "1 left and 3 down.",
+      "This is quadrant 3, the bottom left.",
+      "(4, −2):",
+      "4 right and 2 down.",
+      "This is quadrant 4, the bottom right.",
+      "Now two special points:",
+      "(0, −2) and (3, 0).",
+      "Is each point in a quadrant, or on an axis?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "(0, −2)",
+       "context": "In a quadrant, or on an axis?",
+       "hint": "Look for the zero. If x is 0, you have not moved left or right. If y is 0, you have not moved up or down.",
+       "kind": "choice",
+       "options": [
+        "In a quadrant",
+        "On the x-axis",
+        "On the y-axis"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C4-2",
+       "prompt": "(3, 0)",
+       "context": "In a quadrant, or on an axis?",
+       "hint": "Look for the zero. If x is 0, you have not moved left or right. If y is 0, you have not moved up or down.",
+       "kind": "choice",
+       "options": [
+        "In a quadrant",
+        "On the x-axis",
+        "On the y-axis"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 327.79,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 327.94,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 339.78,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "In a quadrant, or on an axis?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "(0, −2): we do not move across at all.",
+      "We just go 2 down.",
+      "It is on the y-axis.",
+      "(3, 0): we go 3 across, and we do not go up or down.",
+      "It is on the x-axis.",
+      "The green points are on an axis, so they have no quadrant.",
+      "Let's check your thinking.",
+      "Which way do you go when x is negative?",
+      "And where are you if x is 0?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "When x is negative, you go",
+       "context": "Which way do you go? Where are you?",
+       "hint": "Think of a number line: negative numbers are to the left of zero. If x is 0, you do not move left or right.",
+       "kind": "choice",
+       "options": [
+        "Left",
+        "Right",
+        "Up",
+        "Down"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-2",
+       "prompt": "If x = 0, you are",
+       "context": "Which way do you go? Where are you?",
+       "hint": "Think of a number line: negative numbers are to the left of zero. If x is 0, you do not move left or right.",
+       "kind": "choice",
+       "options": [
+        "On the x-axis",
+        "On the y-axis"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 357.69,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 357.84,
+         "src": "shots/s7_5.webp",
+         "n": 7
+        },
+        {
+         "t": 366.59,
+         "src": "shots/s7_6.webp",
+         "n": 7
+        },
+        {
+         "t": 380.13,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Which way do you go? Where are you?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "A negative x means go left.",
+      "A negative y means go down.",
+      "If x is 0, you have not moved across, so you are on the y-axis.",
+      "Now, which quadrant is the point (−2, −3) in?",
+      "Take a few seconds to think."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Which quadrant is (−2, −3)?",
+       "hint": "Negative x: go left. Negative y: go down.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 388.69,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 388.84,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 396.43,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Which quadrant is (−2, −3)?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "The point is 2 left and 3 down, in the bottom left corner.",
+      "That is quadrant 3.",
+      "Your turn.",
+      "Look at the points A to H.",
+      "No numbers are shown.",
+      "Each letter is written just above and to the right of its dot.",
+      "Start with D and F.",
+      "Write their coordinates in your book.",
+      "Remember: across first, then up or down."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Coordinates of D",
+       "context": "Write the coordinates of D and F.",
+       "hint": "Start at the origin. How far left or right is the dot? That is x. Then how far up or down? That is y.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        2,
+        -3
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "Coordinates of F",
+       "context": "Write the coordinates of D and F.",
+       "hint": "Start at the origin. How far left or right is the dot? That is x. Then how far up or down? That is y.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        -2,
+        0
+       ],
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 414.11,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 414.26,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 420.83,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Write the coordinates of D and F."
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "D is 2 to the right and 3 down:",
+      "(2, −3).",
+      "F is 2 to the left, and it sits on the x-axis, so y is 0:",
+      "(−2, 0).",
+      "Now write the other six points:",
+      "A, B, C, E, G and H."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Coordinates of A",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        1,
+        4
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "Coordinates of B",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        -3,
+        2
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-3",
+       "prompt": "Coordinates of C",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        -4,
+        -1
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-4",
+       "prompt": "Coordinates of E",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        0,
+        3
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-5",
+       "prompt": "Coordinates of G",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        5,
+        5
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-6",
+       "prompt": "Coordinates of H",
+       "context": "Write the coordinates of the other six points.",
+       "hint": "Did you write across first? A point on an axis still needs a 0 in its pair.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        -5,
+        -4
+       ],
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 440.93,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 441.08,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Write the coordinates of the other six points."
+    },
+    {
+     "id": "s11",
+     "type": "talk",
+     "narration": [
+      "Here is the full key.",
+      "A is (1, 4).",
+      "B is (−3, 2).",
+      "C is (−4, −1).",
+      "E is (0, 3).",
+      "G is (5, 5).",
+      "And H is (−5, −4).",
+      "Tick the ones you got right.",
+      "If you swapped the numbers, remember: across first.",
+      "Well done for exploring.",
+      "After this lesson, you can watch a short Khan Academy video about plotting points, and read \"Cartesian coordinates\" on Math is Fun.",
+      "The links are under this video.",
+      "Now let's put the ideas together."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.75,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 460.9,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 486.3,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 503.87,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "The Cartesian plane is made of two number lines that cross.",
+      "In Kiswahili we call it Bapa la Kartesia.",
+      "A point is an ordered pair, (x, y): x tells us how far across, and y tells us how far up or down.",
+      "Copy this plane into your book as we go.",
+      "The line that goes from left to right is the x-axis.",
+      "It is horizontal.",
+      "In Kiswahili, an axis is mhimili.",
+      "The line that goes up and down is the y-axis.",
+      "It is vertical.",
+      "The two axes cross at a point called the origin.",
+      "In Kiswahili, asili.",
+      "What are the coordinates of the origin?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "Coordinates of the origin",
+       "context": "What are the coordinates of the origin?",
+       "hint": "At the origin we have not moved across, and we have not moved up or down.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        0,
+        0
+       ],
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 504.2,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 525.85,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 535.67,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "What are the coordinates of the origin?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "The origin is (0, 0).",
+      "Label it in your book.",
+      "The two axes cut the plane into four parts called quadrants.",
+      "In Kiswahili, robo.",
+      "We number them anticlockwise, which means against the way the hands of a clock move, starting at the top right.",
+      "Quadrant 1 is at the top right.",
+      "Here x is positive and y is positive: plus, plus.",
+      "Move anticlockwise to the top left: quadrant 2. x is negative and y is positive: minus, plus.",
+      "Quadrant 3 is at the bottom left.",
+      "Both are negative: minus, minus.",
+      "Quadrant 4 is at the bottom right. x is positive and y is negative: plus, minus.",
+      "Be careful!",
+      "Many students number the quadrants clockwise.",
+      "That is wrong.",
+      "We go anticlockwise.",
+      "Copy the quadrants and their signs into your book.",
+      "Now use them.",
+      "In which quadrant is the point (−2, 4)?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "In which quadrant is (−2, 4)?",
+       "hint": "x is negative and y is positive. Find minus, plus on the screen.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 553.01,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 553.16,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 558.19,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 573.02,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 581.34,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 590.99,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 598.77,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "In which quadrant is (−2, 4)?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Let's check.",
+      "(−2, 4) has x negative and y positive: minus, plus.",
+      "It is in quadrant 2.",
+      "Some points are not in any quadrant.",
+      "Let's see which ones.",
+      "Here is (0, −4). x is 0, so we do not move across.",
+      "We go 4 down.",
+      "We are on the y-axis.",
+      "Now think about the point (2, 0).",
+      "Will it be on the x-axis or the y-axis?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "Is (2, 0) on the x-axis or the y-axis?",
+       "hint": "Which number is 0? We move 2 across and 0 up.",
+       "kind": "choice",
+       "options": [
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 629.21,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 638.78,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 644.52,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Is (2, 0) on the x-axis or the y-axis?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "(2, 0) is 2 across, with no movement up or down.",
+      "It is on the x-axis.",
+      "Write this rule in your book: if x is 0, the point is on the y-axis.",
+      "If y is 0, the point is on the x-axis.",
+      "Here are four steps to place any point.",
+      "Say each step with me, and write it down.",
+      "Step 1: read x, across, and then y, up or down.",
+      "Step 2: look at the sign of each number.",
+      "Is it plus or minus?",
+      "Step 3: match the signs to the quadrant.",
+      "Step 4: if a number is 0, say which axis.",
+      "Now here is a sentence to help you:",
+      "\"Blank, blank has x blank and y blank, so it is in quadrant blank.\"",
+      "For example:",
+      "(3, 4) has x positive and y positive, so it is in quadrant 1.",
+      "Your turn.",
+      "Use the sentence for the point (−3, 5)."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "(−3, 5) has x",
+       "context": "Complete the sentence for (−3, 5).",
+       "hint": "Look at each sign. Is −3 negative or positive? What about 5?",
+       "kind": "choice",
+       "options": [
+        "positive",
+        "negative"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C12-2",
+       "prompt": "and y",
+       "context": "Complete the sentence for (−3, 5).",
+       "hint": "Look at each sign. Is −3 negative or positive? What about 5?",
+       "kind": "choice",
+       "options": [
+        "positive",
+        "negative"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C12-3",
+       "prompt": "so it is in quadrant",
+       "context": "Complete the sentence for (−3, 5).",
+       "hint": "Look at each sign. Is −3 negative or positive? What about 5?",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 666.07,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 666.22,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 684.55,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 691.73,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 697.48,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 704.36,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 707.94,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 713.96,
+         "src": "shots/s14_5.webp",
+         "n": 14
+        },
+        {
+         "t": 722.82,
+         "src": "shots/s14_6.webp",
+         "n": 14
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Complete the sentence for (−3, 5)."
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Listen:",
+      "(−3, 5) has x negative and y positive, so it is in quadrant 2.",
+      "Quick check 1.",
+      "In which quadrant is the point (5, −1)?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "In which quadrant is (5, −1)?",
+       "hint": "5 is positive, so go right. −1 is negative, so go down.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 738.15,
+         "src": "shots/s14_6.webp",
+         "n": 14
+        },
+        {
+         "t": 746.89,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "In which quadrant is (5, −1)?"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "The point is 5 across and 1 down, at the bottom right.",
+      "It is in quadrant 4, where x is positive and y is negative.",
+      "Quick check 2: spot the mistake.",
+      "A student says, \"(0, −4) is in quadrant 4.\" Is this true or false?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "“(0, −4) is in quadrant IV.” True or false?",
+       "hint": "Look at the first number. x is 0. Where are the points that have x equal to 0?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 753.62,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 753.77,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 764.44,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "“(0, −4) is in quadrant IV.” True or false?"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "It is false. x is 0, so the point is on the y-axis, not in any quadrant.",
+      "This is the most common mistake.",
+      "A point on an axis has no quadrant.",
+      "Now an exam question, like the ones NECTA can ask.",
+      "State the quadrant or axis for each point: a, (−4, 3). b, (5, −2). c, (0, −6).",
+      "Write all three answers in your book."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s18-C15-1",
+       "prompt": "(a) (−4, 3)",
+       "context": "State the quadrant or axis for each point.",
+       "hint": "Read x, then y. Check the signs. If a number is 0, name the axis.",
+       "kind": "choice",
+       "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV",
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s18-C15-2",
+       "prompt": "(b) (5, −2)",
+       "context": "State the quadrant or axis for each point.",
+       "hint": "Read x, then y. Check the signs. If a number is 0, name the axis.",
+       "kind": "choice",
+       "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV",
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s18-C15-3",
+       "prompt": "(c) (0, −6)",
+       "context": "State the quadrant or axis for each point.",
+       "hint": "Read x, then y. Check the signs. If a number is 0, name the axis.",
+       "kind": "choice",
+       "options": [
+        "Quadrant I",
+        "Quadrant II",
+        "Quadrant III",
+        "Quadrant IV",
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 5,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 776.47,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 776.62,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 788.71,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "State the quadrant or axis for each point."
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "a:",
+      "(−4, 3) is in quadrant 2.",
+      "b:",
+      "(5, −2) is in quadrant 4.",
+      "c:",
+      "(0, −6) is on the y-axis, because x is 0.",
+      "If you wrote a quadrant here, look again at that zero.",
+      "Now we Elaborate.",
+      "It's time to practise.",
+      "Round 1 has three quick questions.",
+      "What are the signs in quadrant 2?",
+      "What are the signs in quadrant 4?",
+      "And what are the coordinates of the origin?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s19-C16-1",
+       "prompt": "Signs in quadrant II (x, y)",
+       "context": "Three quick questions.",
+       "hint": "Quadrant II is top left and quadrant IV is bottom right. The origin is where the axes cross.",
+       "kind": "choice",
+       "options": [
+        "(+, +)",
+        "(−, +)",
+        "(−, −)",
+        "(+, −)"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s19-C16-2",
+       "prompt": "Signs in quadrant IV (x, y)",
+       "context": "Three quick questions.",
+       "hint": "Quadrant II is top left and quadrant IV is bottom right. The origin is where the axes cross.",
+       "kind": "choice",
+       "options": [
+        "(+, +)",
+        "(−, +)",
+        "(−, −)",
+        "(+, −)"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s19-C16-3",
+       "prompt": "Coordinates of the origin",
+       "context": "Three quick questions.",
+       "hint": "Quadrant II is top left and quadrant IV is bottom right. The origin is where the axes cross.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        0,
+        0
+       ],
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 807.72,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 807.87,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 812.84,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 818.32,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 829.94,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Three quick questions."
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "Quadrant 2, at the top left, is minus, plus.",
+      "Quadrant 4, at the bottom right, is plus, minus.",
+      "And the origin is (0, 0), where the axes meet.",
+      "Round 2 is called The Switcher.",
+      "On graph paper or in your book, plot two points:",
+      "(1, 4) and (4, 1).",
+      "Are they the same place?",
+      "Plot them first.",
+      "Then answer, and say why."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s20-C17-1",
+       "prompt": "Are (1, 4) and (4, 1) the same place?",
+       "hint": "Plot (1, 4): 1 across, 4 up. Then plot (4, 1): 4 across, 1 up. Look at the two dots.",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s20-C17-2",
+       "prompt": "Why? Explain in your own words.",
+       "hint": "Plot (1, 4): 1 across, 4 up. Then plot (4, 1): 4 across, 1 up. Look at the two dots.",
+       "kind": "write",
+       "model": "No. (1, 4) is 1 across and 4 up; (4, 1) is 4 across and 1 up. The order of the numbers matters.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 846.51,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 846.66,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 850.57,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 854.9,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 859.19,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Are (1, 4) and (4, 1) the same place?"
+    },
+    {
+     "id": "s21",
+     "type": "ask",
+     "narration": [
+      "(1, 4) is 1 across and 4 up.",
+      "(4, 1) is 4 across and 1 up.",
+      "So they are different places.",
+      "The order of the numbers matters!",
+      "Now the most important question of the lesson.",
+      "We call it the Ultimate Assessment Question.",
+      "Work alone and in silence.",
+      "Take about 3 minutes, and show every step in your exercise book.",
+      "In which quadrant is each point:",
+      "(3, 4), (−2, 5), (−1, −6) and (4, −3)?",
+      "Where are (0, 5) and (−3, 0)?",
+      "And explain why (2, 5) and (5, 2) are different points."
+     ],
+     "cp": "C18",
+     "questions": [
+      {
+       "id": "s21-C18-1",
+       "prompt": "(3, 4) is in quadrant",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-2",
+       "prompt": "(−2, 5) is in quadrant",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-3",
+       "prompt": "(−1, −6) is in quadrant",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-4",
+       "prompt": "(4, −3) is in quadrant",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 3,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-5",
+       "prompt": "(0, 5) is on the",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 1,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-6",
+       "prompt": "(−3, 0) is on the",
+       "context": "The big question (UAQ)",
+       "kind": "choice",
+       "options": [
+        "x-axis",
+        "y-axis"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      },
+      {
+       "id": "s21-C18-7",
+       "prompt": "Explain why (2, 5) and (5, 2) are different points.",
+       "kind": "write",
+       "model": "(2, 5) is 2 across and 5 up; (5, 2) is 5 across and 2 up. The first number is always across, so they are different points.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 877.41,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 877.56,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 882.07,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 885.22,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 890.94,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "The big question (UAQ)"
+    },
+    {
+     "id": "s22",
+     "type": "ask",
+     "narration": [
+      "Before we look at the answers, here are the codes you will use to mark your own work.",
+      "A tick means all correct.",
+      "S means you missed a step.",
+      "Q means your quadrant order was wrong.",
+      "X means you swapped x and y.",
+      "A means you gave a quadrant to a point on an axis.",
+      "R means you need more help, so ask your teacher.",
+      "Check your work carefully.",
+      "(3, 4) is in quadrant 1.",
+      "(−2, 5) is in quadrant 2.",
+      "(−1, −6) is in quadrant 3.",
+      "And (4, −3) is in quadrant 4.",
+      "(0, 5) is on the y-axis.",
+      "(−3, 0) is on the x-axis.",
+      "(2, 5) is 2 across and 5 up.",
+      "(5, 2) is 5 across and 2 up.",
+      "The first number is always across, so they are different points.",
+      "Now mark your own work.",
+      "Which code fits your answer?",
+      "Choose it, and then correct your mistakes in your book."
+     ],
+     "cp": "C19",
+     "questions": [
+      {
+       "id": "s22-C19-1",
+       "prompt": "Which code did you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missed",
+        "Q quadrant order wrong",
+        "X x and y swapped",
+        "A axis point given a quadrant",
+        "R I need help"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 924.12,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 929.76,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 932.44,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 935.16,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 938.43,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 942.67,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 946.69,
+         "src": "shots/s20_6.webp",
+         "n": 20
+        },
+        {
+         "t": 950.77,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 953.15,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 968.43,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 976.09,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Mark your own work"
+    },
+    {
+     "id": "s23",
+     "type": "ask",
+     "narration": [
+      "Here are five practice questions.",
+      "Copy them into your exercise book.",
+      "They are your homework.",
+      "Before we go on, try question 5.",
+      "On a Dodoma town map, the bus stand is the origin.",
+      "East is positive x, and north is positive y.",
+      "The market is 3 kilometres west and 2 kilometres north.",
+      "What are its coordinates, and which quadrant is it in?"
+     ],
+     "cp": "C20",
+     "questions": [
+      {
+       "id": "s23-C20-1",
+       "prompt": "Coordinates of Market",
+       "context": "Question 5: the market",
+       "hint": "West is the opposite of east, so west is negative. North is up, so north is positive.",
+       "kind": "coord",
+       "variant": "coord",
+       "a": [
+        -3,
+        2
+       ],
+       "mode": "check"
+      },
+      {
+       "id": "s23-C20-2",
+       "prompt": "It is in quadrant",
+       "context": "Question 5: the market",
+       "hint": "West is the opposite of east, so west is negative. North is up, so north is positive.",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 998.18,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 998.23,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Question 5: the market"
+    },
+    {
+     "id": "s24",
+     "type": "talk",
+     "narration": [
+      "Let's see it on the map.",
+      "3 kilometres west means x is −3.",
+      "2 kilometres north means y is 2.",
+      "So the market is at (−3, 2). x is negative and y is positive, so it is in quadrant 2."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1028.65,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 1028.7,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 1030.89,
+         "src": "shots/s23_1.webp",
+         "n": 23
+        },
+        {
+         "t": 1049.84,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s25",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "This is your exit ticket.",
+      "Work alone, with no help.",
+      "Trust yourself.",
+      "Question 1: name the point where the axes meet.",
+      "Question 2: state the quadrant of (−2, 5).",
+      "Question 3: state the quadrant of (4, −3).",
+      "Question 4: where does (0, 5) lie?",
+      "Question 5: explain why (2, 5) and (5, 2) are different points.",
+      "Type all five answers."
+     ],
+     "cp": "C21",
+     "questions": [
+      {
+       "id": "s25-C21-1",
+       "prompt": "1. Name the point where the axes meet.",
+       "kind": "text",
+       "a": "origin|0\\s*,\\s*0",
+       "eg": "The origin, (0, 0).",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s25-C21-2",
+       "prompt": "2. (−2, 5) is in quadrant",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s25-C21-3",
+       "prompt": "3. (4, −3) is in quadrant",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "I",
+        "II",
+        "III",
+        "IV"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s25-C21-4",
+       "prompt": "4. (0, 5) lies",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "on the x-axis",
+        "on the y-axis",
+        "in quadrant I",
+        "in quadrant II"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s25-C21-5",
+       "prompt": "5. Explain why (2, 5) and (5, 2) are different points.",
+       "kind": "write",
+       "model": "The first number is across (x) and the second is up (y), so swapping them moves the point.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1050.17,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s26",
+     "type": "ask",
+     "narration": [
+      "Thank you.",
+      "Let's check your answers.",
+      "Question 1: the origin, (0, 0).",
+      "Question 2: quadrant 2.",
+      "Question 3: quadrant 4.",
+      "Question 4: on the y-axis.",
+      "Question 5: the first number tells us how far across, and the second tells us how far up, so swapping them moves the point.",
+      "Count your correct answers.",
+      "If you got 4 or 5, excellent: you are ready for the next lesson.",
+      "If you got 2 or 3, practise the quadrants again before the next lesson.",
+      "If you got 0 or 1, don't worry.",
+      "Watch the Explain part again, and ask your teacher for help.",
+      "Here is your homework.",
+      "Write it down.",
+      "One: read \"Basic concepts\" in Chapter Six of your Form One book.",
+      "Two: draw a plane from −5 to 5 and plot six points, one in each quadrant and two on the axes.",
+      "Three: finish practice questions 1 to 5.",
+      "Now, our big question from the start: how do we describe exact positions on a flat surface?",
+      "Write your answer."
+     ],
+     "cp": "C22",
+     "questions": [
+      {
+       "id": "s26-C22-1",
+       "prompt": "My answer",
+       "context": "How do we describe exact positions on a flat surface?",
+       "kind": "write",
+       "model": "With an ordered pair (x, y): across first, then up or down.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1084.73,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        },
+        {
+         "t": 1134.06,
+         "src": "shots/s26_0.webp",
+         "n": 26
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "How do we describe exact positions on a flat surface?"
+    },
+    {
+     "id": "s27",
+     "type": "talk",
+     "narration": [
+      "We use an ordered pair, (x, y): across first, then up or down.",
+      "Well done for finishing the lesson.",
+      "You worked hard.",
+      "Goodbye, and see you in the next lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1170.66,
+         "src": "shots/s26_0.webp",
+         "n": 26
+        },
+        {
+         "t": 1170.81,
+         "src": "shots/s26_1.webp",
+         "n": 26
+        }
+       ],
+       "of": 26
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "4vNloi-zNjU",
+   "start": 0,
+   "title": "▶ Khan Academy: plotting points",
+   "url": "https://www.youtube.com/watch?v=4vNloi-zNjU"
+  },
+  {
+   "kind": "article",
+   "title": "Math is Fun: Cartesian coordinates",
+   "url": "https://www.mathsisfun.com/data/cartesian-coordinates.html",
+   "outlet": "mathsisfun.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Map of Tanzania (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Tanzania_regions_map.svg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

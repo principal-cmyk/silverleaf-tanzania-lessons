@@ -1,0 +1,1712 @@
+{
+ "format": 1,
+ "code": "mathematics-L005",
+ "legacyId": "Mathematics L005",
+ "title": "Classes of numbers",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "Natural numbers, whole numbers and integers.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Natural numbers, whole numbers and integers. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Maths book (or its online copy). You need the internet for a 5-minute video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 816.33
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Today we ask: are all numbers the same kind of number?",
+      "Have your exercise book, a pencil and your textbook ready.",
+      "When the video stops, it is your turn.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "By the end, you will know three sets of numbers: natural numbers, whole numbers and integers.",
+      "A set is a collection of things that belong together.",
+      "We count fans with 1, 2, 3.",
+      "Are −7, 28 and 0 the same kind of number?",
+      "Think for a moment.",
+      "About 50,000 fans filled Benjamin Mkapa Stadium for a concert.",
+      "On Kilimanjaro, a night can be −7 degrees.",
+      "In Dar es Salaam it can be 28 degrees.",
+      "Which of these is a counting number, like 1, 2, 3: −7, 28 or 0?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which of −7, 28 and 0 is a counting number?",
+       "hint": "Counting starts at 1 and goes up.",
+       "kind": "choice",
+       "options": [
+        "28 and 0",
+        "only 28",
+        "all three"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 19.75,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 28.54,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 42.51,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 57.11,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 63.2,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Which of −7, 28 and 0 is a counting number?"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Only 28 is a counting number.",
+      "The number −7 is below zero, and 0 means there is nothing to count, like an empty mobile money account.",
+      "Which number could you use to count the learners in your class?",
+      "Think for a moment.",
+      "You count one,",
+      "two,",
+      "three,",
+      "and so on.",
+      "We never use 0 or a negative number to count the learners.",
+      "We use a positive counting number."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 79.06,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 79.21,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 93.54,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 102.8,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 104.83,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 108.0,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 109.39,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 111.56,
+         "src": "shots/s5_5.webp",
+         "n": 5
+        },
+        {
+         "t": 119.39,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Draw three circles, one inside another.",
+      "The middle circle is for natural numbers, the second is for whole numbers, and the big one is for integers.",
+      "A big circle also holds everything inside it.",
+      "Now place these numbers:",
+      "1, 9, 0, −3, −8, one half, and 2.5.",
+      "Where do 0, −8 and 2.5 go?",
+      "Choose on your screen."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "0 goes",
+       "context": "Where do 0, −8 and 2.5 go in the circles?",
+       "hint": "The middle circle holds counting numbers. Each bigger circle adds more kinds of number.",
+       "kind": "choice",
+       "options": [
+        "in the middle circle",
+        "in the second circle, but not the middle",
+        "only in the big circle",
+        "outside all the circles"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "−8 goes",
+       "context": "Where do 0, −8 and 2.5 go in the circles?",
+       "hint": "The middle circle holds counting numbers. Each bigger circle adds more kinds of number.",
+       "kind": "choice",
+       "options": [
+        "outside all the circles",
+        "in the big circle, but not the second",
+        "in the middle circle",
+        "in the second circle"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "2.5 goes",
+       "context": "Where do 0, −8 and 2.5 go in the circles?",
+       "hint": "The middle circle holds counting numbers. Each bigger circle adds more kinds of number.",
+       "kind": "choice",
+       "options": [
+        "in the middle circle",
+        "only in the big circle",
+        "outside all the circles"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 119.72,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Where do 0, −8 and 2.5 go in the circles?"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "The big circle is Z, the integers.",
+      "The negative numbers −8 and −3 go here.",
+      "The second circle is W, the whole numbers.",
+      "0 goes here, but not in the middle.",
+      "The middle circle is N, the counting numbers, such as 1 and 9.",
+      "One half and 2.5 stay outside.",
+      "Under the video there are links to read more.",
+      "Some websites say that 0 can be a natural number.",
+      "In your textbook, natural numbers start at 1.",
+      "Follow your textbook."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 154.24,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 154.39,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 163.81,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 171.34,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 181.48,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 195.87,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Your textbook calls this the concept of numbers.",
+      "Each set has a letter, and its numbers go inside curly brackets.",
+      "The letter N is for natural numbers.",
+      "The letter W is for whole numbers.",
+      "The letter Z is for integers.",
+      "Key point one.",
+      "Natural numbers are the counting numbers.",
+      "One.",
+      "We never count zero learners.",
+      "Two.",
+      "Three.",
+      "Four.",
+      "Five.",
+      "What is the biggest natural number of all?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s05-C3-1",
+       "prompt": "What is the biggest natural number?",
+       "hint": "Think of any big number. What happens if you add 1?",
+       "kind": "choice",
+       "options": [
+        "100",
+        "1,000,000",
+        "There is no biggest one"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 196.2,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 208.16,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 212.76,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 216.19,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 220.09,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 226.34,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 230.64,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 233.33,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 235.41,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 236.56,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "What is the biggest natural number?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "There is no biggest one.",
+      "You can always add 1, so the list never ends.",
+      "That is what the three dots mean.",
+      "Key point two.",
+      "Whole numbers are the natural numbers plus zero.",
+      "So 0 is whole, but it is not natural.",
+      "Then 1,",
+      "2,",
+      "3,",
+      "4,",
+      "and so on.",
+      "Key point three.",
+      "Integers are the whole numbers plus the negative numbers.",
+      "On the number line, the negatives are to the left of 0.",
+      "Zero is in the middle.",
+      "The positives are to the right.",
+      "The dots show that integers go on for ever, both ways.",
+      "Your textbook shows that there are even more sets of numbers.",
+      "Open pages 22 and 23, or use the link on your screen.",
+      "On page 22, read the part called Real numbers.",
+      "On page 23, look at Figure 2.1 and the Note.",
+      "Your turn.",
+      "Read the two pages, then answer on your screen."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "Natural numbers, whole numbers and integers are all",
+       "hint": "Look at the words under Real numbers on page 22, then at the figure and the Note on page 23.",
+       "kind": "choice",
+       "options": [
+        "irrational numbers",
+        "rational numbers",
+        "fractions"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C4-2",
+       "prompt": "In Figure 2.1, the biggest set, which holds all the others, is",
+       "hint": "Look at the words under Real numbers on page 22, then at the figure and the Note on page 23.",
+       "kind": "choice",
+       "options": [
+        "rational numbers",
+        "integers",
+        "real numbers"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C4-3",
+       "prompt": "In Figure 2.1, which set is outside the rational numbers?",
+       "hint": "Look at the words under Real numbers on page 22, then at the figure and the Note on page 23.",
+       "kind": "choice",
+       "options": [
+        "irrational numbers",
+        "whole numbers",
+        "natural numbers"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C4-4",
+       "prompt": "The Note says that 0 is neither",
+       "hint": "Look at the words under Real numbers on page 22, then at the figure and the Note on page 23.",
+       "kind": "choice",
+       "options": [
+        "whole nor natural",
+        "positive nor negative",
+        "rational nor real"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 241.16,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 241.31,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 250.62,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 256.21,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 260.7,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 264.58,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 267.04,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 269.47,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 271.88,
+         "src": "shots/s10_6.webp",
+         "n": 10
+        },
+        {
+         "t": 274.15,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 280.82,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 284.97,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 286.87,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        }
+       ],
+       "of": 23
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Mathematics for Secondary Schools, Form One (Tanzania Institute of Education)",
+       "where": "Open your textbook at pages 22–23. Read them, then answer below. The online book opens at its cover; its numbers are 7 higher than the printed pages, so page 22 is number 29 there.",
+       "look": "Read Real numbers on page 22, then look at Figure 2.1 and the Note on page 23.",
+       "at": 100000000,
+       "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/29/"
+      }
+     ],
+     "title": "Textbook: what do pages 22 and 23 say?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Natural numbers, whole numbers and integers are all rational numbers.",
+      "The biggest set is the real numbers, which also holds the irrational numbers.",
+      "And 0 is neither positive nor negative.",
+      "Key point four.",
+      "Our three sets sit one inside another, like bowls in a stack.",
+      "We call them nested sets.",
+      "Take 5.",
+      "It is natural, so it is also whole and an integer.",
+      "Now 0.",
+      "It is not natural, but it is whole and an integer.",
+      "And −2 is only an integer.",
+      "To classify a number means to say which sets it belongs to.",
+      "Use four steps.",
+      "One: is it a counting number?",
+      "Then it is in N.",
+      "Two: is it 0 or a counting number?",
+      "Then it is in W.",
+      "Three: is it positive, negative or zero, with no fraction part?",
+      "Then it is in Z.",
+      "Four: list every set it belongs to.",
+      "Your teacher may mark your work with these codes.",
+      "Now try the four steps.",
+      "List all the sets for −2."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "Which sets does −2 belong to?",
+       "hint": "Is it a counting number? Is it 0? Does it have a fraction part?",
+       "kind": "choice",
+       "options": [
+        "N, W and Z",
+        "W and Z only",
+        "Z only"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 320.86,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 337.66,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 348.35,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 353.71,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 361.57,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 365.61,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 373.7,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 380.35,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 387.15,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 395.38,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 399.66,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 404.02,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Which sets does −2 belong to?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The answer is Z only.",
+      "It is negative, so it is not a counting number, and it is not 0.",
+      "But it has no fraction part, so it is an integer.",
+      "Now spot the mistake.",
+      "A student says that 0 is a natural number.",
+      "True or false?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "“0 is a natural number.” True or false?",
+       "hint": "Where does counting start?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 410.27,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 410.42,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 413.08,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 417.24,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 422.5,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "“0 is a natural number.” True or false?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "Natural numbers start at 1.",
+      "But 0 is a whole number,",
+      "and 0 is an integer.",
+      "Now an exam question.",
+      "From −4, 0, 3, two and a half, 17 and −1, write the natural numbers, the whole numbers and the integers."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "(a) the natural numbers",
+       "context": "From −4, 0, 3, 2½, 17, −1: make three lists",
+       "hint": "Natural numbers start at 1. Whole numbers also have 0. Integers also have the negatives, but no fractions.",
+       "kind": "text",
+       "a": "^(?=.*3)(?=.*17)[^\\d\\-−–½]*\\+?(?:3|17)(?:[^\\d\\-−–½]+\\+?(?:3|17)){1}[^\\d\\-−–½]*$",
+       "eg": "3, 17",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "(b) the whole numbers",
+       "context": "From −4, 0, 3, 2½, 17, −1: make three lists",
+       "hint": "Natural numbers start at 1. Whole numbers also have 0. Integers also have the negatives, but no fractions.",
+       "kind": "text",
+       "a": "^(?=.*0)(?=.*3)(?=.*17)[^\\d\\-−–½]*\\+?(?:0|3|17)(?:[^\\d\\-−–½]+\\+?(?:0|3|17)){2}[^\\d\\-−–½]*$",
+       "eg": "0, 3, 17",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-3",
+       "prompt": "(c) the integers",
+       "context": "From −4, 0, 3, 2½, 17, −1: make three lists",
+       "hint": "Natural numbers start at 1. Whole numbers also have 0. Integers also have the negatives, but no fractions.",
+       "kind": "text",
+       "a": "^(?=.*4)(?=.*[-−–]\\s*1)(?=.*0)(?=.*3)(?=.*17)[^\\d\\-−–½]*(?:[-−–]\\s*[41]|\\+?(?:0|3|17))(?:[^\\d\\-−–½]+(?:[-−–]\\s*[41]|\\+?(?:0|3|17))){4}[^\\d\\-−–½]*$",
+       "eg": "−4, −1, 0, 3, 17",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 431.94,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 432.09,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 437.74,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 441.12,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 443.55,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "From −4, 0, 3, 2½, 17, −1: make three lists"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The natural numbers are 3 and 17.",
+      "The whole numbers are 0, 3 and 17.",
+      "The integers are −4, −1, 0, 3 and 17.",
+      "Two and a half has a fraction part, so it is in none of them.",
+      "Now we Elaborate.",
+      "For each number, name the smallest set that it belongs to.",
+      "That is the innermost circle that holds it.",
+      "Choose the smallest set for 7, 0, −4, 100 and −1."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "7",
+       "context": "What is the smallest set for each card?",
+       "hint": "Try N first. If it does not fit, try W, then Z.",
+       "kind": "choice",
+       "options": [
+        "N",
+        "W",
+        "Z"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "0",
+       "context": "What is the smallest set for each card?",
+       "hint": "Try N first. If it does not fit, try W, then Z.",
+       "kind": "choice",
+       "options": [
+        "N",
+        "W",
+        "Z"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-3",
+       "prompt": "−4",
+       "context": "What is the smallest set for each card?",
+       "hint": "Try N first. If it does not fit, try W, then Z.",
+       "kind": "choice",
+       "options": [
+        "N",
+        "W",
+        "Z"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-4",
+       "prompt": "100",
+       "context": "What is the smallest set for each card?",
+       "hint": "Try N first. If it does not fit, try W, then Z.",
+       "kind": "choice",
+       "options": [
+        "N",
+        "W",
+        "Z"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-5",
+       "prompt": "−1",
+       "context": "What is the smallest set for each card?",
+       "hint": "Try N first. If it does not fit, try W, then Z.",
+       "kind": "choice",
+       "options": [
+        "N",
+        "W",
+        "Z"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 456.1,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 456.25,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 460.58,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 464.38,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 474.05,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "What is the smallest set for each card?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "For 7, it is N.",
+      "For 0, it is W.",
+      "For −4, it is Z.",
+      "For 100, it is N.",
+      "And for −1, it is Z.",
+      "Now the Switcher.",
+      "Look at the number line.",
+      "Is 2.5 an integer?",
+      "Prove it, then answer."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Is 2.5 an integer?",
+       "hint": "Find the integers just before and just after 2.5.",
+       "kind": "choice",
+       "options": [
+        "Yes",
+        "No"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "How do you know?",
+       "hint": "Find the integers just before and just after 2.5.",
+       "kind": "write",
+       "model": "An integer has no fraction or decimal part. 2.5 lies between the integers 2 and 3.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 492.15,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 492.3,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 494.53,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 497.85,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 500.79,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 503.46,
+         "src": "shots/s17_5.webp",
+         "n": 17
+        },
+        {
+         "t": 507.59,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Is 2.5 an integer?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "The integers next to it are 2 and 3.",
+      "So 2.5 is not an integer.",
+      "It has a decimal part, and it sits between them.",
+      "Now watch a lesson from Khan Academy.",
+      "The teacher sorts one third, 7 and −15.",
+      "Listen for how he writes 7 as a fraction, and which sets each number belongs to.",
+      "Your turn.",
+      "Watch the video, then answer the questions below it."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "One third is",
+       "context": "Video: what are 1/3, 7 and −15?",
+       "hint": "Watch again from where the teacher starts sorting the numbers, at about 2 minutes 40 seconds.",
+       "kind": "choice",
+       "options": [
+        "a whole number",
+        "an integer",
+        "rational, but not an integer"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "To show that 7 is rational, the teacher writes it as",
+       "hint": "Watch again from where the teacher starts sorting the numbers, at about 2 minutes 40 seconds.",
+       "kind": "choice",
+       "options": [
+        "7 + 0",
+        "7 over 1",
+        "7 × 7"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "The number −15 is",
+       "context": "Video: what are 1/3, 7 and −15?",
+       "hint": "Watch again from where the teacher starts sorting the numbers, at about 2 minutes 40 seconds.",
+       "kind": "choice",
+       "options": [
+        "an integer, but not a whole number",
+        "a whole number and an integer",
+        "a natural number"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-4",
+       "prompt": "A number that cannot be written as a fraction of two integers is called",
+       "hint": "Watch again from where the teacher starts sorting the numbers, at about 2 minutes 40 seconds.",
+       "kind": "text",
+       "a": "^\\s*(an?\\s+)?ir{1,2}ational(\\s+numbers?)?\\s*\\.?\\s*$",
+       "eg": "an irrational number",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 517.24,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 517.39,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 520.82,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        }
+       ],
+       "of": 23
+      },
+      {
+       "kind": "video",
+       "id": "Ksu1lo312BM",
+       "start": 0,
+       "end": 316,
+       "title": "Khan Academy: Number sets",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: what are 1/3, 7 and −15?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "One third is rational, but not natural, whole or an integer.",
+      "He writes 7 as 7 over 1.",
+      "The number −15 is an integer and rational, but not natural or whole.",
+      "Numbers that cannot be written as a fraction of two integers are called irrational.",
+      "Now the Ultimate Assessment Question.",
+      "Work alone, and show every step.",
+      "The codes show what a good answer needs.",
+      "A tick means all correct.",
+      "S means a missed step.",
+      "Z means zero is in the wrong place.",
+      "N means a negative number is in the wrong set.",
+      "R means we teach it again.",
+      "Which of −4, 0, 7, 15 and −1 belong to all three sets?",
+      "Explain why the others do not."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Which of −4, 0, 7, 15, −1 are in all three sets?",
+       "kind": "text",
+       "a": "^[^\\d\\-−–]*(7[^\\d\\-−–]+15|15[^\\d\\-−–]+7)[^\\d\\-−–]*$",
+       "eg": "7 and 15",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Why are the others not in all three?",
+       "kind": "write",
+       "model": "0 is a whole number and an integer, but not a natural number. −4 and −1 are only integers, because natural and whole numbers are never negative.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 550.55,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 574.77,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 584.94,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 587.6,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 590.55,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 594.36,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 597.99,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "The big question (UAQ): all three sets"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Check your answer.",
+      "The numbers 7 and 15 are in all three sets.",
+      "0 is whole and an integer, but not natural.",
+      "The numbers −4 and −1 are only integers,",
+      "because natural and whole numbers are never negative.",
+      "Which code do you give your own answer?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missed",
+        "Z zero misplaced",
+        "N negative in the wrong set",
+        "R teach me again"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 610.09,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 610.14,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 611.87,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 621.58,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 627.93,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it now.",
+      "Here are five practice questions.",
+      "Write your answers in your book.",
+      "Do questions one and two."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "1. The whole numbers less than 4",
+       "hint": "Less than 4 does not include 4. Between −3 and 2 does not include −3 or 2.",
+       "kind": "text",
+       "a": "^(?=.*0)(?=.*1)(?=.*2)(?=.*3)[^\\d\\-−–]*\\+?[0-3](?:[^\\d\\-−–]+\\+?[0-3]){3}[^\\d\\-−–]*$",
+       "eg": "0, 1, 2, 3",
+       "mode": "check"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "2. The integers between −3 and 2",
+       "hint": "Less than 4 does not include 4. Between −3 and 2 does not include −3 or 2.",
+       "kind": "text",
+       "a": "^(?=.*[-−–]\\s*2)(?=.*[-−–]\\s*1)(?=.*0)(?=.*(?:^|[^\\-−–\\s])\\s*\\+?1)[^\\d\\-−–]*(?:[-−–]\\s*[12]|\\+?[01])(?:[^\\d\\-−–]+(?:[-−–]\\s*[12]|\\+?[01])){3}[^\\d\\-−–]*$",
+       "eg": "−2, −1, 0, 1",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 636.07,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 639.61,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Practice 1 and 2: list the numbers"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "0, 1, 2 and 3.",
+      "Two: −2, −1, 0 and 1.",
+      "The end numbers, −3 and 2, are not between.",
+      "Now do question three."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "14 is in",
+       "context": "Practice 3: classify 14, −14 and 0",
+       "hint": "Check each number: is it a counting number, is it 0, or is it negative?",
+       "kind": "choice",
+       "options": [
+        "N, W and Z",
+        "N only",
+        "Z only"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "−14 is in",
+       "context": "Practice 3: classify 14, −14 and 0",
+       "hint": "Check each number: is it a counting number, is it 0, or is it negative?",
+       "kind": "choice",
+       "options": [
+        "W and Z",
+        "Z only",
+        "N, W and Z"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "0 is in",
+       "context": "Practice 3: classify 14, −14 and 0",
+       "hint": "Check each number: is it a counting number, is it 0, or is it negative?",
+       "kind": "choice",
+       "options": [
+        "N, W and Z",
+        "Z only",
+        "W and Z"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.8,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Practice 3: classify 14, −14 and 0"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "The number 14 is in all three sets, −14 is only in Z, and 0 is in W and Z.",
+      "In question four, 3 and 21 go in the middle, 0 in the second circle, and −7 and −1 in the big circle.",
+      "Now question five.",
+      "Write both as integers, then find the distance from the bottom of the borehole to the top of the tower."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "The bottom of the borehole, as an integer",
+       "hint": "Go from the bottom up to the ground, then from the ground up to the top.",
+       "kind": "text",
+       "a": "^\\s*[-−–]\\s*45\\s*(m|metres?|meters?)?\\s*\\.?\\s*$",
+       "eg": "−45",
+       "mode": "check"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "The top of the tower, as an integer",
+       "hint": "Go from the bottom up to the ground, then from the ground up to the top.",
+       "kind": "text",
+       "a": "^\\s*\\+?\\s*12\\s*(m|metres?|meters?)?\\s*\\.?\\s*$",
+       "eg": "+12",
+       "mode": "check"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "The distance from the bottom to the top, in metres",
+       "hint": "Go from the bottom up to the ground, then from the ground up to the top.",
+       "kind": "text",
+       "a": "^\\s*\\+?\\s*57\\s*(m|metres?|meters?)?\\s*\\.?\\s*$",
+       "eg": "57 m, because 45 + 12 = 57",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 666.66,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Practice 5: the borehole and the water tower"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "The bottom of the borehole is at −45 metres, and the top of the tower is at +12 metres.",
+      "Up to the ground is 45 metres, then 12 more.",
+      "45 + 12 = 57 metres.",
+      "Now your exit ticket.",
+      "Do not look back at your notes.",
+      "One: write the first five natural numbers.",
+      "Two: which whole number is not a natural number?",
+      "Three: classify −6, 0 and 9.",
+      "Four: give a real-life situation for −5.",
+      "Five:",
+      "Neema says that 0 is a natural number because it is a number.",
+      "Is she right?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "1. Write the first five natural numbers",
+       "kind": "text",
+       "a": "^\\D*1\\D+2\\D+3\\D+4\\D+5\\D*$",
+       "eg": "1, 2, 3, 4, 5",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "2. Which whole number is not a natural number?",
+       "kind": "text",
+       "a": "^\\s*(0|zero)\\s*\\.?\\s*$",
+       "eg": "0",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-3",
+       "prompt": "3. Classify −6, 0 and 9",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "−6: W and Z; 0: N, W and Z; 9: N only",
+        "−6: Z only; 0: N, W and Z; 9: N, W and Z",
+        "−6: Z only; 0: W and Z; 9: N, W and Z"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-4",
+       "prompt": "4. Give a real-life situation for −5",
+       "kind": "write",
+       "model": "For example: 5 degrees below zero, owing 5 shillings, or 5 m below sea level.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s18-C16-5",
+       "prompt": "5. Neema: “0 is a natural number because it is a number.” Is she right?",
+       "kind": "choice",
+       "options": [
+        "Yes, every number is a natural number",
+        "No, natural numbers are counting numbers starting from 1",
+        "No, because 0 is not a number"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 698.83,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 715.98,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "1, 2, 3, 4 and 5.",
+      "Two:",
+      "0.",
+      "Three: −6 is an integer only, 0 is whole and an integer, and 9 is in all three sets.",
+      "Four: for example, 5 degrees below zero.",
+      "Five: no.",
+      "Natural numbers start from 1.",
+      "With four or five marks, you are ready.",
+      "With fewer, go over the Explain part again.",
+      "For homework, read Concept of numbers on page 7.",
+      "Then, as in Activity 2.1, write five numbers you see at home, and name their sets.",
+      "Are all numbers the same kind of number?",
+      "Say why."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s19-C17-1",
+       "prompt": "My answer",
+       "context": "Are all numbers the same kind of number?",
+       "kind": "write",
+       "model": "No. Natural numbers are inside the whole numbers, which are inside the integers. Some numbers, such as 2.5, are in none of these three sets.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 748.72,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 781.71,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Are all numbers the same kind of number?"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "No.",
+      "The set N sits inside W, and W sits inside Z.",
+      "Some numbers, such as 2.5, are in none of these three sets.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 799.83,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 799.98,
+         "src": "shots/s23_1.webp",
+         "n": 23
+        }
+       ],
+       "of": 23
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "📖 Textbook: Form One Mathematics, pages 22–23 (number 29 online)",
+   "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/29/",
+   "outlet": "fliphtml5.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Benjamin Mkapa Stadium",
+   "url": "https://commons.wikimedia.org/wiki/File:Yemi_Alade_performing_for_50,000_fans_in_Benjamin_Mkapa_National_Stadium,_Dar-es-Salaam,_Tanzania.png",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Pictures of number lines",
+   "url": "https://commons.wikimedia.org/wiki/Category:Number_lines",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Math is Fun: whole numbers and integers",
+   "url": "https://www.mathsisfun.com/whole-numbers.html",
+   "outlet": "mathsisfun.com",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

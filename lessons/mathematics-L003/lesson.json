@@ -1,0 +1,1574 @@
+{
+ "format": 1,
+ "code": "mathematics-L003",
+ "legacyId": "Mathematics L003",
+ "title": "Mathematics in other subjects",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 2,
+ "minutes": 12,
+ "lang": "en",
+ "about": "Speed, map scale, profit and averages.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Speed, map scale, profit and averages. About 12 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Maths book (or its online copy). Keep notes from another subject nearby. You need the internet for a 4-minute video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 748.62
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Today we find Mathematics inside your other subjects.",
+      "You will need your exercise book, a pencil and your textbook.",
+      "When the video stops, it is your turn.",
+      "We have five steps.",
+      "Our big question is this: why do other subjects need Mathematics?",
+      "By the end, you will work out a speed, a real distance on a map and a profit, always with the unit.",
+      "You will also look for Mathematics in your notes from another subject.",
+      "Listen to a weather report from Dodoma.",
+      "On Monday there were 12 millimetres of rain.",
+      "On Tuesday there was none.",
+      "On Wednesday there were 8 millimetres.",
+      "Which school subject is this weather report part of?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "The subject is",
+       "context": "Which subject is the weather report part of?",
+       "hint": "Which subject studies the weather and the land?",
+       "kind": "choice",
+       "options": [
+        "History",
+        "Geography",
+        "Music"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 20.35,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 27.69,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 39.56,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which subject is the weather report part of?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "It is Geography.",
+      "Monday had 12 millimetres.",
+      "Tuesday had 0.",
+      "Wednesday had 8.",
+      "What is the total rainfall for the three days, in millimetres?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Total rainfall in millimetres",
+       "hint": "Add the rain from all three days.",
+       "kind": "text",
+       "a": "^\\s*(?:20|twenty)\\s*(?:mm|millimet(?:re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "20 mm, because 12 + 0 + 8 = 20",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 56.35,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 56.5,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 60.89,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 63.44,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Total rainfall for the three days"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "12 + 0 + 8 = 20 millimetres.",
+      "So here, Mathematics helps Geography to add rainfall.",
+      "Now we Explore.",
+      "Here are five tasks, from five subjects.",
+      "For each one, think about which skill you need.",
+      "Do the five tasks in your book.",
+      "Find the real road, the speed, the profit, the mean number of leaves and the area of the seed bed.",
+      "Then type each answer."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Geography: length of the real road, in km",
+       "hint": "Speed is distance ÷ time. The mean is the total ÷ the number of values. Area is length × width.",
+       "kind": "text",
+       "a": "^\\s*(?:20|twenty)\\s*(?:km|kms|kilomet(?:re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "20 km (4 × 5)",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Physics: speed, in km/h",
+       "context": "Five tasks from five subjects",
+       "hint": "Speed is distance ÷ time. The mean is the total ÷ the number of values. Area is length × width.",
+       "kind": "text",
+       "a": "^\\s*(?:20|twenty)\\s*(?:km\\s*/\\s*h(?:r|our)?|kmh|km\\s*ph|kph|kilomet(?:re|er)s?\\s+(?:per|an)\\s+hour)?\\s*\\.?\\s*$",
+       "eg": "20 km/h (30 ÷ 1.5)",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Business: profit, in shillings",
+       "hint": "Speed is distance ÷ time. The mean is the total ÷ the number of values. Area is length × width.",
+       "kind": "text",
+       "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:2[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "TZS 2,000 (12,000 − 10,000)",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Biology: mean number of leaves",
+       "hint": "Speed is distance ÷ time. The mean is the total ÷ the number of values. Area is length × width.",
+       "kind": "text",
+       "a": "^\\s*(?:8|eight)\\s*(?:leaves)?\\s*\\.?\\s*$",
+       "eg": "8 leaves (24 ÷ 3)",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-5",
+       "prompt": "Agriculture: area of the seed bed, in square metres",
+       "hint": "Speed is distance ÷ time. The mean is the total ÷ the number of values. Area is length × width.",
+       "kind": "text",
+       "a": "^\\s*(?:4[.,]5)\\s*(?:m2|m²|square met(?:re|er)s?|sq\\.? ?m)?\\s*\\.?\\s*$",
+       "eg": "4.5 m² (3 × 1.5)",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 71.44,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 71.59,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 83.8,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Five tasks from five subjects"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "Geography: each centimetre stands for 5 kilometres, so 4 × 5 = 20 kilometres.",
+      "Physics: speed = 30 ÷ 1.5 = 20 kilometres per hour.",
+      "Business: the profit is 12,000 − 10,000 = 2,000 shillings.",
+      "Biology:",
+      "6 + 8 + 10 = 24, and 24 ÷ 3 = 8 leaves.",
+      "Agriculture: the area is 3 × 1.5 = 4.5 square metres.",
+      "Under the video there are links to a photo of tea fields in Njombe, and a page about Mathematics."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 106.92,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 107.07,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 113.79,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 120.41,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 125.88,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 136.79,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 144.52,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 151.86,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Your textbook shows that many subjects use Mathematics.",
+      "Physics uses it.",
+      "So does Geography.",
+      "So does Business Studies.",
+      "And Biology.",
+      "Today we learn three tools that many subjects share.",
+      "Agriculture uses it too.",
+      "So does ICT, which means computers and communication.",
+      "History uses it.",
+      "And so does Music.",
+      "Now read how your textbook connects Mathematics with other subjects.",
+      "Open pages 3 and 4 of your Form One book, or use the link on your screen.",
+      "Look for a computer colour code, a business that loses money, the age of fossils, and the length of an average sentence.",
+      "Your turn.",
+      "Read, then answer the questions on your screen."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "In web pages, the colour code #000000 stands for",
+       "hint": "Look under ICT on page 3, and under Business Studies, History and Literature on page 4.",
+       "kind": "choice",
+       "options": [
+        "white",
+        "black",
+        "green"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "If the buying price is higher than the selling price, the business makes a",
+       "hint": "Look under ICT on page 3, and under Business Studies, History and Literature on page 4.",
+       "kind": "text",
+       "a": "^\\s*(?:a\\s+)?loss(?:es)?\\s*\\.?\\s*$",
+       "eg": "loss",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "To find the ages of fossils, History can use",
+       "hint": "Look under ICT on page 3, and under Business Studies, History and Literature on page 4.",
+       "kind": "choice",
+       "options": [
+        "carbon-14",
+        "a map scale",
+        "a thermometer"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-4",
+       "prompt": "The book calls a sentence of how many words average?",
+       "hint": "Look under ICT on page 3, and under Business Studies, History and Literature on page 4.",
+       "kind": "text",
+       "a": "^\\s*(?:20|twenty)\\s*(?:words?)?\\s*\\.?\\s*$",
+       "eg": "20 words",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 152.19,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 159.67,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 161.77,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 163.94,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 166.14,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 172.57,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 175.01,
+         "src": "shots/s8_6.webp",
+         "n": 8
+        },
+        {
+         "t": 178.86,
+         "src": "shots/s8_7.webp",
+         "n": 8
+        },
+        {
+         "t": 180.85,
+         "src": "shots/s8_8.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Mathematics for Secondary Schools, Form One (Tanzania Institute of Education)",
+       "where": "Open your textbook at pages 3–4. Read them, then answer below. The online book opens at its cover; its numbers are 7 higher than the printed pages, so page 3 is number 10 there.",
+       "look": "Read about Mathematics and other subjects, from Biology to Literature.",
+       "at": 100000000,
+       "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/10/"
+      }
+     ],
+     "title": "Textbook: what do pages 3 and 4 say?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "In web pages, the colour code hash, then six zeros, means black.",
+      "A business makes a loss when the buying price is higher than the selling price.",
+      "History can use carbon fourteen to find the ages of fossils.",
+      "And the book says that 20 words make an average sentence.",
+      "Key point one is formulae.",
+      "In Physics, speed = distance ÷ time.",
+      "A bus travels 120 kilometres.",
+      "It takes 3 hours, so we divide 120 by 3.",
+      "The speed is 40 kilometres per hour.",
+      "Always say the units aloud.",
+      "Key point two is scale.",
+      "In Geography, a map may have a scale of 1 centimetre to 5 kilometres.",
+      "A road on this map is 4 centimetres long.",
+      "Each centimetre stands for 5 kilometres.",
+      "So we multiply by 5.",
+      "The real road is 4 × 5 = 20 kilometres long.",
+      "Key point three is money and averages.",
+      "A trader buys something for 10,000 shillings and sells it for 12,000.",
+      "In Business Studies, we subtract the cost from the selling price.",
+      "The profit is 2,000 shillings.",
+      "Profit = selling price − cost price.",
+      "In Biology, three plants have 6, 8 and 10 leaves.",
+      "The mean is 24 ÷ 3 = 8 leaves.",
+      "The mean is the total divided by the number of values.",
+      "Now watch a video from TED-Ed, which shows Mathematics inside Biology.",
+      "It asks why bees build their honeycomb in a special shape.",
+      "Listen for what the cells are made of, how much honey it takes to make it, and what goes wrong with circles.",
+      "Your turn.",
+      "Watch the video on your screen, then answer the questions below it."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "What do bees make their cells from? (one word)",
+       "hint": "Watch again from where the bees talk about wax.",
+       "kind": "text",
+       "a": "^\\s*(?:bees?\\s*)?(?:from\\s+)?(?:bees)?wax\\s*\\.?\\s*$",
+       "eg": "wax",
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "How many ounces of honey must a bee eat to make 1 ounce of it?",
+       "hint": "Watch again from where the bees talk about wax.",
+       "kind": "text",
+       "a": "^\\s*(?:8|eight)\\s*(?:ounces?|oz)?\\s*\\.?\\s*$",
+       "eg": "8 ounces",
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-3",
+       "prompt": "What was wrong with circle-shaped cells?",
+       "hint": "Watch again from where the bees talk about wax.",
+       "kind": "choice",
+       "options": [
+        "They were too small",
+        "They left gaps between the cells",
+        "They used too little wax"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-4",
+       "prompt": "To decide, the bees compared the areas of the",
+       "hint": "Watch again from where the bees talk about wax.",
+       "kind": "choice",
+       "options": [
+        "triangle, square and hexagon",
+        "circle, pentagon and star",
+        "square, rectangle and circle"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 211.12,
+         "src": "shots/s8_8.webp",
+         "n": 8
+        },
+        {
+         "t": 231.9,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 239.29,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 243.37,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 247.5,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 253.86,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 262.12,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 269.56,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 272.46,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 277.99,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 286.76,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 292.12,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 298.9,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 308.13,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "video",
+       "id": "QEzlsjAqADA",
+       "start": 6,
+       "end": 222,
+       "title": "TED-Ed: Why do honeybees love hexagons?",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: why do bees use this shape?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The cells are made of wax.",
+      "A bee must eat 8 ounces of honey to make 1 ounce of wax, so it must not waste it.",
+      "Circles leave wasted gaps between the cells.",
+      "The bees compared the areas of the triangle, the square and the hexagon, and the hexagon gave the most space.",
+      "So Mathematics helps us to understand Biology.",
+      "Here are four steps for using Mathematics in another subject.",
+      "One: find the subject question.",
+      "Two: choose the Maths skill.",
+      "Three: calculate, and keep the units.",
+      "Four: answer in the words of that subject.",
+      "Your teacher may mark with codes: a tick, S for a missing step, U for missing units, and R to learn it again.",
+      "Check yourself.",
+      "A road is 7 centimetres long on a map with a scale of 1 centimetre to 5 kilometres.",
+      "What is the real distance, in kilometres?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Real distance, in km (1 cm : 5 km)",
+       "hint": "Each centimetre on the map stands for 5 kilometres.",
+       "kind": "text",
+       "a": "^\\s*(?:35|thirty[- ]five)\\s*(?:km|kms|kilomet(?:re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "35 km",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 336.03,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 361.87,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 366.74,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 369.85,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 372.75,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 377.36,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 381.26,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 392.09,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The real distance for 7 cm"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The map length is 7 centimetres, and the real distance is 35 kilometres.",
+      "We multiply by 5.",
+      "7 × 5 = 35 kilometres.",
+      "Now spot the mistake.",
+      "Someone says: a road 6 centimetres long on that map is 6 kilometres long.",
+      "Is this true or false?",
+      "And how long is the road really?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "True or false?",
+       "hint": "The scale is 1 cm : 5 km. Multiply the map length by the scale.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "The real length of the road, in km",
+       "hint": "The scale is 1 cm : 5 km. Multiply the map length by the scale.",
+       "kind": "text",
+       "a": "^\\s*(?:30|thirty)\\s*(?:km|kms|kilomet(?:re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "30 km (6 × 5)",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 404.61,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 404.76,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 411.04,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 413.6,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 417.69,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "“A 6 cm road on this map is 6 km long.”"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The road is 6 × 5 = 30 kilometres.",
+      "We must multiply by the scale.",
+      "So the real road is 30 kilometres.",
+      "Here is an exam question.",
+      "A bus covers 180 kilometres in 3 hours.",
+      "Find its average speed.",
+      "Type the speed as a number, then choose its unit."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "Average speed (number)",
+       "context": "A bus covers 180 km in 3 hours",
+       "hint": "Speed = distance ÷ time.",
+       "kind": "text",
+       "a": "^\\s*(?:60|sixty)\\s*\\s*\\.?\\s*$",
+       "eg": "60",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "The unit",
+       "context": "A bus covers 180 km in 3 hours",
+       "hint": "Speed = distance ÷ time.",
+       "kind": "choice",
+       "options": [
+        "km",
+        "km/h",
+        "hours"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 432.21,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 432.36,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 439.54,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 442.22,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 446.62,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A bus covers 180 km in 3 hours"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Speed = distance ÷ time, so 180 ÷ 3 = 60.",
+      "We divide the distance by 3 hours.",
+      "The speed is 60 kilometres per hour.",
+      "Now we Elaborate.",
+      "In round one, name the subject that uses each skill.",
+      "Choose a subject for each skill on your screen."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "A graph of rainfall",
+       "context": "Round 1: name the subject",
+       "hint": "Think: weather, chemicals, dates and beats.",
+       "kind": "choice",
+       "options": [
+        "Chemistry",
+        "Geography",
+        "History",
+        "Music"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "The mass ratio of chemicals",
+       "context": "Round 1: name the subject",
+       "hint": "Think: weather, chemicals, dates and beats.",
+       "kind": "choice",
+       "options": [
+        "Chemistry",
+        "Geography",
+        "History",
+        "Music"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-3",
+       "prompt": "A timeline of dates",
+       "context": "Round 1: name the subject",
+       "hint": "Think: weather, chemicals, dates and beats.",
+       "kind": "choice",
+       "options": [
+        "Chemistry",
+        "Geography",
+        "History",
+        "Music"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-4",
+       "prompt": "Counting beats",
+       "context": "Round 1: name the subject",
+       "hint": "Think: weather, chemicals, dates and beats.",
+       "kind": "choice",
+       "options": [
+        "Chemistry",
+        "Geography",
+        "History",
+        "Music"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 460.83,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 460.98,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 469.28,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 472.56,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 475.95,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Round 1: name the subject"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "A graph of rainfall belongs to Geography.",
+      "The mass ratio of chemicals belongs to Chemistry.",
+      "A timeline of dates belongs to History.",
+      "And counting beats belongs to Music.",
+      "Round two asks: does History use Mathematics?",
+      "Think of some evidence.",
+      "Look at two dates.",
+      "The first is 1961.",
+      "The second is 1964.",
+      "How many years are there from 1961 to 1964?",
+      "And does History use Mathematics?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "How many years are there from 1961 to 1964?",
+       "hint": "Subtract the first year from the second.",
+       "kind": "text",
+       "a": "^\\s*(?:3|three)\\s*(?:years?)?\\s*\\.?\\s*$",
+       "eg": "3 years",
+       "mode": "check"
+      },
+      {
+       "id": "s11-C10-2",
+       "prompt": "Does History use Mathematics?",
+       "hint": "Subtract the first year from the second.",
+       "kind": "choice",
+       "options": [
+        "No, History has only stories",
+        "Yes: for dates, counts and timelines"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 487.17,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 487.32,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 491.15,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 494.56,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 497.77,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 501.61,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 508.18,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 514.08,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Does History use Mathematics?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "1964 − 1961 = 3 years.",
+      "So yes:",
+      "History uses Mathematics for the years between events, for population counts and for timelines.",
+      "Now the Ultimate Assessment Question.",
+      "Show every step in your book.",
+      "These codes show what a good answer needs.",
+      "Tick: all correct.",
+      "S: a step is missed.",
+      "U: units are missing.",
+      "R: ask your teacher.",
+      "How does Mathematics help you succeed in at least three other Form One subjects?",
+      "Give one example calculation, with its unit."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Name three other subjects. How does Mathematics help in each?",
+       "kind": "write",
+       "model": "For example, Physics: speed = distance ÷ time. Geography: map scales and graphs of rainfall. Biology and Chemistry: percentages, measuring and recording data.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "One example calculation, with its unit",
+       "kind": "write",
+       "model": "For example, 100 m in 20 s gives a speed of 5 m/s.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 528.26,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 528.41,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 543.49,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 553.84,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 556.11,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 558.86,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 561.13,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): three subjects"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Let's compare.",
+      "Physics uses formulae, such as speed = distance ÷ time.",
+      "Geography uses map scales and graphs of rainfall.",
+      "Biology and Chemistry use percentages, measuring and recording data.",
+      "For example, take 100 metres in 20 seconds.",
+      "The speed is 5 metres per second.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missed",
+        "U units missing",
+        "R ask for help"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 575.44,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 575.49,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 577.25,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 587.49,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 597.85,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it now.",
+      "Here are five practice questions.",
+      "Write your answers in your book.",
+      "Do questions one, two and three."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "1. The skill in “find the mean mass of 5 maize cobs”",
+       "hint": "Speed is distance ÷ time. On this map each centimetre is 2 km.",
+       "kind": "choice",
+       "options": [
+        "finding an average (the mean)",
+        "using a map scale",
+        "finding a profit"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "2. Speed for 200 km in 4 hours, in km/h",
+       "hint": "Speed is distance ÷ time. On this map each centimetre is 2 km.",
+       "kind": "text",
+       "a": "^\\s*(?:50|fifty)\\s*(?:km\\s*/\\s*h(?:r|our)?|kmh|km\\s*ph|kph|kilomet(?:re|er)s?\\s+(?:per|an)\\s+hour)?\\s*\\.?\\s*$",
+       "eg": "50 km/h",
+       "mode": "check"
+      },
+      {
+       "id": "s14-C13-3",
+       "prompt": "3. Real length for 6.5 cm at 1 cm : 2 km, in km",
+       "hint": "Speed is distance ÷ time. On this map each centimetre is 2 km.",
+       "kind": "text",
+       "a": "^\\s*(?:13|thirteen)\\s*(?:km|kms|kilomet(?:re|er)s?)?\\s*\\.?\\s*$",
+       "eg": "13 km",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 606.47,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 610.18,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Practice 1 to 3"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Question one is about averages: we find the mean.",
+      "Question two:",
+      "200 ÷ 4 = 50 kilometres per hour.",
+      "Question three:",
+      "6.5 × 2 = 13 kilometres.",
+      "Now do questions four and five."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "4. Profit, in shillings",
+       "context": "Practice 4 and 5: profit and maize",
+       "hint": "Profit is selling price − cost. For 5, first find how many plants there are.",
+       "kind": "text",
+       "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:2[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "TZS 2,000",
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "4. Profit as a percentage of the cost",
+       "hint": "Profit is selling price − cost. For 5, first find how many plants there are.",
+       "kind": "text",
+       "a": "^\\s*(?:25|twenty[- ]five)\\s*(?:%|percent|per cent)?\\s*\\.?\\s*$",
+       "eg": "25%, because 2,000 out of 8,000 is one quarter",
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "5. How many cobs?",
+       "hint": "Profit is selling price − cost. For 5, first find how many plants there are.",
+       "kind": "text",
+       "a": "^\\s*(?:200|two hundred)\\s*(?:cobs?)?\\s*\\.?\\s*$",
+       "eg": "200 cobs (4 × 25 × 2)",
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-4",
+       "prompt": "5. The subject and skill",
+       "context": "Practice 4 and 5: profit and maize",
+       "hint": "Profit is selling price − cost. For 5, first find how many plants there are.",
+       "kind": "choice",
+       "options": [
+        "Music, with counting beats",
+        "Agriculture, with multiplication",
+        "History, with timelines"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 621.23,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Practice 4 and 5: profit and maize"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Question four: the profit is 10,000 − 8,000 = 2,000 shillings.",
+      "That is one quarter of the cost, or 25%.",
+      "Question five:",
+      "4 rows of 25 plants make 100 plants.",
+      "With 2 cobs each, that is 200 cobs.",
+      "It is Agriculture, using multiplication.",
+      "Now your exit ticket.",
+      "Do not look back at your Mathematics notes.",
+      "Answer all five questions on your screen.",
+      "For question five, you may open your notes from another subject."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "1. List three subjects that use Mathematics.",
+       "kind": "text",
+       "a": "(geog|phys|chem|biol|agri|busi|comm|hist|music|ict|comput|liter|sport|civic|book)[\\s\\S]*?(?!\\1)(geog|phys|chem|biol|agri|busi|comm|hist|music|ict|comput|liter|sport|civic|book)[\\s\\S]*?(?!\\1|\\2)(geog|phys|chem|biol|agri|busi|comm|hist|music|ict|comput|liter|sport|civic|book)",
+       "eg": "any three, for example Physics, Geography and Business Studies",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-2",
+       "prompt": "2. A map shows 1 cm : 5 km. Which skill do you use?",
+       "kind": "choice",
+       "options": [
+        "finding the mean",
+        "multiplying with a scale",
+        "finding a profit"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-3",
+       "prompt": "3. Speed of a cyclist: 30 km in 2 hours (number)",
+       "kind": "text",
+       "a": "^\\s*(?:15|fifteen)\\s*\\s*\\.?\\s*$",
+       "eg": "15",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-4",
+       "prompt": "3. The unit of this speed",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "km",
+        "km/h",
+        "hours"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-5",
+       "prompt": "4. Which example of percentages is from Business Studies?",
+       "kind": "choice",
+       "options": [
+        "A road on a map is 4 cm long",
+        "A bus travels 120 km in 3 hours",
+        "A shop adds 20% profit to a cost of TZS 10,000"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C15-6",
+       "prompt": "5. Another subject: two pieces of evidence that it uses Mathematics (with page or topic)",
+       "kind": "write",
+       "model": "Two real examples, each with its page or topic, such as Geography, page 15: map scale (multiplication).",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 642.33,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 669.35,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "One: any three of Geography, Physics, Chemistry, Biology, Agriculture, Business Studies, History, Music, ICT, Literature and sports.",
+      "Two: using a scale, by multiplying.",
+      "Three:",
+      "30 ÷ 2 = 15 kilometres per hour.",
+      "Four: for example, a shop adds 20% profit to a cost of 10,000 shillings, and sells for 12,000.",
+      "Five: two real examples, each with its page or topic.",
+      "For homework, do Activity 1.2 on page 5 of your textbook.",
+      "Find Mathematics in three subjects that the chapter does not discuss.",
+      "Also finish any practice questions you missed.",
+      "Last of all, our big question.",
+      "Why do other subjects need Mathematics?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "My answer",
+       "context": "Why do other subjects need Mathematics?",
+       "kind": "write",
+       "model": "Mathematics is the tool every subject shares: it helps to measure, calculate and compare, and every answer needs its unit.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 682.07,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 717.14,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why do other subjects need Mathematics?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Mathematics is the tool every subject shares, and every answer needs its unit.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 738.82,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 738.97,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "📖 Textbook: Form One Mathematics, pages 3 and 4 (number 10 online)",
+   "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/10/",
+   "outlet": "fliphtml5.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: a practical lesson at Jangwani Secondary School",
+   "url": "https://commons.wikimedia.org/wiki/File:Practical_session_at_Jangwani_Secondary_School_in_Tanzania.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: tea plantations in Njombe",
+   "url": "https://commons.wikimedia.org/wiki/File:Tea_plantations_in_Luewa_District,_Njombe_Region,_Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Mathematics",
+   "url": "https://en.wikipedia.org/wiki/Mathematics",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

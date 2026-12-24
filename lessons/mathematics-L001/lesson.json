@@ -1,0 +1,1797 @@
+{
+ "format": 1,
+ "code": "mathematics-L001",
+ "legacyId": "Mathematics L001",
+ "title": "What is Mathematics?",
+ "subject": "Mathematics",
+ "term": 1,
+ "week": 1,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Patterns, relations and a language.",
+ "start": {
+  "kicker": "Form One Mathematics",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Patterns, relations and a language. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Maths book (or its online copy). You need the internet for a 5-minute video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 945.81
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Mathematics.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: what is Mathematics?",
+      "You will need your exercise book and a pencil.",
+      "You will also read a page of your textbook and watch a short video.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look, find rules, learn the key ideas, practise, and then take a short exit ticket.",
+      "By the end, you will be able to say what Mathematics is, and find the rule of a pattern.",
+      "You will also see that Mathematics is a language, written in symbols.",
+      "Picture a kanga, with its bright shapes.",
+      "Then picture a bus timetable.",
+      "What do they have in common?",
+      "Think for a moment.",
+      "What do a kanga and a bus timetable have in common?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What do a kanga and a bus timetable have in common?",
+       "hint": "Think about what happens again and again in each one.",
+       "kind": "choice",
+       "options": [
+        "Both are made of cloth",
+        "Both have a pattern",
+        "Both show prices"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 26.07,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 43.41,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 56.1,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What do a kanga and a bus timetable have in common?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "On the kanga, the same shape repeats along the cloth.",
+      "On the timetable, we see 6:00, 6:15, 6:30, 6:45, and so on.",
+      "Both have a pattern: something that repeats by a rule.",
+      "Mathematics helps us see patterns and relationships.",
+      "Look closely at the bus times.",
+      "The first bus leaves at 6:00.",
+      "The next one leaves at 6:15.",
+      "Then 6:30.",
+      "Then 6:45.",
+      "The gap is 15 minutes each time.",
+      "What time does the next bus leave, after 6:45?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Next time",
+       "context": "What time does the next bus leave, after 6:45?",
+       "hint": "Add 15 minutes to 6:45.",
+       "kind": "text",
+       "a": "^\\s*(0?7\\s*([:.h]?\\s*00)?\\s*(a\\.?\\s?m\\.?|o.?clock)?|seven(\\s*o.?clock)?)\\s*\\.?\\s*$",
+       "eg": "7:00, because 6:45 + 15 minutes = 7:00",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 74.24,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 74.39,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 78.77,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 84.89,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 93.57,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 96.3,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 99.53,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 104.52,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 106.98,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What time does the next bus leave, after 6:45?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "It leaves at 7:00, which is 15 minutes after 6:45.",
+      "When you know the rule, you can predict what comes next.",
+      "Now we Explore.",
+      "Here are three small tasks.",
+      "In each one, look for the rule.",
+      "Task one.",
+      "Bottle tops are in rows of 3, then 5, then 7.",
+      "How many go in the next two rows, and what is the rule?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Tops in the next two rows (two numbers)",
+       "hint": "Count how many more tops each row has than the row before it.",
+       "kind": "text",
+       "a": "^[^\\d]*9[^\\d]+11[^\\d]*$",
+       "eg": "9 and 11",
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "The rule",
+       "context": "Bottle tops: 3, 5, 7. What comes next, and what is the rule?",
+       "hint": "Count how many more tops each row has than the row before it.",
+       "kind": "choice",
+       "options": [
+        "add 2 each time",
+        "add 3 each time",
+        "multiply by 2"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 118.02,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 118.17,
+         "src": "shots/s5_5.webp",
+         "n": 5
+        },
+        {
+         "t": 127.66,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Bottle tops: 3, 5, 7. What comes next, and what is the rule?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Each row has 2 more tops than the row before.",
+      "So the rule is add 2, and the next rows have 9 and 11 tops.",
+      "Task two.",
+      "1 kilogram of rice costs 2,800 shillings, and 2 kilograms cost 5,600.",
+      "How much do 5 kilograms cost?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Price in shillings",
+       "context": "1 kg of rice costs 2,800 shillings. How much do 5 kg cost?",
+       "hint": "Every kilogram costs the same. You need 5 of them.",
+       "kind": "text",
+       "a": "^\\s*(tzs|tshs?|shs?)?\\s*\\.?\\s*14[\\s,.]?000\\s*(tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
+       "eg": "14,000 shillings, because 2,800 × 5 = 14,000",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 147.64,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 147.79,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "1 kg of rice costs 2,800 shillings. How much do 5 kg cost?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Multiply the price of 1 kilogram by the number of kilograms.",
+      "2,800 × 5 = 14,000 shillings.",
+      "Task three.",
+      "Look at the sign on the third line.",
+      "What does it mean?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "What does the sign < mean?",
+       "hint": "The open side of the sign faces the larger number.",
+       "kind": "choice",
+       "options": [
+        "is greater than",
+        "is equal to",
+        "is less than"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 171.44,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 171.59,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What does the sign < mean?"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "It means is less than.",
+      "For example, 3 is less than 8.",
+      "In all three tasks, the rule stays the same, but the numbers change.",
+      "Under the video there are links: a classroom in Tanzania, a page about Mathematics, and a talk by Eddie Woo.",
+      "Look for patterns in your own classroom too."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 189.86,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 190.01,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 202.18,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 215.35,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Mathematics is the science of numbers, quantity, shape, pattern and the relations between them.",
+      "It has five key words.",
+      "First, numbers, such as 3 or 400.",
+      "The word Mathematics comes from a Greek word, mathema, which means that which is learnt.",
+      "Second, quantity: how much there is, such as a bucket of water.",
+      "Third, shape, such as the triangle of a roof.",
+      "Fourth, pattern, something that follows a rule.",
+      "Fifth, relations: how things are linked, such as more than, or less than.",
+      "Pause the video now.",
+      "Write the definition, and underline the five key words.",
+      "Now read what your textbook says about the meaning of Mathematics.",
+      "Open page 1 of your Form One Mathematics book, or use the link on your screen.",
+      "Read the introduction, and the part called Meaning of Mathematics.",
+      "Look for what Mathematics grew from, and why it is called a language of science.",
+      "Your turn.",
+      "Read page 1, then answer the questions on your screen."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Numbers, measurements, shapes and equations are",
+       "hint": "Look again under Meaning of Mathematics, and at the Introduction.",
+       "kind": "choice",
+       "options": [
+        "all of Mathematics",
+        "a small part of Mathematics",
+        "not part of Mathematics"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "Mathematics grew from the practices of",
+       "hint": "Look again under Meaning of Mathematics, and at the Introduction.",
+       "kind": "choice",
+       "options": [
+        "buying, selling and saving",
+        "reading, writing and drawing",
+        "counting, measuring and describing shapes"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-3",
+       "prompt": "Name one device on the page that is made using Mathematics",
+       "hint": "Look again under Meaning of Mathematics, and at the Introduction.",
+       "kind": "text",
+       "a": "phone|computer|televi|\\btv|satellite",
+       "eg": "mobile phones, computers, television sets or satellites",
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-4",
+       "prompt": "Why is Mathematics called a language of science?",
+       "hint": "Look again under Meaning of Mathematics, and at the Introduction.",
+       "kind": "write",
+       "model": "Its reasoning helps us understand and predict nature.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 215.68,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 228.09,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 238.6,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 244.36,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 249.14,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 253.53,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Mathematics for Secondary Schools, Form One (Tanzania Institute of Education)",
+       "where": "Open your textbook at page 1. Read it, then answer below. The online book opens at its cover; its numbers are 7 higher than the printed pages, so page 1 is number 8 there.",
+       "look": "Read the Introduction and Meaning of Mathematics.",
+       "at": 100000000,
+       "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/8/"
+      }
+     ],
+     "title": "Textbook: what does page 1 say?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The book says that numbers, measurements, shapes and equations are only a small part of Mathematics.",
+      "Mathematics grew from counting, measuring, and describing the shapes of objects.",
+      "It is called a language of science, because its reasoning helps us understand and predict nature.",
+      "Key point one is the definition.",
+      "Shape and pattern are in it, so Mathematics is more than numbers.",
+      "A builder uses shape, and a tailor uses pattern.",
+      "Key point two: a pattern has a rule.",
+      "Watch how I find it.",
+      "I start with 5, and I look at the change:",
+      "9 − 5 = 4.",
+      "So I add 4 to get 9.",
+      "Next is 13.",
+      "I check again:",
+      "13 − 9 = 4.",
+      "The rule is add 4.",
+      "Then comes 17.",
+      "Now I can predict:",
+      "17 + 4 = 21.",
+      "Key point three:",
+      "Mathematics is a language.",
+      "Its symbols and letters stand for ideas, as words do.",
+      "The first line, 3x + 2 = 11, says: three times a number, plus two, is eleven.",
+      "Your turn.",
+      "How do we say the second line in words?",
+      "And in the third line, which letter is the larger number?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "n ÷ 2 = 7 says",
+       "context": "Say the symbols in words",
+       "hint": "Dividing by 2 gives a half. The open side of the sign faces the larger number.",
+       "kind": "choice",
+       "options": [
+        "two less than a number is 7",
+        "half of a number is 7",
+        "twice a number is 7"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "In a < b, the larger number is",
+       "hint": "Dividing by 2 gives a half. The open side of the sign faces the larger number.",
+       "kind": "choice",
+       "options": [
+        "a",
+        "b",
+        "neither: they are equal"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 297.2,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 318.94,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 322.09,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 331.63,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 337.67,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 344.73,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 347.74,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 358.04,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 360.78,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 367.07,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 376.42,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Say the symbols in words"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "The second line says: half of a number is 7.",
+      "The third line says that a is less than b.",
+      "The open side of the sign always faces the larger number.",
+      "Now you will watch part of a talk by Eddie Woo, a mathematics teacher in Australia.",
+      "He says that mathematics is a sense, like sight and touch.",
+      "Listen for three things: what this sense is for, what he compares a river delta with, and the name of the shapes he shows.",
+      "Your turn.",
+      "Watch the video on your screen, then answer the questions below it."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "He says mathematics is our sense for",
+       "hint": "Watch again from the river delta onwards.",
+       "kind": "choice",
+       "options": [
+        "big numbers and fast adding",
+        "patterns, relationships and logical connections",
+        "remembering formulas"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "He compares a river delta with",
+       "hint": "Watch again from the river delta onwards.",
+       "kind": "choice",
+       "options": [
+        "a road map",
+        "a mountain",
+        "a tree"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-3",
+       "prompt": "What do mathematicians call these shapes? (one word)",
+       "hint": "Watch again from the river delta onwards.",
+       "kind": "text",
+       "a": "fra[ck]t[aei]?l",
+       "eg": "fractals",
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-4",
+       "prompt": "Name one more place where you can see these shapes",
+       "hint": "Watch again from the river delta onwards.",
+       "kind": "text",
+       "a": "lightn|blood|vein|vessel|body|broccoli|fern|leaf|leaves|cloud",
+       "eg": "lightning, blood vessels, broccoli, fern leaves or clouds",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 392.5,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 392.65,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 396.86,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "video",
+       "id": "PXwStduNw14",
+       "start": 346,
+       "end": 645,
+       "title": "Eddie Woo: Mathematics is the sense you never knew you had",
+       "channel": "",
+       "look": "Watch this part, then answer the question below.",
+       "at": 100000000
+      }
+     ],
+     "title": "Video: what did Eddie Woo show you?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Eddie Woo says that mathematics is our sense for patterns, relationships and logical connections.",
+      "He compares a river delta with a tree.",
+      "Both branch in the same way.",
+      "Mathematicians call shapes like these fractals.",
+      "Look for them on your way home: in a tree, in a leaf, or in the clouds.",
+      "For any pattern, use these four steps.",
+      "One: look at the change.",
+      "Two: say the rule.",
+      "Three: use the rule to predict.",
+      "Four: check with the next term.",
+      "Your teacher may mark with codes.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means no rule, and K means a symbol misread.",
+      "Now check yourself with a new pattern:",
+      "2, 6, 18, 54.",
+      "Use the four steps.",
+      "What is the next term, and what is the rule?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Next term",
+       "context": "What is the next term of 2, 6, 18, 54?",
+       "hint": "The gap is not the same each time, so try multiplying.",
+       "kind": "text",
+       "a": "^\\s*162\\s*\\.?\\s*$",
+       "eg": "162",
+       "mode": "check"
+      },
+      {
+       "id": "s10-C9-2",
+       "prompt": "The rule",
+       "context": "What is the next term of 2, 6, 18, 54?",
+       "hint": "The gap is not the same each time, so try multiplying.",
+       "kind": "choice",
+       "options": [
+        "add 4 each time",
+        "add 36 each time",
+        "multiply by 3"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 431.31,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 454.55,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 458.72,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 462.8,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 465.3,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 468.49,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 471.52,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 484.37,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What is the next term of 2, 6, 18, 54?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "The next term is 162, and the rule is multiply by 3.",
+      "2 × 3 = 6.",
+      "6 × 3 = 18.",
+      "18 × 3 = 54.",
+      "And 54 × 3 = 162.",
+      "Now spot the mistake.",
+      "A student says: a pattern must always add the same number each time.",
+      "Is this true or false?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "“A pattern must always add the same number.” True or false?",
+       "hint": "Look back at 2, 6, 18, 54. Did it add the same number?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 497.01,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 497.16,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 502.9,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 505.84,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 509.23,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 513.02,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 517.13,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "“A pattern must always add the same number.” True or false?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Look at this pattern, which starts with 2.",
+      "2 × 2 = 4.",
+      "4 × 2 = 8.",
+      "8 × 2 = 16.",
+      "This one multiplies each time.",
+      "A pattern can add, subtract, multiply, or take turns.",
+      "Now an exam question.",
+      "Write your answer in your book.",
+      "Write the next two terms and the rule for 3, 6, 12, 24."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "The next two terms",
+       "context": "Write the next two terms and the rule: 3, 6, 12, 24",
+       "hint": "How do you get from 3 to 6, and then from 6 to 12?",
+       "kind": "text",
+       "a": "^[^\\d]*48[^\\d]+96[^\\d]*$",
+       "eg": "48 and 96",
+       "mode": "check"
+      },
+      {
+       "id": "s12-C11-2",
+       "prompt": "The rule",
+       "context": "Write the next two terms and the rule: 3, 6, 12, 24",
+       "hint": "How do you get from 3 to 6, and then from 6 to 12?",
+       "kind": "choice",
+       "options": [
+        "add 3 each time",
+        "multiply by 2",
+        "add 6 each time"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 527.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 527.8,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 533.1,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 535.98,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 539.72,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 551.54,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Write the next two terms and the rule: 3, 6, 12, 24"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "The answer is 48 and 96, because we multiply by 2 each time.",
+      "3 × 2 = 6.",
+      "6 × 2 = 12.",
+      "12 × 2 = 24.",
+      "24 × 2 = 48.",
+      "And 48 × 2 = 96.",
+      "In an exam, write the rule too.",
+      "Now we Elaborate.",
+      "It is time to practise reading symbols.",
+      "Choose the words for each line.",
+      "Then explain why Mathematics is a language, using two symbols."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "7 < 10",
+       "context": "Read the symbols in words",
+       "hint": "Read each line from left to right, one sign at a time.",
+       "kind": "choice",
+       "options": [
+        "ten is less than seven",
+        "seven is greater than ten",
+        "seven is less than ten"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "25%",
+       "context": "Read the symbols in words",
+       "hint": "Read each line from left to right, one sign at a time.",
+       "kind": "choice",
+       "options": [
+        "twenty-five per cent",
+        "twenty-five cents",
+        "two point five"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "4 × 5 = 20",
+       "context": "Read the symbols in words",
+       "hint": "Read each line from left to right, one sign at a time.",
+       "kind": "choice",
+       "options": [
+        "four plus five equals twenty",
+        "four times five equals twenty"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-4",
+       "prompt": "Why is Mathematics a language? Use two symbols.",
+       "hint": "Read each line from left to right, one sign at a time.",
+       "kind": "write",
+       "model": "Its symbols stand for ideas, like words in a language. For example, + means add, and < means is less than.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 561.94,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 562.09,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 568.82,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 571.71,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 575.63,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 579.6,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 583.68,
+         "src": "shots/s15_6.webp",
+         "n": 15
+        },
+        {
+         "t": 591.26,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Read the symbols in words"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Seven is less than ten.",
+      "The open side of the sign faces the ten.",
+      "Twenty-five per cent, which means 25 out of 100.",
+      "Four times five equals twenty.",
+      "Mathematics is a language because its symbols stand for ideas, just like words.",
+      "Next, the Switcher:",
+      "1, 1, 2, 3, 5, 8.",
+      "The gap keeps changing.",
+      "Is it still a pattern?",
+      "Think about it.",
+      "What number comes after 8?",
+      "And is this still a pattern?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "Next number",
+       "context": "1, 1, 2, 3, 5, 8: what comes next?",
+       "hint": "Look at the two numbers just before each new number.",
+       "kind": "text",
+       "a": "^\\s*(13|thirteen)\\s*\\.?\\s*$",
+       "eg": "13, because 5 + 8 = 13",
+       "mode": "check"
+      },
+      {
+       "id": "s14-C13-2",
+       "prompt": "Is it still a pattern?",
+       "hint": "Look at the two numbers just before each new number.",
+       "kind": "choice",
+       "options": [
+        "Yes, there is still a rule",
+        "No, because the gap changes"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 606.39,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 606.54,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 612.77,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 618.12,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 628.96,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "1, 1, 2, 3, 5, 8: what comes next?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Yes, it is.",
+      "We start with 1.",
+      "Then 1 again.",
+      "1 + 1 = 2.",
+      "1 + 2 = 3.",
+      "2 + 3 = 5.",
+      "Each term is the sum of the two before it.",
+      "3 + 5 = 8.",
+      "So next is 5 + 8 = 13.",
+      "A pattern needs a rule, not the same gap.",
+      "Now the most important question: the Ultimate Assessment Question.",
+      "Work alone, and show every step in your book.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "S means a step is missed.",
+      "R means the rule is not stated.",
+      "K means a symbol is misread.",
+      "A daladala leaves Mwenge every 15 minutes from 6:00 a.m.",
+      "What is the pattern, and how does Mathematics help a passenger?",
+      "Then, if you arrive at 6:20, how long do you wait?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "What is the pattern, and how does Mathematics help a passenger?",
+       "kind": "write",
+       "model": "The daladalas leave at 6:00, 6:15, 6:30, 6:45 and so on: add 15 minutes each time. Mathematics finds the pattern and uses it to predict and plan.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "You arrive at 6:20. How many minutes do you wait?",
+       "kind": "text",
+       "a": "^\\s*(10|ten)\\s*(min(ute)?s?)?\\s*\\.?\\s*$",
+       "eg": "10 minutes, for the 6:30 daladala",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.61,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 648.76,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 652.51,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 655.03,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 657.98,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 660.99,
+         "src": "shots/s17_5.webp",
+         "n": 17
+        },
+        {
+         "t": 668.52,
+         "src": "shots/s17_6.webp",
+         "n": 17
+        },
+        {
+         "t": 671.67,
+         "src": "shots/s17_7.webp",
+         "n": 17
+        },
+        {
+         "t": 679.61,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 691.52,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 694.25,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 697.1,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 700.01,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ): the daladala from Mwenge"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let's check your answer.",
+      "The daladalas leave at 6:00, 6:15, 6:30, and so on: add 15 minutes each time.",
+      "If you arrive at 6:20, you wait 10 minutes for the 6:30.",
+      "Start at 6:00 and add 15 to get 6:15.",
+      "Mathematics finds the pattern, then uses it to predict and plan.",
+      "Add 15 again to get 6:30.",
+      "And again to get 6:45.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S step missing",
+        "R rule not stated",
+        "K symbol misread"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 719.64,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 719.69,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 722.44,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 734.37,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 744.02,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 748.03,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Here are five practice questions.",
+      "Write your answers in your book.",
+      "Do questions one and two."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "1. 10, 20, 30, … (the next two terms)",
+       "hint": "In number 1, what is added each time? In number 2, think of each number as something times itself.",
+       "kind": "text",
+       "a": "^[^\\d]*40[^\\d]+50[^\\d]*$",
+       "eg": "40 and 50",
+       "mode": "check"
+      },
+      {
+       "id": "s17-C16-2",
+       "prompt": "2. 1, 4, 9, 16, … (the next term)",
+       "hint": "In number 1, what is added each time? In number 2, think of each number as something times itself.",
+       "kind": "text",
+       "a": "^\\s*25\\s*\\.?\\s*$",
+       "eg": "25",
+       "mode": "check"
+      },
+      {
+       "id": "s17-C16-3",
+       "prompt": "2. The rule",
+       "context": "Practice 1 and 2: continue the patterns",
+       "hint": "In number 1, what is added each time? In number 2, think of each number as something times itself.",
+       "kind": "choice",
+       "options": [
+        "add 7 each time",
+        "multiply by 4",
+        "square numbers"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 756.48,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 760.41,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Practice 1 and 2: continue the patterns"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "In question one, we add 10, so the terms are 40 and 50.",
+      "In question two, these are square numbers, so next is 5 × 5 = 25.",
+      "Now do questions three and four."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s18-C17-1",
+       "prompt": "3. In symbols: seven more than a number is fifteen",
+       "hint": "“Seven more than a number” means a number add 7. The open side of the sign faces the larger side.",
+       "kind": "text",
+       "a": "^\\s*(([a-z]\\s*\\+\\s*(7|seven)|(7|seven)\\s*\\+\\s*[a-z])\\s*=\\s*(15|fifteen)|(15|fifteen)\\s*=\\s*([a-z]\\s*\\+\\s*(7|seven)|(7|seven)\\s*\\+\\s*[a-z]))\\s*\\.?\\s*$",
+       "eg": "n + 7 = 15",
+       "mode": "check"
+      },
+      {
+       "id": "s18-C17-2",
+       "prompt": "4. In words: 2x − 3 > 5",
+       "context": "Practice 3 and 4: words and symbols",
+       "hint": "“Seven more than a number” means a number add 7. The open side of the sign faces the larger side.",
+       "kind": "choice",
+       "options": [
+        "Twice a number minus three is less than five",
+        "Twice a number minus three is greater than five",
+        "Three minus twice a number is greater than five"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 769.53,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Practice 3 and 4: words and symbols"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Question three is n + 7 = 15, and any letter is fine.",
+      "Question four says: twice a number, minus three, is greater than five.",
+      "The open side faces left, so the left side is greater.",
+      "Now question five.",
+      "Neema arrives at 7:10 a.m.",
+      "When is the next daladala, and how long does she wait?"
+     ],
+     "cp": "C18",
+     "questions": [
+      {
+       "id": "s19-C18-1",
+       "prompt": "When does the next daladala leave?",
+       "hint": "List the times from 7:00, adding 15 minutes each time.",
+       "kind": "text",
+       "a": "^\\s*(0?7\\s*[:.h]?\\s*15\\s*(a\\.?\\s?m\\.?)?|(a\\s+)?quarter\\s+past\\s+(7|seven))\\s*\\.?\\s*$",
+       "eg": "7:15 a.m.",
+       "mode": "check"
+      },
+      {
+       "id": "s19-C18-2",
+       "prompt": "How many minutes does she wait?",
+       "hint": "List the times from 7:00, adding 15 minutes each time.",
+       "kind": "text",
+       "a": "^\\s*(5|five)\\s*(min(ute)?s?)?\\s*\\.?\\s*$",
+       "eg": "5 minutes",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 784.33,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Practice 5: Neema arrives at 7:10. How long does she wait?"
+    },
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "The daladalas leave at 7:00, then 7:15.",
+      "So Neema, who arrives at 7:10, waits 5 minutes.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: define Mathematics in one sentence.",
+      "Two: continue 3, 7, 11, 15, and state the rule.",
+      "Three: write the two statements in words.",
+      "Four: write in symbols, a number doubled is twenty.",
+      "Five:",
+      "Amina says, Mathematics is only about numbers.",
+      "Do you agree?",
+      "Give two pieces of evidence."
+     ],
+     "cp": "C19",
+     "questions": [
+      {
+       "id": "s20-C19-1",
+       "prompt": "1. Define Mathematics in one sentence.",
+       "kind": "write",
+       "model": "Mathematics is the science of numbers, quantity, shape, pattern and the relations between them.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s20-C19-2",
+       "prompt": "2. Continue 3, 7, 11, 15, … (the next two terms)",
+       "kind": "text",
+       "a": "^[^\\d]*19[^\\d]+23[^\\d]*$",
+       "eg": "19 and 23",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s20-C19-3",
+       "prompt": "2. The rule",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "multiply by 4",
+        "add 4 each time",
+        "add 3 each time"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s20-C19-4",
+       "prompt": "3. In words: 5 + 4 = 9 and 12 > 8",
+       "kind": "choice",
+       "options": [
+        "five plus four equals nine; twelve is less than eight",
+        "five times four equals nine; twelve is greater than eight",
+        "five plus four equals nine; twelve is greater than eight"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s20-C19-5",
+       "prompt": "4. In symbols: a number doubled is twenty",
+       "kind": "text",
+       "a": "^\\s*((2\\s*[×x*·.]?\\s*[a-z]|[a-z]\\s*[×x*·]\\s*2|([a-z])\\s*\\+\\s*\\3)\\s*=\\s*(20|twenty)|(20|twenty)\\s*=\\s*(2\\s*[×x*·.]?\\s*[a-z]|[a-z]\\s*[×x*·]\\s*2|([a-z])\\s*\\+\\s*\\7))\\s*\\.?\\s*$",
+       "eg": "2n = 20 (any letter)",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s20-C19-6",
+       "prompt": "5. “Mathematics is only about numbers.” Agree or disagree? Give two pieces of evidence.",
+       "kind": "write",
+       "model": "Disagree. It also studies shapes (such as a triangle on a roof), patterns (such as 3, 7, 11, 15) and relations (such as more than and less than).",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 810.18,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 820.18,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s21",
+     "type": "ask",
+     "narration": [
+      "One:",
+      "Mathematics is the science of numbers, quantity, shape, pattern and the relations between them.",
+      "Two:",
+      "19 and 23, and the rule is add 4.",
+      "Three: five plus four equals nine, and twelve is greater than eight.",
+      "Four:",
+      "2n = 20.",
+      "Five: you should disagree.",
+      "Mathematics also studies shape, pattern and relations.",
+      "Question two has two marks, and questions three and four have one each.",
+      "With four marks, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, do Activity 1.1, on page 2 of your textbook.",
+      "Find three places at home where Mathematics is used, and write the pattern or calculation for each.",
+      "Also finish any practice questions you missed.",
+      "Last of all, answer our big question.",
+      "What is Mathematics, and where do we see it?"
+     ],
+     "cp": "C20",
+     "questions": [
+      {
+       "id": "s21-C20-1",
+       "prompt": "My answer",
+       "context": "What is Mathematics, and where do we see it?",
+       "kind": "write",
+       "model": "Mathematics helps us see patterns and relationships, and symbols are its language. We see it in a kanga, a timetable, the market and the classroom.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 856.62,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 907.73,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What is Mathematics, and where do we see it?"
+    },
+    {
+     "id": "s22",
+     "type": "talk",
+     "narration": [
+      "Mathematics helps us see patterns and relationships, and symbols are its language.",
+      "We see it in a kanga, a timetable and a market.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 932.52,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 932.67,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "📖 Textbook: Form One Mathematics, page 1 (number 8 online)",
+   "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/8/",
+   "outlet": "fliphtml5.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "▶ TED talk: Eddie Woo on seeing patterns",
+   "url": "https://www.ted.com/talks/eddie_woo_mathematics_is_the_sense_you_never_knew_you_had",
+   "outlet": "ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: a classroom in Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/File:Students_in_classroom_Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Mathematics",
+   "url": "https://en.wikipedia.org/wiki/Mathematics",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

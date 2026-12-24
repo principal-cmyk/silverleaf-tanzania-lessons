@@ -1,0 +1,1460 @@
+{
+ "format": 1,
+ "code": "biology-L002",
+ "legacyId": "Biology L002",
+ "title": "Basic biological terminologies",
+ "subject": "Biology",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "Five key words: organism, cell, species, habitat and environment.",
+ "start": {
+  "kicker": "Form One Biology",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Five key words: organism, cell, species, habitat and environment. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Biology Student’s Book. You need the internet to open the links under the video.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 881.33
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Biology.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: which words do biologists use to describe living things?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read a section of your book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a fish, match five new words, read your book, and practise with a goat and a mango tree.",
+      "Keep one question in mind.",
+      "Which words do biologists use to describe living things?",
+      "By the end, you will know five key words: organism, cell, species, habitat and environment.",
+      "You will give an example of each one, and say whether two organisms are the same species.",
+      "At the end, you will write four sentences about a tilapia caught at Musoma.",
+      "Look at this fish.",
+      "It is a Nile tilapia, a farmed fish in East Africa.",
+      "Think for a moment.",
+      "Where in Tanzania could this tilapia live?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Where in Tanzania could this tilapia live?",
+       "hint": "Think about the place where this kind of living thing finds food and shelter in Tanzania.",
+       "kind": "text",
+       "a": "lake|river|pond|water|dam|stream|swamp|sea|ocean|victoria|tanganyika|nyasa",
+       "eg": "In lakes and rivers, such as Lake Victoria, and in fish ponds.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.26,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 48.79,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 68.16,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Where could this tilapia live?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "A tilapia lives in water.",
+      "In Tanzania, that means lakes and rivers, such as Lake Victoria, and also fish ponds on farms.",
+      "Now think about the world around this fish, and about the fish itself.",
+      "Think for a moment.",
+      "What else lives there with the tilapia?",
+      "And what is its body made of?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One other living thing that lives with a tilapia",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s02-C2-2",
+       "prompt": "What is the body of a tilapia made of?",
+       "kind": "write",
+       "model": "Any sensible answer. In biology, its body is made of tiny cells.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 85.27,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 85.42,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 95.01,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "What lives with it? What is it made of?"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "Other fish, water plants and birds share the water with a tilapia.",
+      "And its body is made of tiny parts called cells.",
+      "Here is a sentence frame for today:",
+      "A blank is the blank where a tilapia lives.",
+      "For example:",
+      "A lake is the habitat where a tilapia lives.",
+      "Say the frame aloud, twice."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 113.34,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 122.83,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 141.4,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Here are five words that biologists use: organism, cell, species, habitat and environment.",
+      "Each word has a meaning, and you will match them.",
+      "If you are stuck, use the hint on the slide.",
+      "Think for a moment.",
+      "Match each word to its meaning."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Organism",
+       "context": "Match each word to its meaning",
+       "hint": "For each one, ask: is it a thing, a place, or everything around it?",
+       "kind": "choice",
+       "options": [
+        "the natural place where an organism lives",
+        "any individual living thing",
+        "the basic unit of structure and function of living things"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "Cell",
+       "context": "Match each word to its meaning",
+       "hint": "For each one, ask: is it a thing, a place, or everything around it?",
+       "kind": "choice",
+       "options": [
+        "any individual living thing",
+        "all the living and non-living surroundings of an organism",
+        "the basic unit of structure and function of living things"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "Species",
+       "context": "Match each word to its meaning",
+       "hint": "For each one, ask: is it a thing, a place, or everything around it?",
+       "kind": "choice",
+       "options": [
+        "organisms that look alike and can interbreed to give fertile young",
+        "the natural place where an organism lives",
+        "any individual living thing"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-4",
+       "prompt": "Habitat",
+       "context": "Match each word to its meaning",
+       "hint": "For each one, ask: is it a thing, a place, or everything around it?",
+       "kind": "choice",
+       "options": [
+        "organisms that look alike and can interbreed to give fertile young",
+        "all the living and non-living surroundings of an organism",
+        "the natural place where an organism lives"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-5",
+       "prompt": "Environment",
+       "context": "Match each word to its meaning",
+       "hint": "For each one, ask: is it a thing, a place, or everything around it?",
+       "kind": "choice",
+       "options": [
+        "the natural place where an organism lives",
+        "all the living and non-living surroundings of an organism",
+        "the basic unit of structure and function of living things"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 141.73,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Match each word to its meaning"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "An organism is any individual living thing.",
+      "A goat is an organism.",
+      "A cell is the basic unit of structure and function of living things.",
+      "A cheek cell is an example.",
+      "A species is a group of organisms that look alike and can interbreed.",
+      "That means they breed together, and their young can have young too.",
+      "Maize is one species.",
+      "A habitat is the natural place where an organism lives.",
+      "A pond is the habitat of a frog.",
+      "The environment is all the living and non-living surroundings of an organism.",
+      "It includes water, air, soil and other organisms.",
+      "Here are two resources, with links under the video.",
+      "First, a short TED-Ed video called Making sense of how life fits together.",
+      "If you have the internet, watch the first minute and a half.",
+      "Second, a page about tilapia and fish farming, if you want to learn more.",
+      "Now read this short passage about tilapia, slowly, and think about the three questions below it.",
+      "Read the passage, then answer the three questions."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "1. Name one lake where tilapia live",
+       "hint": "Read the passage again, slowly. What does it say about the food of tilapia?",
+       "kind": "write",
+       "model": "Lake Victoria or Lake Tanganyika.",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "2. What do tilapia eat?",
+       "hint": "Read the passage again, slowly. What does it say about the food of tilapia?",
+       "kind": "choice",
+       "options": [
+        "Smaller fish and insects",
+        "Plants that grow in the water, and tiny algae",
+        "Birds and the fishermen"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "3. Name two parts of a tilapia’s environment",
+       "hint": "Read the passage again, slowly. What does it say about the food of tilapia?",
+       "kind": "write",
+       "model": "Any two of: water, temperature, oxygen, plants, other fish, birds or fishermen.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 168.6,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 168.75,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 174.89,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 182.27,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 194.95,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 202.67,
+         "src": "shots/s5_5.webp",
+         "n": 5
+        },
+        {
+         "t": 211.99,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 232.8,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Reading check: tilapia"
+    },
+    {
+     "id": "s06",
+     "type": "talk",
+     "narration": [
+      "One: tilapia live in Lake Victoria and Lake Tanganyika, so either lake is correct.",
+      "Two: tilapia eat water plants and tiny algae.",
+      "Three: any two parts of the environment, such as water, temperature, oxygen, plants, other fish, birds or fishermen.",
+      "Notice that its environment has living parts and non-living parts."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 246.01,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 246.16,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 253.25,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 258.01,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 272.78,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Here are the five words again, with their names in Kiswahili.",
+      "Organism, Kiumbe.",
+      "Cell, Seli.",
+      "Species, Spishi.",
+      "Habitat, Makazi.",
+      "Environment, Mazingira.",
+      "Say each word twice.",
+      "Now open your Biology Student’s Book at page 1, the start of Chapter One.",
+      "Read the part called Basic concepts and terminologies in Biology.",
+      "It runs over pages 1 and 2.",
+      "Look for the kinds of living things, the signs of life, and how we can see cells.",
+      "Your turn.",
+      "Read pages 1 and 2 of your book, then answer the questions on your screen."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "Which of these is a micro-organism, according to page 1?",
+       "hint": "Look again at the paragraph about living things on page 1, and at the paragraph called Life on page 2.",
+       "kind": "choice",
+       "options": [
+        "A tree",
+        "A whale",
+        "Bacteria"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-2",
+       "prompt": "According to page 2, how can we see cells?",
+       "hint": "Look again at the paragraph about living things on page 1, and at the paragraph called Life on page 2.",
+       "kind": "choice",
+       "options": [
+        "With the naked eye",
+        "With a microscope",
+        "With a ruler"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C5-3",
+       "prompt": "Write two signs of life that page 2 lists",
+       "hint": "Look again at the paragraph about living things on page 1, and at the paragraph called Life on page 2.",
+       "kind": "write",
+       "model": "Any two signs of life from page 2, for example nutrition, movement or reproduction.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 272.96,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Biology Student’s Book Form One",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below.",
+       "look": "Chapter One, Introduction to Biology. Read the part called Basic concepts and terminologies in Biology. Look for the kinds of living things, the signs of life, and how we can see cells.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: pages 1 and 2"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The book names bacteria as micro-organisms.",
+      "They are living things that are too small to see with the naked eye.",
+      "Cells are also too small to see, so we use a microscope.",
+      "And living things show signs of life, such as feeding, moving and having young.",
+      "Now follow the chain, from the smallest to the biggest.",
+      "Start with the cell, the basic unit of living things.",
+      "Our example is a fish skin cell.",
+      "Many cells work together to make an organism, which is any individual living thing.",
+      "Here it is one tilapia.",
+      "A mango tree and a goat are organisms too.",
+      "Even a bacterium is an organism, and it is only one cell.",
+      "Organisms that look alike and can breed together make a species.",
+      "Our tilapia belongs to the species Oreochromis niloticus.",
+      "A species lives in a habitat.",
+      "For this tilapia, the habitat is the shallow water of Lake Victoria.",
+      "And around the habitat is the environment: everything around the tilapia, living and non-living.",
+      "Here it is water, temperature, oxygen, plants, other fish and fishermen.",
+      "Now species.",
+      "Organisms of one species look alike, and they breed together to give young that can also have young.",
+      "We say that these young are fertile.",
+      "A horse and a donkey can mate, and their young is a mule.",
+      "But a mule cannot have young of its own.",
+      "So the horse and the donkey are different species.",
+      "Now think about two goats, one in Dodoma and one in Arusha.",
+      "Think for a moment.",
+      "Are a goat in Dodoma and a goat in Arusha the same species?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "A goat in Dodoma and a goat in Arusha are",
+       "hint": "Think about the horse and the donkey. What was different about their young?",
+       "kind": "choice",
+       "options": [
+        "No, different species",
+        "Yes, the same species"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C6-2",
+       "prompt": "Why?",
+       "hint": "Think about the horse and the donkey. What was different about their young?",
+       "kind": "choice",
+       "options": [
+        "They have the same colour",
+        "They live in the same town",
+        "They can breed, and their young can also breed"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 327.34,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 350.14,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 357.83,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 376.51,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 386.75,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 394.91,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 406.99,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 419.93,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 424.66,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Are the two goats one species?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Yes, they are the same species.",
+      "Goats can breed with other goats, and their kids can also breed.",
+      "Now two words that learners often mix up: habitat and environment.",
+      "One is a place.",
+      "The other is everything around it.",
+      "A habitat is the natural place where an organism lives.",
+      "The environment is all the living and non-living things around it.",
+      "A pond is the habitat of a frog.",
+      "Plants and other animals are the living things in its environment.",
+      "Shallow water is the habitat of a tilapia.",
+      "Water, light and temperature are non-living things in its environment.",
+      "Now check yourself with a statement about these two words.",
+      "Think about it.",
+      "Here is a statement.",
+      "A habitat and an environment mean exactly the same thing.",
+      "True or false?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "A habitat and an environment mean exactly the same thing",
+       "hint": "Think of a frog in a pond. The pond is the place. What else is around the frog?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 448.67,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 448.82,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 454.96,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 468.73,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 478.56,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 486.75,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 495.9,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The habitat is the place where the organism lives.",
+      "The environment is all the living and non-living things around it.",
+      "Here is an exam-style question, worth three marks.",
+      "Write your answers in your exercise book first.",
+      "Define three words: organism, species and habitat."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "(a) An organism is",
+       "context": "Three definitions",
+       "hint": "Look back at the meanings you matched earlier. Say each word in your own words first.",
+       "kind": "choice",
+       "options": [
+        "a group of living things",
+        "any individual living thing",
+        "the place where it lives"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "(b) A species is",
+       "context": "Three definitions",
+       "hint": "Look back at the meanings you matched earlier. Say each word in your own words first.",
+       "kind": "choice",
+       "options": [
+        "organisms that look alike and can interbreed to produce fertile offspring",
+        "any animal",
+        "all the organisms in one habitat"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-3",
+       "prompt": "(c) A habitat is",
+       "context": "Three definitions",
+       "hint": "Look back at the meanings you matched earlier. Say each word in your own words first.",
+       "kind": "choice",
+       "options": [
+        "all the surroundings of an organism",
+        "the basic unit of life",
+        "the natural place where an organism lives"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 514.38,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 514.53,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 523.97,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Three definitions"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "An organism is any individual living thing.",
+      "A species is a group of organisms that look alike and can interbreed to produce fertile offspring.",
+      "A habitat is the natural place where an organism lives.",
+      "Tick each one that you wrote correctly.",
+      "One more quick check, about the fish.",
+      "Think for a moment.",
+      "Which of these is a non-living part of a fish’s environment?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Which of these is a non-living part of a fish’s environment?",
+       "hint": "Living things grow and feed. Which of these does not?",
+       "kind": "choice",
+       "options": [
+        "Other fish",
+        "Water plants",
+        "Oxygen in the water",
+        "The fishermen"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 538.92,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 539.07,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 542.92,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 549.71,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 557.06,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "A non-living part of the environment"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Oxygen in the water is non-living.",
+      "Water, temperature, light and mud are non-living too.",
+      "Plants, other fish and fishermen are living.",
+      "Now we Elaborate.",
+      "Round one is about a goat on a farm in Dodoma.",
+      "In your exercise book, make a table with five rows, one for each word, and fill it in for the goat.",
+      "Think for a moment.",
+      "Choose the right answer for each row of the goat table.",
+      "Then write one living and one non-living part of its environment."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Organism",
+       "context": "Round one: a goat in Dodoma",
+       "hint": "Go from the whole organism, to its tiny parts, to its kind, to its place.",
+       "kind": "choice",
+       "options": [
+        "A skin cell",
+        "One goat",
+        "The farm"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Cell",
+       "context": "Round one: a goat in Dodoma",
+       "hint": "Go from the whole organism, to its tiny parts, to its kind, to its place.",
+       "kind": "choice",
+       "options": [
+        "A skin or blood cell",
+        "One goat",
+        "The farm grassland"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "Species",
+       "context": "Round one: a goat in Dodoma",
+       "hint": "Go from the whole organism, to its tiny parts, to its kind, to its place.",
+       "kind": "choice",
+       "options": [
+        "All goats and sheep",
+        "Farm grassland",
+        "The domestic goat (Capra hircus)"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-4",
+       "prompt": "Habitat",
+       "context": "Round one: a goat in Dodoma",
+       "hint": "Go from the whole organism, to its tiny parts, to its kind, to its place.",
+       "kind": "choice",
+       "options": [
+        "Grass, water, heat, other goats and the farmer",
+        "One goat",
+        "Farm grassland"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-5",
+       "prompt": "Environment: write one living and one non-living part",
+       "hint": "Go from the whole organism, to its tiny parts, to its kind, to its place.",
+       "kind": "write",
+       "model": "Living: grass, other goats or the farmer. Non-living: water or heat.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 570.31,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 570.46,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 581.13,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round one: a goat in Dodoma"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "The organism is one goat.",
+      "Its cell may be a skin cell or a blood cell.",
+      "Its species is the domestic goat, Capra hircus.",
+      "Its habitat is the farm grassland.",
+      "And its environment is the grass, water, heat, other goats and the farmer.",
+      "Round two is about a mango tree in Tanga.",
+      "In your exercise book, draw the chain from the cell to the environment, with one example under each word.",
+      "Think for a moment.",
+      "Choose the correct chain for the mango tree.",
+      "Then answer the two questions about its habitat and its environment."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Which chain is in the right order, from small to big?",
+       "hint": "Start with the smallest part, a cell, and end with everything around the organism.",
+       "kind": "choice",
+       "options": [
+        "one mango tree → leaf cell → farm or compound → Mangifera indica → soil, rain, sun, insects, people",
+        "leaf cell → one mango tree → Mangifera indica → farm or compound → soil, rain, sun, insects, people",
+        "Mangifera indica → one mango tree → leaf cell → soil, rain, sun, insects, people → farm or compound"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "The habitat of the mango tree is",
+       "hint": "Start with the smallest part, a cell, and end with everything around the organism.",
+       "kind": "choice",
+       "options": [
+        "soil, rain, sun, insects and people",
+        "a leaf cell",
+        "a farm or compound"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Write one living and one non-living part of its environment",
+       "hint": "Start with the smallest part, a cell, and end with everything around the organism.",
+       "kind": "write",
+       "model": "Living: insects or people. Non-living: soil, rain or sun.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 609.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 609.8,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 628.5,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round two: a mango tree in Tanga"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "The chain goes from small to big.",
+      "A leaf cell, one mango tree, the species Mangifera indica, a farm or compound, and then the environment: soil, rain, sun, insects and people.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "You have about five minutes.",
+      "You may use your notes and your Student’s Book.",
+      "Afterwards, you will mark your own answer with these codes.",
+      "A tick means that it is correct.",
+      "The code S means a step is missing.",
+      "The code R means ask your teacher to reteach you.",
+      "If you need help, use these four sentence starters.",
+      "One, the tilapia is an organism because, blank.",
+      "Two, it belongs to the species, blank, because Nile tilapia can, blank.",
+      "Three, its habitat is, blank.",
+      "Four, its environment includes, blank, blank and blank.",
+      "A fisherman at Musoma catches a tilapia in Lake Victoria.",
+      "Write four sentences about it, using the words organism, species, habitat and environment correctly.",
+      "Then explain the difference between its habitat and its environment."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Your four sentences about the tilapia, using organism, species, habitat and environment",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "The difference between its habitat and its environment, in your own words",
+       "kind": "write",
+       "model": "(a) The tilapia is an organism because it is one individual living fish. (b) It belongs to the species Oreochromis niloticus: Nile tilapia breed with other Nile tilapia to give young that can also breed. (c) Its habitat is the shallow water of Lake Victoria, the place where it lives. (d) Its environment is everything around it: water, temperature, oxygen, water plants, other fish and fishermen. Habitat is only the place; environment is all the surroundings.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 653.19,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 653.34,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 668.16,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 682.84,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 690.14,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 693.82,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 698.5,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question: the tilapia at Musoma"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Next you will see the model answer, so you can check your own.",
+      "Check your answer against the model answer.",
+      "Tick each part that you wrote.",
+      "Part one: the tilapia is an organism, because it is one individual living fish.",
+      "Part two: it belongs to the species Oreochromis niloticus, because Nile tilapia breed together to give young that can also breed.",
+      "Part three: its habitat is the shallow water of Lake Victoria.",
+      "Part four: its environment is everything around it.",
+      "The habitat is only the place, and the environment is all the surroundings.",
+      "If you missed a part, add it now, in a different colour.",
+      "How many of the four parts did you write?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "How many of the four parts did you write?",
+       "kind": "choice",
+       "options": [
+        "All four",
+        "Two or three",
+        "One, or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 744.89,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 748.36,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 754.35,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Well done for checking your own work.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look at your notes.",
+      "Answer all five questions on your own.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "1. What is an organism?",
+       "kind": "choice",
+       "options": [
+        "A group of living things that can breed together",
+        "Any individual living thing",
+        "The place where a living thing lives"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-2",
+       "prompt": "2. What is the basic unit of structure and function of living things?",
+       "kind": "choice",
+       "options": [
+        "The species",
+        "The habitat",
+        "The cell"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-3",
+       "prompt": "3. A frog lives in a swamp near Morogoro. Which answer is correct?",
+       "kind": "choice",
+       "options": [
+        "Habitat: the swamp. Non-living: water and mud",
+        "Habitat: the frog. Non-living: water and mud",
+        "Habitat: the swamp. Non-living: plants and insects"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-4",
+       "prompt": "4. Baraka keeps tilapia in a fish pond at school. Which pair is one living and one non-living part of the fish’s environment?",
+       "kind": "choice",
+       "options": [
+        "Oxygen and temperature",
+        "Water plants (living) and oxygen (non-living)",
+        "Water plants and other fish"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C14-5",
+       "prompt": "5. A farmer in Kilimanjaro crosses a cow with a zebu bull, and the calves later have their own calves. Explain what this shows about the parents’ species.",
+       "kind": "write",
+       "model": "They are the same species, because their offspring are fertile.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 794.46,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 797.59,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Question one: any individual living thing.",
+      "Question two: the cell.",
+      "Question three: the habitat is the swamp, and the non-living parts are any two of water, temperature, light or mud.",
+      "Question four: one living part, such as water plants or other fish, and one non-living part, such as water, oxygen or temperature.",
+      "Question five: they are the same species, because their offspring are fertile.",
+      "With four or five correct, you are ready for the next lesson.",
+      "With fewer, go over the Explain part again.",
+      "Well done.",
+      "For homework, open your Student’s Book at Chapter One, Task 1.1.",
+      "Write the meaning of each of the five words, and give one example of each from your home area.",
+      "Now go back to the guiding question.",
+      "Which words do biologists use to describe living things?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "My answer",
+       "context": "Which words describe living things?",
+       "kind": "write",
+       "model": "A cell, an organism, a species, a habitat and an environment.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 809.07,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 809.22,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 813.21,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 816.5,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 825.31,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 837.75,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        },
+        {
+         "t": 852.29,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which words describe living things?"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Cells make up an organism.",
+      "Organisms of one species live in a habitat, inside a larger environment.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 871.35,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 871.5,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ TED-Ed: Making sense of how life fits together",
+   "url": "https://ed.ted.com/lessons/making-sense-of-how-life-fits-together-bobbi-seleski",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Tilapia and fish farming (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Tilapia",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Nile tilapia (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Oreochromis-niloticus-Nairobi.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

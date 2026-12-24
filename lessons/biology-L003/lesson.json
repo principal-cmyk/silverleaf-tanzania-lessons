@@ -1,0 +1,1636 @@
+{
+ "format": 1,
+ "code": "biology-L003",
+ "legacyId": "Biology L003",
+ "title": "Branches of Biology (Table 1.1)",
+ "subject": "Biology",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "How biologists divide up the study of life: botany, zoology, microbiology and the other branches in Table 1.1.",
+ "start": {
+  "kicker": "Form One Biology",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How biologists divide up the study of life: botany, zoology, microbiology and the other branches in Table 1.1. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Biology Student’s Book.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 952.84
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Biology.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how do biologists divide up the study of life?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "You will also read two pages of your book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will look at a Tree of Life, match pictures to branches of Biology, and read two pages of your book.",
+      "Then you will practise, and take a short exit ticket.",
+      "Keep our big question in mind all lesson.",
+      "By the end, you will know that Biology has two main branches: botany, the study of plants, and zoology, the study of animals.",
+      "You will know about microbiology too, and about other branches such as ecology and genetics.",
+      "You will be able to name the branch a scientist works in, and say which two branches are needed to solve a problem near you.",
+      "At the end, a question about a farmer will check all of this.",
+      "Now we Engage.",
+      "Here is a very old drawing, called a Tree of Life.",
+      "A scientist named Ernst Haeckel drew it.",
+      "Each branch of the tree stands for a different group of living things.",
+      "Look at how many branches there are.",
+      "Think for a moment.",
+      "This is a Tree of Life drawing.",
+      "What does it tell you about the number of kinds of living things?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What does the drawing tell you?",
+       "hint": "Count the branches in the drawing, and think about what each branch shows.",
+       "kind": "choice",
+       "options": [
+        "There is only one kind",
+        "There are only a few kinds",
+        "There are very many kinds"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 27.38,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 48.97,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 78.54,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The Tree of Life: how many kinds?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The tree shows plants, animals, micro-organisms and fungi, and each group splits into many more.",
+      "There are very many kinds of living things.",
+      "In fact, there are millions of them!",
+      "That is far too many for one person to study.",
+      "So think about a way to solve this problem.",
+      "Think for a moment.",
+      "How could scientists share the work of studying so many living things?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Your idea",
+       "context": "How could scientists share the work?",
+       "kind": "write",
+       "model": "Some scientists study plants, some study animals, and some study germs (micro-organisms).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 106.06,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 106.21,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 120.36,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How could scientists share the work?"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "Some scientists study plants.",
+      "Some study animals.",
+      "And some study germs, which we call micro-organisms.",
+      "Here is a sentence frame for today: blank is the study of blank.",
+      "For example:",
+      "Botany is the study of plants."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 138.4,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 138.55,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 159.57,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "On the screen are eight pictures.",
+      "Each picture belongs to a branch of Biology.",
+      "Let us start with the first four.",
+      "The branches are botany, zoology, microbiology and entomology.",
+      "Look at each picture, and think about which branch it belongs to.",
+      "Think for a moment.",
+      "Match each of the first four pictures to its branch.",
+      "Start with the easy ones, then use what is left."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "A mango tree",
+       "context": "Match the first four pictures",
+       "hint": "Start with the easy ones, then use what is left. Ask what kind of living thing each picture shows, and whether you could see it without help.",
+       "kind": "choice",
+       "options": [
+        "zoology",
+        "botany",
+        "entomology",
+        "microbiology"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "A cow",
+       "context": "Match the first four pictures",
+       "hint": "Start with the easy ones, then use what is left. Ask what kind of living thing each picture shows, and whether you could see it without help.",
+       "kind": "choice",
+       "options": [
+        "microbiology",
+        "entomology",
+        "botany",
+        "zoology"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "Bacteria growing on agar",
+       "context": "Match the first four pictures",
+       "hint": "Start with the easy ones, then use what is left. Ask what kind of living thing each picture shows, and whether you could see it without help.",
+       "kind": "choice",
+       "options": [
+        "microbiology",
+        "zoology",
+        "entomology",
+        "botany"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-4",
+       "prompt": "A butterfly",
+       "context": "Match the first four pictures",
+       "hint": "Start with the easy ones, then use what is left. Ask what kind of living thing each picture shows, and whether you could see it without help.",
+       "kind": "choice",
+       "options": [
+        "botany",
+        "microbiology",
+        "entomology",
+        "zoology"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 159.75,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Match the first four pictures"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The mango tree is botany, the study of plants.",
+      "The cow is zoology, the study of animals.",
+      "The bacteria are growing on agar, a kind of jelly in a dish.",
+      "This is microbiology.",
+      "Micro means very small.",
+      "The butterfly is entomology, the study of insects.",
+      "Now for the next four.",
+      "Think for a moment.",
+      "Match each of the last four pictures to its branch: anatomy, ecology, genetics or mycology."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "A human skeleton",
+       "context": "Match the last four pictures",
+       "hint": "Start with the pictures you are sure of, then use what is left. If you see a family, ask what children get from their parents.",
+       "kind": "choice",
+       "options": [
+        "ecology",
+        "genetics",
+        "mycology",
+        "anatomy"
+       ],
+       "a": 3,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "A pond with frogs and plants",
+       "context": "Match the last four pictures",
+       "hint": "Start with the pictures you are sure of, then use what is left. If you see a family, ask what children get from their parents.",
+       "kind": "choice",
+       "options": [
+        "genetics",
+        "ecology",
+        "anatomy",
+        "mycology"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-3",
+       "prompt": "A family photo: the children look like their parents",
+       "hint": "Start with the pictures you are sure of, then use what is left. If you see a family, ask what children get from their parents.",
+       "kind": "choice",
+       "options": [
+        "genetics",
+        "mycology",
+        "ecology",
+        "anatomy"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-4",
+       "prompt": "A mushroom",
+       "context": "Match the last four pictures",
+       "hint": "Start with the pictures you are sure of, then use what is left. If you see a family, ask what children get from their parents.",
+       "kind": "choice",
+       "options": [
+        "anatomy",
+        "genetics",
+        "mycology",
+        "ecology"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 195.79,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 195.94,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 199.73,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 204.06,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 213.27,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Match the last four pictures"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The human skeleton is anatomy, the study of the structure of living things.",
+      "The pond with frogs and plants is ecology.",
+      "Ecology studies living things and their environment.",
+      "The family photo is genetics.",
+      "Children look like their parents because they inherit features from them.",
+      "The mushroom is mycology, the study of fungi.",
+      "Two of the pictures can be tricky.",
+      "Here are two clues that help.",
+      "First, the plate with the spots.",
+      "Think about what is growing on it.",
+      "Is it plants, animals, or something too small to see?",
+      "Think for a moment.",
+      "Those spots are bacteria.",
+      "Bacteria are micro-organisms, so the plate belongs to microbiology.",
+      "Second, the family photo.",
+      "What do children get from their parents?",
+      "Think for a moment.",
+      "Children get features from their parents.",
+      "We call this inheritance, and genetics is the study of it.",
+      "Here are two resources: a picture of bacteria on an agar plate, and a Wikipedia page about botany.",
+      "You will find both links under the video.",
+      "You do not need them now, but you can open them after the lesson if you want to know more.",
+      "Now read this short passage about botany.",
+      "Read it slowly, and then look at the three questions.",
+      "You have about two minutes.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read the passage again if you need to, then answer the three questions."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "What does botany study?",
+       "hint": "Look again at the passage on the screen. Each answer is in it.",
+       "kind": "choice",
+       "options": [
+        "Animals and how they live",
+        "Plants and how they live",
+        "Germs and how they spread"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Where do botanists work in Tanzania?",
+       "hint": "Look again at the passage on the screen. Each answer is in it.",
+       "kind": "choice",
+       "options": [
+        "Muhimbili Hospital, treating patients",
+        "Ruaha National Park, counting elephants",
+        "TARI, breeding better crops"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C5-3",
+       "prompt": "Which other branch is needed to study plant diseases?",
+       "hint": "Look again at the passage on the screen. Each answer is in it.",
+       "kind": "choice",
+       "options": [
+        "Microbiology, the study of micro-organisms",
+        "Zoology, the study of animals",
+        "Entomology, the study of insects"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 233.44,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 233.59,
+         "src": "shots/s5_5.webp",
+         "n": 5
+        },
+        {
+         "t": 240.43,
+         "src": "shots/s5_6.webp",
+         "n": 5
+        },
+        {
+         "t": 246.32,
+         "src": "shots/s5_7.webp",
+         "n": 5
+        },
+        {
+         "t": 254.13,
+         "src": "shots/s5_8.webp",
+         "n": 5
+        },
+        {
+         "t": 257.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 277.39,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 296.81,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 305.29,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 323.51,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Reading check: botany"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Botany is the study of plants: how they are built, how they grow, how they make food and how they reproduce.",
+      "Botanists work at TARI, where they breed better maize, beans and cassava.",
+      "They also work at the Tanzania Forestry Research Institute, where they study trees.",
+      "Some plant diseases are caused by germs, so botanists need microbiology too."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 344.95,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 345.1,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 351.57,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 363.79,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 370.47,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "First, read your Student’s Book.",
+      "Open Chapter 1 at page 2.",
+      "Find the paragraph about the branches of Biology.",
+      "Then turn to page 3, and find the table of other branches.",
+      "Read them slowly.",
+      "Look for branches that you have not met yet in this lesson.",
+      "You have about three minutes.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages 2 and 3, then answer the three questions on your screen."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "A person who studies microbes is called a",
+       "hint": "Look again at the end of the paragraph on page 2, and at the table on page 3.",
+       "kind": "choice",
+       "options": [
+        "Botanist",
+        "Zoologist",
+        "Microbiologist"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C6-2",
+       "prompt": "Which branch in the table studies cells?",
+       "hint": "Look again at the end of the paragraph on page 2, and at the table on page 3.",
+       "kind": "choice",
+       "options": [
+        "Cytology",
+        "Entomology",
+        "Mycology"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C6-3",
+       "prompt": "Choose a different branch from the table that you have not met yet. Write its name and what it studies, in your own words.",
+       "hint": "Look again at the end of the paragraph on page 2, and at the table on page 3.",
+       "kind": "write",
+       "model": "For example: taxonomy is about sorting living things into groups, and immunology is about how the body fights disease.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 370.65,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 19
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Biology Student’s Book Form One",
+       "where": "Open your textbook at pages 2–3. Read them, then answer below.",
+       "look": "Read the paragraph on page 2 about the branches of Biology, and the table of other branches at the top of page 3. Look for branches that you have not met yet in this lesson.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: pages 2 and 3"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "A person who studies microbes is called a microbiologist.",
+      "And in the table, cytology is the study of cells.",
+      "Your last answer is your own, because you chose the branch yourself.",
+      "Now let us look at the two main branches.",
+      "Your book names microbiology beside them, so we will meet that too.",
+      "Biology has two main branches.",
+      "Botany, or Botania in Kiswahili, is the study of plants.",
+      "Zoology, or Zoolojia, is the study of animals.",
+      "Then there is microbiology, or Mikrobiolojia.",
+      "It studies micro-organisms, such as bacteria, viruses, protoctists and microscopic fungi.",
+      "Every branch has careers in Tanzania.",
+      "TARI scientists research crops, and that is botany.",
+      "Veterinary officers care for animals, and that is zoology.",
+      "Hospital laboratory technicians test samples for germs, and that is microbiology.",
+      "And TAWIRI scientists study wildlife, and that is ecology.",
+      "Here are some of the other branches from Table 1.1.",
+      "On the left is the branch.",
+      "On the right is what it studies.",
+      "Ecology studies organisms and their environment.",
+      "Anatomy studies the structure of organisms.",
+      "Physiology studies the functions of body parts.",
+      "Genetics studies inheritance.",
+      "Entomology studies insects.",
+      "Mycology studies fungi.",
+      "And parasitology studies parasites: living things that feed on other living things.",
+      "Now a question about a small but dangerous insect.",
+      "Look at the table, and think for a moment.",
+      "Which branch of Biology would study the tsetse fly?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Which branch studies the tsetse fly?",
+       "hint": "Ask what is being studied, and what kind of thing it is. Then look at the table.",
+       "kind": "choice",
+       "options": [
+        "Genetics, the study of inheritance",
+        "Mycology, the study of fungi",
+        "Entomology, the study of insects"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 405.12,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 425.74,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 437.97,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 449.56,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 472.79,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 481.97,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 489.83,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 497.26,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 511.56,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Which branch studies the tsetse fly?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Entomology.",
+      "A tsetse fly is an insect, and entomology is the study of insects.",
+      "Now a statement to test.",
+      "Decide whether it is true or false.",
+      "Think for a moment.",
+      "Microbiology is the study of very small animals only.",
+      "True or false?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Microbiology is the study of very small animals only.",
+       "hint": "Think about everything that microbiology studies, and read each word of the sentence slowly.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 523.72,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 523.87,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 529.49,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Microbiology: true or false?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Microbiology studies all micro-organisms, including bacteria, viruses and microscopic fungi.",
+      "Many of these are not animals at all.",
+      "Now an exam question.",
+      "Write your answers in your exercise book first.",
+      "Then choose them on the screen.",
+      "Name three branches.",
+      "The branch that studies insects.",
+      "The branch that studies fungi.",
+      "And the branch that studies inheritance."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "The branch that studies insects",
+       "hint": "Look back at Table 1.1 in your book.",
+       "kind": "choice",
+       "options": [
+        "Mycology",
+        "Entomology",
+        "Ecology"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "The branch that studies fungi",
+       "hint": "Look back at Table 1.1 in your book.",
+       "kind": "choice",
+       "options": [
+        "Anatomy",
+        "Physiology",
+        "Mycology"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-3",
+       "prompt": "The branch that studies inheritance",
+       "hint": "Look back at Table 1.1 in your book.",
+       "kind": "choice",
+       "options": [
+        "Genetics",
+        "Zoology",
+        "Parasitology"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 548.87,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 549.02,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 561.27,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Name the branch: insects, fungi, inheritance"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "First, insects.",
+      "The branch is entomology.",
+      "Second, fungi.",
+      "The branch is mycology.",
+      "Third, inheritance.",
+      "The branch is genetics.",
+      "In an exam, spell each word correctly to earn the mark.",
+      "Here is one more check.",
+      "Think of a wildlife officer in Ruaha, counting elephants.",
+      "Think for a moment.",
+      "Which main branch does the officer study?",
+      "And which other branch also helps?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Which main branch does the officer study?",
+       "hint": "Ask what kind of living thing is studied, and what else about it the person must understand.",
+       "kind": "choice",
+       "options": [
+        "Zoology",
+        "Botany",
+        "Microbiology"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "Which other branch also helps?",
+       "hint": "Ask what kind of living thing is studied, and what else about it the person must understand.",
+       "kind": "choice",
+       "options": [
+        "Mycology",
+        "Anatomy",
+        "Ecology"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 580.09,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 580.24,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 585.46,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 590.44,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 600.43,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Counting elephants in Ruaha"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Elephants are animals, so the main branch is zoology.",
+      "And the officer studies them in the place where they live, so ecology helps too.",
+      "Now we Elaborate.",
+      "Round one: complete the table from memory.",
+      "The screen will show a table with the branch on the left and what it studies on the right.",
+      "First, try it without looking.",
+      "Think for a moment.",
+      "Match each branch to what it studies."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Microbiology studies",
+       "context": "Round 1: branch and what it studies",
+       "hint": "Think of the table you have just seen. Each branch has one meaning.",
+       "kind": "choice",
+       "options": [
+        "plants",
+        "micro-organisms",
+        "animals"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Ecology studies",
+       "context": "Round 1: branch and what it studies",
+       "hint": "Think of the table you have just seen. Each branch has one meaning.",
+       "kind": "choice",
+       "options": [
+        "inheritance",
+        "structure of organisms",
+        "organisms and their environment"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Anatomy studies",
+       "context": "Round 1: branch and what it studies",
+       "hint": "Think of the table you have just seen. Each branch has one meaning.",
+       "kind": "choice",
+       "options": [
+        "structure of organisms",
+        "functions of body parts",
+        "insects"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-4",
+       "prompt": "Physiology studies",
+       "context": "Round 1: branch and what it studies",
+       "hint": "Think of the table you have just seen. Each branch has one meaning.",
+       "kind": "choice",
+       "options": [
+        "fungi",
+        "functions of body parts",
+        "parasites"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-5",
+       "prompt": "Genetics studies",
+       "context": "Round 1: branch and what it studies",
+       "hint": "Think of the table you have just seen. Each branch has one meaning.",
+       "kind": "choice",
+       "options": [
+        "inheritance",
+        "insects",
+        "plants"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 620.49,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 620.64,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 629.93,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round 1: branch and what it studies"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here is the full table.",
+      "Check each answer, and correct any mistakes.",
+      "Botany studies plants.",
+      "Zoology studies animals.",
+      "Microbiology studies micro-organisms.",
+      "Ecology studies organisms and their environment.",
+      "Anatomy studies structure.",
+      "Physiology studies functions.",
+      "Genetics studies inheritance.",
+      "And entomology studies insects.",
+      "Round two.",
+      "Some problems need more than one branch of Biology.",
+      "Here are three problems in Tanzania: cassava disease in Mtwara, tsetse flies in Tabora, and cholera in Dar es Salaam.",
+      "For each one, think about which branches are needed, and why.",
+      "Think for a moment.",
+      "Choose the branches needed for each problem.",
+      "Then give a reason for one of your choices."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Cassava disease in Mtwara needs",
+       "hint": "Ask what is living in each problem, and which branch in the table studies that kind of living thing.",
+       "kind": "choice",
+       "options": [
+        "zoology and genetics",
+        "botany and microbiology",
+        "anatomy and mycology"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "Tsetse flies in Tabora need",
+       "context": "Round 2: one problem, two branches",
+       "hint": "Ask what is living in each problem, and which branch in the table studies that kind of living thing.",
+       "kind": "choice",
+       "options": [
+        "botany and ecology",
+        "mycology and anatomy",
+        "entomology and parasitology"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "Which branch studies the germ that causes cholera in Dar es Salaam?",
+       "hint": "Ask what is living in each problem, and which branch in the table studies that kind of living thing.",
+       "kind": "choice",
+       "options": [
+        "entomology",
+        "microbiology",
+        "botany"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-4",
+       "prompt": "Give a reason for one of your choices.",
+       "hint": "Ask what is living in each problem, and which branch in the table studies that kind of living thing.",
+       "kind": "write",
+       "model": "For example: cassava disease needs botany to study the plant, and microbiology to study the virus that causes the disease.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 652.71,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 652.86,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 681.88,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Round 2: one problem, two branches"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Cassava disease in Mtwara needs botany, to study the cassava plant, and microbiology, because a virus causes the disease.",
+      "Tsetse flies in Tabora need entomology, to study the fly, and parasitology, because the fly carries a parasite that makes people and cattle ill.",
+      "Cholera in Dar es Salaam needs microbiology, to study the germ that causes it, and physiology or medicine, to understand what it does to the body.",
+      "Now the most important question: the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "You may use your notes and your Student’s Book.",
+      "These codes show what a good answer needs.",
+      "A tick means all correct.",
+      "S means a step is missing.",
+      "R means you should learn this part again.",
+      "If you need help, use this frame:",
+      "Branch one, blank, because it studies, blank.",
+      "Branch two, blank, because it studies, blank.",
+      "A farmer in Mbeya finds insects eating her bean leaves.",
+      "Name two branches of Biology that could help her, and explain what each would study."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "The branch that studies the insects themselves is",
+       "kind": "choice",
+       "options": [
+        "Anatomy",
+        "Mycology",
+        "Entomology"
+       ],
+       "a": 2,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "The branch that studies the bean plant is",
+       "kind": "choice",
+       "options": [
+        "Zoology",
+        "Botany",
+        "Parasitology"
+       ],
+       "a": 1,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "Explain what each of the two branches would study.",
+       "kind": "write",
+       "model": "Entomology would study the insects: what kind they are, their life cycle and how to control them. Botany would study the bean plant: how the damage affects its growth and which bean varieties resist the insects.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 713.79,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 713.94,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 725.41,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 738.26,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 748.46,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 763.94,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 766.5,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 769.25,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 772.11,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "The big question (UAQ): the farmer in Mbeya"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let’s check your answer.",
+      "Entomology would study the insects: what kind they are, their life cycle, and how to control them.",
+      "Botany would study the bean plant: how the damage affects its growth, and which bean varieties resist the insects.",
+      "Other branches could help too.",
+      "Ecology could study how the insects and the bean field affect each other.",
+      "And genetics could help breed beans that resist insects.",
+      "Your answer is good if each branch you named fits what it studies.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ all correct",
+        "S a step is missing",
+        "R learn this part again"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 792.77,
+         "src": "shots/s16_4.webp",
+         "n": 16
+        },
+        {
+         "t": 792.82,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 794.96,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look back at your notes.",
+      "One: what is botany?",
+      "Two: what is zoology?",
+      "Three:",
+      "Doctor Neema works at TAWIRI, counting lions and the grass they depend on in the Serengeti.",
+      "Which branch of Biology is she using?",
+      "Four: a laboratory technician at Muhimbili Hospital grows bacteria from a patient’s sample on agar.",
+      "Which branch is this?",
+      "Five: name two branches needed to control malaria, and explain why each is needed."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. What is botany?",
+       "kind": "choice",
+       "options": [
+        "The study of animals",
+        "The study of plants",
+        "The study of germs"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. What is zoology?",
+       "kind": "choice",
+       "options": [
+        "The study of plants",
+        "The study of micro-organisms",
+        "The study of animals"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. Dr Neema works at TAWIRI, counting lions and the grass they depend on. Which branch is she using?",
+       "kind": "choice",
+       "options": [
+        "Ecology",
+        "Mycology",
+        "Physiology"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. A technician at Muhimbili Hospital grows bacteria from a patient’s sample on agar. Which branch is this?",
+       "kind": "choice",
+       "options": [
+        "Entomology",
+        "Microbiology",
+        "Anatomy"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. Name two branches needed to control malaria, and explain why each is needed.",
+       "kind": "write",
+       "model": "Entomology, because mosquitoes carry the malaria parasite; and microbiology or parasitology, because the parasite Plasmodium causes malaria. Ecology also helps, to find where the mosquitoes breed.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 830.58,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 834.79,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "One: botany is the study of plants.",
+      "Two: zoology is the study of animals.",
+      "Three: ecology, the study of organisms and their environment.",
+      "Four: microbiology.",
+      "Five: entomology, because mosquitoes carry the malaria parasite, and microbiology or parasitology, because a tiny parasite called Plasmodium causes malaria.",
+      "Ecology helps too, to find where the mosquitoes breed.",
+      "Count how many of the five you got right.",
+      "With four or five, you are ready for the next lesson.",
+      "With two or three, go over the Explain part again.",
+      "With fewer, ask your teacher for help.",
+      "For homework, copy Table 1.1 from your Student’s Book into your exercise book.",
+      "Then add one Tanzanian career for each branch.",
+      "Last of all, answer our big question.",
+      "How do biologists divide up the study of life?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "My answer",
+       "context": "How do biologists divide up the study of life?",
+       "kind": "write",
+       "model": "Biology splits into branches such as botany, zoology and microbiology. Each branch studies one part of life.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 876.38,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 876.53,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 879.7,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 884.14,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 890.51,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 893.29,
+         "src": "shots/s18_5.webp",
+         "n": 18
+        },
+        {
+         "t": 924.5,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "How do biologists divide up the study of life?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Biology splits into branches such as botany, zoology and microbiology.",
+      "Each branch studies one part of life.",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 942.37,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 942.52,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        }
+       ],
+       "of": 19
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Image: Ernst Haeckel’s Tree of Life (diversity of living things)",
+   "url": "https://commons.wikimedia.org/wiki/File:Tree_of_life_by_Haeckel.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Image: Bacterial colonies on an agar plate",
+   "url": "https://commons.wikimedia.org/wiki/File:Agar_plate_with_colonies.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: Botany, the study of plants (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Botany",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

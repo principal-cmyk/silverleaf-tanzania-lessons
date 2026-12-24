@@ -1,0 +1,972 @@
+{
+ "format": 1,
+ "code": "biology-BL1",
+ "legacyId": "Biology BL1",
+ "title": "Welcome to Form One Biology",
+ "subject": "Biology",
+ "term": 1,
+ "week": 1,
+ "minutes": 12,
+ "lang": "en",
+ "about": "Living things, your six chapters, the laboratory rule and how the baseline check works.",
+ "start": {
+  "kicker": "Form One Biology",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Living things, your six chapters, the laboratory rule and how the baseline check works. About 12 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. Bring your Biology Student’s Book if you have it. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 690.38
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "start",
+   "name": "Start",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Biology.",
+      "I will guide you through this lesson.",
+      "This is your first Biology lesson.",
+      "You will think about living things, meet your six chapters, and learn how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "Your Biology Student’s Book helps too.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Biology lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about what makes something alive, and hear what a baseline check is for.",
+      "Then you will meet the six chapters and the laboratory rule, see how the paper is set out, and set a goal.",
+      "Keep one question in mind.",
+      "What do I already know about living things, and how will I learn Biology this year?",
+      "By the end, you will know that Form One Biology has six chapters, and that you learn it with practical work.",
+      "You will know that the baseline check is not graded, and what the laboratory rule says.",
+      "You will also know what living things do, and what once-living means.",
+      "Then you will set a goal.",
+      "Let’s begin with a puzzle.",
+      "On the left is a grasshopper in a jar.",
+      "On the right is a toy car, pushed along.",
+      "Both of them move.",
+      "Think for a moment.",
+      "Which one is alive?",
+      "And what shows that it is alive?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which one is alive?",
+       "hint": "Both of them move, so think about what else a living thing does.",
+       "kind": "choice",
+       "options": [
+        "The toy car",
+        "The grasshopper",
+        "Both of them"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "What shows that it is alive?",
+       "hint": "Both of them move, so think about what else a living thing does.",
+       "kind": "choice",
+       "options": [
+        "It feeds, grows, reproduces and responds",
+        "It moves",
+        "It is small"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 33.36,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 61.36,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 85.18,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Which one is alive?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "The grasshopper is alive.",
+      "It feeds, grows, reproduces and responds.",
+      "Feeds means takes in food.",
+      "Grows means gets bigger.",
+      "Reproduces means makes young ones of its own kind.",
+      "Responds means reacts to what is around it.",
+      "Moving is not enough.",
+      "The toy car moves, but it does not feed, grow or reproduce.",
+      "A cloud moves too, and it is not alive.",
+      "Living things also respire, excrete, move and die.",
+      "If respire and excrete are new words, do not worry.",
+      "You will study them.",
+      "Soon, in class, you will do a baseline check on paper.",
+      "Think about why.",
+      "Think for a moment.",
+      "What is the baseline check used for?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "What is a baseline check used for?",
+       "hint": "Think about what your teacher needs to know before planning your lessons.",
+       "kind": "choice",
+       "options": [
+        "To give you a grade for your school report",
+        "To find out who writes fastest",
+        "To show your teacher what you already know from primary Science"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 106.77,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 106.92,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "What is a baseline check used for?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The baseline check is not graded.",
+      "It shows your teacher what you already know from primary Science, so they can plan for you.",
+      "So you have nothing to fear.",
+      "Just show what you know.",
+      "In class, you also look at three objects: a plant, an insect in a jar, and a stone.",
+      "The jar stays closed.",
+      "The insect in the jar is a specimen, a sample that we study closely.",
+      "Now think about the paper itself.",
+      "In class, it is given out face down.",
+      "Think for a moment.",
+      "The paper is on your desk, face down.",
+      "What do you do first?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "The paper is face down: what do you do?",
+       "hint": "Think about the routine for the baseline paper: how you start it, and how you work on it.",
+       "kind": "choice",
+       "options": [
+        "Turn it over and start at once",
+        "Write your name, then wait for your teacher to say turn over",
+        "Start with the last section"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 161.87,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 161.92,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "The paper is face down: what do you do?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "First, write your name on the paper.",
+      "Then keep it face down, until your teacher says turn over.",
+      "Now we Explain.",
+      "This year you study six chapters of Biology.",
+      "You find them on the contents page of your Student’s Book.",
+      "Chapter one is Introduction to Biology.",
+      "Biology is the study of living things.",
+      "Chapter two is Scientific Processes.",
+      "These are the steps scientists follow to find answers.",
+      "Chapter three is Cell Structure and Organisation.",
+      "A cell is the tiny building block of living things.",
+      "Chapter four is Classification.",
+      "This is how we sort living things into groups.",
+      "Chapter five is Viruses and the Major Groups of Organisms.",
+      "You will meet viruses, and the big groups of living things.",
+      "Chapter six is Nutrition in Plants.",
+      "It is about how plants make and use their food.",
+      "You learn Biology by doing, as well as by reading.",
+      "Think for a moment.",
+      "Which of these is practical work in Biology?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Which is practical work in Biology?",
+       "hint": "Think about learning with your hands and your eyes, not only with a pencil.",
+       "kind": "choice",
+       "options": [
+        "Doing experiments and going on field visits",
+        "Copying every chapter from the board",
+        "Learning the chapter titles by heart"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 205.88,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 206.03,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 209.8,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 214.96,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 223.71,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 230.85,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 238.93,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 247.99,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 255.91,
+         "src": "shots/s6_5.webp",
+         "n": 6
+        },
+        {
+         "t": 263.79,
+         "src": "shots/s6_6.webp",
+         "n": 6
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Which is practical work in Biology?"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Practical work means laboratory activities, field visits, experiments and reports.",
+      "You work in the laboratory and in the school compound.",
+      "You also write two investigation reports: one on cells in Term One, and one on photosynthesis in Term Two.",
+      "Now look at your own Student’s Book.",
+      "Open it at the contents page, and read the list of chapters.",
+      "Pause the video now, and look.",
+      "Then press play, and answer.",
+      "Which chapter would you like to read first?",
+      "And what question do you hope it will answer?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "The chapter you would like to read first",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "One question you hope it will answer",
+       "kind": "write",
+       "model": "Any honest question, for example: How do plants make their food?",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 286.09,
+         "src": "shots/s6_6.webp",
+         "n": 6
+        },
+        {
+         "t": 286.24,
+         "src": "shots/s6_7.webp",
+         "n": 6
+        }
+       ],
+       "of": 10
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Biology Student’s Book Form One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Find the contents page, the list of chapters. Read the chapter titles.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: the chapter list"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Good choice.",
+      "Keep your book with you.",
+      "You will use it all year.",
+      "Next, a rule that keeps everyone safe.",
+      "A laboratory is the room where we do practical work.",
+      "Our laboratory rule has three parts.",
+      "Enter only with the teacher.",
+      "No eating or drinking.",
+      "Report any spill or breakage at once.",
+      "Say it aloud, twice.",
+      "Now let’s use the rule.",
+      "Imagine that a friend wants to take a cold drink into the laboratory.",
+      "Think for a moment.",
+      "What do you tell your friend?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "What do you tell your friend?",
+       "hint": "Look back at the three parts of the laboratory rule.",
+       "kind": "choice",
+       "options": [
+        "Drink it quickly at the door",
+        "It is fine if the teacher does not see",
+        "No eating or drinking in the laboratory"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 324.39,
+         "src": "shots/s6_7.webp",
+         "n": 6
+        },
+        {
+         "t": 329.43,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A friend brings a drink to the laboratory"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "No eating or drinking.",
+      "Chemicals could get into your food or drink, and that is not safe.",
+      "Now think about a different problem.",
+      "In the laboratory, a glass beaker slips from your hand and breaks.",
+      "Think for a moment.",
+      "What must you do now?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "A beaker breaks: what must you do?",
+       "hint": "Think about the last part of the laboratory rule: who must know when something goes wrong?",
+       "kind": "choice",
+       "options": [
+        "Tell the teacher at once; do not pick up glass with bare hands",
+        "Pick up the glass quickly yourself",
+        "Leave it and say nothing"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 374.78,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 382.61,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A beaker breaks: what must you do?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Tell your teacher at once.",
+      "Do not pick up the glass with bare hands, because broken glass cuts.",
+      "Always report a spill or a breakage, big or small.",
+      "Now we Elaborate.",
+      "In class, you do the baseline paper.",
+      "You work alone, in silence, for 18 minutes.",
+      "You read every instruction.",
+      "And remember, it is not graded.",
+      "The paper has three sections.",
+      "In Section A, you look at eight pictured objects.",
+      "For each one, you write L, O or N.",
+      "The letter L is for living, and the letter N is for non-living.",
+      "Think for a moment.",
+      "And what does the letter O stand for?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "In Section A, the letter O stands for",
+       "hint": "Think about the three groups of objects on the paper, and the letter for each group.",
+       "kind": "choice",
+       "options": [
+        "Only living",
+        "Outside",
+        "Once-living"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 396.36,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 396.51,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 408.42,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 425.92,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "What does the letter O stand for?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "The letter O is for once-living.",
+      "Once-living things were alive, but they are dead now.",
+      "Living things are alive now.",
+      "Non-living things were never alive.",
+      "Section B is about naming.",
+      "You write two plants, two animals, and two parts of a flowering plant.",
+      "In Section C, you look and write what you notice.",
+      "You write two observations of the plant, and two of the stone.",
+      "An observation is something you notice with your senses.",
+      "Then you say which object is living, and give one reason.",
+      "That is the whole paper.",
+      "Work alone, read every instruction, and show what you know.",
+      "A goal is something you want to reach.",
+      "Think about what you want to learn in Biology this year.",
+      "Think for a moment.",
+      "Then pause the video, and write your goal on the inside cover of your exercise book.",
+      "Press play when you are ready to answer.",
+      "What is your goal for Biology this year?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "My goal for Biology this year is…",
+       "kind": "write",
+       "model": "A goal that says what you want to learn, for example: I want to learn how a microscope shows cells.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 449.04,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 463.2,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 470.85,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 493.7,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Your goal for Biology"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Here is an example:",
+      "I want to learn how a microscope shows cells.",
+      "A good goal says what you want to learn.",
+      "Does yours?",
+      "Now we Evaluate.",
+      "Think about the living things around you, big or small.",
+      "Think for a moment.",
+      "Name one living thing you want to learn more about this year."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "One living thing I want to learn more about",
+       "kind": "write",
+       "model": "Any living thing, for example a chameleon, a baobab, a malaria parasite or mushrooms.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 517.67,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 517.82,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 528.2,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "A living thing you want to learn about"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Any living thing is a good answer.",
+      "For example, a chameleon, a baobab, a malaria parasite, or mushrooms.",
+      "Here are five new words for your exercise book: baseline, living thing, observation, laboratory and specimen.",
+      "First, guess the Kiswahili.",
+      "Think for a moment.",
+      "Which Kiswahili word means laboratory?",
+      "And which means living thing?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Laboratory",
+       "context": "Two Kiswahili words",
+       "hint": "Think about what each English word means, then match it to the Kiswahili word that fits.",
+       "kind": "choice",
+       "options": [
+        "Uchunguzi",
+        "Maabara",
+        "Sampuli"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Living thing",
+       "context": "Two Kiswahili words",
+       "hint": "Think about what each English word means, then match it to the Kiswahili word that fits.",
+       "kind": "choice",
+       "options": [
+        "Kiumbe hai",
+        "Tathmini ya awali",
+        "Sampuli"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 544.95,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 545.1,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Baseline is tathmini ya awali.",
+      "Living thing is kiumbe hai.",
+      "Observation is uchunguzi.",
+      "Laboratory is maabara.",
+      "Specimen is sampuli.",
+      "Copy all five words into your exercise book.",
+      "Now the big question.",
+      "Work alone, and write your answer in your exercise book too.",
+      "A good answer has two points: what you already know about living things, and how you will learn Biology.",
+      "What do you already know about living things, and how will you learn Biology this year?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "What do you already know about living things?",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "How will you learn Biology this year?",
+       "kind": "write",
+       "model": "Living things feed, grow, reproduce and respond. I will learn Biology through practical work: laboratory activities, field visits, experiments and reports.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 577.35,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "The big question: what you know and how you learn"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Compare your answer with this.",
+      "Living things feed, grow, reproduce and respond.",
+      "You learn Biology through practical work: laboratory activities, field visits, experiments and reports.",
+      "Missing a point?",
+      "Add it now.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "1. Which sentence is true?",
+       "kind": "choice",
+       "options": [
+        "Anything that moves is alive",
+        "Living things never die",
+        "Living things feed, grow, reproduce and respond"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "2. About the baseline check",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "You do it with a partner, and it is graded",
+        "You do it alone, and it is not graded",
+        "You do it in the laboratory, and it is graded"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-3",
+       "prompt": "3. How many chapters does Form One Biology have?",
+       "kind": "choice",
+       "options": [
+        "Six",
+        "Four",
+        "Ten"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-4",
+       "prompt": "4. Which is part of the laboratory rule?",
+       "kind": "choice",
+       "options": [
+        "Eat only at the bench",
+        "Clean up spills tomorrow",
+        "Enter only with the teacher"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s13-C13-5",
+       "prompt": "5. One question you hope Biology will answer",
+       "kind": "write",
+       "model": "Any honest question, for example: How do plants make their food?",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 611.96,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s14",
+     "type": "talk",
+     "narration": [
+      "Question one: living things feed, grow, reproduce and respond.",
+      "Moving is not enough.",
+      "Question two: you do the baseline paper alone, and it is not graded.",
+      "Question three:",
+      "Form One Biology has six chapters.",
+      "Question four: you enter the laboratory only with the teacher.",
+      "Question five: any honest question is a good one.",
+      "Well done.",
+      "Here are your next steps.",
+      "In class, you do the baseline paper.",
+      "In the laboratory, you follow the laboratory rule.",
+      "And all year, you work on your goal.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 642.42,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 673.96,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 10
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

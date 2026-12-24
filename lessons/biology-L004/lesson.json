@@ -1,0 +1,1333 @@
+{
+ "format": 1,
+ "code": "biology-L004",
+ "legacyId": "Biology L004",
+ "title": "Importance of Biology in our daily life",
+ "subject": "Biology",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "Brainstorm the ways Biology helps us in health, agriculture, the environment and careers.",
+ "start": {
+  "kicker": "Form One Biology",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Brainstorm the ways Biology helps us in health, agriculture, the environment and careers. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Biology Student’s Book. The links under the video (a short video, a reading and a photo) need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 938.22
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Biology.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: why should every Tanzanian learn some Biology?",
+      "You will need your exercise book and a pencil.",
+      "You will also read a part of your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep the big question in mind all lesson.",
+      "By the end, you will know four big ways that Biology helps us: health, farming, the environment and careers.",
+      "You will brainstorm uses of Biology, sort them, and decide which matters most for your community.",
+      "Picture a clinic in a Tanzanian town.",
+      "In Kiswahili, a clinic is a kliniki.",
+      "Nurses, doctors and laboratory staff work there.",
+      "Think about the nurses’ work.",
+      "Think for a moment.",
+      "Which of these is something a nurse does that needs Biology?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which of these is something a nurse does that needs Biology?",
+       "hint": "Think about how a nurse helps people to stay well, or to get well.",
+       "kind": "choice",
+       "options": [
+        "Paints the walls of the clinic",
+        "Gives vaccines to babies",
+        "Mends the clinic’s water pipe"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 25.62,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 35.97,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 51.95,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "A nurse at work"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Nurses give vaccines to protect babies.",
+      "They treat malaria.",
+      "They check how well babies are growing.",
+      "And they teach families about hygiene.",
+      "Hygiene, in Kiswahili usafi, means keeping clean to stay healthy.",
+      "The next question is on your screen.",
+      "Think for a moment.",
+      "What must a nurse know about living things?",
+      "Write one idea."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "One thing a nurse must know about living things",
+       "kind": "write",
+       "model": "For example: how the body works, which germs cause disease, or how medicines act.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 73.66,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 73.81,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 95.62,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "What a nurse must know"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "A nurse must know how the body works, which germs cause disease, and how medicines act.",
+      "That is Biology: the study of living things.",
+      "Here is a frame to use all lesson:",
+      "Biology helps us to, blank, for example, blank.",
+      "For example:",
+      "Biology helps us to stay healthy, for example with vaccines."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 109.59,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 109.74,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 130.98,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "This is a brainstorm: we write many ideas quickly, and we do not judge them.",
+      "In your exercise book, write every way Biology is used in your home, school and village.",
+      "One idea on each line, and at least five.",
+      "Take three minutes.",
+      "Then sort your ideas under four headings:",
+      "Health, Agriculture, Environment and Careers.",
+      "For example, boiling drinking water goes under Health, because boiling kills germs.",
+      "Pause the video now, and do your brainstorm.",
+      "Then press play, and answer.",
+      "Write one idea from your brainstorm, and choose the heading it goes under."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "One use of Biology from my brainstorm",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "It goes under",
+       "context": "Your brainstorm",
+       "kind": "choice",
+       "options": [
+        "Health",
+        "Agriculture",
+        "Environment",
+        "Careers"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 131.31,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Your brainstorm"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Compare with ideas that other learners might find: vaccines and treated nets for Health, improved seeds and pest control for Agriculture, forests and wildlife for Environment, and doctors, nurses and vets for Careers.",
+      "And more: clean water and washing hands, cattle breeding and fish farming, planting trees and cleaning rivers, and game wardens and laboratory technicians.",
+      "Add new ideas in a different colour.",
+      "Stuck for ideas?",
+      "Look at the first prompt on your screen.",
+      "It asks about a home, and about a farm.",
+      "Think for a moment.",
+      "What happens at home when someone has diarrhoea?",
+      "What does a farmer do when maize leaves turn yellow?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "At home, when someone has diarrhoea, we…",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "A farmer whose maize leaves turn yellow can…",
+       "kind": "write",
+       "model": "Boil water and give oral rehydration salts (Health). Add manure or fertiliser (Agriculture).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 178.23,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 178.38,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 194.55,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 209.07,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Home and farm"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "At home, we boil water to make it safe to drink, and we give oral rehydration salts, also called ORS.",
+      "That is Health.",
+      "A farmer may add manure or fertiliser, because yellow leaves often mean that the soil is short of nutrients.",
+      "That is Agriculture.",
+      "Now look at the second prompt.",
+      "Think for a moment.",
+      "Who works at the dispensary, the veterinary office and the forest office?",
+      "Name one person for each place."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "One person for each place: dispensary, veterinary office, forest office",
+       "kind": "write",
+       "model": "A nurse, doctor or laboratory technician; a vet; a forest officer.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 232.45,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 232.6,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Who works where?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Nurses, doctors and laboratory technicians work in health places.",
+      "A vet works at the veterinary office, and a forest officer at the forest office.",
+      "These are careers.",
+      "A career, in Kiswahili taaluma, is the work that a person trains to do.",
+      "Now look at your screen.",
+      "There are two resources, with links under the video.",
+      "First, a short video from TED-Ed:",
+      "How do vaccines work?",
+      "If you can, watch the first two minutes.",
+      "Here is the main idea.",
+      "White blood cells learn to recognise germs and remember them.",
+      "A vaccine shows the body a harmless or weakened part of a germ, so the body can destroy the real germ quickly.",
+      "Second, a page about medicine on Wikipedia.",
+      "Now read the short passage on your screen.",
+      "Look for the answers to the three questions as you read.",
+      "Pause the video now, and read slowly.",
+      "Then press play, and answer.",
+      "Answer the three questions about the passage."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "1. What two things must doctors learn from Biology?",
+       "hint": "Read the passage again. The answers are in its three short paragraphs.",
+       "kind": "choice",
+       "options": [
+        "How to grow crops, and how to breed cattle",
+        "How the body works, and how germs cause disease",
+        "How to build clinics, and how to buy medicines"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "2. What does a vaccine do?",
+       "hint": "Read the passage again. The answers are in its three short paragraphs.",
+       "kind": "choice",
+       "options": [
+        "It trains the body to fight a germ",
+        "It kills every germ in the body at once",
+        "It makes the body grow taller"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-3",
+       "prompt": "3. How does a treated net prevent malaria?",
+       "hint": "Read the passage again. The answers are in its three short paragraphs.",
+       "kind": "choice",
+       "options": [
+        "It cleans the air in the room",
+        "It cures the malaria parasite in the body",
+        "It stops mosquitoes that carry malaria from biting"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 269.76,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 269.91,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 289.38,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 322.85,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Reading check: Medicine"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "Question one.",
+      "Doctors learn how the body works, and how germs cause disease.",
+      "Question two.",
+      "A vaccine trains the body to fight a germ, before the germ attacks.",
+      "Question three.",
+      "A treated net stops the mosquitoes that carry malaria from biting.",
+      "Boiling water works in another way: it kills the germs that cause cholera."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 342.17,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 342.32,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 348.68,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 355.2,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 367.52,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Open your Student’s Book at page 3.",
+      "Find Task 1.2, the part called Importance of studying Biology.",
+      "It starts at the bottom of the page.",
+      "Read the list of reasons on pages 4 and 5, and stop when the next heading begins.",
+      "Look at the photos of chickens too.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "What does the book call improved breeds of plants and animals?",
+      "What was the first cure discovered for malaria, and where did it come from?",
+      "Then write one more reason from the list, in your own words."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "1. What does the book call the improved breeds of plants and animals?",
+       "hint": "Look again at the list on pages 4 and 5. The photos and the last items will help.",
+       "kind": "choice",
+       "options": [
+        "Indigenous breeds",
+        "Hybrids",
+        "Micro-organisms"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "2. What was the first cure discovered for malaria, and where did it come from?",
+       "hint": "Look again at the list on pages 4 and 5. The photos and the last items will help.",
+       "kind": "choice",
+       "options": [
+        "Penicillin, from a mould",
+        "Vitamin C, from an orange",
+        "Quinine, from the bark of the Cinchona tree"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-3",
+       "prompt": "3. Write one more reason from the list, in your own words",
+       "hint": "Look again at the list on pages 4 and 5. The photos and the last items will help.",
+       "kind": "write",
+       "model": "Answers will differ. Look for one reason from the list, in the student’s own words, such as learning about our own bodies, improving food production, or preparing for careers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 367.85,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 18
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Biology Student’s Book Form One",
+       "where": "Open your textbook at pages 3–5. Read them, then answer below.",
+       "look": "Task 1.2, Importance of studying Biology. It starts at the bottom of page 3. Read the list of reasons on pages 4 and 5, and stop when the next heading starts. Look at the photos of chickens too.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: Task 1.2"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The book calls improved breeds of plants and animals hybrids.",
+      "The first cure discovered for malaria was quinine, which came from the bark of the Cinchona tree.",
+      "The book lists many reasons, and some are about our own bodies and about careers.",
+      "Now let us put the main ideas into four groups.",
+      "Importance, in Kiswahili umuhimu, means how much something matters.",
+      "The importance of Biology is the ways that the study of living things helps people.",
+      "Copy that into your book.",
+      "One:",
+      "Health.",
+      "Biology explains what causes diseases such as malaria, cholera and HIV, and how to prevent them, for example with vaccines, treated nets and clean water.",
+      "Disease, in Kiswahili ugonjwa, means illness.",
+      "Two:",
+      "Agriculture.",
+      "Biology gives us improved seeds, for example from the Tanzania Agricultural Research Institute, called TARI.",
+      "It also helps with cattle breeding, fish farming and pest control.",
+      "Three: the environment.",
+      "Biology helps us conserve forests and wildlife, as in the Serengeti and Udzungwa.",
+      "Conservation, in Kiswahili uhifadhi, means protecting nature.",
+      "Four: careers.",
+      "Biology leads to jobs such as doctor, nurse, veterinary officer, agricultural officer, laboratory technician and game warden.",
+      "Your book lists more reasons than these four, and many of them fit under these groups.",
+      "Now check yourself.",
+      "Read the statement on your screen.",
+      "Think for a moment.",
+      "True or false?",
+      "Biology is only useful to people who want to be doctors."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "“Biology is only useful to people who want to be doctors.”",
+       "hint": "Think about people in many different jobs, and about your own family.",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 414.06,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 451.8,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 470.35,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 486.17,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 501.72,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 519.78,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Only for doctors?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Farmers, vets, conservationists and every family use Biology, for food, health and the environment.",
+      "Biology is for everyone.",
+      "Here is an exam-style question, worth eight marks.",
+      "Write your answer in your exercise book, then type it here.",
+      "Take two minutes.",
+      "Name each importance, and then explain it in one sentence.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Explain four importances of studying Biology."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Explain four importances of studying Biology",
+       "kind": "write",
+       "model": "Any four, each explained: health and disease control; agriculture and food production; conservation; nutrition and hygiene; careers; understanding yourself.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 536.87,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 537.02,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 552.34,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Four importances"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Any four of these earn marks, if you explain them: health and disease control, agriculture and food production, conservation, nutrition and hygiene, careers, and understanding yourself, which means knowing how your own body works.",
+      "Tick each one you wrote.",
+      "One more check.",
+      "Think about a cattle keeper.",
+      "Think for a moment.",
+      "How does Biology help a cattle keeper?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Biology helps a cattle keeper by…",
+       "hint": "Think about the heading Agriculture, and about what a farmer does each day.",
+       "kind": "choice",
+       "options": [
+        "building a bigger shed",
+        "explaining animal diseases, feeding and breeding",
+        "telling the keeper the best market price"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 579.6,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 579.75,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 596.41,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "A cattle keeper"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Biology helps a cattle keeper by explaining animal diseases, feeding and breeding.",
+      "The keeper can protect the herd from disease, feed it well, and choose strong animals to have young ones.",
+      "Now we Elaborate.",
+      "Round one.",
+      "Write one sentence for each heading:",
+      "Health, Agriculture, Environment and Careers.",
+      "Each sentence needs a local example, a place or a thing you know.",
+      "Take two minutes.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Type your four sentences, one for each heading."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Health: one sentence with a local example",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Agriculture: one sentence with a local example",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Environment: one sentence with a local example",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-4",
+       "prompt": "Careers: one sentence with a local example",
+       "kind": "write",
+       "model": "Health: vaccines protect babies from measles. Agriculture: drought-tolerant maize grows well in Dodoma. Environment: tree planting protects the soil on Kilimanjaro. Careers: a vet treats cattle in Arusha.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 609.82,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 609.97,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 622.51,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Round one: four sentences"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here are some model sentences.",
+      "Health: vaccines protect babies from measles.",
+      "Agriculture: drought-tolerant maize grows well in Dodoma, where there is little rain.",
+      "Environment: tree planting protects the soil on Kilimanjaro.",
+      "Careers: a vet treats cattle in Arusha.",
+      "Yours may differ, but each needs a real use of Biology, and a real place or thing.",
+      "Round two.",
+      "Which heading matters most in your own community?",
+      "Choose one, and give two reasons.",
+      "Take three minutes.",
+      "Pause the video now, and think.",
+      "Then press play, and answer.",
+      "Which heading matters most in your community?",
+      "Give two reasons."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "The heading that matters most in my community",
+       "kind": "choice",
+       "options": [
+        "Health",
+        "Agriculture",
+        "Environment",
+        "Careers"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "Reason one",
+       "context": "Which matters most to you?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "Reason two",
+       "context": "Which matters most to you?",
+       "kind": "write",
+       "model": "Any justified ranking is accepted. For example: Health first, because malaria and cholera are common, and clinics need trained staff.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 653.65,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 653.8,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 681.61,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Which matters most to you?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "There is no single right answer.",
+      "Here is one example.",
+      "Health first: malaria and cholera are common, and clinics need trained staff.",
+      "A good reason uses a real fact from your community.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "Take five minutes.",
+      "Your village council in Kigoma has money for only one Biology project: a malaria-prevention campaign, a tree-planting project, or a better-seed project for farmers.",
+      "Choose the project that matters most, and give two reasons, using a real example.",
+      "A tick means your answer is correct.",
+      "The code S means a step is missing.",
+      "The code R means go back and review.",
+      "If you are stuck, use the help frame and the word bank on your screen.",
+      "Which project should the Kigoma village council choose?",
+      "Give two reasons, using a real example."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "The project I choose",
+       "context": "The big question: one project",
+       "kind": "choice",
+       "options": [
+        "The malaria-prevention campaign",
+        "The tree-planting project",
+        "The better-seed project for farmers"
+       ],
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "reflect"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "Reason one",
+       "context": "The big question: one project",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "Reason two, with a real example",
+       "kind": "write",
+       "model": "I choose the malaria-prevention campaign. Reason 1: malaria is common in Kigoma and kills young children; female Anopheles mosquitoes carry the Plasmodium parasite, so treated nets and clearing stagnant water cut the number of bites. Reason 2: healthy people can go to school and farm, so the money also helps food and education. A well-reasoned choice of tree planting or better seed, with two reasons and a real example, also earns full marks.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 706.85,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 707.0,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 721.85,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 753.33,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 756.25,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 759.93,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 763.45,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "The big question: one project"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Next you will see a model answer, so you can check your own.",
+      "Check your answer against this model.",
+      "I choose the malaria-prevention campaign.",
+      "Reason one: malaria is common in Kigoma, and it kills young children.",
+      "Female Anopheles mosquitoes carry the Plasmodium parasite, so treated nets, and clearing stagnant water, cut the number of bites.",
+      "Stagnant water is water that stays still, where mosquitoes lay their eggs.",
+      "Reason two: healthy people can go to school and farm, so the money also helps food and education.",
+      "A well-reasoned choice of tree planting or better seed also earns full marks.",
+      "Tick each point you wrote, and add anything missing.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give your answer?",
+       "kind": "choice",
+       "options": [
+        "✔ Correct",
+        "S: a step is missing",
+        "R: go back and review"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 776.5,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 781.5,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 784.27,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Mark your own answer"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now the exit ticket.",
+      "On your own, answer the five questions on your screen.",
+      "Then you will see the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. Which is one way Biology helps in health?",
+       "kind": "choice",
+       "options": [
+        "Choosing better seeds for the farm",
+        "Understanding and preventing diseases such as malaria",
+        "Protecting elephants in a national park"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. Which is one way Biology helps in agriculture?",
+       "kind": "choice",
+       "options": [
+        "Giving vaccines at a clinic",
+        "Protecting wildlife in a national park",
+        "Breeding stronger cattle"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. Mzee Hamisi’s goats keep getting sick after drinking from a dirty pond. How can Biology help him?",
+       "kind": "choice",
+       "options": [
+        "Give the goats clean water, and ask a vet about treatment or vaccination",
+        "Tell him the goats are sick because of bad luck",
+        "Give the goats more water from the same pond"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. Asha wants a job protecting elephants in Ruaha National Park. Which career is it, and what must she know?",
+       "kind": "choice",
+       "options": [
+        "Laboratory technician: how to test blood for malaria",
+        "Game warden: how elephants feed, breed and need their habitat",
+        "Nurse: how to give vaccines to babies"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. Explain how knowing where mosquitoes breed reduces malaria in a village",
+       "kind": "write",
+       "model": "People clear stagnant water, so fewer mosquitoes breed and fewer people are bitten and infected.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 832.91,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 837.12,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one.",
+      "Biology helps in health by explaining, preventing and treating diseases, such as malaria.",
+      "Question two.",
+      "In agriculture, it gives us better seeds, animal breeding and pest control.",
+      "Question three.",
+      "Germs in the dirty water make the goats sick.",
+      "So Mzee Hamisi should give them clean water, and ask a vet about treatment or vaccination.",
+      "Question four.",
+      "Asha can become a game warden, or wildlife officer.",
+      "She must know how elephants feed, breed and depend on their habitat.",
+      "Question five.",
+      "Mosquitoes breed in stagnant water.",
+      "When people clear it, fewer mosquitoes breed, so fewer people are bitten and infected.",
+      "Well done.",
+      "For homework, do Task 1.2 in your Student’s Book: write four importances of studying Biology, with one Tanzanian example for each.",
+      "Now go back to the guiding question.",
+      "Think for a moment.",
+      "Why should every Tanzanian learn some Biology?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "My answer",
+       "context": "Why learn Biology?",
+       "kind": "write",
+       "model": "Biology matters for health, food, the environment and careers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 851.18,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 851.33,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 861.7,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 869.03,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 880.93,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 893.99,
+         "src": "shots/s17_5.webp",
+         "n": 17
+        },
+        {
+         "t": 904.81,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Why learn Biology?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Biology matters for health, food, the environment and careers.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 928.69,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 928.84,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "article",
+   "title": "▶ TED-Ed: How do vaccines work?",
+   "url": "https://ed.ted.com/lessons/how-do-vaccines-work-kelwalin-dhanasarnsombut",
+   "outlet": "ed.ted.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Medicine (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Medicine",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Nurses at an urban health clinic",
+   "url": "https://commons.wikimedia.org/wiki/File:Nurses_at_Butawin_Urban_Clinic,_PNG_%2810711159465%29.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

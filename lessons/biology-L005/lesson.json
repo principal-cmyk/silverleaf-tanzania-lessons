@@ -1,0 +1,1286 @@
+{
+ "format": 1,
+ "code": "biology-L005",
+ "legacyId": "Biology L005",
+ "title": "Jigsaw: Biology with agriculture and medicine (pharmacy)",
+ "subject": "Biology",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "How farmers, doctors and pharmacists use Biology.",
+ "start": {
+  "kicker": "Form One Biology",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "How farmers, doctors and pharmacists use Biology. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Biology Student’s Book.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 916.43
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Biology.",
+      "I will guide you through this lesson.",
+      "Today we ask a big question: how do farmers and doctors use Biology?",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think about a farm, learn like an expert, practise, and finish with a short exit ticket.",
+      "Keep one question in mind.",
+      "How do farmers and doctors use Biology?",
+      "By the end, you will know how agriculture, medicine and pharmacy use Biology.",
+      "You will list three ways for each, and explain how one discovery, such as penicillin or improved maize, links Biology to another field.",
+      "Look at this farm.",
+      "A machine waters the crop.",
+      "This is an irrigation machine, in Kiswahili umwagiliaji.",
+      "So why does this farmer still need Biology?",
+      "Think for a moment.",
+      "The machine waters the crop.",
+      "What does the farmer still need to know from Biology?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What the farmer still needs to know from Biology",
+       "kind": "write",
+       "model": "How much water and food the crops need, and how to control pests and diseases.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 24.11,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 43.4,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 59.26,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "The farmer and Biology"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The machine only waters the crop.",
+      "The farmer must still know how much water and food the crops need, and how to control pests and diseases.",
+      "Here is a frame for this lesson:",
+      "Biology helps, blank, because, blank.",
+      "For example:",
+      "Biology helps farmers, because it shows them how to control pests.",
+      "Now say the frame aloud, twice."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 83.88,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 84.03,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 115.82,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore, with a jigsaw.",
+      "You learn one part well, and then teach it to others.",
+      "Today you are two experts.",
+      "Expert A knows agriculture, in Kiswahili kilimo.",
+      "Expert B knows medicine, in Kiswahili tiba, and pharmacy, in Kiswahili famasia.",
+      "Listen, and write short notes in your exercise book.",
+      "Point one.",
+      "Expert A: improved seed.",
+      "Scientists breed maize, beans and cassava that resist drought and disease.",
+      "Expert B: vaccines.",
+      "Vaccines train the body’s defences, for example against measles and polio.",
+      "Point two.",
+      "Expert A: pest control.",
+      "A pest harms crops, like the fall armyworm caterpillar.",
+      "If the farmer knows its life cycle, the farmer can spray at the right time.",
+      "Expert B: medicines from plants.",
+      "Artemisinin, a medicine for malaria, comes from the plant Artemisia.",
+      "Point three.",
+      "Expert A: healthy livestock, in Kiswahili mifugo.",
+      "Biology explains feeding, breeding and diseases such as East Coast fever in cattle.",
+      "Expert B: medicines from fungi.",
+      "Penicillin, the first antibiotic, was found in a fungus called Penicillium.",
+      "An antibiotic kills bacteria.",
+      "Point four.",
+      "Expert A: fertile soil.",
+      "Earthworms and bacteria make soil fertile, and legumes, such as beans, add nitrogen.",
+      "Expert B: how germs cause disease.",
+      "Bacteria, viruses and a parasite called Plasmodium cause diseases.",
+      "If we know how germs spread, we can prevent disease.",
+      "Now teach it back.",
+      "Write three key points for Expert A, agriculture, and three for Expert B, medicine and pharmacy."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Three key points for Expert A: agriculture",
+       "kind": "write",
+       "model": "Improved varieties; pest and disease control; livestock health and breeding; soil organisms and fertility.",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Three key points for Expert B: medicine and pharmacy",
+       "kind": "write",
+       "model": "How the body works; how disease is caused and spreads; vaccines; medicines from plants and fungi.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 116.15,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 140.57,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 164.52,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 186.83,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 211.77,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Your key points"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Compare your notes.",
+      "For agriculture: improved varieties, pest and disease control, livestock health and breeding, and soil organisms and fertility.",
+      "For medicine and pharmacy: how the body works, how disease is caused and spreads, vaccines, and medicines from plants and fungi.",
+      "Add any points that you missed.",
+      "If you can, teach your key points to someone at home.",
+      "Now check yourself, with one question for each expert.",
+      "Expert A first.",
+      "Name one thing a farmer must know about living things to get a good harvest."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "One thing a farmer must know about living things",
+       "hint": "Think back to the jigsaw: what does each expert need to understand about living things?",
+       "kind": "text",
+       "a": "seed|pest|disease|insect|worm|soil|bacteri|animal|livestock|cattle|cow|crop|plant|variet|breed|weed|fertili|nutrient|water|food|caterpillar",
+       "eg": "Seeds, pests, diseases, soil organisms or animal health.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 245.79,
+         "src": "shots/s5_4.webp",
+         "n": 5
+        },
+        {
+         "t": 272.36,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "A good harvest"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "There are many good answers: seeds, pests, diseases, soil organisms, or the health of animals.",
+      "Now Expert B.",
+      "Where did penicillin come from?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Penicillin came from",
+       "context": "Where penicillin came from",
+       "hint": "Think back to Expert B and the points about where medicines come from.",
+       "kind": "choice",
+       "options": [
+        "a plant called Artemisia",
+        "a fungus called Penicillium",
+        "the bark of a willow tree"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 285.56,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 285.71,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Where penicillin came from"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Penicillin came from a fungus called Penicillium.",
+      "Now look and read.",
+      "This diagram shows how scientists find a new medicine.",
+      "Its link is under the video.",
+      "Imagine they have just found one.",
+      "Is it ready for patients?",
+      "Think for a moment.",
+      "What step must happen before people can use a new medicine?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "What step must happen first?",
+       "hint": "Think about why we must be careful with anything we put in our bodies.",
+       "kind": "choice",
+       "options": [
+        "It is sold in every shop",
+        "It is named after a scientist",
+        "It is tested for safety and to see if it works"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 299.91,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 300.06,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 303.74,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Before a new medicine is used"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "The medicine must be tested, to see if it is safe, and to see if it works.",
+      "Only then can doctors use it.",
+      "Next, you will read a short extract about pharmacology.",
+      "Follow this text on the screen while I read it aloud.",
+      "Pharmacology is the study of how medicines act on the body and on germs.",
+      "Pharmacists prepare medicines and explain how to take them safely.",
+      "Many medicines first came from living things.",
+      "Penicillin, the first antibiotic, was found in a fungus called Penicillium.",
+      "Artemisinin, used to treat malaria, comes from the plant Artemisia.",
+      "Aspirin was first made from willow bark.",
+      "New medicines are tested carefully on cells, animals and then people before doctors can use them.",
+      "Now answer the three questions on the screen.",
+      "Pause the video if you want to read again.",
+      "Answer the three questions.",
+      "One: what does a pharmacist do?",
+      "Two: which organism gave us penicillin?",
+      "Three: why are new medicines tested?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "1. What does a pharmacist do?",
+       "hint": "Read the text on the screen again.",
+       "kind": "choice",
+       "options": [
+        "Grows the plants that make medicines",
+        "Prepares medicines and explains how to take them",
+        "Tests new medicines on animals"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "2. Which organism gave us penicillin?",
+       "hint": "Read the text on the screen again.",
+       "kind": "choice",
+       "options": [
+        "The plant Artemisia",
+        "A bacterium",
+        "The fungus Penicillium"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-3",
+       "prompt": "3. Why are new medicines tested?",
+       "hint": "Read the text on the screen again.",
+       "kind": "choice",
+       "options": [
+        "To make sure they are safe and work",
+        "To make them cheaper",
+        "To change their colour"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 328.05,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 340.72,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Reading check: pharmacology"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "One.",
+      "A pharmacist prepares medicines, and explains how to take them safely.",
+      "Two.",
+      "Penicillin came from the fungus Penicillium.",
+      "Three.",
+      "New medicines are tested to make sure they are safe, and that they work.",
+      "Before we explain, read your Student’s Book.",
+      "Open it at Chapter One, pages five and six.",
+      "Find the section called Relationship between Biology and other scientific fields.",
+      "Read the parts called Agriculture, and Medicine and pharmacy.",
+      "Your turn.",
+      "Read pages five and six, then answer the questions on your screen."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "How early can an improved layer chicken start laying eggs?",
+       "hint": "Look again at pages 5 and 6.",
+       "kind": "choice",
+       "options": [
+        "At two months",
+        "At five months",
+        "At eight months"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-2",
+       "prompt": "Which study of how the body reacts to germs helps to make vaccines?",
+       "hint": "Look again at pages 5 and 6.",
+       "kind": "choice",
+       "options": [
+        "Anatomy",
+        "Nutrition",
+        "Immunology"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C7-3",
+       "prompt": "In your own words, what is agriculture?",
+       "hint": "Look again at pages 5 and 6.",
+       "kind": "write",
+       "model": "Growing crops and keeping animals, for food or to earn money.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 398.9,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 399.05,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 406.11,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 411.01,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 18
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Biology Student’s Book Form One",
+       "where": "Open your textbook at pages 5–6. Read them, then answer below.",
+       "look": "Find the section called Relationship between Biology and other scientific fields. Read the parts called Agriculture, and Medicine and pharmacy.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: farming and medicine"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "Improved layer chickens can start laying eggs as early as five months.",
+      "Local chickens start at about eight months.",
+      "Breeding like this is one way Biology helps farmers.",
+      "Immunology is the study of how the body reacts to germs, and it helps scientists to make vaccines and drugs.",
+      "For agriculture, your words may differ, but the idea is growing crops and keeping animals, for food or for money."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 442.11,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 472.25,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Compare what you read with the slide.",
+      "Agriculture is the growing of crops and the keeping of animals.",
+      "It depends on Biology for crop improvement, animal health and pest control.",
+      "Pharmacy is the science of preparing and dispensing medicines, many of which come from living things.",
+      "First, improved seed and breeding.",
+      "And penicillin, from the fungus Penicillium.",
+      "Next, pest control.",
+      "And artemisinin, from the plant Artemisia.",
+      "Then healthy livestock.",
+      "And vaccines, which are made using Biology.",
+      "Last, soil fertility.",
+      "And pharmacy needs us to know how the body and germs work.",
+      "Agriculture is not only digging and planting.",
+      "And medicine and pharmacy are different.",
+      "Medicine finds out what is wrong and treats the illness.",
+      "Pharmacy prepares the medicines and gives them out.",
+      "Here is a statement about medicines.",
+      "Think for a moment.",
+      "True or false?",
+      "Medicines come only from factories, not from living things."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Medicines come only from factories, not from living things",
+       "hint": "Think about the medicines you met in the lesson. Where did each one come from?",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 472.43,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 494.28,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 502.33,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 509.3,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 516.47,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 538.29,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Medicines and living things"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Penicillin comes from the fungus Penicillium, and artemisinin comes from the plant Artemisia.",
+      "Many medicines come from living things.",
+      "Here is an exam-style question, worth six marks.",
+      "Pause the video now, and write your answer in your exercise book.",
+      "Then press play, and answer.",
+      "Explain how Biology is related to agriculture.",
+      "Give three points."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Your three points",
+       "context": "Biology and agriculture: three points",
+       "kind": "write",
+       "model": "Improves crop varieties and breeding; controls pests and diseases; improves livestock health and feeding; soil fertility management.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 554.22,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 554.37,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 567.78,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Biology and agriculture: three points"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Here are the points that earn marks: improved crop varieties and breeding, control of pests and diseases, healthy and well-fed livestock, and soil fertility.",
+      "Tick each point that you wrote, and add any that you missed.",
+      "Now a quick check about vaccines.",
+      "Which field uses Biology to make vaccines?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Which field uses Biology to make vaccines?",
+       "hint": "Think about the two experts in the lesson, and what each one does with Biology.",
+       "kind": "choice",
+       "options": [
+        "Mining",
+        "Building and roads",
+        "Medicine and pharmacy"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 585.96,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 586.11,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 602.69,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Making vaccines"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Medicine and pharmacy use Biology to make vaccines.",
+      "A vaccine trains the body to fight a germ, such as the germ that causes measles or polio.",
+      "Now we Elaborate.",
+      "Round one: draw two linked circles in your exercise book.",
+      "Write Biology in the middle, and link it to Agriculture and to Medicine.",
+      "Write three examples in each circle.",
+      "Pause the video now, and draw.",
+      "Then press play, and answer.",
+      "Write three examples for the Agriculture circle, and three for the Medicine circle."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Three examples for the Agriculture circle",
+       "kind": "write",
+       "model": "Seeds, pests, livestock.",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Three examples for the Medicine circle",
+       "kind": "write",
+       "model": "Diseases, vaccines, medicines from plants and fungi.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 610.19,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 610.34,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 621.54,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Examples for each circle"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Here is a model.",
+      "Agriculture: seeds, pests and livestock.",
+      "Medicine: diseases, vaccines, and medicines from plants and fungi.",
+      "Yours may be different.",
+      "Check that each example links Biology to the field.",
+      "Round two.",
+      "Choose penicillin or improved maize, and write two sentences to explain how it links Biology to its field.",
+      "Pause the video now, and write.",
+      "Then press play, and answer.",
+      "Write your two sentences about penicillin, or about improved maize."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "Penicillin or improved maize: how does it link Biology to its field?",
+       "kind": "write",
+       "model": "Penicillin: a fungus was found to kill bacteria, so it is used as a medicine. Improved maize: breeding plants with useful traits gives higher yields.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.78,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 648.93,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 665.89,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "One discovery, two sentences"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are two models.",
+      "Penicillin: a fungus was found to kill bacteria.",
+      "Improved maize: breeding plants with useful traits.",
+      "So penicillin is used as a medicine, and improved maize gives higher yields.",
+      "Did your sentences link Biology to the field?",
+      "Add what you missed.",
+      "Now the most important question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Use your notes and your Student’s Book.",
+      "You will check your answer with these codes.",
+      "A tick means your answer is correct.",
+      "S means a step is missing.",
+      "R means you need to learn it again.",
+      "If you need help, use these starters.",
+      "For part a: the farmer uses Biology to, blank, and, blank.",
+      "For part b: the pharmacist uses Biology to, blank, and, blank.",
+      "Explain how Biology knowledge helps a maize farmer in Iringa, and a pharmacist in Dodoma."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "Part a: how Biology helps a maize farmer in Iringa",
+       "kind": "write",
+       "model": "The farmer uses Biology to choose improved seed, control pests like stalk borers and diseases like maize streak, and keep the soil fertile.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "Part b: how Biology helps a pharmacist in Dodoma",
+       "kind": "write",
+       "model": "The pharmacist uses Biology to understand how medicines act on the body and germs, and that many medicines come from living things, for example penicillin from a fungus.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 687.24,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 687.39,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 698.81,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 709.98,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 725.25,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 728.17,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 730.92,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 733.81,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "The big question: farmer and pharmacist"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now check your answer against the model.",
+      "Tick each point that you wrote.",
+      "For part a: a maize farmer in Iringa chooses improved seed, controls pests like stalk borers and diseases like maize streak, and keeps the soil fertile.",
+      "For part b: a pharmacist in Dodoma understands how medicines act on the body and germs, and knows that many medicines come from living things, such as penicillin from a fungus.",
+      "Is a point missing?",
+      "Add it in a different colour.",
+      "Now mark your own answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "✔ Correct",
+        "S: a step is missing",
+        "R: I need to learn it again"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 758.27,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 758.32,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 764.66,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If a step is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Do not look at your notes.",
+      "Alone and in silence, answer the five questions on the screen.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "1. Give one way Biology helps agriculture",
+       "kind": "text",
+       "a": "seed|pest|breed|disease|livestock|animal|soil|variet|crop|insect|fertili",
+       "eg": "Improved seed, pest control or animal breeding.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-2",
+       "prompt": "2. Give one way Biology helps medicine",
+       "kind": "text",
+       "a": "cause|treat|cure|vaccin|medicine|drug|disease|germ|body|penicillin|antibiotic|malaria|artemis|heal",
+       "eg": "Knowing the causes and treatment of diseases.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-3",
+       "prompt": "3. Fall armyworm caterpillars are eating Mama Rehema’s maize in Iringa. How does Biology help her protect the crop?",
+       "kind": "choice",
+       "options": [
+        "She waters the maize more often",
+        "She learns the pest’s life cycle, so she sprays at the right time",
+        "She cuts the maize down and waits"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-4",
+       "prompt": "4. A pharmacist in Mwanza gives a child an antimalarial drug made from Artemisia. How does this link pharmacy to Biology?",
+       "kind": "choice",
+       "options": [
+        "The medicine is made only in a factory, so Biology is not needed",
+        "The pharmacist grows the Artemisia plant in the pharmacy",
+        "The medicine comes from a living plant, and Biology explains how it kills the malaria parasite"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C15-5",
+       "prompt": "5. Maize streak disease is spreading in a district. Why do farmers need Biology to deal with it?",
+       "kind": "choice",
+       "options": [
+        "Biology finds the cause and how it spreads, so farmers can control it",
+        "Biology makes the disease go away on its own",
+        "Biology tells farmers to plant more maize in the same field"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 801.81,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 806.44,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one: improved seed, pest control, or animal breeding.",
+      "Question two: knowing the causes and treatment of diseases.",
+      "Question three: knowing the pest’s life cycle, so that Mama Rehema sprays at the right time, or planting resistant varieties.",
+      "Question four: the medicine comes from a living plant, and Biology explains how it kills the malaria parasite.",
+      "Question five:",
+      "Biology finds the cause, a virus spread by leafhoppers.",
+      "So farmers can control the insects, and plant resistant varieties.",
+      "Count your correct answers.",
+      "With four or five, you are ready for the next lesson.",
+      "With fewer, go over the lesson again, or ask your teacher for help.",
+      "Well done.",
+      "For homework, read pages five and six of your Student’s Book again.",
+      "Explain how Biology is related to agriculture, and to medicine, with three points for each.",
+      "Now go back to the guiding question.",
+      "Think for a moment.",
+      "How do farmers and doctors use Biology?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "How do farmers and doctors use Biology?",
+       "kind": "write",
+       "model": "Farmers use Biology for seeds, pests and livestock. Doctors and pharmacists use it for vaccines and medicines.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 819.17,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 819.32,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 825.71,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 831.82,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 841.92,
+         "src": "shots/s17_4.webp",
+         "n": 17
+        },
+        {
+         "t": 850.63,
+         "src": "shots/s17_5.webp",
+         "n": 17
+        },
+        {
+         "t": 872.51,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Our big question"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "Farmers and doctors both depend on Biology.",
+      "Farmers use it for seeds, pests and livestock.",
+      "Doctors and pharmacists use it for vaccines and medicines.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 898.86,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 899.01,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        }
+       ],
+       "of": 18
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picture: Crop irrigation in modern agriculture",
+   "url": "https://commons.wikimedia.org/wiki/File:PivotWithDrops.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: Drug discovery cycle diagram",
+   "url": "https://commons.wikimedia.org/wiki/File:Drug_discovery_cycle.svg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia: Pharmacology, how medicines act on the body",
+   "url": "https://en.wikipedia.org/wiki/Pharmacology",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

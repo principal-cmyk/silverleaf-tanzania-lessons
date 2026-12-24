@@ -1,0 +1,436 @@
+{
+ "about": "Hosts whose pages may be shown inside the lesson reader. Made by tools/check_embed_hosts.py: run it again to refresh.",
+ "generated": "2026-12-23T20:16:47Z",
+ "origins": [
+  "https://principal-cmyk.github.io"
+ ],
+ "allow": [
+  "content.one.lumenlearning.com",
+  "fortune.com",
+  "globalvoices.org",
+  "mathsisfun.com",
+  "quran.com"
+ ],
+ "manual": {
+  "block": []
+ },
+ "hosts": {
+  "commons.wikimedia.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/Category:Dhows_in_Tanzania",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/Category:Handshakes",
+     "status": 429,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 429"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "answered 429"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "content.one.lumenlearning.com": {
+   "frame": true,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://content.one.lumenlearning.com/introductiontobusiness/chapter/dig-deeper-what-is-business/",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    }
+   ],
+   "why": [],
+   "pdf": false,
+   "unreachable": false
+  },
+  "darasahuru.ac.tz": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://darasahuru.ac.tz/topic-1-introduction-to-geography-geography-notes-form-one-new-curriculum/",
+     "status": 200,
+     "ok": false,
+     "final": "",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "ed.ted.com": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://ed.ted.com/lessons/how-do-vaccines-work-kelwalin-dhanasarnsombut",
+     "status": 200,
+     "ok": false,
+     "final": "",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    },
+    {
+     "url": "https://ed.ted.com/lessons/how-does-artificial-intelligence-learn-briana-brownell",
+     "status": 200,
+     "ok": false,
+     "final": "",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "en.wikipedia.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Algorithm",
+     "status": 429,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 429"
+     ],
+     "note": ""
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Analytical_chemistry",
+     "status": 429,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 429"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "answered 429"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "fliphtml5.com": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/10/",
+     "status": 403,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 403",
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    },
+    {
+     "url": "https://fliphtml5.com/rwbnv/fxih/Mathematics_for_Secondary_School_Students_Book_Form_One/12/",
+     "status": 403,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 403",
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN",
+    "answered 403"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "fortune.com": {
+   "frame": true,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://fortune.com/2014/09/25/why-startups-fail-according-to-their-founders/",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    }
+   ],
+   "why": [],
+   "pdf": false,
+   "unreachable": false
+  },
+  "globalvoices.org": {
+   "frame": true,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://globalvoices.org/2025/05/31/it-was-the-cow-that-built-your-school-mama-annas-grassroots-revolution-on-mount-meru-tanzania/",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    }
+   ],
+   "why": [],
+   "pdf": false,
+   "unreachable": false
+  },
+  "gov.uk": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://www.gov.uk/research-for-development-outputs/the-political-economy-of-sunflower-in-tanzania-a-case-of-singida-region",
+     "status": 200,
+     "ok": false,
+     "final": "",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN",
+      "frame-ancestors 'self' *.publishing.service.gov.uk www.gov.uk *.dev.gov.uk"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN",
+    "frame-ancestors 'self' *.publishing.service.gov.uk www.gov.uk *.dev.gov.uk"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "learnenglishteens.britishcouncil.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://learnenglishteens.britishcouncil.org/study-break/video-series/britain-great/entrepreneurs-are-great",
+     "status": 0,
+     "ok": false,
+     "why": [
+      "could not be reached: [Errno 60] Operation timed out"
+     ]
+    }
+   ],
+   "why": [
+    "could not be reached"
+   ],
+   "pdf": false,
+   "unreachable": true
+  },
+  "mathsisfun.com": {
+   "frame": true,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://www.mathsisfun.com/data/cartesian-coordinates.html",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    },
+    {
+     "url": "https://www.mathsisfun.com/whole-numbers.html",
+     "status": 200,
+     "ok": true,
+     "final": "",
+     "why": [],
+     "note": ""
+    }
+   ],
+   "why": [],
+   "pdf": false,
+   "unreachable": false
+  },
+  "quran.com": {
+   "frame": true,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://quran.com/20/114",
+     "status": 200,
+     "ok": true,
+     "final": "https://quran.com/sw/ta%20ha/114",
+     "why": [],
+     "note": ""
+    },
+    {
+     "url": "https://quran.com/3/19",
+     "status": 200,
+     "ok": true,
+     "final": "https://quran.com/sw/aali-imran/19",
+     "why": [],
+     "note": ""
+    }
+   ],
+   "why": [],
+   "pdf": false,
+   "unreachable": false
+  },
+  "sunnah.com": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://sunnah.com/muslim:2699",
+     "status": 403,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 403",
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    },
+    {
+     "url": "https://sunnah.com/muslim:8",
+     "status": 403,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 403",
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN",
+    "answered 403"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "sw.wikipedia.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://sw.wikipedia.org/wiki/Historia_ya_Kiswahili",
+     "status": 429,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 429"
+     ],
+     "note": ""
+    },
+    {
+     "url": "https://sw.wikipedia.org/wiki/Utamaduni_wa_Waswahili",
+     "status": 429,
+     "ok": false,
+     "final": "",
+     "why": [
+      "answered 429"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "answered 429"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "ted.com": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://www.ted.com/talks/eddie_woo_mathematics_is_the_sense_you_never_knew_you_had",
+     "status": 200,
+     "ok": false,
+     "final": "https://www.ted.com/talks/eddie_woo_how_math_is_our_real_sixth_sense",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "un.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://www.un.org/youthenvoy/2017/04/young-entrepreneurs-tanzania-now/",
+     "status": 200,
+     "ok": false,
+     "final": "https://www.un.org/youthaffairs/en",
+     "why": [
+      "X-Frame-Options: SAMEORIGIN"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "X-Frame-Options: SAMEORIGIN"
+   ],
+   "pdf": false,
+   "unreachable": false
+  },
+  "youthbusiness.org": {
+   "frame": false,
+   "checked": "2026-12-23",
+   "samples": [
+    {
+     "url": "https://www.youthbusiness.org/success-story/amon-philemon",
+     "status": 404,
+     "ok": false,
+     "final": "https://youthbusiness.org/success-story/amon-philemon",
+     "why": [
+      "answered 404"
+     ],
+     "note": ""
+    }
+   ],
+   "why": [
+    "answered 404"
+   ],
+   "pdf": false,
+   "unreachable": false
+  }
+ }
+}

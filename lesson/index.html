@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en-TZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#002368">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23002368'/%3E%3Cpath d='M21 41c3 4 7 6 12 6 7 0 11-3 11-8 0-11-22-5-22-15 0-5 4-8 10-8 5 0 9 2 12 5' fill='none' stroke='%23FFC952' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Lesson · Silverleaf Academy</title>
+<link rel="stylesheet" href="../assets/css/site.css?v=20261223235540">
+<link rel="stylesheet" href="../assets/css/reader.css?v=20261223235540">
+</head>
+<body class="lesson-page">
+<a class="skip" href="#content">Skip to the lesson</a>
+<header class="top"><div class="wrap topin">
+  <a class="nbtn home" id="home" href="../" aria-label="Home: back to my lessons" title="Home: back to my lessons">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/><path d="M10 20v-6h4v6"/></svg></span><span class="lbl">Home</span>
+  </a>
+  <button type="button" class="nbtn back" id="tBack" aria-disabled="true" aria-label="Back to the previous screen" title="Back to the previous screen (Left arrow key)">
+    <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg></span><span class="lbl">Back</span>
+  </button>
+  <button type="button" class="here" id="here" aria-expanded="false" aria-controls="rail" aria-label="Choose a screen">
+    <span class="hp" id="pos2"></span><span class="ht" id="ttl2"></span>
+  </button>
+  <div class="titlebox"><span class="ttl" id="ttl">Loading ...</span><span class="pos" id="pos"></span></div>
+  <button type="button" class="nbtn next" id="tNext" aria-disabled="true" aria-label="Next screen" title="Next screen (Right arrow key)">
+    <span class="lbl">Next</span><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg></span>
+  </button>
+  <span class="person" id="person"></span>
+</div></header>
+
+<div class="reviewbar" id="reviewbar" hidden><div class="wrap">
+  <p><strong>Review: your results are already saved.</strong> You can look at every screen and try the questions again. Nothing new is sent.</p>
+  <button type="button" class="btn small" id="again">Start this lesson again</button>
+</div></div>
+
+<div class="wrap shell" id="app">
+  <nav class="rail" id="rail" aria-label="Lesson screens"></nav>
+  <main class="col" id="content" tabindex="-1">
+    <noscript><p class="card">This page needs JavaScript. Open it in Chrome, Safari or Firefox.</p></noscript>
+    <ol class="stages" id="stages" aria-label="Lesson stages" hidden></ol>
+    <div class="meter" id="meter" hidden aria-hidden="true"><i id="meterfill" style="width:0"></i></div>
+    <div id="main" aria-live="off"><p class="card">Loading your lesson ...</p></div>
+  </main>
+</div>
+
+<footer class="foot"><div class="wrap">
+  <p><strong>Silverleaf Academy</strong> · Tanzania · Form One</p>
+  <p>Lessons are read aloud by an AI copy of a human voice, so use headphones in a quiet place.</p>
+</div></footer>
+
+<div id="report"></div>
+<div id="announce" class="sr" role="status" aria-live="polite"></div>
+<script>window.BASE = '../';</script>
+<script src="../assets/js/common.js?v=20261223235540"></script>
+<script src="../assets/js/reader.js?v=20261223235540"></script>
+<script src="../assets/js/lesson.js?v=20261223235540"></script>
+</body>
+</html>

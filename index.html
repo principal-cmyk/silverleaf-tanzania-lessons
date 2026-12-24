@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en-TZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#002368">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23002368'/%3E%3Cpath d='M21 41c3 4 7 6 12 6 7 0 11-3 11-8 0-11-22-5-22-15 0-5 4-8 10-8 5 0 9 2 12 5' fill='none' stroke='%23FFC952' stroke-width='6' stroke-linecap='round'/%3E%3C/svg%3E">
+<title>Silverleaf Academy · Form One lessons</title>
+<link rel="stylesheet" href="assets/css/site.css?v=20261223235540">
+</head>
+<body class="home">
+<a class="skip" href="#content">Skip to the lessons</a>
+<header class="mast"><div class="wrap mast-in">
+  <div>
+    <img class="logo" src="assets/logo.svg" alt="Silverleaf Academy">
+    <p class="eyebrow">Tanzania · Form One</p>
+    <h1 id="hello">My lessons</h1>
+    <p class="lead">Learn at your own speed. Listen, look and answer. Finish a lesson to unlock the next one in the same subject. Finished lessons stay open for you to go through again.</p>
+  </div>
+  <div class="who" id="who" hidden><span id="whoName"></span><button type="button" id="out">Not you? Sign out</button></div>
+</div></header>
+
+<main class="wrap page" id="content" tabindex="-1">
+  <noscript><p class="card">This page needs JavaScript. Open it in Chrome, Safari or Firefox.</p></noscript>
+  <p id="testnote" class="notice" hidden>Test mode: results are not connected yet, so nothing you do here is sent anywhere. Any six letters or numbers will open the lessons.</p>
+
+  <div id="join" class="join" hidden>
+    <section class="welcome" aria-labelledby="welcomeH">
+      <h2 id="welcomeH">Learn at your own speed, one lesson at a time</h2>
+      <p>Every lesson is a short talk with pictures. This is how it works:</p>
+      <ol class="five">
+        <li><b>Listen</b><span>A teacher's voice guides you through the lesson. It is an AI copy of a human voice.</span></li>
+        <li><b>Look</b><span>The pictures change as the voice talks. Read along with the words on the screen.</span></li>
+        <li><b>Answer</b><span>The lesson stops when it is your turn. Answer the questions to go on.</span></li>
+        <li><b>Go back</b><span>You can go back and listen again at any time.</span></li>
+      </ol>
+    </section>
+    <form id="signin" class="card signin">
+      <h2>Open your lessons</h2>
+      <label for="code">Your student code</label>
+      <input id="code" type="text" maxlength="8" autocapitalize="characters" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="6 letters and numbers">
+      <label class="check"><input type="checkbox" id="remember"> Remember me (only on your own phone or computer)</label>
+      <button class="btn primary" id="go" type="submit">Open my lessons</button>
+      <p id="msg" role="status"></p>
+      <p class="hint">No code? Ask your teacher.</p>
+    </form>
+  </div>
+
+  <div id="mine" class="listing" hidden>
+    <p id="notice" class="notice" role="status" hidden></p>
+    <div class="listing-grid">
+      <aside class="side" aria-label="Your progress and subjects">
+        <section class="card progress" aria-label="Your progress">
+          <span class="count" id="count">0 of 0 lessons finished</span>
+          <div class="bar" aria-hidden="true"><i id="fill" style="width:0"></i></div>
+        </section>
+        <section class="card" aria-labelledby="subjectsH">
+          <h2 class="side-h" id="subjectsH">Choose a subject</h2>
+          <div id="subjects" role="tablist" aria-label="Subjects" class="tabs"></div>
+        </section>
+      </aside>
+      <section aria-labelledby="subjectTitle">
+        <h2 class="week-h" id="subjectTitle">Your lessons</h2>
+        <div id="panel" role="tabpanel"></div>
+      </section>
+    </div>
+  </div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p><strong>Silverleaf Academy</strong> · Tanzania · Form One</p>
+  <p>Lessons are read aloud by an AI copy of a human voice, so use headphones in a quiet place. Your answers and results are sent to your teacher.</p>
+</div></footer>
+
+<script>window.BASE = './';</script>
+<script src="assets/js/common.js?v=20261223235540"></script>
+<script src="assets/js/start.js?v=20261223235540"></script>
+</body>
+</html>

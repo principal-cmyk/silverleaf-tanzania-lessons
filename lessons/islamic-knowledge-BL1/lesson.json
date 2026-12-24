@@ -1,0 +1,1108 @@
+{
+ "format": 1,
+ "code": "islamic-knowledge-BL1",
+ "legacyId": "Islamic Knowledge BL1",
+ "title": "Introduction to Islamic Knowledge and the baseline check",
+ "subject": "Islamic Knowledge",
+ "term": 1,
+ "week": 1,
+ "minutes": 13,
+ "lang": "en",
+ "about": "What you study in Form One Islamic Knowledge, our class routines, and how the pre-assessment works.",
+ "start": {
+  "kicker": "Form One Islamic Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What you study in Form One Islamic Knowledge, our class routines, and how the pre-assessment works. About 13 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your subject notebook and a pen. Bring your Islamic Knowledge Student’s Book if you have it. The pre-assessment itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 783.52
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Assalamu alaykum, and welcome to Form One Islamic Knowledge.",
+      "Please reply aloud:",
+      "Wa alaykumus-salam.",
+      "I will guide you through this lesson.",
+      "This is your first Islamic Knowledge lesson.",
+      "You will get to know the subject, meet our class routines, and see how the pre-assessment works.",
+      "It is our baseline check.",
+      "You do the pre-assessment later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your subject notebook and a pen.",
+      "Bring your Student's Book too, if you have it.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Every lesson has five stages:"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 45.35,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "In Engage, you look at a picture and think about a question.",
+      "In Explore, you use a list of topics to answer four questions.",
+      "In Explain, you read the five class routines, and think about honesty.",
+      "In Elaborate, you see how the pre-assessment works.",
+      "You do it later, in class.",
+      "And in Evaluate, you answer an exit ticket on your own.",
+      "Keep one question in mind.",
+      "Why do we study Islamic Religious Knowledge?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 48.44,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 90.16,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "By the end of the lesson, you will know that Islamic Religious Knowledge has two lessons per week, and seven topics in Form One.",
+      "You will know the topics of this term: knowledge, religion, faith, Tawhid, the Qur'an, Sunnah and Hadith, and Islam and the Shahada.",
+      "You will also know that every lesson ends with an exit ticket, which shows whether the objective was reached.",
+      "And you will know that the pre-assessment gives no report marks, but helps your teacher plan the teaching.",
+      "Then you will be able to name three of the seven topics, and name three parts of the Syllabus that you study this term.",
+      "You will be able to write the five class routines in your subject notebook.",
+      "And you will be ready to answer the 10 pre-assessment questions honestly, without copying.",
+      "Let's begin with a picture.",
+      "It shows the Old Kizimkazi Mosque, in Zanzibar.",
+      "Look at the picture carefully.",
+      "Think about where this old mosque is, and what an old mosque can remind us of.",
+      "Think for a moment.",
+      "Where do we see this old mosque, and what does it remind us about Islam in East Africa?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s03-C1-1",
+       "prompt": "Where do we see this old mosque, and what does it remind us about Islam in East Africa?",
+       "kind": "write",
+       "model": "Kizimkazi, in Zanzibar. It reminds us that Islam reached the East African coast long ago, and that mosques are places of worship and learning.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 90.49,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 142.73,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "An old mosque in Zanzibar"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "We see the Old Kizimkazi Mosque in Kizimkazi, in Zanzibar.",
+      "It reminds us that Islam reached the East African coast long ago.",
+      "It also reminds us that mosques are places of worship and learning.",
+      "Did your answer have one of these ideas?",
+      "Then it was a good answer.",
+      "Here is the guiding question for today.",
+      "Why do we study Islamic Religious Knowledge?",
+      "We come back to this question at the end of the lesson.",
+      "Here is what you will be able to do by the end.",
+      "You can read the four points on the slide.",
+      "And here is the Ultimate Assessment Question.",
+      "Name one thing you already know about the Islamic religion, and one question you would like this subject to answer for you.",
+      "Think about your answer as you work.",
+      "You write it near the end."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 169.63,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 169.78,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 189.78,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 199.94,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 206.45,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 221.31,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Here are the seven topics of Form One Islamic Knowledge.",
+      "Topic one:",
+      "Knowledge, religion, faith and Tawhid.",
+      "Topic two:",
+      "The Qur'an.",
+      "Topic three:",
+      "Sunnah and Hadith.",
+      "Topic four:",
+      "Islam, Shahadah, Salah and the deceased.",
+      "Topic five:",
+      "Fiqh.",
+      "Topic six:",
+      "Da`wah.",
+      "Topic seven:",
+      "The history of mankind and the Prophets.",
+      "Now it is your turn.",
+      "On your own, use the list to answer the four questions at the bottom of the slide.",
+      "Write your answers in your notebook.",
+      "Pause the video if you need more time.",
+      "Two more lines have appeared under the list.",
+      "They help with the last two questions.",
+      "Read them carefully.",
+      "Now we check your answers, one by one.",
+      "Look at your notebook.",
+      "Think about the first two questions.",
+      "Think for a moment.",
+      "Which topic is the first one in the list, and which topic is the last one?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s05-C2-1",
+       "prompt": "Which is the first topic in the list of seven?",
+       "hint": "Look at the list of seven topics again. Check the first box and the last box.",
+       "kind": "choice",
+       "options": [
+        "The Qur’an",
+        "Fiqh",
+        "Knowledge, religion, faith and Tawhid",
+        "Da`wah"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C2-2",
+       "prompt": "Which is the last topic in the list of seven?",
+       "hint": "Look at the list of seven topics again. Check the first box and the last box.",
+       "kind": "choice",
+       "options": [
+        "Sunnah and Hadith",
+        "Da`wah",
+        "Islam, Shahadah, Salah and the deceased",
+        "The history of mankind and the Prophets"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 221.64,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 275.55,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 283.29,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The first and the last topic"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Question one: the first topic is Knowledge, religion, faith and Tawhid.",
+      "Question two: the last topic is The history of mankind and the Prophets.",
+      "Did you get both?",
+      "Well done.",
+      "Now think about the next two questions.",
+      "Think for a moment.",
+      "Which of these is one of the four Surahs we will read, and which book will we read Hadiths from?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s06-C3-1",
+       "prompt": "Which of these is one of the four Surahs we will read?",
+       "hint": "Look again at the two lines under the list of topics: one names the Surahs, and one names a book.",
+       "kind": "choice",
+       "options": [
+        "Tawhid",
+        "Fiqh",
+        "Al-Falaq",
+        "Da`wah"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C3-2",
+       "prompt": "From which book will we read Hadiths?",
+       "hint": "Look again at the two lines under the list of topics: one names the Surahs, and one names a book.",
+       "kind": "choice",
+       "options": [
+        "Riyad as-Salihin",
+        "Al-Ikhlas",
+        "Sunnah",
+        "Salah"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 303.7,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 303.85,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 310.07,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A Surah and the Hadith book"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Question three: the four Surahs are Al-Fatihah, Al-Ikhlas, Al-Falaq and An-Nas.",
+      "Question four: we will read Hadiths from the book Riyad as-Salihin.",
+      "Well done.",
+      "Now you have met our seven topics, our four Surahs and our Hadith book.",
+      "Think about the seven topics.",
+      "Which one are you looking forward to most?",
+      "Think for a moment.",
+      "Which topic are you looking forward to most?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s07-C4-1",
+       "prompt": "Which topic are you looking forward to most?",
+       "kind": "choice",
+       "options": [
+        "Knowledge, religion, faith and Tawhid",
+        "The Qur’an",
+        "Sunnah and Hadith",
+        "Islam, Shahadah, Salah and the deceased",
+        "Fiqh",
+        "Da`wah",
+        "The history of mankind and the Prophets"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 335.52,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 335.67,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 343.86,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A topic you look forward to"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Any topic is a good answer.",
+      "Keep it in mind.",
+      "It may help you with your own question, at the end of the lesson.",
+      "Now we Explain.",
+      "These are our five class routines.",
+      "They are on the class poster.",
+      "Routine one: we greet one another, and we listen to the person speaking.",
+      "Routine two: we raise our hand before speaking.",
+      "Routine three: we come with the Student's Book, a notebook and a pen.",
+      "Now think about a fourth routine.",
+      "Imagine that a classmate gives an answer, and it is wrong.",
+      "Think for a moment.",
+      "What do our class routines ask you to do?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s08-C5-1",
+       "prompt": "A classmate gives an answer, and it is wrong. What do our class routines ask you to do?",
+       "hint": "Think about how you would like others to treat your own answers.",
+       "kind": "choice",
+       "options": [
+        "Laugh quietly with a friend",
+        "Listen respectfully, and do not laugh",
+        "Say loudly that the answer is wrong",
+        "Turn away and start talking"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 371.95,
+         "src": "shots/s7_4.webp",
+         "n": 7
+        },
+        {
+         "t": 380.08,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 388.6,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 394.35,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 398.55,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "A classmate gives a wrong answer"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Routine four: we respect one another.",
+      "We do not laugh at our classmates' answers.",
+      "Routine five: we are honest in our work and in assessments.",
+      "These routines are our manners in the classroom.",
+      "The Prophet, peace be upon him, said:",
+      "\"I was sent only to perfect good character.\" This saying is from Muwatta Malik.",
+      "Now open the first page of your subject notebook.",
+      "Write the heading \"Our class routines\", and copy all five routines from the poster.",
+      "Pause the video to do this.",
+      "Press play when you have finished.",
+      "Now look at your five routines.",
+      "Think about which one you will focus on most this term.",
+      "Think for a moment.",
+      "Which routine will you focus on most this term?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s09-C6-1",
+       "prompt": "Which routine will you focus on most this term?",
+       "kind": "choice",
+       "options": [
+        "Greeting one another and listening",
+        "Raising my hand before speaking",
+        "Bringing my Student’s Book, a notebook and a pen",
+        "Respecting one another",
+        "Being honest in my work and in assessments"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 421.12,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 421.27,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 428.49,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The routine to focus on"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Any routine is a good choice.",
+      "Work on it all term.",
+      "Now a question about honesty.",
+      "Think for a moment.",
+      "Why is honesty important during an assessment?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s10-C7-1",
+       "prompt": "Why is honesty important during an assessment?",
+       "hint": "Think about what your teacher learns from your paper, and what happens when the answers are not your own.",
+       "kind": "choice",
+       "options": [
+        "Honesty does not matter if the paper is not for the report",
+        "Honest learners always finish before the others",
+        "An assessment shows what you have really learned, so your teacher can help you",
+        "Honesty gives you more marks than the other learners"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 477.59,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 482.83,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Why honesty matters"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "An assessment shows what you have really learned.",
+      "Cheating is a moral wrong, and it stops your teacher from helping you.",
+      "So we are honest in our work, and in assessments.",
+      "Soon, in class, you will do the pre-assessment.",
+      "Think about what it is for.",
+      "Think for a moment.",
+      "What is the pre-assessment used for?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "What is the pre-assessment used for?",
+       "hint": "Think about what a teacher needs to find out before planning the lessons.",
+       "kind": "choice",
+       "options": [
+        "To give you a mark for your school report",
+        "To decide who passes Form One",
+        "To find out who finishes first",
+        "To show your teacher what you already know, so that they can plan the teaching"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 495.29,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 495.44,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "What is the pre-assessment for?"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "The pre-assessment is not for the report.",
+      "It shows your teacher what you already know, so that they can plan the teaching.",
+      "It is not about passing or failing.",
+      "So do your best, and be honest.",
+      "Now we Elaborate.",
+      "Here is how the pre-assessment goes in class.",
+      "You work on your own, in silence.",
+      "There are 10 questions, and 10 marks.",
+      "At minute 25, books are closed, and the papers lie face down.",
+      "At minute 27, you turn over, and begin.",
+      "At minute 33, your teacher says:",
+      "2 minutes remaining.",
+      "At minute 35, pens down.",
+      "The papers are collected.",
+      "Now think about the times on the slide.",
+      "Think for a moment.",
+      "The paper starts at minute 27, and pens go down at minute 35.",
+      "How many minutes is that?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s12-C9-1",
+       "prompt": "The paper starts at minute 27 and pens go down at minute 35. How many minutes is that?",
+       "hint": "Take the start minute away from the minute when pens go down.",
+       "kind": "text",
+       "a": "^\\s*(8|eight)\\s*(minutes?|mins?)?\\s*$",
+       "eg": "8 minutes: 35 − 27 = 8",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 521.85,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 538.37,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 551.49,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 556.92,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 560.52,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 565.83,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "How long is the paper?"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "35 − 27 = 8.",
+      "So you have 8 minutes to work.",
+      "At minute 33, there are 2 minutes remaining, because 35 − 33 = 2.",
+      "Here is how the paper is set out.",
+      "It has two sections.",
+      "Section A has 8 marks.",
+      "You circle the letter of the correct answer.",
+      "There are 8 questions.",
+      "Section B has 2 marks.",
+      "You answer in one sentence.",
+      "There are 2 questions.",
+      "Now think about the whole paper.",
+      "Think for a moment.",
+      "Section A has 8 marks, and Section B has 2 marks.",
+      "How many marks is the whole paper?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s13-C10-1",
+       "prompt": "Section A is 8 marks and Section B is 2 marks. How many marks is the whole paper?",
+       "hint": "Add the marks of Section A and Section B.",
+       "kind": "text",
+       "a": "^\\s*(10|ten)\\s*(marks?)?\\s*$",
+       "eg": "10 marks: 8 + 2 = 10",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 588.55,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 603.55,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Marks in the paper"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "8 + 2 = 10.",
+      "So the paper has 10 marks.",
+      "Remember, it is not about passing or failing.",
+      "It helps your teacher plan the teaching.",
+      "Now we Evaluate.",
+      "It is time for your exit ticket.",
+      "You work on your own.",
+      "There are four questions on the slide.",
+      "Question four is the big question, and we answer it after the others.",
+      "Answer questions one, two and three on your own."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s14-C11-1",
+       "prompt": "1. How many topics does Islamic Knowledge have in Form One?",
+       "kind": "choice",
+       "options": [
+        "Five topics",
+        "Seven topics",
+        "Nine topics"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C11-2",
+       "prompt": "1. How many lessons does it have each week?",
+       "kind": "choice",
+       "options": [
+        "Two lessons a week",
+        "Three lessons a week",
+        "Four lessons a week"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C11-3",
+       "prompt": "2. One topic of this term",
+       "context": "Exit ticket",
+       "kind": "choice",
+       "options": [
+        "Fiqh",
+        "Da`wah",
+        "The history of mankind and the Prophets",
+        "Sunnah and Hadith"
+       ],
+       "a": 3,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C11-4",
+       "prompt": "3. One class routine we agreed on",
+       "kind": "choice",
+       "options": [
+        "We shout the answer when we know it",
+        "We raise our hand before speaking",
+        "We come to class without a notebook",
+        "We laugh when a classmate is wrong"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C11-5",
+       "prompt": "3. Another class routine we agreed on",
+       "kind": "choice",
+       "options": [
+        "We copy from a neighbour",
+        "We talk while others speak",
+        "We are honest in our work and in assessments",
+        "We skip the routines"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 642.98,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 656.3,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Exit ticket"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are the answers to the exit ticket.",
+      "Question one: seven topics, and two lessons per week.",
+      "Question two: any topic of this term.",
+      "That is knowledge, religion, faith, Tawhid, the Qur'an, Sunnah and Hadith, or Islam and the Shahada.",
+      "Question three: any two of our routines.",
+      "They are listening to the speaker, raising a hand, bringing the Student's Book and notebook, respecting one another, and honesty in work and tests.",
+      "Now question four, the big question.",
+      "Think about it, and write your answer in your notebook too.",
+      "Think for a moment.",
+      "Name one thing you already know about the Islamic religion, and one question you would like this subject to answer for you."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s15-C12-1",
+       "prompt": "One thing I already know about the Islamic religion",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C12-2",
+       "prompt": "One question I would like this subject to answer for me",
+       "kind": "write",
+       "model": "Any true answer that gives something you already know, and a real question.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 675.38,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 675.43,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 678.64,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 683.3,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 696.53,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The big question: what you know and ask"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Any true answer is a good one, if it gives something you already know, and a real question.",
+      "Well done.",
+      "Now your homework.",
+      "Ask a parent or an elder one thing they love about their religion, and why.",
+      "Write three sentences in your notebook.",
+      "In the next lesson, we begin the first topic: knowledge.",
+      "Now, back to the guiding question from the start of the lesson.",
+      "Think about your own answer.",
+      "Think for a moment.",
+      "Why do we study Islamic Religious Knowledge?",
+      "Say your answer in one sentence."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "Why do we study Islamic Religious Knowledge? Answer in one sentence.",
+       "kind": "write",
+       "model": "Any thoughtful answer, in your own words.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 729.12,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 729.27,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 735.22,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "The guiding question"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Any thoughtful answer, in your own words, is a good one.",
+      "Thank you for working so well.",
+      "In class, you do the pre-assessment on your own, and you are honest in your work.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 768.59,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 14
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Old Kizimkazi Mosque, Zanzibar (picture)",
+   "url": "https://commons.wikimedia.org/wiki/File:KizimkaziMosque1.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Islam in Tanzania: Wikipedia (English)",
+   "url": "https://en.wikipedia.org/wiki/Islam_in_Tanzania",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

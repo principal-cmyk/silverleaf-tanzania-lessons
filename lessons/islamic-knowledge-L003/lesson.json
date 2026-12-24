@@ -1,0 +1,1422 @@
+{
+ "format": 1,
+ "code": "islamic-knowledge-L003",
+ "legacyId": "Islamic Knowledge L003",
+ "title": "Meaning of religion in the Qur’an and the Sunnah",
+ "subject": "Islamic Knowledge",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "en",
+ "about": "What religion means in Islam, its three parts from the Hadith of Jibril, and why there is no compulsion in religion.",
+ "start": {
+  "kicker": "Form One Islamic Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What religion means in Islam, its three parts from the Hadith of Jibril, and why there is no compulsion in religion. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your notebook and a pen. If you have it, keep your Islamic Knowledge Student’s Book near you (Sub-topic 1.1(b), the section on Religion). The pictures and readings need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 983.22
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Assalamu alaykum, and welcome to Form One Islamic Knowledge.",
+      "Please reply aloud:",
+      "Wa alaykumus-salam.",
+      "I will guide you through this lesson.",
+      "Today we study the meaning of religion, in the Qur'an and the Sunnah.",
+      "You need your notebook and a pen.",
+      "If you have your Student's Book, keep it near you.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "In Engage, you look at a drawing.",
+      "In Explore, you read your Student's Book and fill in a table.",
+      "In Explain, you listen and copy the main points.",
+      "In Elaborate, you write your own examples.",
+      "And in Evaluate, you answer an exit ticket.",
+      "Keep one question in mind.",
+      "Why does religion touch a person's whole life, not only Salah?",
+      "By the end of this lesson, you will know what religion means from the Islamic point of view, and what its three parts are.",
+      "You will know what the Qur'an says about compulsion in religion.",
+      "And you will know how religion guides our lives.",
+      "Then you will be able to explain the meaning of religion in your own words, and name a verse of the Qur'an about it.",
+      "You will also write three examples of how religion guides daily life, at home and at school.",
+      "Let's begin with a drawing of the religion of Islam.",
+      "So far it shows two things:",
+      "Salah and Sawm.",
+      "Look at it carefully, and think about the religion of Islam.",
+      "Think for a moment.",
+      "What else belongs to the religion of Islam?",
+      "Name one thing, besides Salah and Sawm."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Name one thing, besides Salah and Sawm, that belongs to the religion of Islam.",
+       "kind": "write",
+       "model": "Any one of: Zakah, Hajj, the Shahada, good character, telling the truth.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.02,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 65.61,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 98.47,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Beyond Salah and Sawm"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Here is the whole drawing.",
+      "Besides Salah and Sawm, it shows Zakah, Hajj, the Shahada, good character and truthfulness.",
+      "So the religion of Islam is not only Salah and Sawm.",
+      "There is more.",
+      "If you named one of these, well done.",
+      "Here is the guiding question for today.",
+      "Why does religion touch a person's whole life, not only Salah?",
+      "We come back to it at the end.",
+      "Here is what you will be able to do by the end.",
+      "You can read the four points on the slide.",
+      "And here is the Ultimate Assessment Question.",
+      "Explain the meaning of religion from the Islamic point of view, name its three parts and give one example of each part.",
+      "You write your answer later in the lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 122.83,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 122.98,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 142.42,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 152.28,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 158.79,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 173.55,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "This is your task.",
+      "Copy the table from the slide into your notebook.",
+      "It has three rows:",
+      "Islam, Iman and Ihsan.",
+      "It has three columns: the part, its short meaning, and an everyday example.",
+      "Open your Student's Book, Form One, Sub-topic 1.1(b), the section on Religion.",
+      "Read it carefully, and fill in your table.",
+      "Read Qur'an 3:19 and Qur'an 2:256, and the explanation of the Hadith of Jibril.",
+      "No book?",
+      "Fill in what you already know.",
+      "We check it together.",
+      "While you work, look at this picture of the Ngazija Mosque, in Dar es Salaam.",
+      "Look at it carefully for one minute, and connect it to the explanation in your book.",
+      "There is also an extra reading, Qur'an 3:19, for when you finish early.",
+      "Both are under the video.",
+      "Now pause the video, and do your task.",
+      "You have about six minutes.",
+      "Press play when you have finished.",
+      "Welcome back.",
+      "Now we check your table.",
+      "Look at what you wrote for Islam, Iman and Ihsan.",
+      "Think for a moment.",
+      "What are the three parts of religion, and what does each one cover?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Islam: what it covers",
+       "context": "The three parts of religion",
+       "kind": "write",
+       "model": "Worship and the pillars.",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Iman: what it covers",
+       "context": "The three parts of religion",
+       "kind": "write",
+       "model": "Believing with the heart.",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "Ihsan: what it covers",
+       "context": "The three parts of religion",
+       "kind": "write",
+       "model": "Worshipping Allah as if you see Him.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 174.03,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 204.02,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 217.25,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 245.47,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The three parts of religion"
+    },
+    {
+     "id": "s04",
+     "type": "talk",
+     "narration": [
+      "Compare your table with this answer.",
+      "Islam: worship and the pillars.",
+      "Iman: believing with the heart.",
+      "Ihsan: worshipping Allah as if you see Him.",
+      "If your table is different, add what is missing.",
+      "We look at each part again in a moment."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 264.14,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 264.29,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 286.28,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 7,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Here is the first main point.",
+      "Religion is a complete way of life, revealed by Allah, glory be to Him.",
+      "A way of life is how a person lives, day after day.",
+      "Think about the word complete.",
+      "Think for a moment.",
+      "Religion is a complete way of life.",
+      "What does it cover?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s05-C3-1",
+       "prompt": "Religion is a complete way of life. What does it cover?",
+       "hint": "Think about the drawing at the start of the lesson. It showed acts of worship, and it showed more than that.",
+       "kind": "choice",
+       "options": [
+        "Faith and worship, but not character",
+        "Faith, worship and character",
+        "Worship and character, but not faith",
+        "Only Salah, Sawm and Zakah"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 286.61,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What a complete way of life covers"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Religion covers faith.",
+      "That is what we believe in our hearts.",
+      "It covers worship.",
+      "That is what we do for Allah, such as Salah and Sawm.",
+      "And it covers character.",
+      "That is how we behave with other people.",
+      "That is why we call religion complete.",
+      "Here is the verse.",
+      "The Qur'an says:",
+      "\"Indeed, the religion in the sight of Allah is Islam.\" This is Qur'an 3:19.",
+      "Next, the three parts of religion.",
+      "They come from the Hadith of Jibril, in Muslim 8.",
+      "The first line is Islam.",
+      "Islam is the five pillars: the Shahada, Salah, Zakah, Sawm and Hajj.",
+      "These are outward actions.",
+      "The second line is Iman.",
+      "Iman is believing in Allah, the angels, the books, the messengers, the Last Day and Qadar.",
+      "It is in the heart.",
+      "The third line is Ihsan.",
+      "Ihsan is worshipping Allah as if you see Him.",
+      "Look at the five pillars again.",
+      "Now think about Ihsan.",
+      "Think for a moment.",
+      "True or false:",
+      "Ihsan is one of the five pillars of Islam."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s06-C4-1",
+       "prompt": "True or false: Ihsan is one of the five pillars of Islam.",
+       "hint": "Look at the list of the five pillars on the slide. Check the name in the question against that list.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 314.12,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 314.27,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 319.41,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 326.17,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 334.39,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 344.89,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 352.69,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 363.58,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 375.0,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Ihsan and the five pillars"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "False.",
+      "The five pillars are the Shahada, Salah, Zakah, Sawm and Hajj.",
+      "Ihsan is not a pillar.",
+      "It is a separate part of religion: worshipping Allah as if you see Him.",
+      "Now the Hadith of Jibril itself.",
+      "This is what happened, in meaning.",
+      "A man came to the Prophet, peace be upon him.",
+      "He asked about Islam, Iman and Ihsan.",
+      "Afterwards, the Prophet, peace be upon him, said:",
+      "\"This was Jibril; he came to teach you your religion.\"",
+      "Look at the question on the slide.",
+      "Think for a moment.",
+      "Why did the Prophet, peace be upon him, say that Jibril came to teach them their religion?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s07-C5-1",
+       "prompt": "Why did the Prophet (S.A.W) say 'he came to teach you your religion'?",
+       "hint": "Look at the second line of the Hadith: what did the man ask about? Think about what his questions covered together.",
+       "kind": "choice",
+       "options": [
+        "Because religion is only about the five pillars",
+        "Because the man asked only about Salah",
+        "Because the answers about Islam, Iman and Ihsan together are the whole religion",
+        "Because religion has only one part"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 398.37,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 412.35,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 423.3,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 427.15,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why Jibril came"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Because the answers about Islam, Iman and Ihsan together are the whole religion.",
+      "They are the three parts, and together they make the whole.",
+      "Now the second verse, Qur'an 2:256.",
+      "It says:",
+      "\"There is no compulsion in religion.\" Compulsion means forcing someone to do something.",
+      "So nobody can be forced to have faith.",
+      "Look at the question on the slide.",
+      "Think for a moment.",
+      "Why is there no compulsion in religion?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "Why is there no compulsion in religion?",
+       "hint": "Think about faith. Can another person make you believe by force?",
+       "kind": "choice",
+       "options": [
+        "Because faith can be forced, but worship cannot",
+        "Because faith comes from the heart",
+        "Because religion covers only the heart",
+        "Because religion is only Salah"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 449.66,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 449.81,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 459.76,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Why there is no compulsion"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Faith comes from the heart, so it cannot be forced.",
+      "And the religion of Islam guides personal life, family, the economy and society.",
+      "So religion touches the whole of life, not only Salah.",
+      "Remember this.",
+      "It helps with our guiding question at the end.",
+      "Before the new words, a quick check on the verses and the Hadith we met.",
+      "Think for a moment.",
+      "Which one says that the religion in the sight of Allah is Islam?",
+      "Which one says that there is no compulsion in religion?",
+      "And which one is the Hadith of Jibril?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Which one says that the religion in the sight of Allah is Islam?",
+       "hint": "Think about the three things we met today: two verses of the Qur'an and one Hadith. What did each one say?",
+       "kind": "choice",
+       "options": [
+        "Qur'an 2:256",
+        "Qur'an 3:19",
+        "Muslim 8"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "Which one says that there is no compulsion in religion?",
+       "hint": "Think about the three things we met today: two verses of the Qur'an and one Hadith. What did each one say?",
+       "kind": "choice",
+       "options": [
+        "Muslim 8",
+        "Qur'an 3:19",
+        "Qur'an 2:256"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-3",
+       "prompt": "Which one is the Hadith of Jibril?",
+       "hint": "Think about the three things we met today: two verses of the Qur'an and one Hadith. What did each one say?",
+       "kind": "choice",
+       "options": [
+        "Muslim 8",
+        "Qur'an 2:256",
+        "Qur'an 3:19"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 486.91,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 487.06,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 491.08,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 497.77,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 507.67,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Which source says what"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Qur'an 3:19 says that the religion in the sight of Allah is Islam.",
+      "Qur'an 2:256 says that there is no compulsion in religion.",
+      "And Muslim 8 is the Hadith of Jibril.",
+      "Now we learn five new words.",
+      "Say each one twice, then listen to its meaning.",
+      "Religion.",
+      "In Kiswahili, dini.",
+      "Say both words twice.",
+      "Islam.",
+      "It means submission to Allah.",
+      "Say it twice.",
+      "Faith.",
+      "In Kiswahili, imani.",
+      "Say both words twice.",
+      "Ihsan.",
+      "It means excellence in worship.",
+      "Say it twice.",
+      "Guidance.",
+      "In Kiswahili, mwongozo.",
+      "Say both words twice.",
+      "Now a check: spot the mistake.",
+      "Look at the statement on the slide.",
+      "Think about why it is true or false.",
+      "Think for a moment.",
+      "True or false: religion is only Salah and Sawm.",
+      "Then choose the reason."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "True or false: 'Religion is only Salah and Sawm.'",
+       "hint": "Look back at the drawing at the start of the lesson. Did it show only Salah and Sawm?",
+       "kind": "choice",
+       "options": [
+        "The statement is true",
+        "The statement is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C8-2",
+       "prompt": "Why?",
+       "hint": "Look back at the drawing at the start of the lesson. Did it show only Salah and Sawm?",
+       "kind": "choice",
+       "options": [
+        "Religion also covers good character, the economy, family and society",
+        "Religion is only about the mosque",
+        "Salah and Sawm are not part of religion"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 529.47,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 551.1,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 561.87,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 574.16,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 585.25,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 596.07,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 607.75,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Spot the mistake"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Religion also covers good character, the economy, family and society.",
+      "So religion is not only Salah and Sawm.",
+      "Here is a question in exam style.",
+      "It has two parts, a and b.",
+      "Write your answer in your notebook for two minutes.",
+      "Think for a moment.",
+      "Part a: what is the meaning of religion?",
+      "Part b: what are the three parts of religion, according to the Hadith of Jibril?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "(a) What is the meaning of religion?",
+       "hint": "For part (a), think about the first main point of the lesson. For part (b), think about what the man asked in the Hadith of Jibril.",
+       "kind": "choice",
+       "options": [
+        "The five pillars of Islam only",
+        "The prayers we say in the mosque",
+        "A complete way of life revealed by Allah",
+        "A set of rules for adults"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "(b) What are the three parts of religion, according to the Hadith of Jibril?",
+       "hint": "For part (a), think about the first main point of the lesson. For part (b), think about what the man asked in the Hadith of Jibril.",
+       "kind": "choice",
+       "options": [
+        "Salah, Sawm and Zakah",
+        "Faith, worship and character",
+        "Iman, Ihsan and Hajj",
+        "Islam, Iman and Ihsan"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 629.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 629.8,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 642.94,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "An exam question"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Part a: religion is a complete way of life, revealed by Allah, glory be to Him.",
+      "Part b:",
+      "Islam, Iman and Ihsan.",
+      "They come from the Hadith of Jibril, Muslim 8.",
+      "Now we Elaborate.",
+      "In Round 1, you write examples of how religion guides daily life.",
+      "Think about your own day.",
+      "Think for a moment.",
+      "Write three examples: one at home, one at school, and one at the market."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "An example at home",
+       "context": "Religion in daily life",
+       "kind": "write",
+       "model": "Respecting parents and helping with chores.",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C10-2",
+       "prompt": "An example at school",
+       "context": "Religion in daily life",
+       "kind": "write",
+       "model": "Honesty in exams and homework.",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C10-3",
+       "prompt": "An example at the market",
+       "context": "Religion in daily life",
+       "kind": "write",
+       "model": "Fair weights and truthful trading.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 669.36,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 669.51,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 686.55,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Religion in daily life"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here are some examples.",
+      "At home: respecting parents and helping with chores.",
+      "At school: honesty in exams and homework.",
+      "At the market: fair weights and truthful trading.",
+      "Your examples may be different.",
+      "That is fine, if they show how religion guides daily life.",
+      "Round 2.",
+      "Now go back to your table, and add an everyday example for each part.",
+      "Think about Islam, Iman and Ihsan.",
+      "Think for a moment.",
+      "Which part of religion is each of these an example of?",
+      "Praying Salah on time.",
+      "Being sure that Allah sees.",
+      "And sitting an exam honestly, even when the teacher is not there."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Praying Salah on time is an example of which part of religion?",
+       "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
+       "kind": "choice",
+       "options": [
+        "Iman",
+        "Islam",
+        "Ihsan"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Being sure that Allah sees is an example of which part?",
+       "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
+       "kind": "choice",
+       "options": [
+        "Ihsan",
+        "Islam",
+        "Iman"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Sitting an exam honestly, even when the teacher is not there, is an example of which part?",
+       "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
+       "kind": "choice",
+       "options": [
+        "Ihsan",
+        "Iman",
+        "Islam"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 706.82,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 706.97,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 712.7,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 716.94,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 727.9,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "An example for each part"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Islam is the five pillars.",
+      "An example is praying Salah on time.",
+      "Iman is believing in Allah, the angels, the books, and more.",
+      "An example is being sure that Allah sees.",
+      "Ihsan is worshipping Allah as if you see Him.",
+      "An example is sitting an exam honestly, even when the teacher is not there.",
+      "Your own examples may be different.",
+      "That is fine, if they fit the part.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your notebook.",
+      "If you have your Student's Book, use it as your evidence.",
+      "Think for a moment.",
+      "Explain the meaning of religion from the Islamic point of view, name its three parts and give one example of each part."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "The meaning of religion from the Islamic point of view",
+       "kind": "write",
+       "model": "A complete way of life revealed by Allah (S.W), covering faith, worship and character (Qur'an 3:19).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "The three parts of religion",
+       "context": "The big question: meaning, parts, examples",
+       "kind": "write",
+       "model": "Islam, Iman and Ihsan (Muslim 8).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "One example of each part",
+       "context": "The big question: meaning, parts, examples",
+       "kind": "write",
+       "model": "Islam: praying Salah on time. Iman: being sure that Allah sees. Ihsan: sitting an exam honestly.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 758.37,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 758.52,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 765.5,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 774.7,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 790.47,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: meaning, parts, examples"
+    },
+    {
+     "id": "s15",
+     "type": "talk",
+     "narration": [
+      "Now check your answer with the model answer.",
+      "Use a different colour to mark your work, and add any missing point.",
+      "Religion is a complete way of life, revealed by Allah, glory be to Him.",
+      "It covers faith, worship and character.",
+      "The verse is Qur'an 3:19.",
+      "The three parts are Islam, Iman and Ihsan, from Muslim 8.",
+      "For example: praying Salah on time is Islam.",
+      "Being sure that Allah sees is Iman.",
+      "Sitting an exam honestly is Ihsan.",
+      "And religion touches the whole of life: personal life, family, the economy and society."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 818.93,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 818.98,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 826.98,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 840.12,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 858.28,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 865.16,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "It is time for your exit ticket.",
+      "You work on your own.",
+      "There are five questions on the slide.",
+      "The last one is the big question again.",
+      "Think for a moment.",
+      "Answer the five questions on your own."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s16-C13-1",
+       "prompt": "1. What is religion from the Islamic point of view?",
+       "kind": "choice",
+       "options": [
+        "The five pillars of Islam only",
+        "A complete way of life revealed by Allah, covering faith, worship and character",
+        "Salah and Sawm",
+        "Rules for the mosque only"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-2",
+       "prompt": "2. Name the three parts of religion according to the Hadith of Jibril.",
+       "kind": "choice",
+       "options": [
+        "Islam, Iman and Ihsan",
+        "Faith, worship and character",
+        "Salah, Zakah and Hajj",
+        "Iman, Sawm and Ihsan"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-3",
+       "prompt": "3. What does Qur'an 2:256 say about compelling people in religion?",
+       "kind": "choice",
+       "options": [
+        "People must be forced to believe",
+        "Only children are compelled",
+        "There is no compulsion in religion",
+        "Compulsion is the way to teach faith"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-4",
+       "prompt": "4. True or false: 'Religion is only Salah and Sawm.' Explain.",
+       "kind": "choice",
+       "options": [
+        "True: religion is only Salah and Sawm",
+        "False: religion also covers good character, the economy, family and society",
+        "True: religion is only about the mosque",
+        "False: religion has no Salah or Sawm"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s16-C13-5",
+       "prompt": "5. Explain the meaning of religion from the Islamic point of view, name its three parts and give one example of each part.",
+       "kind": "write",
+       "model": "Meaning + three parts + an example of each part.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 865.49,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Here are the answers to the exit ticket.",
+      "Question one: religion is a complete way of life, revealed by Allah, glory be to Him, covering faith, worship and character.",
+      "Question two:",
+      "Islam, Iman and Ihsan.",
+      "Question three: there is no compulsion in religion.",
+      "Question four: false.",
+      "Religion also covers character, the economy, family and society.",
+      "Question five: the meaning, the three parts, and an example of each.",
+      "Check your own answers.",
+      "If most are right, you have reached the goals of this lesson.",
+      "Well done.",
+      "Now your homework.",
+      "Write three examples from your day yesterday that show Islam, Iman and Ihsan, one each.",
+      "Now, back to the guiding question from the start of the lesson.",
+      "Think about your answer.",
+      "Think for a moment.",
+      "Why does religion touch a person's whole life, not only Salah?",
+      "Say your answer in one sentence."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s17-C14-1",
+       "prompt": "Why does religion touch a person's whole life, not only Salah? Answer in one sentence.",
+       "kind": "write",
+       "model": "Because religion has worship, faith and character that guide all decisions: personal life, family, the economy and society.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 886.05,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 886.1,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 889.31,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 900.4,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 904.32,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 908.83,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 917.25,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 931.58,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The guiding question"
+    },
+    {
+     "id": "s18",
+     "type": "talk",
+     "narration": [
+      "Religion has faith, worship and character, and they guide all our decisions.",
+      "It guides personal life, family, the economy and society.",
+      "If your answer says this in your own words, it is a good answer.",
+      "Thank you for working so well.",
+      "See you in the next lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 963.58,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "The five pillars of Islam (artwork)",
+   "url": "https://commons.wikimedia.org/wiki/File:5_Pillars_of_Islam_artwork_in_the_Garden_of_Religions.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Ngazija Mosque, Dar es Salaam (picture)",
+   "url": "https://commons.wikimedia.org/wiki/File:Masjed_Ngazija_mosque,_Dar_es_Salaam,_Tanzania_2017.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Qur’an 3:19 (quran.com)",
+   "url": "https://quran.com/3/19",
+   "outlet": "quran.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Hadith: Muslim 8 (sunnah.com)",
+   "url": "https://sunnah.com/muslim:8",
+   "outlet": "sunnah.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Hadith of Jibril (Ihsan): Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Hadith_of_Gabriel",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

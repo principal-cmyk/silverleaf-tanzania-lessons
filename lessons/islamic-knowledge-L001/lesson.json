@@ -1,0 +1,1494 @@
+{
+ "format": 1,
+ "code": "islamic-knowledge-L001",
+ "legacyId": "Islamic Knowledge L001",
+ "title": "Meaning of knowledge, its source and the qualities of an educated person",
+ "subject": "Islamic Knowledge",
+ "term": 1,
+ "week": 1,
+ "minutes": 18,
+ "lang": "en",
+ "about": "What knowledge means in Islam, where it comes from, and the qualities of a knowledgeable person.",
+ "start": {
+  "kicker": "Form One Islamic Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What knowledge means in Islam, where it comes from, and the qualities of a knowledgeable person. About 18 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen. Keep your Islamic Knowledge Student’s Book near you if you have it. The Qur’an verses in this lesson are given in English meaning.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1086.78
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Assalamu alaykum, and welcome to Form One Islamic Knowledge.",
+      "Please reply aloud:",
+      "Wa alaykumus-salam.",
+      "I will guide you through this lesson.",
+      "Today we study knowledge: what it means, where it comes from, and the qualities of a knowledgeable person.",
+      "You need your exercise book and a pen.",
+      "Keep your Student's Book near you too, if you have it.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "You will think, listen to three verses, learn three main points, practise with a story, and finish with an exit ticket.",
+      "Keep one question in mind.",
+      "Why was the first verse revealed 'Read'?",
+      "By the end, you will know what knowledge means in Islam, and where it comes from.",
+      "You will know that a knowledgeable person fears Allah, glory be to Him, and acts on his knowledge.",
+      "You will learn a dua for asking for more knowledge, and a Hadith about who must seek it.",
+      "And you will study a student's story.",
+      "Now we Engage.",
+      "Imagine a child, sitting quietly, reciting the Qur'an.",
+      "Think about what the child is doing, and why it matters.",
+      "Think for a moment.",
+      "A child is reciting the Qur'an.",
+      "Why is this so valuable?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "A child is reciting the Qur’an. Why is this so valuable?",
+       "kind": "write",
+       "model": "Because knowledge is the way to know Allah (S.W) and to guide life (Qur’an 96:1–5).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 34.64,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 59.53,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 82.24,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "A child reciting the Qur’an"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Look at the card.",
+      "It says Iqra', which means Read.",
+      "This was the first command revealed to the Prophet, peace be upon him:",
+      "Qur'an ninety-six, verse one.",
+      "Knowledge is the way to know Allah, glory be to Him, and to guide life.",
+      "If your answer had one of these ideas, it was a good one.",
+      "Here is the guiding question for today.",
+      "Why was the first verse revealed 'Read'?",
+      "We come back to it at the end.",
+      "Here is what you will be able to do.",
+      "You can read the four points on the slide.",
+      "And here is the Ultimate Assessment Question.",
+      "It asks for the meaning of knowledge, its source, and two qualities of a knowledgeable person.",
+      "You answer it later in the lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 105.7,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 105.85,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 128.77,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 137.69,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 143.82,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 156.27,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 4)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Look at the table.",
+      "It has three verses about knowledge:",
+      "Qur'an ninety-six, verses one to five; Qur'an thirty-five, verse twenty-eight; and Qur'an fifty-eight, verse eleven.",
+      "Copy the table into your exercise book.",
+      "For each verse, you will write a key word, and what the verse teaches us.",
+      "First, listen to the meaning of each verse.",
+      "Row one, Qur'an ninety-six, verses one to five.",
+      "\"Read in the name of your Lord who created; He created man from a clinging clot; Read, and your Lord is the Most Generous, who taught by the pen, taught man what he did not know.\"",
+      "Row two, Qur'an thirty-five, verse twenty-eight.",
+      "\"Only those of His servants who have knowledge truly fear Allah.\"",
+      "Row three, Qur'an fifty-eight, verse eleven.",
+      "\"Allah raises in rank those among you who believe and those who were given knowledge.\"",
+      "Now pause the video, and fill in your table.",
+      "To hear a verse again, play this part again.",
+      "Your turn.",
+      "For each verse, give a key word, and say what it teaches us."
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Qur’an 96:1–5: a key word, and what it teaches us",
+       "kind": "write",
+       "model": "Key words: Read, pen. Knowledge begins with reading and is a gift from Allah (S.W).",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Qur’an 35:28: a key word, and what it teaches us",
+       "kind": "write",
+       "model": "Key words: those with knowledge fear. Knowledge leads us to fear Allah (S.W).",
+       "mode": "write"
+      },
+      {
+       "id": "s03-C2-3",
+       "prompt": "Qur’an 58:11: a key word, and what it teaches us",
+       "kind": "write",
+       "model": "Key words: raises in rank. Knowledge has honour and standing with Allah (S.W).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 156.6,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 176.0,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your table: key words"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Here is a model for your table.",
+      "Qur'an ninety-six: the key words are Read and pen.",
+      "Knowledge begins with reading, and it is a gift from Allah, glory be to Him.",
+      "Qur'an thirty-five: the key words are those with knowledge fear.",
+      "Knowledge leads us to fear Allah.",
+      "Qur'an fifty-eight: the key words are raises in rank.",
+      "Knowledge has honour and standing with Allah.",
+      "Under the video there are links: two pictures, and three verses to read.",
+      "One picture shows the Mountain of Light, Jabal an-Nur, and the Cave of Hira, in Makkah.",
+      "Look at them after the lesson.",
+      "Now think about the three verses together.",
+      "Think about knowledge, and about fear.",
+      "Think for a moment.",
+      "What do these verses say about knowledge and fearing Allah?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "According to Qur’an 96:1–5, knowledge begins with…",
+       "hint": "Think about the first verse in your table, and then the second one.",
+       "kind": "choice",
+       "options": [
+        "Copying from friends",
+        "Reading in the name of your Lord",
+        "Waiting until you are older"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "According to Qur’an 35:28, who truly fears Allah (S.W)?",
+       "hint": "Think about the first verse in your table, and then the second one.",
+       "kind": "choice",
+       "options": [
+        "Those who are the oldest",
+        "Those who talk the most",
+        "Those who have knowledge"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 236.34,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 267.57,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 281.97,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Knowledge and fear of Allah"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Knowledge begins with reading in the name of Allah, glory be to Him.",
+      "And those who truly fear Him are those with knowledge:",
+      "Qur'an thirty-five, verse twenty-eight.",
+      "Now we Explain.",
+      "There are three points: the meaning of knowledge, its source, and the qualities of a knowledgeable person.",
+      "Point one: knowledge is understanding the truth of a matter.",
+      "Good knowledge guides a person to Allah, glory be to Him, and to a good life.",
+      "Point two: the source of all knowledge is Allah.",
+      "Point three: the qualities of a knowledgeable person.",
+      "We study them soon.",
+      "Copy the three points into your notebook.",
+      "Here is Qur'an ninety-six, verses one to five, again.",
+      "Look at the last words.",
+      "The very first word is Read.",
+      "Islam encourages knowledge from the very first verse revealed.",
+      "Now think about the last words: taught man what he did not know.",
+      "Think about who taught man, and where knowledge comes from.",
+      "Think for a moment.",
+      "Who is the source of all knowledge?",
+      "And which verse says that man was taught what he did not know?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Who is the source of all knowledge?",
+       "hint": "Look at the last words of the verse on your screen.",
+       "kind": "choice",
+       "options": [
+        "Teachers",
+        "Books",
+        "Allah (S.W)",
+        "Our parents"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Which verse says that man was taught what he did not know?",
+       "hint": "Look at the last words of the verse on your screen.",
+       "kind": "choice",
+       "options": [
+        "Qur’an 58:11",
+        "Qur’an 96:5",
+        "Qur’an 35:28"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 298.05,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 298.2,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 311.16,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 322.04,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 333.18,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 337.31,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 345.73,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 353.11,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The source of knowledge"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The source of all knowledge is Allah, glory be to Him, who taught man what he did not know.",
+      "The verse is Qur'an ninety-six, verse five.",
+      "Qur'an two, verse thirty-one, also says that Adam was taught all the names.",
+      "Teachers and books are only the means.",
+      "Now point three: the qualities of a knowledgeable person.",
+      "Think about someone you know who has good knowledge.",
+      "How does this person behave?",
+      "Think for a moment.",
+      "Name one quality of a knowledgeable person."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "One quality of a knowledgeable person",
+       "kind": "write",
+       "model": "For example: fears Allah (S.W), acts on his knowledge, is humble, or is raised in rank.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 383.2,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 383.35,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 403.09,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One quality of a knowledgeable person"
+    },
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Any good quality is welcome.",
+      "Now let us see what the Qur'an says.",
+      "First, a knowledgeable person fears Allah, glory be to Him.",
+      "Qur'an thirty-five, verse twenty-eight, says that only those of His servants who have knowledge truly fear Allah.",
+      "Second, he acts on his knowledge.",
+      "Third, he is humble.",
+      "Fourth, he is raised in rank.",
+      "Qur'an fifty-eight, verse eleven, says that Allah raises in rank those who believe, and those who were given knowledge.",
+      "Say the four qualities aloud, twice.",
+      "Now two more ideas."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 423.53,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 430.98,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 444.29,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 447.33,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 450.18,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 470.06,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "First, a dua from Qur'an twenty, verse one hundred and fourteen:",
+      "My Lord, increase me in knowledge.",
+      "Say it aloud, twice.",
+      "Second, a Hadith.",
+      "The Prophet, peace be upon him, said:",
+      "Seeking knowledge is an obligation, called fard, on every Muslim.",
+      "It is in Ibn Majah, number two hundred and twenty-four.",
+      "Look at the second question on the slide.",
+      "Who must seek knowledge?",
+      "Think for a moment.",
+      "Every Muslim.",
+      "It is fard.",
+      "Now some new words."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 472.09,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 488.01,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 503.38,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 513.13,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 516.58,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Say each word after me.",
+      "Knowledge: the words are 'ilm, and elimu.",
+      "Say it aloud, twice.",
+      "A learned person: mwenye elimu.",
+      "Say it aloud, twice.",
+      "Source: chanzo.",
+      "Say it aloud, twice.",
+      "Good manners: adabu.",
+      "Say it aloud, twice.",
+      "Acting on knowledge: kutenda kwa elimu.",
+      "Say it aloud, twice.",
+      "Copy these five words into your notebook.",
+      "Now a quick check on two things from earlier.",
+      "Think about the first verse revealed, and about the dua.",
+      "Think for a moment.",
+      "With which word did the first revealed verse begin?",
+      "And which words are the dua that asks for more knowledge?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s09-C6-1",
+       "prompt": "With which word did the first revealed verse begin?",
+       "hint": "Think about the first card of the lesson, and the words you said aloud twice.",
+       "kind": "choice",
+       "options": [
+        "Write",
+        "Read (Iqra’)",
+        "Speak"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C6-2",
+       "prompt": "Which words are the dua that asks for more knowledge?",
+       "hint": "Think about the first card of the lesson, and the words you said aloud twice.",
+       "kind": "choice",
+       "options": [
+        "Read in the name of your Lord who created",
+        "Only those of His servants who have knowledge truly fear Allah",
+        "My Lord, increase me in knowledge"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 518.96,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 522.42,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 534.53,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 545.66,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 555.04,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 563.89,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The first word and the dua"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "The first word was Read, which is Iqra'.",
+      "And the dua is:",
+      "My Lord, increase me in knowledge.",
+      "Now a true or false question.",
+      "Think about the statement, and decide.",
+      "Think for a moment.",
+      "True or false:",
+      "Religious knowledge is only for elders."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s10-C7-1",
+       "prompt": "True or false: ‘Religious knowledge is only for elders.’",
+       "hint": "Think about who must seek knowledge, according to the Hadith.",
+       "kind": "choice",
+       "options": [
+        "Yes, that is true",
+        "No, that is not true"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 597.79,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 605.68,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Religious knowledge and elders"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Seeking knowledge is an obligation, fard, on every Muslim.",
+      "The Prophet, peace be upon him, said this in Ibn Majah.",
+      "Now an exam-style question.",
+      "In class, you write your answer.",
+      "Here, you choose the best answers.",
+      "Think for a moment.",
+      "Part a.",
+      "Explain the meaning of knowledge from the Islamic point of view.",
+      "Part b.",
+      "State two qualities of a knowledgeable person according to the Qur'an."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s11-C8-1",
+       "prompt": "(a) Which sentence explains the meaning of knowledge from the Islamic point of view?",
+       "hint": "For (a), think about what knowledge does for a person. For (b), think about the four qualities.",
+       "kind": "choice",
+       "options": [
+        "Remembering many facts for the exam",
+        "Understanding of the truth that guides to Allah (S.W) and good deeds",
+        "Having many certificates"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C8-2",
+       "prompt": "(b) Which two qualities of a knowledgeable person come from the Qur’an?",
+       "hint": "For (a), think about what knowledge does for a person. For (b), think about the four qualities.",
+       "kind": "choice",
+       "options": [
+        "He has many certificates and shows them to everyone",
+        "He learns only for the exam and then forgets",
+        "He fears Allah (S.W) and acts on his knowledge"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 621.97,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 622.12,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 633.93,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam style: meaning and qualities"
+    },
+    {
+     "id": "s12",
+     "type": "talk",
+     "narration": [
+      "Part a: knowledge is understanding of the truth that guides to Allah, glory be to Him, and to good deeds.",
+      "Part b: a knowledgeable person fears Allah, acts on his knowledge, is humble, and is raised in rank.",
+      "Any two are correct."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 662.92,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 663.07,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 681.75,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "First, a short story.",
+      "Zawadi is a Form One student in Morogoro.",
+      "In class she learned that knowledge must be acted on.",
+      "That evening she helped her mother carry water, and revised her notes.",
+      "The next day her friends asked her to copy a classmate's homework.",
+      "She copied it, and said:",
+      "Knowledge is only for the exam.",
+      "Now think about what Zawadi did.",
+      "Think for a moment.",
+      "The story is on your screen.",
+      "Which of Zawadi's actions matches Islamic knowledge, and which does not?",
+      "Which verse explains why?",
+      "What advice would you give her?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s13-C9-1",
+       "prompt": "Zawadi learned in class that knowledge must be acted on. That evening she helped her mother carry water and revised her notes. The next day her friends asked her to copy a classmate’s homework. She copied it and said, ‘Knowledge is only for the exam.’ (a) Which action of Zawadi matches Islamic knowledge?",
+       "hint": "Think about which actions show that a person acts on what they know, and look again at your table of verses.",
+       "kind": "choice",
+       "options": [
+        "Copying a classmate’s homework",
+        "Helping her mother and revising her notes",
+        "Saying that knowledge is only for the exam"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-2",
+       "prompt": "(b) Which action does not match Islamic knowledge?",
+       "hint": "Think about which actions show that a person acts on what they know, and look again at your table of verses.",
+       "kind": "choice",
+       "options": [
+        "Carrying water for her mother",
+        "Revising her notes",
+        "Copying homework and saying knowledge is only for the exam"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-3",
+       "prompt": "(c) Which verse explains why?",
+       "hint": "Think about which actions show that a person acts on what they know, and look again at your table of verses.",
+       "kind": "choice",
+       "options": [
+        "Qur’an 96:1",
+        "Qur’an 35:28",
+        "Qur’an 20:114"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C9-4",
+       "prompt": "(d) What advice would you give Zawadi?",
+       "hint": "Think about which actions show that a person acts on what they know, and look again at your table of verses.",
+       "kind": "write",
+       "model": "Do your own work, be honest, and apologise to the teacher.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 681.93,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Zawadi’s story"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Helping her mother and revising her notes match Islamic knowledge, because she acted on what she learned.",
+      "Copying the homework does not match, and neither do the words, knowledge is only for the exam.",
+      "Honesty, and acting on knowledge, are missing.",
+      "Qur'an thirty-five, verse twenty-eight, explains why: those who truly fear Allah, glory be to Him, are those with knowledge, so knowledge must show in behaviour.",
+      "Good advice: do your own work, be honest, and apologise to the teacher.",
+      "Now Round 1.",
+      "Think about a student who has Islamic knowledge.",
+      "Think for a moment.",
+      "How will this student act at home, at school, and at the mosque?",
+      "Write one sentence for each place."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s14-C10-1",
+       "prompt": "At home: how will a student with Islamic knowledge act?",
+       "kind": "write",
+       "model": "Respects his parents and helps with chores.",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C10-2",
+       "prompt": "At school: how will this student act?",
+       "kind": "write",
+       "model": "Studies hard and is honest in exams.",
+       "mode": "write"
+      },
+      {
+       "id": "s14-C10-3",
+       "prompt": "At the mosque: how will this student act?",
+       "kind": "write",
+       "model": "Is humble, prays and keeps learning.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 727.33,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Home, school and mosque"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "At home, he respects his parents and helps with chores.",
+      "At school, he studies hard and is honest in exams.",
+      "At the mosque, he is humble, prays and keeps learning.",
+      "Add any idea you missed.",
+      "Now Round 2.",
+      "Link a quality, its verse, and an example action.",
+      "Think back to the qualities.",
+      "Think for a moment.",
+      "Link two qualities to their verses, and then write one example action."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s15-C11-1",
+       "prompt": "Quality: fears Allah (S.W). Which verse does it come from?",
+       "hint": "Think back to the qualities slide: each quality came with a verse.",
+       "kind": "choice",
+       "options": [
+        "Qur’an 58:11",
+        "Qur’an 35:28",
+        "Qur’an 20:114"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C11-2",
+       "prompt": "Quality: is raised in rank. Which verse does it come from?",
+       "hint": "Think back to the qualities slide: each quality came with a verse.",
+       "kind": "choice",
+       "options": [
+        "Qur’an 96:1",
+        "Qur’an 35:28",
+        "Qur’an 58:11"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C11-3",
+       "prompt": "Write one example action for either quality",
+       "hint": "Think back to the qualities slide: each quality came with a verse.",
+       "kind": "write",
+       "model": "Fears Allah: avoids wrongdoing even when nobody sees. Raised in rank: studies and shares what he knows.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 781.97,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 782.12,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 786.45,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 790.97,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 798.45,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Quality, verse and action"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "The quality fears Allah comes from Qur'an thirty-five, verse twenty-eight.",
+      "The quality raised in rank comes from Qur'an fifty-eight, verse eleven.",
+      "Row one: fears Allah, thirty-five, twenty-eight.",
+      "He avoids wrongdoing even when nobody sees.",
+      "Row two: acts on knowledge, thirty-five, twenty-eight again.",
+      "He helps his mother and revises his notes.",
+      "Row three: raised in rank, fifty-eight, eleven.",
+      "He studies and shares what he knows.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own.",
+      "It has three parts: the meaning, the source, and two qualities.",
+      "Think for a moment.",
+      "Explain the meaning of knowledge from the Islamic point of view, then state its source and two qualities of a knowledgeable person."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s16-C12-1",
+       "prompt": "1. The meaning of knowledge from the Islamic point of view",
+       "kind": "write",
+       "model": "Knowledge is understanding the truth of a matter that guides to Allah (S.W) and good deeds. Islam encourages it from the first verse, ‘Read’ (96:1–5).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C12-2",
+       "prompt": "2. The source of knowledge",
+       "context": "The big question (UAQ)",
+       "kind": "write",
+       "model": "Allah (S.W), who taught man what he did not know (96:5; 2:31).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s16-C12-3",
+       "prompt": "3. Two qualities of a knowledgeable person",
+       "kind": "write",
+       "model": "He fears Allah (S.W) and he acts on his knowledge (35:28). He is also humble, and raised in rank (58:11).",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 819.98,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 832.45,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 840.12,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 849.77,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 856.38,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question (UAQ)"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Let's check your answer.",
+      "Mark your own work in a different colour, and add any point you missed.",
+      "The meaning: knowledge is understanding the truth of a matter that guides to Allah, glory be to Him, and to good deeds.",
+      "Islam encourages it from the very first verse, Read.",
+      "The source is Allah, who taught man what he did not know.",
+      "Two qualities: he fears Allah and acts on his knowledge.",
+      "He is also humble, and raised in rank.",
+      "How many of the three parts did you include in your answer?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s17-C13-1",
+       "prompt": "How many of the three parts did you include: the meaning, the source and two qualities?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two of them",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 882.32,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 882.37,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 889.52,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 905.04,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 909.65,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "If something is missing, add it to your answer now.",
+      "Now we Evaluate, with your exit ticket.",
+      "Work on your own, and try not to look back at your notes.",
+      "Question one:",
+      "What is knowledge from the Islamic point of view?",
+      "Question two:",
+      "Who is the source of all knowledge?",
+      "Question three:",
+      "Name two qualities of a knowledgeable person from the Islamic point of view.",
+      "Question four:",
+      "True or false:",
+      "A person with a lot of knowledge who does not act on it has complete knowledge.",
+      "Question five:",
+      "Answer the Ultimate Assessment Question."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s18-C14-1",
+       "prompt": "1. What is knowledge from the Islamic point of view?",
+       "kind": "choice",
+       "options": [
+        "Having many certificates",
+        "Understanding the truth of a matter that guides a person to know Allah (S.W) and to do good",
+        "Remembering facts only for tests"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C14-2",
+       "prompt": "2. Who is the source of all knowledge?",
+       "kind": "choice",
+       "options": [
+        "Allah (S.W)",
+        "Teachers",
+        "Books"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C14-3",
+       "prompt": "3. Two qualities of a knowledgeable person",
+       "kind": "choice",
+       "options": [
+        "He is proud and has many certificates",
+        "He learns only for tests and forgets",
+        "He fears Allah (S.W) and acts on his knowledge"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C14-4",
+       "prompt": "4. True or false: ‘A person with a lot of knowledge who does not act on it has complete knowledge.’",
+       "kind": "choice",
+       "options": [
+        "Yes, that is true",
+        "No, that is not true"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C14-5",
+       "prompt": "5. Answer the Ultimate Assessment Question",
+       "kind": "write",
+       "model": "Knowledge is understanding the truth of a matter that guides to Allah (S.W) and good deeds. Its source is Allah (S.W). Two qualities: he fears Allah (S.W) and acts on his knowledge, and one action that matches knowledge.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 921.5,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 925.56,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Now check your own answers.",
+      "Question one: knowledge is understanding the truth of a matter that guides a person to know Allah, glory be to Him, and to do good.",
+      "Question two:",
+      "Allah.",
+      "Question three: any two.",
+      "Fears Allah, acts on knowledge, humility, teaches others, or is raised in rank.",
+      "Question four: false.",
+      "Complete knowledge goes together with acting, and with fearing Allah.",
+      "Question five: your answer should have the meaning, the source, two qualities, and one action that matches knowledge.",
+      "Count your correct answers.",
+      "With four or five, you are secure: try explaining Qur'an ninety-six, verses one to five, to your parents.",
+      "With two or three, ask yourself who the source of knowledge is.",
+      "With none or one, read Qur'an ninety-six, verses one to five, again, and fill in your table again.",
+      "For homework, write the meaning of Qur'an ninety-six, verses one to five, in English, in your own words.",
+      "Also write one thing you will do this week to seek knowledge.",
+      "If you have your Student's Book, read its section on Knowledge.",
+      "Now, back to our guiding question.",
+      "Think about your own answer.",
+      "Think for a moment.",
+      "Why was the first verse revealed 'Read'?",
+      "Answer in one sentence.",
+      "Then write one thing you will do this week to seek knowledge."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s19-C15-1",
+       "prompt": "Why was the first verse revealed ‘Read’? Answer in one sentence",
+       "kind": "write",
+       "model": "Because knowledge is the way to know Allah (S.W) and to guide life (Qur’an 96:1–5).",
+       "mode": "write"
+      },
+      {
+       "id": "s19-C15-2",
+       "prompt": "One thing I will do this week to seek knowledge",
+       "kind": "write",
+       "model": "Any sensible plan, for example revising my notes or asking my teacher a question.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 963.6,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 963.65,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 967.01,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 979.47,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 982.21,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 992.31,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 999.36,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 1032.43,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Our big question and my plan"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "Here is one answer.",
+      "Knowledge is the way to know Allah, glory be to Him, and to guide life.",
+      "Any thoughtful answer, in your own words, is a good one.",
+      "Thank you for working so well.",
+      "See you in the next lesson.",
+      "Assalamu alaykum."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1067.29,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picture: A child reciting the Qur’an (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Maryam_reciting_Quran_at_very_young_age.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: The Mountain of Light (Jabal an-Nur) and the Cave of Hira, Makkah",
+   "url": "https://commons.wikimedia.org/wiki/File:Jabal_al-Nour_And_cave_Hira.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Qur’an 96:1 (quran.com)",
+   "url": "https://quran.com/96/1",
+   "outlet": "quran.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Qur’an 35:28 (quran.com)",
+   "url": "https://quran.com/35/28",
+   "outlet": "quran.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Qur’an 20:114 (quran.com)",
+   "url": "https://quran.com/20/114",
+   "outlet": "quran.com",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

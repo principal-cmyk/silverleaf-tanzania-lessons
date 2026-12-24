@@ -1,0 +1,1297 @@
+{
+ "format": 1,
+ "code": "islamic-knowledge-L002",
+ "legacyId": "Islamic Knowledge L002",
+ "title": "Aim, importance and types of knowledge",
+ "subject": "Islamic Knowledge",
+ "term": 1,
+ "week": 2,
+ "minutes": 14,
+ "lang": "en",
+ "about": "Why we seek knowledge, the two kinds of knowledge, and how Islamic Knowledge links to other subjects.",
+ "start": {
+  "kicker": "Form One Islamic Knowledge",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Why we seek knowledge, the two kinds of knowledge, and how Islamic Knowledge links to other subjects. About 14 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your subject notebook and a pen. Bring your Islamic Knowledge Student’s Book if you have it. The links to the pictures and to the Hadith and verse need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 849.59
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Assalamu alaykum, and welcome to Form One Islamic Knowledge.",
+      "Please reply aloud:",
+      "Wa alaykumus-salam.",
+      "I will guide you through this lesson.",
+      "Today we study the aim, importance and types of knowledge, and why Islamic Knowledge matters.",
+      "You need your subject notebook and a pen.",
+      "Bring your Student's Book too, if you have it.",
+      "When the video stops, it is your turn.",
+      "Let's begin.",
+      "Every lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "In Engage, you think about a question.",
+      "In Explore, you sort kinds of knowledge in a table.",
+      "In Explain, you listen and copy the main points.",
+      "In Elaborate, you write answers.",
+      "In Evaluate, you answer an exit ticket.",
+      "On the left is what you will know by the end, and on the right is how you will show it.",
+      "You will know the aim of Islamic knowledge, why it is important, and the two kinds of knowledge.",
+      "You will quote one verse and one Hadith, sort examples of knowledge into two groups, and link the subject to other subjects.",
+      "Let's begin.",
+      "Imagine a child at a primary school in Tanzania, learning Mathematics, Kiswahili, Geography and Biology.",
+      "Now read the question on the slide.",
+      "Think for a moment.",
+      "There is one subject that every Muslim must learn.",
+      "Which one is it, and why?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Which subject must every Muslim learn, and why?",
+       "kind": "write",
+       "model": "Because worship is accepted when we perform it correctly, and this needs knowledge (Muslim 2699 encourages seeking knowledge).",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 32.63,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 63.67,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 84.96,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 94.74,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "One subject every Muslim must learn"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "The subject is Islamic Knowledge.",
+      "The reason is on the slide.",
+      "Worship is accepted when we perform it correctly, and this needs knowledge.",
+      "Did your answer have this idea?",
+      "Then it was a good answer.",
+      "Today we study knowledge, according to the Qur'an and the Sunnah.",
+      "Here is the guiding question.",
+      "Why should a Muslim study medicine and also the knowledge of Salah?",
+      "We come back to it at the end of the lesson.",
+      "Here is what you will be able to do by the end.",
+      "Read the four points on the slide.",
+      "And here is the Ultimate Assessment Question.",
+      "Explain the aim of knowledge for a Muslim, then give two examples of fard 'ayn knowledge and two of fard kifayah knowledge."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 110.12,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 110.27,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 127.01,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 142.94,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 148.88,
+         "src": "shots/s5_2.webp",
+         "n": 5
+        },
+        {
+         "t": 160.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Here is your task.",
+      "The table lists four kinds of knowledge.",
+      "For each one, decide whether it is fard 'ayn or fard kifayah, and write a reason.",
+      "Fard 'ayn is knowledge that is a duty on every Muslim.",
+      "Fard kifayah is a duty on the community: it is enough if some people have it.",
+      "If you have your Student's Book, read Sub-topic 1.1, part a, the section on Knowledge.",
+      "Now fill in the table.",
+      "Take about 6 minutes.",
+      "Pause the video if you need more time.",
+      "Press play when you have finished.",
+      "Here are two resources: a picture of Kinondoni Mosque, in Dar es Salaam, a place of learning, and the Hadith of Muslim 2699, for extra reading.",
+      "The links are under the video.",
+      "Now we check your sorting.",
+      "Look at your table, and think about each kind of knowledge.",
+      "Think for a moment.",
+      "Which of these kinds of knowledge is fard 'ayn, and which is fard kifayah?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Fard ’ayn is knowledge that every Muslim needs. Which of these is fard ’ayn?",
+       "hint": "Ask yourself about each kind of knowledge: does every Muslim need it, or only some people in the community?",
+       "kind": "choice",
+       "options": [
+        "Children’s medicine",
+        "Praying Salah correctly",
+        "Engineering of bridges"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C2-2",
+       "prompt": "Fard kifayah is knowledge that the community needs: it is enough if some people have it. Which of these is fard kifayah?",
+       "hint": "Ask yourself about each kind of knowledge: does every Muslim need it, or only some people in the community?",
+       "kind": "choice",
+       "options": [
+        "Knowing the pillars of faith",
+        "Praying Salah correctly",
+        "Children’s medicine"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 161.41,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 196.65,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 205.73,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 221.97,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Sorting four kinds of knowledge"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Knowing the pillars of faith and praying Salah correctly are fard 'ayn, because everyone needs them.",
+      "Children's medicine and engineering of bridges are fard kifayah, because the community needs only some people to do them.",
+      "Now we Explain.",
+      "Our first point is the aim of knowledge.",
+      "Think for a moment.",
+      "What is the main aim of Islamic knowledge?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "What is the main aim of Islamic knowledge?",
+       "hint": "Think back to the first question of the lesson. Why must every Muslim learn this subject?",
+       "kind": "choice",
+       "options": [
+        "To earn money and become famous",
+        "To know Allah (S.W) and worship Him correctly",
+        "To pass every examination"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 239.2,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 239.35,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 255.86,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The aim of knowledge"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The main aim of Islamic knowledge is to know Allah (S.W) and worship Him correctly.",
+      "First, we seek knowledge to know Allah (S.W).",
+      "Second, to worship Him correctly.",
+      "This needs knowledge.",
+      "And this is the purpose of our creation.",
+      "In Qur'an 51:56, Allah says:",
+      "\"I did not create jinn and humans except to worship Me.\"",
+      "Our second point is that knowledge is very important.",
+      "Look at the student on the path of seeking knowledge.",
+      "The Prophet, peace be upon him, taught about this path in the Hadith of Muslim 2699.",
+      "In this Hadith, Allah makes the path easy.",
+      "Think for a moment.",
+      "Where does the path of seeking knowledge lead, in the Hadith of Muslim 2699?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "In the Hadith of Muslim 2699, Allah makes the path of seeking knowledge easy. Where does the path lead?",
+       "hint": "Think about what every believer hopes to reach in the end.",
+       "kind": "choice",
+       "options": [
+        "To a good job",
+        "To a big city",
+        "To Paradise"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 270.95,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 271.1,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 282.06,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 286.06,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 291.07,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 301.21,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 306.31,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 318.04,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Where the path leads"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "The path leads to Paradise.",
+      "The Hadith says:",
+      "\"Whoever walks a path seeking knowledge, Allah makes easy for him the path to Paradise.\"",
+      "This is why knowledge is very important.",
+      "Now the next point: there are two kinds of knowledge.",
+      "On the left is fard 'ayn, obligatory on every Muslim.",
+      "On the right is fard kifayah, obligatory on the community.",
+      "Knowing the pillars of faith.",
+      "Fard 'ayn: everyone needs it.",
+      "Fard kifayah: it is enough if some people do it.",
+      "Praying Salah correctly.",
+      "Everyone prays.",
+      "Fasting Ramadan.",
+      "Every Muslim who is able fasts.",
+      "Good character towards parents.",
+      "A duty on everyone.",
+      "Now the second kind.",
+      "Children's medicine.",
+      "A few experts are enough for the community.",
+      "Engineering of bridges.",
+      "Teaching Mathematics.",
+      "One more kind is coming.",
+      "Think about where it will go.",
+      "Think for a moment.",
+      "The next kind of knowledge is farming food crops.",
+      "Is it fard 'ayn, or fard kifayah?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "Which kind of knowledge is “Farming food crops”?",
+       "hint": "Compare farming with the kinds of knowledge already in the two columns.",
+       "kind": "choice",
+       "options": [
+        "Neither: it has no place in Islam",
+        "Fard ’ayn: every Muslim must have it",
+        "Fard kifayah: it is enough if some people have it"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 335.51,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 335.66,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 350.63,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 365.23,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 376.19,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 380.24,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 385.91,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 390.57,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 398.21,
+         "src": "shots/s11_6.webp",
+         "n": 11
+        },
+        {
+         "t": 400.37,
+         "src": "shots/s11_7.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Farming food crops"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Farming food crops is fard kifayah, like medicine, engineering and teaching.",
+      "All beneficial knowledge has a place in Islam.",
+      "And if nobody in the community fulfils a fard kifayah, the whole community is sinful.",
+      "Now the importance of Islamic Religious Knowledge.",
+      "It builds faith, correct worship and good character.",
+      "And it links to other subjects.",
+      "One subject is Biology.",
+      "Another is Geography.",
+      "The link is caring for the environment.",
+      "Now think about Zakah and inheritance.",
+      "Think for a moment.",
+      "Which school subject is linked with Zakah and inheritance?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "Which school subject is linked with Zakah and inheritance?",
+       "hint": "Think about what each school subject is about, and match it to the link.",
+       "kind": "choice",
+       "options": [
+        "Kiswahili",
+        "Geography",
+        "Mathematics"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 419.93,
+         "src": "shots/s11_7.webp",
+         "n": 11
+        },
+        {
+         "t": 420.08,
+         "src": "shots/s11_8.webp",
+         "n": 11
+        },
+        {
+         "t": 426.68,
+         "src": "shots/s11_9.webp",
+         "n": 11
+        },
+        {
+         "t": 438.17,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 448.77,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 451.57,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Zakah and inheritance"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "It is Mathematics.",
+      "In Zakah and in inheritance, we calculate shares.",
+      "The last subject is Kiswahili.",
+      "So it is linked to Biology, Geography, Mathematics and Kiswahili.",
+      "Here are five new words.",
+      "Say each one aloud.",
+      "Individual duty.",
+      "Fard 'ayn.",
+      "Say it aloud twice.",
+      "Communal duty.",
+      "Fard kifayah.",
+      "Say it aloud twice.",
+      "Aim.",
+      "Lengo.",
+      "Link.",
+      "Uhusiano.",
+      "Path to Paradise.",
+      "Njia ya Pepo.",
+      "Now a true or false question.",
+      "Read the sentence on the slide.",
+      "Think for a moment.",
+      "Worldly knowledge has no place in Islam.",
+      "Is this true, or false?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s08-C7-1",
+       "prompt": "“Worldly knowledge has no place in Islam.”",
+       "hint": "Think about doctors, teachers and engineers. Does the community need them?",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 471.39,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 471.54,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 478.42,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 481.71,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 488.31,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 493.76,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 504.73,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 515.91,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 519.29,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 523.73,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 528.61,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "True or false?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "This is false.",
+      "Beneficial knowledge is fard kifayah, and it helps us to live and to serve Allah (S.W).",
+      "So medicine, engineering and farming have a place in Islam.",
+      "Now an exam-style question, in two parts.",
+      "Read it on the slide.",
+      "Think for a moment.",
+      "First, state the aim of knowledge.",
+      "Second, explain the difference between fard 'ayn and fard kifayah."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s09-C8-1",
+       "prompt": "First: what is the aim of knowledge from the Islamic point of view?",
+       "hint": "For the aim, remember Qur’an 51:56. For the difference, think about who must have the knowledge: everyone, or only some people.",
+       "kind": "choice",
+       "options": [
+        "To know Allah (S.W) and worship Him correctly",
+        "To earn a good salary",
+        "To become the best in the class"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C8-2",
+       "prompt": "Second: which sentence explains the difference between fard ’ayn and fard kifayah?",
+       "hint": "For the aim, remember Qur’an 51:56. For the difference, think about who must have the knowledge: everyone, or only some people.",
+       "kind": "choice",
+       "options": [
+        "Fard ’ayn is enough if some people do it, for example medicine. Fard kifayah is a duty on every Muslim, for example Salah.",
+        "Fard ’ayn is a duty on every Muslim, for example Salah. Fard kifayah is enough if some people do it, for example medicine.",
+        "Fard ’ayn is only for adults. Fard kifayah is only for children."
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 548.43,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 548.58,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 566.16,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exam question: aim and difference"
+    },
+    {
+     "id": "s10",
+     "type": "talk",
+     "narration": [
+      "Here is a model answer.",
+      "First: to know Allah (S.W) and worship Him correctly.",
+      "Second: fard 'ayn is obligatory on every person, for example Salah.",
+      "Fard kifayah is enough if some people fulfil it, for example medicine."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 586.64,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 586.79,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 605.44,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "In Round 1, you fill in a table:",
+      "Subject, Link with Islamic Religious Knowledge, and Example.",
+      "For Mathematics, the link is Zakah and inheritance, calculating shares.",
+      "For Geography, the link is caring for the environment.",
+      "Now think of Biology or Kiswahili.",
+      "Think for a moment.",
+      "Choose Biology or Kiswahili.",
+      "Write one link with Islamic Knowledge, and one example."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Choose Biology or Kiswahili. Write one link with Islamic Knowledge, and one example",
+       "kind": "write",
+       "model": "Any link that you can justify. In the lesson: Mathematics, Zakah and inheritance, calculating shares; Geography, caring for the environment.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 605.92,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 616.01,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 621.36,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Biology or Kiswahili"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "For Biology and Kiswahili, any link that you can explain is a good answer.",
+      "Now Round 2.",
+      "Read the problem on the slide.",
+      "Think about the advice you will give.",
+      "Think for a moment.",
+      "Write three sentences of advice to your friend."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Three sentences of advice to a friend who says ‘religion does not need studying’",
+       "kind": "write",
+       "model": "Religion needs studying because worship is accepted when it is done correctly. Allah makes the path to Paradise easy for the one who seeks knowledge (Muslim 2699). Even medicine and engineering are knowledge that serve the community.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 641.76,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 641.91,
+         "src": "shots/s16_3.webp",
+         "n": 16
+        },
+        {
+         "t": 647.9,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Advice to a friend"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Here are three ideas.",
+      "Religion needs studying because worship is accepted when it is done correctly.",
+      "Allah makes the path to Paradise easy for the one who seeks knowledge.",
+      "This is in Muslim 2699.",
+      "And even medicine and engineering are knowledge that serve the community.",
+      "Now work on your own, in silence.",
+      "Here is the Ultimate Assessment Question.",
+      "Think for a moment.",
+      "Explain the aim of knowledge for a Muslim.",
+      "Then give two examples of fard 'ayn knowledge, and two of fard kifayah knowledge."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "The aim of knowledge for a Muslim",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "Two examples of fard ’ayn knowledge",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-3",
+       "prompt": "Two examples of fard kifayah knowledge",
+       "kind": "write",
+       "model": "Aim: to know Allah (S.W) and worship Him correctly, which is the purpose of our creation (Qur’an 51:56). Fard ’ayn: obligatory on every Muslim, e.g. faith, Salah, Sawm. Fard kifayah: obligatory on the community, e.g. medicine, engineering, teaching.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 663.78,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 663.93,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 671.61,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 681.7,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 687.56,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: aim and two kinds"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Now mark your own answer.",
+      "Use a different colour, and add any missing point.",
+      "The aim: to know Allah (S.W) and worship Him correctly, which is the purpose of our creation, Qur'an 51:56.",
+      "Fard 'ayn is obligatory on every Muslim, for example faith, Salah and Sawm.",
+      "Fard kifayah is obligatory on the community, for example medicine, engineering and teaching.",
+      "Now look at your answer.",
+      "Think for a moment.",
+      "How many of the three points did you write?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "How many of the three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three",
+        "Two",
+        "One or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 710.62,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 710.67,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 718.72,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 728.03,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 734.4,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Now we Evaluate.",
+      "Here is your exit ticket.",
+      "Question five is the big question you answered earlier.",
+      "So answer questions one to four.",
+      "Answer questions one to four on your own."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "1. What is the main aim of Islamic knowledge?",
+       "kind": "choice",
+       "options": [
+        "To pass every examination",
+        "To know Allah (S.W) and worship Him correctly",
+        "To earn money and fame"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "2. One example of knowledge that is obligatory on every Muslim",
+       "kind": "choice",
+       "options": [
+        "Engineering of bridges",
+        "Children’s medicine",
+        "Fasting Ramadan"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "3. One example of knowledge that is obligatory on the community",
+       "kind": "choice",
+       "options": [
+        "Teaching Mathematics",
+        "Praying Salah correctly",
+        "Knowing the pillars of faith"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-4",
+       "prompt": "4. “Worldly knowledge has no place in Islam.” True or false?",
+       "kind": "choice",
+       "options": [
+        "It is true",
+        "It is false"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C13-5",
+       "prompt": "4. Explain your answer in one sentence",
+       "kind": "write",
+       "model": "False: knowledge that benefits society is fard kifayah and serves worship and a good life.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 752.17,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 752.22,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Here are the answers.",
+      "Question one: to know Allah (S.W) and worship Him correctly.",
+      "Question two: faith, Salah, Sawm or Wudu.",
+      "Question three: medicine, engineering, teaching or farming.",
+      "Question four: false.",
+      "Knowledge that benefits society is fard kifayah, and it serves worship and a good life.",
+      "Question five is your big question.",
+      "Check it against the model answer.",
+      "Now your homework.",
+      "List five school subjects, and write how each one helps a Muslim to serve Allah (S.W).",
+      "Now, back to the guiding question from the start of the lesson.",
+      "Think for a moment.",
+      "Why should a Muslim study medicine and also the knowledge of Salah?",
+      "Say your answer in one sentence."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Why should a Muslim study medicine and also the knowledge of Salah?",
+       "kind": "write",
+       "model": "Salah is fard ’ayn: every Muslim needs to know it. Medicine is fard kifayah: the community needs some people to learn it. All beneficial knowledge has a place in Islam.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 768.66,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 768.71,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 771.65,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 777.1,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 781.98,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 786.88,
+         "src": "shots/s21_4.webp",
+         "n": 21
+        },
+        {
+         "t": 797.28,
+         "src": "shots/s21_5.webp",
+         "n": 21
+        },
+        {
+         "t": 802.9,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Medicine and Salah"
+    },
+    {
+     "id": "s17",
+     "type": "talk",
+     "narration": [
+      "Any thoughtful answer is a good one.",
+      "Salah is fard 'ayn, because everyone needs it.",
+      "Medicine is fard kifayah, because the community needs some people to do it.",
+      "Both have a place in Islam.",
+      "Thank you for working so well.",
+      "See you in the next lesson."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 829.7,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picture: Primary school pupils, Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/File:Mission_Director_visits_primary_school,_Tanzania_(25856084078).jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picture: Kinondoni Mosque, Dar es Salaam",
+   "url": "https://commons.wikimedia.org/wiki/File:Mosque_at_Kinondoni,_Dar_es_Salaam.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Hadith: Muslim 2699 (sunnah.com)",
+   "url": "https://sunnah.com/muslim:2699",
+   "outlet": "sunnah.com",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "article",
+   "title": "Qur'an 51:56 (quran.com)",
+   "url": "https://quran.com/51/56",
+   "outlet": "quran.com",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

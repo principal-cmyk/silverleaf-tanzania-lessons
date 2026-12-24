@@ -1,0 +1,1138 @@
+{
+ "format": 1,
+ "code": "elimu-ya-dini-ya-kiislamu-BL1",
+ "legacyId": "Elimu ya Dini ya Kiislamu BL1",
+ "title": "Utangulizi wa somo, taratibu za darasa na upimaji wa awali",
+ "subject": "Elimu ya Dini ya Kiislamu",
+ "term": 1,
+ "week": 1,
+ "minutes": 18,
+ "lang": "sw",
+ "about": "Mada saba za mwaka, taratibu tano za darasa, uaminifu katika upimaji, na jinsi upimaji wa awali unavyofanyika darasani.",
+ "start": {
+  "kicker": "Form One Elimu ya Dini ya Kiislamu",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Mada saba za mwaka, taratibu tano za darasa, uaminifu katika upimaji, na jinsi upimaji wa awali unavyofanyika darasani. About 18 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari la somo na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Elimu ya Dini ya Kiislamu Kidato cha Kwanza. Upimaji wa awali wenyewe unafanyika darasani kwenye karatasi, kwa hiyo hakuna swali lake linaloonyeshwa hapa.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1073.57
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 18,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Assalaamu alaykum, na karibu kwenye somo la kwanza la Elimu ya Dini ya Kiislamu Kidato cha Kwanza.",
+      "Tafadhali jibu salamu hii kwa sauti.",
+      "Wa alaykumus-salaam.",
+      "Somo hili ni utangulizi wa Elimu ya Dini ya Kiislamu.",
+      "Utajifunza kuhusu somo letu, taratibu za darasa, na jinsi upimaji wa awali unavyofanyika.",
+      "Upimaji wenyewe unafanyika darasani, kwenye karatasi.",
+      "Somo hili halionyeshi swali lolote la upimaji huo.",
+      "Utahitaji daftari la somo na kalamu.",
+      "Utahitaji pia Kitabu chako cha Mwanafunzi cha Elimu ya Dini ya Kiislamu Kidato cha Kwanza.",
+      "Video itakaposimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Kila kipindi kina hatua tano."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 63.35,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "talk",
+     "narration": [
+      "Ni Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Katika Kuvutia, utafikiri kuhusu msikiti wa kale na kujibu swali.",
+      "Katika Kuchunguza, utatumia orodha ya mada kujibu maswali manne.",
+      "Katika Kufafanua, utajifunza taratibu tano za darasa, na kufikiri kuhusu uaminifu.",
+      "Katika Kupanua, utajua jinsi upimaji wa awali unavyofanyika darasani.",
+      "Na katika Kutathmini, utajibu tiketi ya kutoka peke yako.",
+      "Kuna swali moja la kukumbuka kipindi chote.",
+      "Ni hili:",
+      "Kwa nini tunajifunza Elimu ya Dini ya Kiislamu?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 67.16,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 118.57,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look (1 of 4)"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "Mwisho wa somo hili, utajua mambo haya.",
+      "Somo la Elimu ya Dini ya Kiislamu lina vipindi viwili kwa wiki, na mada saba katika Kidato cha Kwanza.",
+      "Mada hizi zinatoka kwenye muhtasari wa Taasisi ya Elimu Tanzania wa mwaka elfu mbili ishirini na tatu.",
+      "Mada za Muhula huu ni elimu, dini, imani, Tawhiid, Qur'an, Sunnah na Hadithi, pamoja na Uislamu na Shahada.",
+      "Kila kipindi kinaisha na tiketi ya kutoka, inayoonyesha kama lengo limefikiwa.",
+      "Upimaji wa awali hautoi alama za ripoti.",
+      "Unamsaidia mwalimu kupanga ufundishaji.",
+      "Pia utaweza kufanya mambo haya.",
+      "Utataja mada tatu kati ya mada saba za Kidato cha Kwanza.",
+      "Utataja vipengele vitatu vya muhtasari vinavyosomwa Muhula huu, kwa mfano elimu, imani na Qur'an.",
+      "Utaandika taratibu tano za darasa kwenye daftari la somo.",
+      "Na utaeleza jinsi ya kujibu upimaji wa awali kwa uaminifu na bila kunakili.",
+      "Mwishoni, utaonyesha ulichojifunza kwa kutaja jambo moja unalolijua tayari kuhusu dini ya Kiislamu, na swali moja ungependa somo hili likujibu."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 118.9,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 216.08,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look (1 of 3)"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Karibu katika somo jipya la Elimu ya Dini ya Kiislamu.",
+      "Mwisho wa kila kipindi, utajibu maswali mafupi yanayoitwa tiketi ya kutoka.",
+      "Yanaonyesha kama lengo limefikiwa.",
+      "Leo tutatambua somo letu na kujifunza taratibu za darasa.",
+      "Kwanza, tazama baadhi ya mada za Muhula huu.",
+      "Tutajifunza kuhusu elimu.",
+      "Kuhusu dini.",
+      "Kuhusu imani.",
+      "Kuhusu Tawhiid.",
+      "Kuhusu Qur'an.",
+      "Na kuhusu Sunnah.",
+      "Muhula huu utajifunza pia Hadithi, Uislamu na Shahada.",
+      "Kuna swali kuu la leo.",
+      "Ni hili:",
+      "Taja jambo moja unalolijua kuhusu dini ya Kiislamu, na swali moja ungependa somo hili likujibu.",
+      "Lifikirie kipindi chote.",
+      "Utalijibu mwishoni mwa kipindi.",
+      "Sasa swali la haraka.",
+      "Fikiria msikiti wa kale wa Kizimkazi, Zanzibar.",
+      "Fikiri kidogo.",
+      "Msikiti wa kale wa Kizimkazi unatukumbusha nini kuhusu Uislamu katika Afrika Mashariki?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s04-C1-1",
+       "prompt": "Msikiti wa kale wa Kizimkazi unatukumbusha nini kuhusu Uislamu katika Afrika Mashariki?",
+       "kind": "write",
+       "model": "Mfano: Uislamu umefika pwani ya Afrika Mashariki tangu zamani; misikiti ni mahali pa ibada na elimu.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 216.41,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 246.03,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 249.01,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 251.13,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 253.28,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 255.34,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 257.66,
+         "src": "shots/s4_6.webp",
+         "n": 4
+        },
+        {
+         "t": 285.2,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Msikiti wa kale na Uislamu"
+    },
+    {
+     "id": "s05",
+     "type": "talk",
+     "narration": [
+      "Jibu zuri linaweza kuwa hili.",
+      "Uislamu umefika pwani ya Afrika Mashariki tangu zamani.",
+      "Na misikiti ni mahali pa ibada na elimu.",
+      "Kama jibu lako lilikuwa na wazo hilo, lilikuwa zuri.",
+      "Hili ndilo swali elekezi la leo.",
+      "Kwa nini tunajifunza Elimu ya Dini ya Kiislamu?",
+      "Likumbuke kipindi chote.",
+      "Tutalirudia mwishoni.",
+      "Sasa tunachunguza."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 306.3,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 306.45,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 324.52,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 339.99,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Mwaka huu utajifunza mada saba za Elimu ya Dini ya Kiislamu.",
+      "Orodha hii inatoka kwenye muhtasari wa Taasisi ya Elimu Tanzania.",
+      "Darasani, mwalimu huiandika ubaoni.",
+      "Mada ya kwanza ni elimu, dini, imani na Tawhiid.",
+      "Ya pili ni Qur'an.",
+      "Ya tatu ni Sunnah na Hadithi.",
+      "Ya nne ni Uislamu, Shahada, swala na maiti.",
+      "Ya tano ni Fiqh.",
+      "Ya sita ni Kulingania.",
+      "Na ya saba ni historia ya mwanadamu na manabii.",
+      "Muhtasari unataja pia sura nne za Qur'an tutakazozisoma.",
+      "Ni Al-Fat-ha, Al-Ikhlas, Al-Falaq na An-Naas.",
+      "Unataja pia kitabu cha Hadithi tutakachotumia.",
+      "Ni Riyadhus Salihin.",
+      "Kitabu chako cha Mwanafunzi pia kina orodha ya sura.",
+      "Hiki ndicho chanzo cha kazi ya Kuchunguza.",
+      "Chukua Kitabu chako cha Mwanafunzi cha Elimu ya Dini ya Kiislamu Kidato cha Kwanza.",
+      "Fungua ukurasa wa Yaliyomo, yaani orodha ya sura.",
+      "Soma majina ya sura zote, na uone kila sura inahusu nini.",
+      "Simamisha video sasa, uangalie kitabu.",
+      "Kisha bonyeza kucheza video, ujibu.",
+      "Kitabu kina sura ngapi?",
+      "Na ukitaka kujifunza historia ya manabii, ungefungua sura ya ngapi?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s06-C2-1",
+       "prompt": "Kitabu kina sura ngapi?",
+       "hint": "Rudi kwenye Yaliyomo. Hesabu sura zote, kisha soma vichwa vidogo vya kila sura.",
+       "kind": "choice",
+       "options": [
+        "Sura tano",
+        "Sura sita",
+        "Sura saba",
+        "Sura nane"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C2-2",
+       "prompt": "Ukitaka kujifunza historia ya manabii, ungefungua sura ya ngapi?",
+       "hint": "Rudi kwenye Yaliyomo. Hesabu sura zote, kisha soma vichwa vidogo vya kila sura.",
+       "kind": "choice",
+       "options": [
+        "Ya saba",
+        "Ya tano",
+        "Ya sita"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 342.51,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 12
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Elimu ya Dini ya Kiislamu Kidato cha Kwanza, Kitabu cha Mwanafunzi",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Fungua ukurasa wa Yaliyomo, yaani orodha ya sura. Soma majina ya sura zote na vichwa vidogo vyake.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: Yaliyomo"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Kitabu kina sura saba, na historia ya manabii iko katika sura ya saba.",
+      "Sura saba za kitabu zinalingana na mada saba za mwaka.",
+      "Ukurasa wa Yaliyomo unakusaidia kupata sura unayotaka haraka.",
+      "Sasa tazama skrini.",
+      "Kuna maswali manne kuhusu orodha ya mada uliyoisikia.",
+      "Jaribu kuyajibu kwenye daftari lako.",
+      "Simamisha video sasa, uandike.",
+      "Kisha bonyeza kucheza video, uendelee.",
+      "Sasa tuyajibu maswali manne pamoja.",
+      "Kwanza, maswali mawili ya kwanza.",
+      "Fikiri kidogo.",
+      "Mada ya kwanza ni ipi?",
+      "Na mada ya mwisho ni ipi?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s07-C3-1",
+       "prompt": "Mada ya kwanza kwenye orodha ni ipi?",
+       "hint": "Kumbuka orodha ya mada saba uliyoisikia. Ya kwanza iko mwanzoni kabisa, na ya mwisho iko mwishoni kabisa.",
+       "kind": "choice",
+       "options": [
+        "Qur'an",
+        "Elimu, dini, imani na Tawhiid",
+        "Uislamu, Shahada, swala na maiti"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C3-2",
+       "prompt": "Mada ya mwisho kwenye orodha ni ipi?",
+       "hint": "Kumbuka orodha ya mada saba uliyoisikia. Ya kwanza iko mwanzoni kabisa, na ya mwisho iko mwishoni kabisa.",
+       "kind": "choice",
+       "options": [
+        "Fiqh",
+        "Kulingania",
+        "Historia ya mwanadamu na manabii"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 447.71,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 487.42,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mada ya kwanza na ya mwisho"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Mada ya kwanza ni elimu, dini, imani na Tawhiid.",
+      "Mada ya mwisho ni historia ya mwanadamu na manabii.",
+      "Umejibu yote mawili?",
+      "Vizuri.",
+      "Sasa maswali mawili yanayofuata.",
+      "Fikiri kidogo.",
+      "Ni kundi lipi lina sura nne za Qur'an tutakazozisoma?",
+      "Na Hadithi tutazisoma kutoka kitabu gani?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s08-C4-1",
+       "prompt": "Ni kundi lipi lina sura nne za Qur'an tutakazozisoma?",
+       "hint": "Kumbuka sehemu ya orodha iliyotaja sura za Qur'an na kitabu cha Hadithi.",
+       "kind": "choice",
+       "options": [
+        "Al-Fat-ha, Al-Baqarah, Al-Falaq, An-Naas",
+        "Al-Fat-ha, Al-Ikhlas, Al-Muuminuun, An-Naas",
+        "Al-Fat-ha, Al-Ikhlas, Al-Falaq, An-Naas"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C4-2",
+       "prompt": "Hadithi tutazisoma kutoka kitabu gani?",
+       "hint": "Kumbuka sehemu ya orodha iliyotaja sura za Qur'an na kitabu cha Hadithi.",
+       "kind": "choice",
+       "options": [
+        "Riyadhus Salihin",
+        "Kitabu cha Mwanafunzi",
+        "Muhtasari wa Taasisi ya Elimu Tanzania"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 505.3,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Sura nne na kitabu cha Hadithi"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "Tazama majibu yote manne kwenye skrini.",
+      "Sura nne ni Al-Fat-ha, Al-Ikhlas, Al-Falaq na An-Naas.",
+      "Na Hadithi tutazisoma kutoka kitabu cha Riyadhus Salihin.",
+      "Ulikuwa umekumbuka orodha?",
+      "Vizuri sana.",
+      "Sasa tunafafanua."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 537.41,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 537.56,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 559.42,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Darasa zuri lina taratibu, na kila mtu anazifuata.",
+      "Taratibu hizi ni adabu zetu darasani.",
+      "Ni tano.",
+      "Utaratibu wa kwanza: tunatoa salamu na kusikiliza anayeongea.",
+      "Utaratibu wa pili: tunanyoosha mkono kabla ya kuongea.",
+      "Utaratibu wa tatu: tunakuja na Kitabu cha Mwanafunzi, daftari na kalamu.",
+      "Utaratibu wa nne: tunaheshimiana, na hatucheki majibu ya wenzetu.",
+      "Utaratibu wa tano: tunakuwa waaminifu katika kazi na upimaji.",
+      "Mtume (S.A.W) alisema:",
+      "Kwa hakika nimetumwa kukamilisha tabia njema.",
+      "Hadithi hii inapatikana katika Muwatta Malik.",
+      "Sasa fungua ukurasa wa kwanza wa daftari la somo.",
+      "Andika kichwa, Taratibu za darasa letu.",
+      "Kisha nakili taratibu zote tano ulizozisikia.",
+      "Simamisha video sasa, uandike.",
+      "Kisha bonyeza kucheza video, uendelee.",
+      "Muhula huu tutakuwa na kazimradi, yaani kazi ya mradi.",
+      "Tutakuwa pia na upimaji wa katikati ya muhula katika wiki ya kumi na moja, na mtihani wa mwisho wa muhula katika wiki ya ishirini.",
+      "Sasa kumbuka taratibu tano ulizozisikia.",
+      "Fikiri kidogo.",
+      "Ni ipi si utaratibu wa darasa letu?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s10-C5-1",
+       "prompt": "Ni ipi si utaratibu wa darasa letu?",
+       "hint": "Rudia taratibu tano ulizozisikia. Moja kati ya hizi tatu haimo.",
+       "kind": "choice",
+       "options": [
+        "Tunatoa salamu na kusikiliza anayeongea",
+        "Tunacheka majibu ya wenzetu",
+        "Tunanyoosha mkono kabla ya kuongea"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 562.66,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Utaratibu usio wa darasa letu"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Kucheka majibu ya wenzetu si utaratibu wetu.",
+      "Utaratibu wetu ni kuheshimiana.",
+      "Sasa fikiri hali moja ya darasani.",
+      "Mwenzako anaongea, na wewe una jibu.",
+      "Fikiri kidogo.",
+      "Wewe una jibu unalotaka kutoa.",
+      "Unafanya nini?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s11-C6-1",
+       "prompt": "Mwenzako anaongea, na wewe una jibu unalotaka kutoa. Unafanya nini?",
+       "hint": "Rudia utaratibu wa kwanza na wa pili wa darasa letu.",
+       "kind": "choice",
+       "options": [
+        "Ninamkatiza ili niseme haraka",
+        "Ninamsikiliza hadi amalize, kisha ninanyoosha mkono",
+        "Ninaongea na rafiki yangu pembeni"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 678.39,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mwenzako anaongea darasani"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Ninamsikiliza hadi amalize, kisha ninanyoosha mkono.",
+      "Hii inafuata utaratibu wa kwanza na wa pili.",
+      "Tunaposikilizana, tunaheshimiana.",
+      "Sasa swali kuhusu utaratibu wa tano, yaani uaminifu.",
+      "Fikiri kidogo.",
+      "Kwa nini uaminifu ni muhimu wakati wa upimaji?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s12-C7-1",
+       "prompt": "Kwa nini uaminifu ni muhimu wakati wa upimaji?",
+       "hint": "Fikiri karatasi yako inamwambia mwalimu nini kuhusu wewe.",
+       "kind": "choice",
+       "options": [
+        "Ili upate alama nyingi kuliko wenzako",
+        "Upimaji unaonyesha ulichojifunza kweli, na kudanganya kunamzuia mwalimu kukusaidia",
+        "Ili mwalimu amalize kusahihisha haraka"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 704.24,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 718.88,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Kwa nini uaminifu ni muhimu?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Upimaji unaonyesha ulichojifunza kweli.",
+      "Kudanganya ni kosa la kimaadili, na kunamzuia mwalimu kukusaidia.",
+      "Kwa hiyo tunakuwa waaminifu katika kazi na upimaji.",
+      "Sasa kumbuka ratiba ya muhula huu.",
+      "Kuna upimaji wa katikati ya muhula, na kuna mtihani wa mwisho.",
+      "Fikiri kidogo.",
+      "Upimaji wa katikati ya muhula ni katika wiki ya ngapi?",
+      "Na mtihani wa mwisho wa muhula ni katika wiki ya ngapi?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s13-C8-1",
+       "prompt": "Upimaji wa katikati ya muhula ni katika wiki ya ngapi?",
+       "hint": "Kumbuka ulichosikia kuhusu kazimradi, upimaji wa katikati ya muhula na mtihani wa mwisho.",
+       "kind": "choice",
+       "options": [
+        "Wiki ya kumi",
+        "Wiki ya kumi na moja",
+        "Wiki ya kumi na mbili"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C8-2",
+       "prompt": "Mtihani wa mwisho wa muhula ni katika wiki ya ngapi?",
+       "hint": "Kumbuka ulichosikia kuhusu kazimradi, upimaji wa katikati ya muhula na mtihani wa mwisho.",
+       "kind": "choice",
+       "options": [
+        "Wiki ya ishirini",
+        "Wiki ya kumi na tisa",
+        "Wiki ya ishirini na moja"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 735.88,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 736.03,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Wiki za upimaji wa muhula"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Upimaji wa katikati ya muhula ni katika wiki ya kumi na moja.",
+      "Mtihani wa mwisho wa muhula ni katika wiki ya ishirini.",
+      "Sasa tunapanua.",
+      "Darasani, katika hatua hii, unafanya upimaji wa awali kwenye karatasi.",
+      "Upimaji huo unafanyika darasani, kwa hiyo hauonyeshwi hapa.",
+      "Hatutaona swali lolote la upimaji huo.",
+      "Kwanza, kumbuka ulichosikia mwanzoni mwa somo.",
+      "Fikiri kidogo.",
+      "Upimaji wa awali ni wa nini?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s14-C9-1",
+       "prompt": "Upimaji wa awali ni wa nini?",
+       "hint": "Rudi kwenye malengo ya somo, hasa lengo kuhusu upimaji wa awali.",
+       "kind": "choice",
+       "options": [
+        "Unaingia kwenye ripoti ya mwisho wa mwaka",
+        "Unaonyesha nani ameshindwa darasani",
+        "Unamsaidia mwalimu kujua unachokijua tayari ili apange ufundishaji"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 776.8,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 788.25,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Upimaji wa awali ni wa nini?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Upimaji wa awali hauingii kwenye ripoti.",
+      "Si wa kufaulu au kufeli.",
+      "Unamsaidia mwalimu kujua unachokijua tayari, ili apange ufundishaji.",
+      "Upimaji una maswali kumi, alama kumi, na dakika nane.",
+      "Unaufanya peke yako, kimya.",
+      "Sasa fikiri hali moja ya upimaji.",
+      "Fikiri kidogo.",
+      "Uko katikati ya upimaji wa awali, na mwenzako anakuonyesha jibu lake.",
+      "Unafanya nini?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s15-C10-1",
+       "prompt": "Uko katikati ya upimaji wa awali, na mwenzako anakuonyesha jibu lake. Unafanya nini?",
+       "hint": "Kumbuka utaratibu wa tano wa darasa letu, na kwa nini ni muhimu.",
+       "kind": "choice",
+       "options": [
+        "Ninalinakili jibu lake",
+        "Ninaendelea kujibu peke yangu kwa uaminifu",
+        "Ninamwomba anipe karatasi yake yote"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 824.8,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Mwenzako anakuonyesha jibu"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Unaendelea kujibu peke yako, kwa uaminifu.",
+      "Hakuna kunakili.",
+      "Upimaji unaonyesha ulichojifunza kweli, na unamsaidia mwalimu kukusaidia.",
+      "Sasa tazama mpango wa muda wa upimaji.",
+      "Fikiri kuhusu muda.",
+      "Fikiri kidogo.",
+      "Upimaji una dakika nane, na mwalimu anasema, zimebaki dakika mbili.",
+      "Zimepita dakika ngapi?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s16-C11-1",
+       "prompt": "Upimaji una dakika 8, na zimebaki dakika 2. Zimepita dakika ngapi?",
+       "hint": "Chukua dakika zote za upimaji, kisha toa zile zilizobaki.",
+       "kind": "choice",
+       "options": [
+        "Dakika 4",
+        "Dakika 6",
+        "Dakika 7"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 866.05,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Dakika zilizopita katika upimaji"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "Dakika nane toa dakika mbili ni dakika sita.",
+      "Kwa hiyo mwalimu anasema, zimebaki dakika mbili, baada ya dakika sita.",
+      "Mwishoni, mwalimu anasema, kalamu chini.",
+      "Unahakiki kama jina lako liko kwenye karatasi.",
+      "Sasa tunatathmini.",
+      "Hii ni tiketi yako ya kutoka.",
+      "Ni maswali matano mafupi.",
+      "Jibu peke yako.",
+      "Kisha utasikia majibu.",
+      "Jibu maswali yote matano peke yako."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s17-C12-1",
+       "prompt": "1. Somo hili lina mada ngapi katika Kidato cha Kwanza?",
+       "kind": "choice",
+       "options": [
+        "Tano",
+        "Saba",
+        "Kumi"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C12-2",
+       "prompt": "2. Somo hili lina vipindi vingapi kwa wiki?",
+       "kind": "choice",
+       "options": [
+        "Viwili",
+        "Kimoja",
+        "Vinne"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C12-3",
+       "prompt": "3. Ni ipi ni mada ya Muhula huu?",
+       "kind": "choice",
+       "options": [
+        "Kulingania",
+        "Historia ya mwanadamu na manabii",
+        "Imani"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C12-4",
+       "prompt": "4. Ni ipi ni utaratibu wa darasa letu?",
+       "kind": "choice",
+       "options": [
+        "Tunanyoosha mkono kabla ya kuongea",
+        "Tunaongea wakati wowote",
+        "Tunacheka majibu ya wenzetu"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C12-5",
+       "prompt": "5. Wakati wa upimaji wa awali, unafanya nini?",
+       "kind": "choice",
+       "options": [
+        "Ninanakili kwa mwenzangu",
+        "Ninazungumza na jirani",
+        "Ninajibu peke yangu kwa uaminifu"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 902.68,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 902.83,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 915.08,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 925.39,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Swali la kwanza: somo hili lina mada saba katika Kidato cha Kwanza.",
+      "Swali la pili: lina vipindi viwili kwa wiki.",
+      "Swali la tatu: imani ni mojawapo ya mada za Muhula huu.",
+      "Swali la nne: tunanyoosha mkono kabla ya kuongea.",
+      "Huu ni mojawapo ya taratibu zetu.",
+      "Swali la tano: wakati wa upimaji wa awali, unajibu peke yako, kwa uaminifu.",
+      "Sasa swali kuu la leo, lile ulilolisikia mwanzoni.",
+      "Fikiri kuhusu ulichojifunza.",
+      "Fikiri kidogo.",
+      "Taja jambo moja unalolijua kuhusu dini ya Kiislamu, na swali moja ungependa somo hili likujibu."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s18-C13-1",
+       "prompt": "Jambo moja ninalolijua tayari kuhusu dini ya Kiislamu ni…",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s18-C13-2",
+       "prompt": "Swali moja ningependa somo hili lijibu ni…",
+       "kind": "write",
+       "model": "Jibu lolote la kweli lenye jambo moja analolijua mwanafunzi na swali moja halisi.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 944.37,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Swali kuu la leo"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Jibu lolote la kweli linafaa, kama lina jambo moja unalolijua na swali moja halisi.",
+      "Sasa kazi ya nyumbani.",
+      "Muulize mzazi au mzee jambo moja analolipenda katika dini yake, na kwa nini.",
+      "Andika sentensi tatu kwenye daftari.",
+      "Kipindi kijacho tunaanza mada ya kwanza, yaani elimu.",
+      "Sasa turudi kwenye swali elekezi la mwanzo wa kipindi.",
+      "Fikiri kuhusu jibu lako mwenyewe.",
+      "Fikiri kidogo.",
+      "Kwa nini tunajifunza Elimu ya Dini ya Kiislamu?",
+      "Jibu kwa sentensi moja."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s19-C14-1",
+       "prompt": "Kwa nini tunajifunza Elimu ya Dini ya Kiislamu? Jibu kwa sentensi moja.",
+       "kind": "write",
+       "model": "Jibu lolote la kufikiri, kwa maneno ya mwanafunzi mwenyewe.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1001.4,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Swali elekezi la leo"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "Jibu lolote la kufikiri, kwa maneno yako mwenyewe, linafaa.",
+      "Asante kwa kufanya kazi vizuri.",
+      "Darasani, utafanya upimaji wa awali peke yako na kwa uaminifu, na utafuata taratibu zetu tano.",
+      "Tuonane darasani."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 1052.7,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 12
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picha: Msikiti wa kale wa Kizimkazi, Zanzibar",
+   "url": "https://commons.wikimedia.org/wiki/File:KizimkaziMosque1.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Makala: Uislamu nchini Tanzania (Wikipedia, Kiingereza)",
+   "url": "https://en.wikipedia.org/wiki/Islam_in_Tanzania",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

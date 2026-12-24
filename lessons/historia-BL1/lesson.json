@@ -1,0 +1,1108 @@
+{
+ "format": 1,
+ "code": "historia-BL1",
+ "legacyId": "Historia BL1",
+ "title": "Utangulizi wa somo, taratibu za darasa na upimaji wa awali",
+ "subject": "Historia",
+ "term": 1,
+ "week": 1,
+ "minutes": 17,
+ "lang": "sw",
+ "about": "Kwa nini tunajifunza Historia ya Tanzania na Maadili, sura saba za Kitabu, taratibu tano za darasa na jinsi upimaji wa awali unavyofanyika.",
+ "start": {
+  "kicker": "Form One Historia",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Kwa nini tunajifunza Historia ya Tanzania na Maadili, sura saba za Kitabu, taratibu tano za darasa na jinsi upimaji wa awali unavyofanyika. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Upimaji wa awali wenyewe unafanyika darasani, kwenye karatasi, kwa hiyo hakuna swali lake linaloonyeshwa hapa.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 1005.71
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 17,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Karibu katika somo la Historia ya Tanzania na Maadili, Kidato cha Kwanza.",
+      "Hili ni somo lako la kwanza.",
+      "Leo utajifunza kwa nini tunasoma Historia ya Tanzania na Maadili.",
+      "Utaona sura saba za Kitabu chako, na utajifunza taratibu tano za darasa.",
+      "Utaona pia jinsi upimaji wa awali unavyofanyika.",
+      "Upimaji wenyewe unafanyika baadaye darasani, kwenye karatasi.",
+      "Kwa hiyo, somo hili halikuonyeshi swali lolote la upimaji huo.",
+      "Utahitaji daftari, kalamu na Kitabu chako cha Mwanafunzi.",
+      "Video ikisimama, ni zamu yako.",
+      "Tuanze.",
+      "Kila somo la Historia ya Tanzania na Maadili lina hatua tano.",
+      "Ni Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Leo, utasikiliza utangulizi wa somo, na utatumia Yaliyomo kutafuta sura, kurasa na kazi katika Kitabu chako.",
+      "Kisha utasoma taratibu tano za darasa, na utajua jinsi upimaji wa awali unavyofanyika.",
+      "Mwishoni utajibu tiketi ya kutoka.",
+      "Sasa fikiri kuhusu upimaji wa awali.",
+      "Mwalimu wako atakupa upimaji huu mwanzoni mwa mwaka.",
+      "Fikiri: mwalimu anataka kujua nini kutokana na upimaji huu?",
+      "Fikiri kidogo.",
+      "Upimaji wa awali unamsaidia mwalimu kufanya nini?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Upimaji wa awali unamsaidia mwalimu kufanya nini?",
+       "hint": "Fikiri: kabla ya kuanza masomo mapya, mwalimu angependa kupata taarifa gani kuhusu wanafunzi wake?",
+       "kind": "choice",
+       "options": [
+        "Kuweka alama za ripoti ya kila mwanafunzi",
+        "Kuchagua wanafunzi wanaofaulu na wanaofeli",
+        "Kujua mwanafunzi anachokijua tayari ili apange masomo"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 56.36,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Upimaji wa awali unatumika kwa nini?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Upimaji wa awali si wa kufaulu au kufeli, na hauingii kwenye ripoti.",
+      "Unamsaidia mwalimu kujua unachokijua tayari, ili apange masomo kwa ajili yako.",
+      "Kwa hiyo huna cha kuogopa.",
+      "Onyesha tu unachokijua.",
+      "Mwishoni mwa somo hili, utajua kwamba somo la Historia ya Tanzania na Maadili lina vipindi viwili kwa wiki, na mada saba katika Kidato cha Kwanza, zinazolingana na sura saba za Kitabu chako.",
+      "Utajua pia kwamba kila kipindi kinaishia na tiketi ya kutoka, na kwamba upimaji wa awali hautoi alama za ripoti.",
+      "Utaweza kutaja mada tatu za mwaka huu, kutafuta sura, ukurasa na kazi kwa kutumia Yaliyomo, na kuandika taratibu tano za darasa katika daftari lako.",
+      "Sasa tuanze na Kuvutia.",
+      "Somo hili linatufundisha tulikotoka, tulipo na tunakokwenda, pamoja na tabia njema zinazotufanya Watanzania wazuri.",
+      "Tulikotoka.",
+      "Hii ni historia yetu, mambo yaliyotokea zamani.",
+      "Tulipo.",
+      "Hii ni hali yetu ya leo.",
+      "Tunakokwenda.",
+      "Haya ni maisha yetu ya baadaye.",
+      "Sasa fikiri kuhusu mfano mmoja.",
+      "Mtu anataka kujua maisha ya wazee wetu yalikuwaje miaka mingi iliyopita.",
+      "Fikiri kidogo.",
+      "Swali la mtu huyu linahusu zamani zetu, maisha yetu ya leo, au maisha yetu ya baadaye?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Mtu anataka kujua maisha ya wazee wetu yalikuwaje miaka mingi iliyopita. Swali lake linahusu nini?",
+       "hint": "Fikiri kama jambo hilo lilitokea zamani, linatokea leo, au litatokea baadaye.",
+       "kind": "choice",
+       "options": [
+        "Maisha yetu ya baadaye",
+        "Zamani zetu",
+        "Maisha yetu ya leo"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 118.76,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 138.63,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 178.27,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 192.65,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 199.03,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 203.3,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Zamani, leo au baadaye?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Swali hilo linahusu zamani zetu, yaani tulikotoka.",
+      "Historia inatusaidia kuelewa tulikotoka, kuelewa tulipo, na kutafakari tunakokwenda.",
+      "Sasa mambo mawili ya kukumbuka.",
+      "Kwanza, tuna vipindi viwili kwa wiki, na kila kipindi kinaishia na tiketi ya kutoka, yaani maswali mafupi unayojibu peke yako.",
+      "Pili, Kidato cha Kwanza kina mada saba.",
+      "Mada nne za kwanza ziko Muhula wa Kwanza, na mada tatu za mwisho ziko Muhula wa Pili.",
+      "Sasa swali la haraka.",
+      "Fikiri kidogo.",
+      "Tuna vipindi vingapi vya somo hili kwa wiki, na kila kipindi kinaishaje?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Tuna vipindi vingapi vya somo hili kwa wiki?",
+       "hint": "Kumbuka mambo mawili uliyosikia kuhusu vipindi kwenye slaidi iliyopita.",
+       "kind": "choice",
+       "options": [
+        "Kimoja",
+        "Viwili",
+        "Vitatu"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Kila kipindi kinaishaje?",
+       "hint": "Kumbuka mambo mawili uliyosikia kuhusu vipindi kwenye slaidi iliyopita.",
+       "kind": "choice",
+       "options": [
+        "Kwa mtihani mkubwa",
+        "Kwa kazi ya kunakili tu",
+        "Kwa tiketi ya kutoka"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 232.63,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 247.24,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 263.11,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 275.85,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Vipindi vya kila wiki"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Vipindi viwili kwa wiki, na kila kipindi kinaishia na tiketi ya kutoka.",
+      "Swali jingine.",
+      "Fikiri kuhusu historia ya nchi yetu.",
+      "Fikiri kidogo.",
+      "Taja tukio moja la kihistoria la Tanzania unalolijua."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Tukio moja la kihistoria la Tanzania ninalolijua",
+       "kind": "write",
+       "model": "Tukio lolote la kweli, kwa mfano Uhuru wa Tanganyika, Mapinduzi ya Zanzibar au Muungano wa Tanganyika na Zanzibar.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 291.5,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 291.65,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 297.71,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Tukio la kihistoria la Tanzania"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Tukio lolote la kweli ni jibu zuri.",
+      "Kwa mfano, Uhuru wa Tanganyika, Mapinduzi ya Zanzibar, au Muungano wa Tanganyika na Zanzibar.",
+      "Hili ndilo swali elekezi la leo.",
+      "Kwa nini tujifunze historia ya Tanzania na maadili yake?",
+      "Likumbuke kipindi chote.",
+      "Mwishoni mwa somo, utalijibu.",
+      "Sasa Kuchunguza.",
+      "Utatumia Kitabu chako cha Mwanafunzi kutafuta mambo manne.",
+      "Yaliyomo ni orodha ya sura na namba za kurasa zake.",
+      "Iko kwenye kurasa za mwanzo za Kitabu, kabla ya Sura ya Kwanza.",
+      "Kwanza, tafuta ukurasa ambao Sura ya Tatu inaanza.",
+      "Kisha tafuta ukurasa wa Kazi ya kufanya moja nukta moja.",
+      "Kazi hiyo iko ndani ya Sura ya Kwanza.",
+      "Simamisha video sasa, utafute.",
+      "Kisha endelea, na ujibu.",
+      "Sura ya Tatu inaanza ukurasa gani?",
+      "Na Kazi ya kufanya moja nukta moja iko ukurasa gani?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Sura ya Tatu inaanza ukurasa gani?",
+       "hint": "Tumia namba za kurasa zilizo upande wa kulia wa Yaliyomo. Kazi ya kufanya 1.1 ni ya kwanza ndani ya Sura ya Kwanza.",
+       "kind": "text",
+       "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:23|ishirini\\s+na\\s+tatu)\\s*\\.?\\s*$",
+       "eg": "23",
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Kazi ya kufanya 1.1 iko ukurasa gani?",
+       "hint": "Tumia namba za kurasa zilizo upande wa kulia wa Yaliyomo. Kazi ya kufanya 1.1 ni ya kwanza ndani ya Sura ya Kwanza.",
+       "kind": "text",
+       "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:2|pili)\\s*\\.?\\s*$",
+       "eg": "2",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 315.17,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 315.32,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 327.84,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 345.58,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 16
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Historia ya Tanzania na Maadili, Kitabu cha Mwanafunzi, Kidato cha Kwanza",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Fungua Yaliyomo, kurasa za mwanzo kabla ya Sura ya Kwanza. Kisha pitia Sura ya Kwanza ukitafuta Kazi ya kufanya 1.1.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu: Yaliyomo na kazi ya kufanya"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Sura ya Tatu inaanza ukurasa wa ishirini na tatu.",
+      "Inahusu maadili na urithi wa jamii za Kitanzania.",
+      "Kazi ya kufanya moja nukta moja iko ukurasa wa pili, ndani ya Sura ya Kwanza.",
+      "Kila sura ina kazi za kufanya na mazoezi.",
+      "Sasa mambo mawili mengine.",
+      "Tafuta sura inayohusu sayansi na teknolojia kabla ya ukoloni, na ukurasa inapoanza.",
+      "Kisha tafuta zoezi la marudio la Sura ya Pili.",
+      "Simamisha video sasa, utafute.",
+      "Kisha endelea, na ujibu.",
+      "Ni sura ipi inahusu sayansi na teknolojia kabla ya ukoloni, na inaanza ukurasa gani?",
+      "Na zoezi la marudio la Sura ya Pili liko ukurasa gani?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Ni sura ipi inahusu sayansi na teknolojia kabla ya ukoloni?",
+       "hint": "Soma majina ya sura kwenye Yaliyomo. Zoezi la marudio liko mwishoni mwa sura, kabla ya sura inayofuata kuanza.",
+       "kind": "choice",
+       "options": [
+        "Sura ya Tano",
+        "Sura ya Sita",
+        "Sura ya Saba"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Sura hiyo inaanza ukurasa gani?",
+       "hint": "Soma majina ya sura kwenye Yaliyomo. Zoezi la marudio liko mwishoni mwa sura, kabla ya sura inayofuata kuanza.",
+       "kind": "text",
+       "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:83|themanini\\s+na\\s+tatu)\\s*\\.?\\s*$",
+       "eg": "83",
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-3",
+       "prompt": "Zoezi la marudio la Sura ya Pili liko ukurasa gani?",
+       "hint": "Soma majina ya sura kwenye Yaliyomo. Zoezi la marudio liko mwishoni mwa sura, kabla ya sura inayofuata kuanza.",
+       "kind": "text",
+       "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:22|ishirini\\s+na\\s+mbili)\\s*\\.?\\s*$",
+       "eg": "22",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 397.05,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 397.2,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 406.76,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        }
+       ],
+       "of": 16
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Historia ya Tanzania na Maadili, Kitabu cha Mwanafunzi, Kidato cha Kwanza",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Tafuta kwenye Yaliyomo sura inayohusu sayansi na teknolojia kabla ya ukoloni. Kisha tafuta zoezi la marudio la Sura ya Pili.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu: sura na zoezi la marudio"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Sura ya Saba inahusu sayansi na teknolojia kabla ya ukoloni.",
+      "Inaanza ukurasa wa themanini na tatu.",
+      "Zoezi la marudio la Sura ya Pili liko ukurasa wa ishirini na mbili.",
+      "Kila sura inaishia na zoezi la marudio, kwa hiyo hili liko kabla ya Sura ya Tatu kuanza.",
+      "Sasa tuyaone majibu ya maswali manne pamoja.",
+      "Je, ulipata yote?",
+      "Linganisha majibu yako na yaliyo kwenye slaidi.",
+      "Ukikosea, angalia Yaliyomo tena.",
+      "Yaliyomo yatakusaidia kutafuta chochote katika Kitabu chako, mwaka mzima.",
+      "Sasa fikiri kuhusu mada za Muhula wa Kwanza.",
+      "Kumbuka, mada nne za kwanza ziko Muhula wa Kwanza.",
+      "Fikiri kidogo.",
+      "Taja mada moja ya Kitabu chako utakayojifunza katika Muhula wa Kwanza."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Ni mada ipi kati ya hizi utajifunza katika Muhula wa Kwanza?",
+       "hint": "Muhula wa Kwanza una mada za mwanzo za Kitabu. Angalia Yaliyomo tena, na uchague mada ya sura ya awali.",
+       "kind": "choice",
+       "options": [
+        "Sayansi na teknolojia kabla ya ukoloni",
+        "Uhusiano wa jamii za Kitanzania na jamii nyingine",
+        "Chimbuko la jamii za Kitanzania na maadili yake"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 455.31,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 455.46,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 464.72,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 480.39,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 488.49,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 503.88,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Mada ya Muhula wa Kwanza"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Mada za Muhula wa Kwanza ni dhana ya historia na maadili, chimbuko la jamii za Kitanzania, maadili na urithi, na fursa za urithi.",
+      "Sasa Kufafanua.",
+      "Kila darasa zuri lina taratibu.",
+      "Taratibu ni mambo tunayokubaliana kufanya kila siku, ili kila mtu ajifunze vizuri.",
+      "Taratibu hizi ni sehemu ya maadili yetu darasani.",
+      "Kabla hujaziona, fikiri kuhusu mfano mmoja.",
+      "Mwalimu anaeleza jambo, na wewe una swali.",
+      "Fikiri kidogo.",
+      "Unafanya nini?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Mwalimu anaeleza jambo darasani, na wewe una swali. Unafanya nini?",
+       "hint": "Fikiri jinsi darasa zima linavyoweza kusikiliza, na kila mtu akapata nafasi ya kuongea.",
+       "kind": "choice",
+       "options": [
+        "Ninanyoosha mkono na kusubiri nipewe nafasi",
+        "Napiga kelele ili nisikilizwe",
+        "Ninamuuliza jirani yangu kwa sauti ya juu"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 527.41,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 527.56,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 536.74,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Una swali wakati mwalimu anaeleza"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Unanyoosha mkono, na unasubiri mwalimu akupe nafasi.",
+      "Hivyo darasa zima linasikiliza, na kila mtu anapata nafasi ya kuongea.",
+      "Hizi ndizo taratibu tano za darasa letu.",
+      "Kwanza, tunasikiliza anayeongea.",
+      "Mwalimu au mwanafunzi akiongea, wengine wanasikiliza.",
+      "Pili, tunanyoosha mkono kabla ya kuongea, kama ulivyofanya sasa.",
+      "Tatu, tunakuja na Kitabu, daftari na kalamu.",
+      "Vifaa hivi vinakusaidia kujifunza kila kipindi.",
+      "Sasa fikiri kuhusu mfano mwingine.",
+      "Mwanafunzi mwenzako amejibu swali vibaya, na wengine wanamcheka.",
+      "Fikiri kidogo.",
+      "Wewe unafanya nini?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Mwanafunzi mwenzako amejibu swali vibaya, na wengine wanamcheka. Unafanya nini?",
+       "hint": "Fikiri ungependa wenzako wakufanyie nini, ukijibu vibaya.",
+       "kind": "choice",
+       "options": [
+        "Ninacheka pia ili nisionekane tofauti",
+        "Ninamwambia kila mtu alichokosea",
+        "Simcheki; ninamheshimu"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 573.75,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 586.25,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 601.25,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 608.21,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Mwenzako amekosea"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Nne, tunaheshimiana.",
+      "Hakuna kucheka majibu ya wenzetu, kwa sababu kila mtu anajifunza.",
+      "Tano, tunakuwa waaminifu katika kazi na upimaji.",
+      "Tunafanya kazi yetu wenyewe, na hatunakili.",
+      "Sasa fungua daftari lako la Historia ya Tanzania na Maadili.",
+      "Andika kichwa, Taratibu za darasa letu, kisha nakili taratibu zote tano.",
+      "Daftari hili ni la somo hili tu.",
+      "Simamisha video sasa, uandike.",
+      "Kisha endelea.",
+      "Ukimaliza kunakili, andika taratibu moja unayoiona muhimu zaidi, na kwa nini."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Taratibu ninayoiona muhimu zaidi, na kwa nini",
+       "kind": "write",
+       "model": "Taratibu yoyote kati ya tano, pamoja na sababu yake. Kwa mfano: tunasikiliza anayeongea, ili kila mtu apate kujifunza.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 637.89,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 638.04,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 646.76,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Taratibu muhimu zaidi"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Chaguo lako ni zuri.",
+      "Kila taratibu inatusaidia kujifunza na kuheshimiana.",
+      "Ziweke karibu nawe, na uzifuate kila kipindi.",
+      "Sasa angalia sura saba za Kitabu chako.",
+      "Jedwali linaonyesha kurasa na mada ya kila sura.",
+      "Hii ndiyo ramani ya mwaka mzima.",
+      "Hizi ni sura nne za kwanza, za Muhula wa Kwanza.",
+      "Zinaanzia na dhana ya Historia na Maadili, na kuishia na fursa za urithi, ushirikiano na uchumi wa Taifa.",
+      "Hizi ni sura tatu za mwisho, za Muhula wa Pili.",
+      "Zinaanzia na mifumo ya jamii kabla ya ukoloni, na kuishia na sayansi na teknolojia kabla ya ukoloni.",
+      "Sasa turudi kwenye uaminifu.",
+      "Fikiri kuhusu upimaji.",
+      "Fikiri kidogo.",
+      "Kwa nini uaminifu ni muhimu wakati wa upimaji?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Kwa nini uaminifu ni muhimu wakati wa upimaji?",
+       "hint": "Fikiri upimaji unaonyesha nini kuhusu wewe, na mwalimu anatumia matokeo kufanya nini.",
+       "kind": "choice",
+       "options": [
+        "Ili upate alama nyingi kuliko wenzako darasani",
+        "Unaonyesha ulichojifunza kweli, na mwalimu anaweza kukusaidia",
+        "Ili mwalimu asione makosa yako kwenye karatasi"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 686.47,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 698.46,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 712.9,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 726.33,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 739.51,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Uaminifu wakati wa upimaji"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Uaminifu ni muhimu kwa sababu upimaji unaonyesha ulichojifunza kweli.",
+      "Ukinakili, mwalimu hawezi kujua unachohitaji kusaidiwa.",
+      "Kudanganya pia ni kukiuka maadili.",
+      "Sasa Kupanua.",
+      "Hivi ndivyo upimaji wa awali unavyofanyika darasani.",
+      "Hapa hutaona swali lake lolote.",
+      "Mwalimu atagawa karatasi ikiwa imewekwa kifudifudi.",
+      "Kabla hujaigeuza, unafunga vitabu na madaftari yako.",
+      "Upimaji unaonyesha unachokijua wewe mwenyewe, bila msaada wa kitabu.",
+      "Sasa fikiri kuhusu hali moja.",
+      "Upimaji unaendelea, na mwenzako anakuomba umwonyeshe jibu lako.",
+      "Fikiri kidogo.",
+      "Unafanya nini?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Upimaji wa awali unaendelea, na mwenzako anakuomba umwonyeshe jibu lako. Unafanya nini?",
+       "hint": "Kumbuka taratibu ya tano ya darasa letu, na kwa nini upimaji huu ni muhimu kwa mwalimu na kwako.",
+       "kind": "choice",
+       "options": [
+        "Ninamwonyesha haraka ili asikasirike",
+        "Ninabadilishana karatasi naye",
+        "Ninaendelea kufanya peke yangu, kimya, bila kumwonyesha"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 757.01,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 757.16,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 774.24,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 798.04,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Mwenzako anaomba jibu lako"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Unafanya peke yako, kimya.",
+      "Hutazami karatasi ya mwenzako, na hutamwonyesha ya kwako.",
+      "Hiyo ndiyo maana ya uaminifu.",
+      "Maswali ni kumi, alama ni kumi, na muda ni dakika nane.",
+      "Mwalimu akisema, geuza karatasi na uanze, unaanza.",
+      "Sasa Kutathmini.",
+      "Rudi kwenye swali elekezi la leo.",
+      "Fikiri kidogo.",
+      "Kwa nini tujifunze historia ya Tanzania na maadili yake?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Kwa nini tujifunze historia ya Tanzania na maadili yake?",
+       "kind": "write",
+       "model": "Ili tujue tulikotoka, tulipo na tunakokwenda; tuenzi historia na maadili yetu; na tujenge uzalendo.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 822.46,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 822.61,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 835.49,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 841.09,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 846.49,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Swali elekezi: kwa nini tujifunze historia?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Linganisha jibu lako na hili.",
+      "Tunajifunza historia ya Tanzania ili tujue tulikotoka, tulipo na tunakokwenda.",
+      "Tunajifunza maadili yake ili tuenzi urithi wetu, tujenge uzalendo, na tuwe Watanzania wenye tabia njema.",
+      "Kama umesahau jambo, liongeze sasa.",
+      "Sasa tiketi ya kutoka.",
+      "Ina maswali manne, na unayajibu peke yako.",
+      "Tuanze na maswali matatu ya kwanza.",
+      "Jibu maswali matatu ya kwanza ya tiketi ya kutoka, peke yako."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "1a. Kidato cha Kwanza kina mada ngapi katika somo hili?",
+       "kind": "choice",
+       "options": [
+        "Mada tano",
+        "Mada saba",
+        "Mada kumi"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "1b. Somo hili lina vipindi vingapi kwa wiki?",
+       "kind": "choice",
+       "options": [
+        "Viwili",
+        "Vitatu",
+        "Vinne"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "2a. Sura ya Tatu ya Kitabu inaanza ukurasa gani?",
+       "kind": "text",
+       "a": "^\\s*(?:uk\\.?|ukurasa(?:\\s+wa)?|kurasa|page|p\\.?)?\\s*(?:23|ishirini\\s+na\\s+tatu)\\s*\\.?\\s*$",
+       "eg": "23",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "2b. Sura ya Tatu inahusu nini?",
+       "kind": "choice",
+       "options": [
+        "Sayansi na teknolojia kabla ya ukoloni",
+        "Maadili na urithi wa jamii za Kitanzania",
+        "Chimbuko la jamii za Kitanzania na maadili yake"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-5",
+       "prompt": "3. Ni ipi kati ya hizi ni taratibu ya darasa letu?",
+       "kind": "choice",
+       "options": [
+        "Tunaongea wakati wowote",
+        "Tunanakili majibu ya wenzetu",
+        "Tunanyoosha mkono kabla ya kuongea"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 864.26,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Kwanza, mada saba, na vipindi viwili kwa wiki.",
+      "Pili, Sura ya Tatu inaanza ukurasa wa ishirini na tatu, na inahusu maadili na urithi wa jamii za Kitanzania.",
+      "Tatu, taratibu yoyote ya darasa letu, kama kusikiliza anayeongea, kunyoosha mkono, au kuwa mwaminifu.",
+      "Sasa swali la nne ni lako mwenyewe.",
+      "Fikiri kuhusu jamii yako.",
+      "Fikiri kidogo.",
+      "Taja jambo moja unalolijua tayari kuhusu historia ya jamii yako.",
+      "Kisha andika swali moja ungependa somo hili likujibu."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Jambo moja ninalolijua tayari kuhusu historia ya jamii yangu",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C15-2",
+       "prompt": "Swali moja ningependa somo hili lijibu",
+       "kind": "write",
+       "model": "Najua Wasukuma hucheza ngoma ya Bulabo; nataka kujua Wasukuma walitoka wapi.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 908.12,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Jambo ninalolijua na swali langu"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Hapa kuna mfano.",
+      "Najua Wasukuma hucheza ngoma ya Bulabo.",
+      "Nataka kujua Wasukuma walitoka wapi.",
+      "Jambo lolote la kweli ni zuri.",
+      "Mwalimu wako atasoma maswali yako, na atakusaidia kuyajibu katika masomo yajayo.",
+      "Hongera kwa kazi nzuri!",
+      "Sasa una kazi ya nyumbani.",
+      "Muulize mzazi au mzee tukio moja la kihistoria analolikumbuka, na kwa nini ni muhimu.",
+      "Kisha andika sentensi tatu kwenye daftari lako.",
+      "Kipindi kijacho tunaanza Sura ya Kwanza, dhana ya historia.",
+      "Tuonane darasani."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 957.74,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 977.71,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 997.81,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        }
+       ],
+       "of": 16
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

@@ -1,0 +1,1457 @@
+{
+ "format": 1,
+ "code": "historia-L003",
+ "legacyId": "Historia L003",
+ "title": "Dhana ya jamii na asili ya jamii za Kitanzania",
+ "subject": "Historia",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "sw",
+ "about": "Maana ya jamii, tofauti kati ya familia, ukoo na kabila, na makundi manne ya asili ya Watanzania: Wabantu, Wakichembe, Wakushito na Wanilo.",
+ "start": {
+  "kicker": "Form One Historia",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Maana ya jamii, tofauti kati ya familia, ukoo na kabila, na makundi manne ya asili ya Watanzania: Wabantu, Wakichembe, Wakushito na Wanilo. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Utasoma ukurasa wa saba hadi wa kumi wa Sura ya Pili.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 950.89
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Karibu kwenye somo la Historia ya Tanzania na Maadili, Kidato cha Kwanza.",
+      "Leo tunajifunza dhana ya jamii, na asili ya jamii za Kitanzania.",
+      "Utahitaji daftari, kalamu, na Kitabu chako cha Mwanafunzi.",
+      "Video itakaposimama, ni zamu yako kujibu.",
+      "Tuanze.",
+      "Kila somo lina hatua tano:",
+      "Kuvutia, Kuchunguza, Kufafanua, Kupanua na Kutathmini.",
+      "Kwenye skrini kuna swali elekezi la leo.",
+      "Tutalirudia mwishoni.",
+      "Mwisho wa somo hili, utajua maana ya jamii, na tofauti kati ya familia, ukoo na kabila.",
+      "Utajua makundi makuu ya asili ya Watanzania.",
+      "Utaweza kupanga makabila katika makundi yake, na kuchora mishale kwenye ramani.",
+      "Tuanze kwa kufikiri.",
+      "Wahadzabe wa Ziwa Eyasi hurudi kutoka mawindoni, kama babu zao walivyofanya.",
+      "Fikiria pia Wamasai, Wasukuma na makabila mengine ya Tanzania.",
+      "Fikiri kidogo.",
+      "Je, makabila yote ya Tanzania yalitoka mahali pamoja?",
+      "Kwa nini?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Unadhani nini?",
+       "kind": "choice",
+       "options": [
+        "Ndiyo, yote yalitoka mahali pamoja",
+        "Hapana, yalitoka sehemu tofauti"
+       ],
+       "mode": "reflect"
+      },
+      {
+       "id": "s01-C1-2",
+       "prompt": "Kwa nini unadhani hivyo?",
+       "kind": "write",
+       "model": "Hapana. Tanzania ina makundi manne ya asili: Wabantu, Wakichembe, Wakushito na Wanilo, na yalitoka sehemu tofauti.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.68,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 44.4,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 66.7,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Makabila yote yalitoka mahali pamoja?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Jibu ni hapana.",
+      "Tuone makundi manne ya asili.",
+      "Wabantu walitoka Afrika Magharibi, kati ya Kameruni na Nijeria.",
+      "Wakushito walitoka Pembe ya Afrika:",
+      "Ethiopia, Eritrea na Somalia.",
+      "Wanilo walitoka kusini mwa Sudani, katika Bonde la Mto Naili.",
+      "Wakichembe ni wenyeji wa kwanza, kama Wahadzabe wa Ziwa Eyasi.",
+      "Kitabu chako kinataja makundi haya manne kwenye ukurasa wa nane na wa tisa.",
+      "Swali elekezi la leo ni hili:",
+      "Watanzania wa leo walitoka wapi, na kwa nini waliishi pamoja?",
+      "Mwisho wa somo utaweza kulijibu.",
+      "Sasa tunachunguza.",
+      "Fungua Kitabu chako cha Mwanafunzi, Sura ya Pili.",
+      "Soma ukurasa wa saba hadi wa kumi.",
+      "Tazama ramani ya Kielelezo mbili nukta moja.",
+      "Unaposoma, jaza daftarini jedwali lenye safu nne: kundi, mifano ya makabila, walikotoka, na wanakoishi leo.",
+      "Simamisha video, usome.",
+      "Ukimaliza, endelea na ujibu.",
+      "Jibu maswali matatu kwa kutumia kurasa ulizosoma.",
+      "Kwanza, Tanzania ina makabila zaidi ya mangapi?",
+      "Pili, Wabantu ni karibu asilimia ngapi ya Watanzania?",
+      "Tatu, Wanilo ni watu wa shughuli gani?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Kitabu kinasema Tanzania ina makabila zaidi ya mangapi?",
+       "hint": "Rudi kwenye ukurasa wa nane na wa tisa. Tafuta sentensi zenye namba, na ile inayotaja shughuli za Wanilo.",
+       "kind": "choice",
+       "options": [
+        "Zaidi ya 50",
+        "Zaidi ya 100",
+        "Zaidi ya 150",
+        "Zaidi ya 300"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C2-2",
+       "prompt": "Wabantu ni karibu asilimia ngapi ya Watanzania wote?",
+       "hint": "Rudi kwenye ukurasa wa nane na wa tisa. Tafuta sentensi zenye namba, na ile inayotaja shughuli za Wanilo.",
+       "kind": "choice",
+       "options": [
+        "Asilimia 25",
+        "Asilimia 75",
+        "Asilimia 50"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C2-3",
+       "prompt": "Wanilo ni watu wa shughuli gani, kulingana na kitabu?",
+       "hint": "Rudi kwenye ukurasa wa nane na wa tisa. Tafuta sentensi zenye namba, na ile inayotaja shughuli za Wanilo.",
+       "kind": "choice",
+       "options": [
+        "Wafugaji",
+        "Wawindaji",
+        "Wavuvi"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 96.21,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 101.93,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 109.08,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 116.54,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 123.45,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 129.59,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 135.77,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 145.21,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 149.89,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Historia ya Tanzania na Maadili, Kitabu cha Mwanafunzi, Kidato cha Kwanza",
+       "where": "Open your textbook at pages 7–10. Read them, then answer below.",
+       "look": "Soma ukurasa wa 7 hadi 10 wa Sura ya Pili. Tazama ramani ya Kielelezo 2.1 na picha za Kielelezo 2.2. Unaposoma, jaza daftarini jedwali lenye safu nne: kundi, mifano ya makabila, walikotoka, wanakoishi leo.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: Sura ya Pili"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Tanzania ina makabila zaidi ya mia moja na hamsini.",
+      "Wabantu ni karibu asilimia sabini na tano ya Watanzania.",
+      "Wanilo ni wafugaji.",
+      "Sasa tupange makabila katika makundi yake.",
+      "Fikiri kidogo.",
+      "Wachaga, Wahadzabe, Wairaki na Waluo: kila kabila ni la kundi gani?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Wachaga ni wa kundi gani?",
+       "hint": "Tumia jedwali ulilojaza daftarini, au rudi kwenye ukurasa wa tisa na wa kumi wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Wakushito",
+        "Wabantu",
+        "Wanilo",
+        "Wakichembe"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-2",
+       "prompt": "Wahadzabe ni wa kundi gani?",
+       "hint": "Tumia jedwali ulilojaza daftarini, au rudi kwenye ukurasa wa tisa na wa kumi wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Wakichembe",
+        "Wanilo",
+        "Wabantu",
+        "Wakushito"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-3",
+       "prompt": "Wairaki ni wa kundi gani?",
+       "hint": "Tumia jedwali ulilojaza daftarini, au rudi kwenye ukurasa wa tisa na wa kumi wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Wanilo",
+        "Wakushito",
+        "Wakichembe",
+        "Wabantu"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s03-C3-4",
+       "prompt": "Waluo ni wa kundi gani?",
+       "hint": "Tumia jedwali ulilojaza daftarini, au rudi kwenye ukurasa wa tisa na wa kumi wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Wabantu",
+        "Wakichembe",
+        "Wanilo",
+        "Wakushito"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 201.35,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Makabila na makundi yao"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Linganisha na jedwali lako.",
+      "Wabantu:",
+      "Wachaga, Wahehe, Wamakonde na Wasukuma.",
+      "Wakichembe:",
+      "Wahadzabe na Wasandawe.",
+      "Wakushito:",
+      "Wairaki, Wagorowa na Waalawa.",
+      "Wanilo:",
+      "Wamasai, Waluo na Wadatoga.",
+      "Hapa kuna vyanzo vya ziada: picha, ramani ya Wabantu, na kitabu chako.",
+      "Viungo viko chini ya video.",
+      "Sasa swali la haraka.",
+      "Fikiri kidogo.",
+      "Wakushito walitoka wapi?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Wakushito walitoka wapi? Andika mahali au nchi.",
+       "hint": "Soma tena aya ya Wakushito kwenye ukurasa wa tisa wa kitabu.",
+       "kind": "text",
+       "a": "pembe\\s+(ya\\s+)?afrika|ethiopia|etiopia|eritrea|eritria|somalia",
+       "eg": "Pembe ya Afrika: Ethiopia, Eritrea na Somalia.",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 231.81,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 234.53,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 240.74,
+         "src": "shots/s6_2.webp",
+         "n": 6
+        },
+        {
+         "t": 244.99,
+         "src": "shots/s6_3.webp",
+         "n": 6
+        },
+        {
+         "t": 250.46,
+         "src": "shots/s6_4.webp",
+         "n": 6
+        },
+        {
+         "t": 256.37,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 266.65,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wakushito walitoka wapi?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Wakushito walitoka Pembe ya Afrika:",
+      "Ethiopia, Eritrea na Somalia.",
+      "Sasa tunafafanua.",
+      "Haya ni maneno mapya, na tafsiri yake ya Kiingereza kwenye mabano.",
+      "Jamii.",
+      "Ukoo.",
+      "Kabila.",
+      "Wabantu.",
+      "Sema kwa sauti mara mbili.",
+      "Wakushito na Wanilo.",
+      "Sema kwa sauti mara mbili.",
+      "Wakichembe.",
+      "Sema kwa sauti mara mbili.",
+      "Maana ya maneno haya tutaiona sasa.",
+      "Watu huishi katika makundi madogo na makubwa.",
+      "Tuanze na kundi dogo kuliko yote.",
+      "Familia ni watu wa damu moja au ndoa, kama baba, mama na watoto.",
+      "Sasa fikiria familia nyingi zikiungana.",
+      "Kama umesahau, soma tena ukurasa wa saba.",
+      "Fikiri kidogo.",
+      "Familia kadhaa zenye asili moja na kiongozi mmoja huunda kundi gani?",
+      "Na koo kadhaa zenye lugha, mila na desturi moja huunda kundi gani?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Familia kadhaa zenye asili moja na kiongozi mmoja huunda kundi gani?",
+       "hint": "Soma tena aya ya mwisho ya ukurasa wa saba wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Kabila",
+        "Ukoo",
+        "Jamii"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s05-C5-2",
+       "prompt": "Koo kadhaa zenye lugha, mila na desturi moja huunda kundi gani?",
+       "hint": "Soma tena aya ya mwisho ya ukurasa wa saba wa kitabu.",
+       "kind": "choice",
+       "options": [
+        "Ukoo",
+        "Familia",
+        "Kabila",
+        "Jamii"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 278.19,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 278.34,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 285.75,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 294.88,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 296.49,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 298.75,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 300.55,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 311.27,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 322.56,
+         "src": "shots/s9_6.webp",
+         "n": 9
+        },
+        {
+         "t": 336.64,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 345.71,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Kutoka familia hadi kundi kubwa"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Familia kadhaa zenye asili moja na kiongozi mmoja huunda ukoo.",
+      "Koo kadhaa zenye lugha, mila na desturi moja huunda kabila.",
+      "Mfano ni Wasukuma.",
+      "Jamii ni mkusanyiko wa watu wenye lengo la kuendeleza maisha na uzalishaji mali.",
+      "Sasa fikiria maisha ya watu wa zamani.",
+      "Fikiri kidogo.",
+      "Kwa nini watu wanaishi pamoja katika jamii?",
+      "Andika sababu moja au mbili."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Kwa nini watu wanaishi pamoja katika jamii? Andika sababu moja au mbili.",
+       "kind": "write",
+       "model": "Kusaidiana kazi (kulima, kuwinda, kufuga), kubadilishana bidhaa, na kujilinda dhidi ya maadui.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 377.94,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 378.09,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 385.11,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 394.24,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Kwa nini watu wanaishi pamoja?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Tangu kale, watu waliishi pamoja ili kusaidiana kulima, kuwinda na kufuga.",
+      "Pia walibadilishana bidhaa, na walijilinda dhidi ya maadui.",
+      "Hili ni jedwali la makundi manne ya asili.",
+      "Wabantu ni karibu asilimia sabini na tano ya Watanzania.",
+      "Mifano ni Wasukuma, Wachaga, Wahehe na Wanyamwezi.",
+      "Walitoka kati ya Kameruni na Nijeria, na leo wanaishi sehemu kubwa ya nchi.",
+      "Wakichembe ni wenyeji wa kwanza.",
+      "Mifano ni Wahadzabe wa Ziwa Eyasi, na Wasandawe wa kaskazini mwa Ugogo.",
+      "Wakushito walitoka Pembe ya Afrika.",
+      "Mifano ni Wairaki, Wagorowa na Waalawa.",
+      "Leo wako kaskazini mwa Tanzania, Bonde la Ufa.",
+      "Wanilo walitoka kusini mwa Sudani, Bonde la Mto Naili.",
+      "Mifano ni Wamasai, Waluo, Wadatoga na Wataturu.",
+      "Leo wako Arusha, Manyara, Mara, na Itigi.",
+      "Linganisha na jedwali lako, na usahihishe makosa.",
+      "Tufikirie soko la Babati, mkoani Manyara.",
+      "Mgeni anawaona Wairaki, Wamasai na Wasukuma.",
+      "Wote wanaishi kaskazini mwa Tanzania.",
+      "Fikiri kidogo.",
+      "Je, Wairaki, Wamasai na Wasukuma ni wa kundi moja la asili?",
+      "Na kundi la asili la kabila linategemea nini?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Wairaki, Wamasai na Wasukuma wote wanaishi kaskazini mwa Tanzania. Je, ni wa kundi moja la asili?",
+       "hint": "Kumbuka jinsi kitabu kilivyotenganisha makundi manne: kwa kuangalia nini?",
+       "kind": "choice",
+       "options": [
+        "Ndiyo, ni kundi moja",
+        "Hapana, ni makundi tofauti"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Kundi la asili la kabila linategemea nini?",
+       "hint": "Kumbuka jinsi kitabu kilivyotenganisha makundi manne: kwa kuangalia nini?",
+       "kind": "choice",
+       "options": [
+        "Mahali wanapoishi sasa",
+        "Walikotoka na lugha yao",
+        "Idadi ya watu wake"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 418.72,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 431.66,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 436.85,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 453.97,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 464.25,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 476.92,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 496.38,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wote wanaishi kaskazini: kundi moja?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Wairaki ni Wakushito, kutoka Pembe ya Afrika.",
+      "Wamasai ni Wanilo, kutoka kusini mwa Sudani.",
+      "Wasukuma ni Wabantu, kutoka kati ya Kameruni na Nijeria.",
+      "Wote wanaishi kaskazini, lakini asili yao ni tofauti.",
+      "Kundi hutegemea walikotoka na lugha, si mahali wanapoishi sasa.",
+      "Sasa dai moja.",
+      "Soma kwa makini, kisha uamue.",
+      "Fikiri kidogo.",
+      "Je, dai lililo kwenye skrini ni sahihi?",
+      "Na sababu yake ni ipi?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Dai: Wamasai ni Wabantu kwa sababu wameishi Tanzania kwa muda mrefu.",
+       "hint": "Kumbuka jedwali la Babati: Wamasai ni wa kundi gani la asili, na walitoka wapi?",
+       "kind": "choice",
+       "options": [
+        "Ni sahihi",
+        "Si sahihi"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-2",
+       "prompt": "Sababu ni ipi?",
+       "hint": "Kumbuka jedwali la Babati: Wamasai ni wa kundi gani la asili, na walitoka wapi?",
+       "kind": "choice",
+       "options": [
+        "Wamasai ni Wanilo kwa asili na lugha",
+        "Wamasai wameishi Tanzania muda mfupi tu",
+        "Wamasai hawana lugha yao"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 525.77,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 525.92,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 530.2,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 534.46,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 540.48,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 554.41,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Dai kuhusu Wamasai"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Dai hili si sahihi.",
+      "Wamasai ni Wanilo kwa asili na lugha.",
+      "Kuishi Tanzania kwa muda mrefu hakuwafanyi Wabantu.",
+      "Hili ni swali la mtindo wa mtihani wa taifa.",
+      "Oanisha kila kundi na eneo lake.",
+      "Fikiri kidogo.",
+      "Oanisha Wabantu, Wakushito, Wanilo na Wakichembe na maeneo yaliyo kwenye skrini."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "(i) Wabantu",
+       "context": "Oanisha makundi na maeneo",
+       "hint": "Rudi kwenye jedwali la makundi manne, safu ya walikotoka.",
+       "kind": "choice",
+       "options": [
+        "A, Ethiopia",
+        "B, Bonde la Mto Naili",
+        "C, Kameruni na Nijeria",
+        "D, Ziwa Eyasi"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "(ii) Wakushito",
+       "context": "Oanisha makundi na maeneo",
+       "hint": "Rudi kwenye jedwali la makundi manne, safu ya walikotoka.",
+       "kind": "choice",
+       "options": [
+        "A, Ethiopia",
+        "B, Bonde la Mto Naili",
+        "C, Kameruni na Nijeria",
+        "D, Ziwa Eyasi"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-3",
+       "prompt": "(iii) Wanilo",
+       "context": "Oanisha makundi na maeneo",
+       "hint": "Rudi kwenye jedwali la makundi manne, safu ya walikotoka.",
+       "kind": "choice",
+       "options": [
+        "A, Ethiopia",
+        "B, Bonde la Mto Naili",
+        "C, Kameruni na Nijeria",
+        "D, Ziwa Eyasi"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C9-4",
+       "prompt": "(iv) Wakichembe",
+       "context": "Oanisha makundi na maeneo",
+       "hint": "Rudi kwenye jedwali la makundi manne, safu ya walikotoka.",
+       "kind": "choice",
+       "options": [
+        "A, Ethiopia",
+        "B, Bonde la Mto Naili",
+        "C, Kameruni na Nijeria",
+        "D, Ziwa Eyasi"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 573.75,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 573.9,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 586.92,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Oanisha makundi na maeneo"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Wabantu ni Kameruni na Nijeria.",
+      "Wakushito ni Ethiopia.",
+      "Wanilo ni Bonde la Mto Naili.",
+      "Wakichembe ni Ziwa Eyasi, ambako Wahadzabe wanaishi.",
+      "Sasa tunapanua.",
+      "Chora ramani rahisi ya Tanzania daftarini.",
+      "Chora mshale mmoja kwa kila kundi, kuonyesha upande lilipoingia, na nukta kwa Wakichembe.",
+      "Kielelezo mbili nukta moja kitakusaidia.",
+      "Simamisha video, uchore, kisha ujibu.",
+      "Wabantu, Wakushito na Wanilo waliingia kutoka upande gani?",
+      "Na nukta ya Wakichembe inawekwa wapi?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Wabantu waliingia Tanzania kutoka upande gani?",
+       "hint": "Tazama Kielelezo 2.1 kwenye ukurasa wa nane wa kitabu. Mishale inaonyesha njia za makundi.",
+       "kind": "choice",
+       "options": [
+        "Kaskazini",
+        "Magharibi",
+        "Kusini",
+        "Mashariki"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Wakushito waliingia kutoka upande gani?",
+       "hint": "Tazama Kielelezo 2.1 kwenye ukurasa wa nane wa kitabu. Mishale inaonyesha njia za makundi.",
+       "kind": "choice",
+       "options": [
+        "Kusini-magharibi",
+        "Kaskazini-mashariki",
+        "Magharibi"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "Wanilo waliingia kutoka upande gani?",
+       "hint": "Tazama Kielelezo 2.1 kwenye ukurasa wa nane wa kitabu. Mishale inaonyesha njia za makundi.",
+       "kind": "choice",
+       "options": [
+        "Kaskazini",
+        "Kusini",
+        "Mashariki"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-4",
+       "prompt": "Nukta ya Wakichembe inawekwa wapi kwenye ramani?",
+       "hint": "Tazama Kielelezo 2.1 kwenye ukurasa wa nane wa kitabu. Mishale inaonyesha njia za makundi.",
+       "kind": "choice",
+       "options": [
+        "Ziwa Tanganyika",
+        "Bahari ya Hindi",
+        "Ziwa Eyasi"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 608.09,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 608.24,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 622.82,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Mishale ya makundi kwenye ramani"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Mshale wa Wabantu unaingia kutoka magharibi.",
+      "Mshale wa Wakushito unaingia kutoka kaskazini-mashariki.",
+      "Mshale wa Wanilo unaingia kutoka kaskazini.",
+      "Nukta ya Wakichembe iko Ziwa Eyasi.",
+      "Sasa andika jina la kabila moja la leo karibu na kila alama.",
+      "Mfano ni Wasukuma, Wairaki, Wamasai na Wahadzabe.",
+      "Sasa kuhusu wewe mwenyewe.",
+      "Chora daftarini jedwali lenye safu tatu:",
+      "Familia yangu, Ukoo wangu, Kabila langu.",
+      "Lijaze kwa jamii yako, kisha andika kundi la asili la kabila lako.",
+      "Fikiri kidogo.",
+      "Andika familia yako, ukoo wako, na kabila lako pamoja na kundi lake la asili."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Familia yangu (taja watu wake)",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "Ukoo wangu (jina la ukoo au la babu wa ukoo)",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s11-C11-3",
+       "prompt": "Kabila langu na kundi lake la asili",
+       "kind": "write",
+       "model": "Mfano: Kabila ni Wasukuma, na kundi lao la asili ni Wabantu.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 659.17,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 659.32,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 663.8,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 669.42,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 673.33,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 677.02,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 688.03,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Familia, ukoo na kabila langu"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Huu ni mfano.",
+      "Familia ni Baba Petro, Mama Neema na watoto wanne.",
+      "Ukoo ni wa Mzee Masanja.",
+      "Kabila ni Wasukuma, na kundi lao la asili ni Wabantu.",
+      "Sasa swali kuu la leo, kuhusu mgeni wa soko la Babati.",
+      "Unaweza kutumia kitabu chako, ukurasa wa nane na wa tisa.",
+      "Fikiri kidogo.",
+      "Eleza kwa nini dai la mgeni si kweli.",
+      "Taja kundi la asili la kila kabila na walikotoka.",
+      "Kisha toa sababu mbili zinazofanya jamii za asili tofauti kuishi pamoja."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Kwa nini dai la mgeni si kweli? Andika kundi la asili la Wairaki, Wamasai na Wasukuma, na walikotoka.",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Sababu mbili zinazofanya jamii za asili tofauti kuishi pamoja",
+       "kind": "write",
+       "model": "Dai si kweli kwa sababu kundi la asili linategemea walikotoka na lugha, si mahali wanapoishi leo. Wairaki ni Wakushito (Pembe ya Afrika: Ethiopia, Eritrea, Somalia); Wamasai ni Wanilo (kusini mwa Sudani, Bonde la Mto Naili); Wasukuma ni Wabantu (kati ya Kameruni na Nijeria). Jamii hizi zinaishi pamoja ili kuendeleza maisha na uzalishaji kwa kubadilishana bidhaa, na ili kujilinda na kusaidiana.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 720.77,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 720.92,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 730.82,
+         "src": "shots/s16_2.webp",
+         "n": 16
+        },
+        {
+         "t": 736.14,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Swali kuu: mgeni wa soko la Babati"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Sasa hakiki jibu lako.",
+      "Je, ulitaja kundi la asili la kila kabila?",
+      "Je, ulisema walikotoka?",
+      "Je, ulitoa sababu mbili za kuishi pamoja?",
+      "Tazama jibu la mfano.",
+      "Dai si kweli, kwa sababu kundi la asili linategemea walikotoka na lugha, si mahali wanapoishi leo.",
+      "Wairaki ni Wakushito, kutoka Pembe ya Afrika.",
+      "Wamasai ni Wanilo, kutoka Bonde la Mto Naili.",
+      "Wasukuma ni Wabantu, kutoka kati ya Kameruni na Nijeria.",
+      "Jamii hizi ziliishi pamoja ili kubadilishana bidhaa, kujilinda na kusaidiana.",
+      "Jibu lako lililingana na jibu la mfano kwa kiasi gani?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Jibu langu lilikuwa na mambo mangapi kati ya matatu: kundi la kila kabila, walikotoka, na sababu mbili?",
+       "kind": "choice",
+       "options": [
+        "Matatu yote",
+        "Mawili",
+        "Moja",
+        "Bado hakuna"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 769.87,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 773.59,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 778.96,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 781.8,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 787.17,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 789.73,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 803.1,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 815.33,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Linganisha jibu lako na la mfano"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Kama ulikosa jambo, sasa unalo kwa wakati ujao.",
+      "Sasa tiketi ya kutoka.",
+      "Jibu maswali matano peke yako, kimya.",
+      "Kisha utaona majibu.",
+      "Jibu maswali matano yaliyo kwenye skrini."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "1. Jamii ni nini?",
+       "kind": "choice",
+       "options": [
+        "Mkusanyiko wa watu wenye lengo la kuendeleza maisha na uzalishaji mali",
+        "Watu wa familia moja tu",
+        "Watu wanaoishi mjini tu"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "2. Tofauti kati ya ukoo na kabila ni ipi?",
+       "kind": "choice",
+       "options": [
+        "Hakuna tofauti kati ya ukoo na kabila",
+        "Ukoo ni familia kadhaa zenye asili moja; kabila ni koo kadhaa zenye lugha, mila na desturi moja",
+        "Ukoo una lugha moja; kabila lina baba na mama tu"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "3. Wazee wa kabila moja la Manyara wanasema babu zao walitoka Ethiopia, na kabila hilo linalima mtama na kufuga ng’ombe. Ni la kundi gani la asili?",
+       "kind": "choice",
+       "options": [
+        "Wabantu",
+        "Wakichembe",
+        "Wakushito",
+        "Wanilo"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "4. Kwa kutumia Kielelezo 2.1: Wabantu waliingia Tanzania kutoka upande gani, na Wanilo kutoka upande gani?",
+       "kind": "choice",
+       "options": [
+        "Wabantu: kaskazini; Wanilo: magharibi",
+        "Wabantu: magharibi; Wanilo: kaskazini",
+        "Wabantu: kusini; Wanilo: mashariki"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-5",
+       "prompt": "5. Waluo (Wanilo) na Wasuba (Wabantu) wa Mara wanaishi pamoja kwa amani. Eleza sababu moja iliyowafanya waishi pamoja.",
+       "kind": "write",
+       "model": "Sababu yoyote yenye maelezo: kusaidiana katika uzalishaji na kubadilishana bidhaa; kujilinda pamoja; kuoana na kuwa ndugu.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 829.98,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 835.34,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Hakiki majibu yako.",
+      "Swali la kwanza.",
+      "Jamii ni mkusanyiko wa watu wenye lengo la kuendeleza maisha na uzalishaji mali.",
+      "Swali la pili.",
+      "Ukoo ni familia kadhaa zenye asili moja.",
+      "Kabila ni koo kadhaa zenye lugha, mila na desturi moja.",
+      "Swali la tatu.",
+      "Ni Wakushito, kwa sababu walitoka Pembe ya Afrika, Ethiopia.",
+      "Swali la nne.",
+      "Wabantu waliingia kutoka magharibi, na Wanilo kutoka kaskazini.",
+      "Swali la tano.",
+      "Sababu yoyote yenye maelezo inakubalika, kama kusaidiana, kubadilishana bidhaa, kujilinda, au kuoana.",
+      "Hongera.",
+      "Kazi ya nyumbani ni hii: jibu maswali ya Zoezi mbili nukta moja, ukurasa wa kumi.",
+      "Pia taja makabila matatu ya Wabantu na mahali yanapopatikana.",
+      "Sasa turudi kwenye swali elekezi.",
+      "Fikiri kidogo.",
+      "Watanzania wa leo walitoka wapi, na kwa nini waliishi pamoja?",
+      "Jibu kwa sentensi moja."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Watanzania wa leo walitoka wapi, na kwa nini waliishi pamoja? Andika sentensi moja.",
+       "kind": "write",
+       "model": "Watanzania wa leo walitoka maeneo manne: Afrika Magharibi (Wabantu), Pembe ya Afrika (Wakushito), Bonde la Mto Naili (Wanilo), na wenyeji wa kwanza (Wakichembe). Waliishi pamoja ili kusaidiana, kujilinda na kubadilishana bidhaa.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 849.92,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 849.97,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 853.39,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 862.68,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 874.41,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 882.81,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 890.02,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 901.13,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 917.16,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Swali elekezi la leo"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Watanzania wa leo walitoka maeneo manne, na waliishi pamoja ili kusaidiana, kujilinda na kubadilishana bidhaa.",
+      "Asante kwa kujifunza.",
+      "Tutaonana kwenye somo lijalo."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 934.75,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picha: Wahadzabe wakirudi kutoka mawindoni",
+   "url": "https://commons.wikimedia.org/wiki/File:Hadazbe_returning_from_hunt.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Wamasai katika mavazi ya jadi",
+   "url": "https://commons.wikimedia.org/wiki/File:Maasai_tribe.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Ramani: mtawanyiko wa Wabantu",
+   "url": "https://commons.wikimedia.org/wiki/File:Bantu_Phillipson.png",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Wikipedia (Kiingereza): Bantu expansion",
+   "url": "https://en.wikipedia.org/wiki/Bantu_expansion",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

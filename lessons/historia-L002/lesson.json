@@ -1,0 +1,1249 @@
+{
+ "format": 1,
+ "code": "historia-L002",
+ "legacyId": "Historia L002",
+ "title": "Dhana ya maadili na umuhimu wa somo",
+ "subject": "Historia",
+ "term": 1,
+ "week": 2,
+ "minutes": 16,
+ "lang": "sw",
+ "about": "Maana ya maadili, umuhimu wake, sababu za kujifunza somo hili, na uhusiano wake na masomo mengine.",
+ "start": {
+  "kicker": "Form One Historia",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Maana ya maadili, umuhimu wake, sababu za kujifunza somo hili, na uhusiano wake na masomo mengine. About 16 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Uwe na daftari, kalamu na Kitabu cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Utasoma Sura ya Kwanza, kurasa za pili hadi za tano.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 955.42
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "lesson",
+   "name": "Lesson",
+   "minutes": 16,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Karibu kwenye somo la Historia ya Tanzania na Maadili, Kidato cha Kwanza.",
+      "Leo tutajifunza maana ya maadili, kwa nini tunajifunza somo hili, na uhusiano wake na masomo mengine.",
+      "Utahitaji daftari, kalamu na Kitabu cha Mwanafunzi.",
+      "Video ikisimama, ni zamu yako.",
+      "Tuanze.",
+      "Tuna hatua tano: kuvutia, kuchunguza, kufafanua, kupanua na kutathmini.",
+      "Swali elekezi liko kwenye skrini.",
+      "Likumbuke kipindi chote.",
+      "Mwishoni utajua maana na umuhimu wa maadili, sababu za kujifunza somo hili, na jinsi maadili yanavyoonekana katika masomo mengine.",
+      "Utaweza pia kupanga matendo kuwa yanayofaa au yasiyofaa, na kumshauri kijana.",
+      "Mwishoni utajibu swali kuu.",
+      "Tazama kwa makini.",
+      "Mwalimu Julius Nyerere aliongoza Tanganyika kupata uhuru mwaka elfu moja mia tisa sitini na moja.",
+      "Kitabu chetu kinataja uhuru kuwa mojawapo ya tunu za taifa letu.",
+      "Kinataja pia amani.",
+      "Fikiria maneno haya mawili.",
+      "Fikiri kidogo.",
+      "Kitabu kinasema uhuru na amani ni tunu za taifa.",
+      "Tunu ni nini, na kwa nini kila Mtanzania azilinde?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "Tunu ni nini, na kwa nini kila Mtanzania azilinde?",
+       "kind": "write",
+       "model": "Tunu ni kitu chenye thamani kubwa kwa taifa kinachopaswa kulindwa, kama uhuru, amani na umoja. Tukizipoteza tunapoteza usalama na maendeleo.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 28.32,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 41.69,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 64.73,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 77.89,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 84.22,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Tunu za taifa"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Tunu ni kitu chenye thamani kubwa kwa taifa, kinachopaswa kulindwa.",
+      "Mifano ni uhuru, amani na umoja.",
+      "Tukizipoteza, tunapoteza usalama na maendeleo.",
+      "Hili ndilo swali letu la leo: maadili yanaonekanaje katika kila somo tunalojifunza shuleni?",
+      "Mwisho wa kipindi utaweza kulijibu.",
+      "Kwa hiyo, likumbuke kipindi chote.",
+      "Sasa tunachunguza.",
+      "Fungua Kitabu cha Mwanafunzi, Sura ya Kwanza, ukurasa wa pili hadi ukurasa wa tano, na usome kimya.",
+      "Tafuta maana ya maadili, umuhimu wa maadili, sababu za kujifunza somo hili, na uhusiano wake na masomo mengine.",
+      "Video itasimama ili usome.",
+      "Ukimaliza, jibu maswali.",
+      "Maana ya maadili ni ipi?",
+      "Umuhimu mmoja wa maadili ni upi?",
+      "Na sababu moja ya kujifunza somo hili ni ipi?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Kwa mujibu wa kitabu, maadili ni nini?",
+       "hint": "Soma tena kurasa za pili hadi za tano, na utafute maana, umuhimu na sababu.",
+       "kind": "choice",
+       "options": [
+        "Matukio yaliyopita ambayo yameandikwa na kuhifadhiwa",
+        "Miongozo na kanuni zinazotawala tabia na matendo ya mtu au jamii",
+        "Sheria zinazotungwa na Bunge pekee"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C2-2",
+       "prompt": "Ni umuhimu upi wa maadili kwa jamii?",
+       "hint": "Soma tena kurasa za pili hadi za tano, na utafute maana, umuhimu na sababu.",
+       "kind": "choice",
+       "options": [
+        "Huleta haki, usalama na furaha katika jamii",
+        "Huwafanya watu washindane bila kujali wenzao",
+        "Huwawezesha watu kusafiri nje ya nchi"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C2-3",
+       "prompt": "Ni sababu ipi ya kujifunza somo hili?",
+       "hint": "Soma tena kurasa za pili hadi za tano, na utafute maana, umuhimu na sababu.",
+       "kind": "choice",
+       "options": [
+        "Kujifunza kuuza bidhaa nje ya nchi",
+        "Kujifunza kupika vyakula vya aina nyingi",
+        "Kuelewa tulikotoka, tulipo na tunakokwenda kama taifa"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 104.96,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 105.11,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 121.35,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 130.89,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 138.71,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 21
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Historia ya Tanzania na Maadili, Kitabu cha Mwanafunzi Kidato cha Kwanza, Sura ya Kwanza",
+       "where": "Open your textbook at pages 2–5. Read them, then answer below.",
+       "look": "Soma kimya. Tafuta maana ya maadili, umuhimu wa maadili na sababu za kujifunza somo hili. Weka alama chini ya kila unachokipata.",
+       "at": 100000000
+      }
+     ],
+     "title": "Kitabu cha Mwanafunzi: maadili"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "Vizuri.",
+      "Sasa tutapitia mambo hayo pamoja.",
+      "Hapa kuna vyanzo vya ziada: picha mbili, kitabu chako, na makala moja ya Kiingereza.",
+      "Viungo viko chini ya video.",
+      "Sasa swali la haraka.",
+      "Fikiria vyakula vinavyouzwa sokoni.",
+      "Fikiri kidogo.",
+      "Ni tendo lipi linaonyesha maadili mazuri katika somo la Chakula na Lishe?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Ni tendo lipi linaonyesha maadili mazuri katika somo la Chakula na Lishe?",
+       "hint": "Chagua tendo linalolinda watu na mazingira, si linalowadhuru.",
+       "kind": "choice",
+       "options": [
+        "Kuuza samaki waliovuliwa kwa sumu",
+        "Kutouza mafuta ya kupikia yaliyopita muda wake",
+        "Kudanganya wateja kuhusu vitamini"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 176.93,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 182.11,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 192.68,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Maadili katika Chakula na Lishe"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Kutouza mafuta ya kupikia yaliyopita muda wake, wala samaki waliovuliwa kwa sumu, ni maadili mazuri.",
+      "Chakula kinachouzwa lazima kiwe salama kwa afya ya watu.",
+      "Sasa tunafafanua.",
+      "Hapa kuna maneno matano mapya.",
+      "Sikiliza kila neno, kisha lirudie.",
+      "Maadili.",
+      "Sema, maadili, mara mbili.",
+      "Maadili ni miongozo na kanuni zinazotawala tabia na matendo ya mtu au jamii.",
+      "Tunu za taifa.",
+      "Sema, tunu za taifa, mara mbili.",
+      "Ni vitu vyenye thamani kubwa kwa taifa, kama uhuru na amani.",
+      "Ukarimu.",
+      "Sema, ukarimu, mara mbili.",
+      "Ni kuwakaribisha wageni kwa furaha, na kuwapa chakula na malazi.",
+      "Uaminifu.",
+      "Sema, uaminifu, mara mbili.",
+      "Ni kuwa mkweli na mtu anayeweza kutegemewa.",
+      "Uhusiano.",
+      "Sema, uhusiano, mara mbili.",
+      "Ni namna watu wanavyohusiana, kwa mfano ndugu, marafiki na majirani.",
+      "Sasa jipime.",
+      "Fikiri kidogo.",
+      "Neno ukarimu lina maana gani?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Neno ukarimu lina maana gani?",
+       "hint": "Sikiliza tena maana ya kila neno jipya.",
+       "kind": "choice",
+       "options": [
+        "Kusema ukweli na kutunza ahadi",
+        "Kuwakaribisha wageni kwa furaha na kuwapa chakula na malazi",
+        "Namna watu wanavyohusiana na wenzao"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 213.17,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 213.32,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 228.74,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 239.24,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 256.0,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 271.24,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 286.6,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 301.46,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Maana ya neno jipya"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Ukarimu ni kuwakaribisha wageni kwa furaha, na kuwapa chakula na malazi.",
+      "Jamii za Kitanzania zinajulikana kwa ukarimu.",
+      "Sasa maana ya maadili, ukurasa wa pili wa kitabu.",
+      "Tuanze na mifano miwili.",
+      "Tendo linalofaa: majirani wanasaidiana kujenga nyumba ya mjane.",
+      "Tendo lisilofaa: kukata miti hovyo kwenye chanzo cha maji.",
+      "Tukiyaharibu maji, tunawadhuru watu wengi.",
+      "Kutokana na mifano hii, maadili ni miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii.",
+      "Yanatusaidia kujua matendo yanayofaa na yasiyofaa.",
+      "Sasa jaribu mfano mpya.",
+      "Wanakijiji wanapanda miti kuzunguka chanzo cha maji.",
+      "Fikiri kidogo.",
+      "Je, tendo la wanakijiji kupanda miti kuzunguka chanzo cha maji linafaa, au halifai?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Wanakijiji wanapanda miti kuzunguka chanzo cha maji. Tendo hili ni la aina gani?",
+       "hint": "Jiulize: tendo hili linawasaidia watu na mazingira, au linawadhuru?",
+       "kind": "choice",
+       "options": [
+        "Ni tendo lisilofaa",
+        "Ni tendo linalofaa"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 328.5,
+         "src": "shots/s9_5.webp",
+         "n": 9
+        },
+        {
+         "t": 340.09,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 348.49,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 354.61,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 365.45,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 375.13,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Tendo jipya: linafaa au halifai?"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Tendo hilo linafaa.",
+      "Linalinda chanzo cha maji, na linawasaidia watu wote wa kijiji.",
+      "Sasa umuhimu wa maadili, ukurasa wa tatu wa kitabu.",
+      "Kwanza, maadili hutambulisha utu wetu.",
+      "Pili, maadili hujenga uhusiano wa karibu, heshima na uaminifu.",
+      "Tatu, maadili huleta amani na maendeleo.",
+      "Fikiria jamii ambayo kila mtu anafuata maadili.",
+      "Fikiri kidogo.",
+      "Katika jamii hiyo, ni jambo gani hupungua?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Katika jamii ambayo watu wanafuata maadili, ni jambo gani hupungua?",
+       "hint": "Sikiliza tena umuhimu wa maadili ulioutaja ukurasa wa tatu.",
+       "kind": "choice",
+       "options": [
+        "Amani",
+        "Uhalifu",
+        "Heshima"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 402.57,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 411.02,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 417.94,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 421.98,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 429.82,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Jamii yenye maadili"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Uhalifu hupungua, kwa sababu watu wenye maadili hawaibi wala hawadhuriani.",
+      "Maadili pia huleta haki, usalama na furaha katika jamii.",
+      "Maadili yako katika kila somo, si somo moja tu.",
+      "Jedwali hili linaonyesha mifano ya kurasa za nne na tano.",
+      "Katika Jiografia, hatukati miti hovyo.",
+      "Katika Hisabati, tunatunza siri za watu katika takwimu.",
+      "Sasa fikiria kampuni inayowadanganya wateja kuhusu vitamini zilizomo kwenye bidhaa yake.",
+      "Fikiri kidogo.",
+      "Tendo hilo la kampuni linahusiana na somo gani?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Kampuni inawadanganya wateja kuhusu vitamini zilizomo kwenye bidhaa yake. Tendo hili linahusiana na somo gani?",
+       "hint": "Soma tendo hilo tena, kisha fikiria somo linaloshughulikia jambo hilo.",
+       "kind": "choice",
+       "options": [
+        "Hisabati",
+        "Muziki",
+        "Chakula na Lishe"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 450.29,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 450.44,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 465.08,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 476.53,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 480.86,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Tendo hili ni la somo gani?"
+    },
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Linahusiana na Chakula na Lishe.",
+      "Chakula kinapaswa kuwa salama, na maelezo kuhusu bidhaa yawe ya kweli.",
+      "Katika Sanaa na Michezo, tunashindana kwa haki, bila dawa za kuongeza nguvu.",
+      "Katika Kilimo, hatulimi kwenye vyanzo vya maji, wala hatuchomi misitu.",
+      "Sasa tafuta kosa.",
+      "Isome kauli hii kwenye skrini, kisha ipime kwa ulichojifunza.",
+      "Fikiri kidogo.",
+      "Kweli au si kweli?",
+      "Maadili ni kanuni za dini tu."
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Kauli: Maadili ni kanuni za dini tu.",
+       "hint": "Kumbuka maana ya maadili uliyoisoma kitabuni, kisha pima kauli hiyo.",
+       "kind": "choice",
+       "options": [
+        "Kweli, maadili yanatoka kwenye dini tu",
+        "Si kweli, maadili yanahusu tabia katika maisha yote"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 504.64,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 504.79,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 515.55,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 523.48,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 530.85,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Kweli au si kweli?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Si kweli.",
+      "Maadili ni miongozo ya tabia katika maisha yote: shuleni, sokoni, michezoni na shambani.",
+      "Dini ni chanzo kimoja tu cha maadili.",
+      "Hili ni swali la mtindo wa mtihani wa taifa.",
+      "Lisome kwa makini.",
+      "Kila hoja iwe sentensi moja kamili.",
+      "Eleza umuhimu wa maadili katika jamii kwa hoja tatu.",
+      "Andika hoja moja katika kila sehemu."
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Hoja ya kwanza: umuhimu wa maadili kwa jamii",
+       "kind": "write",
+       "model": "Kwa mfano: maadili hutambulisha utu wetu.",
+       "mode": "write"
+      },
+      {
+       "id": "s09-C9-2",
+       "prompt": "Hoja ya pili",
+       "context": "Umuhimu wa maadili kwa jamii",
+       "kind": "write",
+       "model": "Kwa mfano: maadili hudumisha amani.",
+       "mode": "write"
+      },
+      {
+       "id": "s09-C9-3",
+       "prompt": "Hoja ya tatu",
+       "context": "Umuhimu wa maadili kwa jamii",
+       "kind": "write",
+       "model": "Kwa mfano: maadili hupunguza uhalifu na kuimarisha utii wa sheria, au huleta maendeleo.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 552.63,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 552.78,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 566.67,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Umuhimu wa maadili kwa jamii"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Hoja zinazowezekana ni hizi: maadili hutambulisha utu, hudumisha amani, hupunguza uhalifu na kuimarisha utii wa sheria, na huleta maendeleo.",
+      "Hoja zako zinaweza kuwa tofauti, lakini kila hoja iwe na sababu.",
+      "Sasa tunapanua.",
+      "Mzunguko wa kwanza ni kupanga matendo.",
+      "Chora kwenye daftari lako jedwali lenye safu mbili: linafaa na halifai.",
+      "Kisha panga kadi nane zilizo kwenye skrini, na uandike somo linalohusika kwa kila kadi.",
+      "Video itasimama ili upange kadi zote.",
+      "Kisha utajibu kuhusu kadi nne.",
+      "Tazama kadi ya pili, ya tatu, ya sita na ya nane.",
+      "Je, kila tendo linafaa, au halifai?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Kadi ya 2: kutunza siri za watu katika takwimu",
+       "hint": "Jiulize kuhusu kila tendo: linawasaidia watu na mazingira, au linawadhuru?",
+       "kind": "choice",
+       "options": [
+        "Ni tendo linalofaa",
+        "Ni tendo lisilofaa"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-2",
+       "prompt": "Kadi ya 3: kutumia dawa za kuongeza nguvu michezoni",
+       "hint": "Jiulize kuhusu kila tendo: linawasaidia watu na mazingira, au linawadhuru?",
+       "kind": "choice",
+       "options": [
+        "Ni tendo linalofaa",
+        "Ni tendo lisilofaa"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-3",
+       "prompt": "Kadi ya 6: kuvaa mavazi ya staha katika mashindano",
+       "hint": "Jiulize kuhusu kila tendo: linawasaidia watu na mazingira, au linawadhuru?",
+       "kind": "choice",
+       "options": [
+        "Ni tendo lisilofaa",
+        "Ni tendo linalofaa"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s10-C10-4",
+       "prompt": "Kadi ya 8: kuchoma msitu kuandaa shamba",
+       "hint": "Jiulize kuhusu kila tendo: linawasaidia watu na mazingira, au linawadhuru?",
+       "kind": "choice",
+       "options": [
+        "Ni tendo linalofaa",
+        "Ni tendo lisilofaa"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 588.44,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 588.59,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 608.34,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Panga kadi za matendo"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "Hivi ndivyo kadi zinavyopangwa.",
+      "Linafaa: kadi ya pili, ya tano, ya sita na ya saba.",
+      "Halifai: kadi ya kwanza, ya tatu, ya nne na ya nane.",
+      "Kila kadi ina somo linalohusika, kama linavyoonekana kwenye skrini.",
+      "Sahihisha kadi ulizokosea.",
+      "Mzunguko wa pili.",
+      "Fikiria kijana wa Kidato cha Kwanza aliyekamatwa akiibia mtihani.",
+      "Mwandikie ushauri wa sentensi tatu.",
+      "Katika kila sentensi, tumia umuhimu mmoja wa maadili kutoka ukurasa wa tatu.",
+      "Andika kwanza kwenye daftari lako, kisha andika hapa.",
+      "Andika ushauri wako wa sentensi tatu kwa kijana huyo."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "Ushauri wako wa sentensi tatu kwa kijana aliyekamatwa akiibia mtihani",
+       "kind": "write",
+       "model": "Ndugu yangu, kuibia mtihani kunaharibu heshima na uaminifu wako mbele ya walimu na wazazi. Maadili yanatambulisha utu wako; ukiyaacha, utaonekana mtu asiyeaminika. Pia maadili hupunguza uhalifu: ukizoea kudanganya sasa, utaweza kupokea rushwa ukiwa mtumishi baadaye, hivyo soma kwa bidii na ufaulu kwa haki.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 650.87,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 651.02,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 675.47,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Ushauri kwa kijana"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Hapa kuna jibu la mfano.",
+      "Sentensi ya kwanza inatumia heshima na uaminifu, ya pili utu, na ya tatu kupunguza uhalifu.",
+      "Jibu lako linaweza kuwa tofauti, lakini kila sentensi iwe na umuhimu mmoja wa maadili.",
+      "Sasa swali muhimu kuliko yote, Swali Kuu la Tathmini.",
+      "Fanya kazi peke yako na kimya.",
+      "Lisome kwa makini.",
+      "Jibu lako linapaswa kuwa na mambo matatu.",
+      "Kwanza, maana ya maadili.",
+      "Pili, masomo mawili.",
+      "Kwa kila somo, taja tendo moja linalofaa na moja lisilofaa.",
+      "Tatu, kwa nini dai la mwanafunzi huyo si sahihi.",
+      "Andika kwanza kwenye daftari lako, kisha andika hapa.",
+      "Mwanafunzi wa Dodoma anasema maadili ni ya somo la dini tu.",
+      "Mjibu kwa mambo yote matatu."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "Maadili ni nini? Eleza maana kwa maneno yako",
+       "kind": "write",
+       "model": "Maadili ni miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii, hivyo yanahusu kila tunachofanya.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-2",
+       "prompt": "Masomo mawili: kwa kila somo, tendo moja linalofaa na moja lisilofaa",
+       "kind": "write",
+       "model": "Kwa mfano, Kilimo: linafaa kulima mbali na vyanzo vya maji, halifai kuchoma misitu. Chakula na Lishe: linafaa kuuza chakula salama, halifai kuuza mafuta yaliyopita muda au samaki waliovuliwa kwa sumu.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s12-C12-3",
+       "prompt": "Kwa nini dai la mwanafunzi wa Dodoma si sahihi?",
+       "kind": "write",
+       "model": "Maadili yanaongoza matendo yetu katika kila somo na kazi; dini ni chanzo kimoja tu cha maadili.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 708.31,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 708.46,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 729.75,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 740.87,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 750.07,
+         "src": "shots/s17_2.webp",
+         "n": 17
+        },
+        {
+         "t": 759.39,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Swali kuu: maadili na masomo mengine"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Sasa utaona jibu la mfano.",
+      "Linganisha jibu lako na jibu la mfano.",
+      "Weka alama kwa kila jambo ulilolipata.",
+      "Kwanza, maana ya maadili: miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii.",
+      "Pili, Kilimo.",
+      "Linafaa kulima mbali na vyanzo vya maji, halifai kuchoma misitu.",
+      "Tatu, Chakula na Lishe.",
+      "Linafaa kuuza chakula salama, halifai kuuza mafuta yaliyopita muda au samaki waliovuliwa kwa sumu.",
+      "Nne, dai si sahihi, kwa sababu maadili yanaongoza matendo yetu katika kila somo na kazi.",
+      "Dini ni chanzo kimoja tu cha maadili.",
+      "Umekosa jambo lolote?",
+      "Liongeze kwa kalamu ya rangi tofauti.",
+      "Umepata mambo mangapi kati ya manne?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Umepata mambo mangapi kati ya manne?",
+       "kind": "choice",
+       "options": [
+        "Manne",
+        "Matatu",
+        "Mawili au pungufu"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 780.59,
+         "src": "shots/s17_3.webp",
+         "n": 17
+        },
+        {
+         "t": 783.88,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 792.81,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 801.18,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 809.67,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 821.67,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Jipime jibu lako la swali kuu"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Ukiona umekosa jambo, usijali.",
+      "Sasa unalo kwa wakati ujao.",
+      "Sasa tiketi ya kutoka.",
+      "Maswali matano yako kwenye skrini.",
+      "Jibu maswali yote matano peke yako, kimya."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s14-C14-1",
+       "prompt": "1. Maadili ni nini kwa mujibu wa kitabu?",
+       "kind": "choice",
+       "options": [
+        "Miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii",
+        "Matukio yaliyopita katika historia ya taifa",
+        "Sheria zinazotungwa na serikali"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-2",
+       "prompt": "2. Umuhimu mmoja wa maadili kwa jamii",
+       "kind": "choice",
+       "options": [
+        "Huongeza ushindani kati ya majirani",
+        "Huwazuia watu kushirikiana",
+        "Hupunguza uhalifu"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-3",
+       "prompt": "3. Mfanyabiashara wa Kariakoo anauza mafuta ya kupikia yaliyopita muda wake. Je, tendo hili linafaa? Linahusiana na somo gani?",
+       "kind": "choice",
+       "options": [
+        "Linafaa; Chakula na Lishe",
+        "Halifai; Chakula na Lishe",
+        "Halifai; Hisabati"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-4",
+       "prompt": "4. Mwanafunzi wa Mbeya anaficha majina ya watu aliowahoji katika takwimu za mradi wake. Je, tendo hili linafaa? Linahusiana na somo gani?",
+       "kind": "choice",
+       "options": [
+        "Halifai; Hisabati",
+        "Linafaa; Muziki",
+        "Linafaa; Hisabati"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s14-C14-5",
+       "prompt": "5. Kijana wa Mwanza anasema hahitaji somo hili kwa sababu anataka kuwa mfanyabiashara tu. Mpe sababu tatu zinazomfaa",
+       "kind": "write",
+       "model": "Zozote tatu: uaminifu na kuepuka rushwa; kujua mila na desturi za jamii anazohudumia; kujenga upendo na thamani kwa nchi; kujua tulikotoka, tulipo na tunakokwenda.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 842.69,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 849.99,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Tiketi ya kutoka"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Sasa hakiki majibu yako.",
+      "Swali la kwanza: maadili ni miongozo, taratibu na kanuni zinazotawala tabia na matendo ya mtu au jamii.",
+      "Swali la pili: umuhimu wowote mmoja, kama kutambulisha utu, kuleta amani au kupunguza uhalifu.",
+      "Swali la tatu: halifai, na linahusiana na Chakula na Lishe.",
+      "Swali la nne: linafaa, na linahusiana na Hisabati.",
+      "Swali la tano: sababu zozote tatu zinazomfaa mfanyabiashara.",
+      "Mfano ni uaminifu na kuepuka rushwa, kujua mila na desturi za jamii anayohudumia, na kujenga upendo kwa nchi yake.",
+      "Hongera kwa kazi nzuri.",
+      "Kazi ya nyumbani ni kujibu Zoezi la moja nukta mbili, swali la nne, ukurasa wa tatu.",
+      "Andika ushauri kwa vijana kuhusu maadili, kwa sentensi tano.",
+      "Sasa turudi kwenye swali elekezi.",
+      "Andika jibu lako kwa sentensi moja.",
+      "Fikiri kidogo.",
+      "Maadili yanaonekanaje katika kila somo tunalojifunza shuleni?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s15-C15-1",
+       "prompt": "Maadili yanaonekanaje katika kila somo tunalojifunza shuleni? Jibu kwa sentensi moja",
+       "kind": "write",
+       "model": "Kwa mfano: maadili yanaonekana katika matendo yanayofaa ya kila somo, kama kutokata miti hovyo katika Jiografia na kutouza chakula kilichoharibika katika Chakula na Lishe.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 861.44,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 861.49,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 864.54,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 875.05,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 884.47,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 890.36,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 895.79,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 912.18,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 931.28,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Swali elekezi la leo"
+    },
+    {
+     "id": "s16",
+     "type": "talk",
+     "narration": [
+      "Asante kwa kufanya kazi vizuri.",
+      "Tuonane darasani."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 949.77,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        }
+       ],
+       "of": 21
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Picha: Mwalimu Julius K. Nyerere (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:President_Nyerere_van_Tanzania,_koppen,_Bestanddeelnr_928-2879_(cropped).jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "picture",
+   "title": "Picha: Wakulima, Igunga (Wikimedia Commons)",
+   "url": "https://commons.wikimedia.org/wiki/File:Farmers_in_Igunga,_Tanzania.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "article",
+   "title": "Makala ya Kiingereza: Falsafa ya Utu, Ubuntu (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Ubuntu_philosophy",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  }
+ ],
+ "vocab": []
+}

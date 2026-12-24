@@ -6,14 +6,14 @@
  "subject": "Physics",
  "term": 1,
  "week": 1,
- "minutes": 15,
+ "minutes": 14,
  "lang": "en",
  "about": "The main branches of Physics, what each one studies, and how one device can use several.",
  "start": {
   "kicker": "Form One Physics",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "The main branches of Physics, what each one studies, and how one device can use several. About 15 minutes of teaching, plus your working time."
+   "The main branches of Physics, what each one studies, and how one device can use several. About 14 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Physics Student’s Book. The links in this lesson need the internet.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 880.45
+  "duration": 868.07
  },
  "assets": {
   "audio": "audio.m4a",
@@ -92,17 +92,17 @@
          "n": 1
         },
         {
-         "t": 19.97,
+         "t": 19.71,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 37.57,
+         "t": 35.08,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 52.94,
+         "t": 50.09,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -171,17 +171,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 79.96,
+         "t": 76.54,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 80.11,
+         "t": 76.69,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 104.97,
+         "t": 97.36,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -339,17 +339,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 137.2,
+         "t": 128.8,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 137.35,
+         "t": 128.95,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 150.29,
+         "t": 141.86,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -547,42 +547,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 200.03,
+         "t": 191.1,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 200.18,
+         "t": 191.25,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 212.17,
+         "t": 204.92,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 222.76,
+         "t": 215.48,
          "src": "shots/s6_3.webp",
          "n": 6
         },
         {
-         "t": 233.08,
+         "t": 227.51,
          "src": "shots/s6_4.webp",
          "n": 6
         },
         {
-         "t": 243.31,
+         "t": 236.78,
          "src": "shots/s6_5.webp",
          "n": 6
         },
         {
-         "t": 252.5,
+         "t": 244.44,
          "src": "shots/s6_6.webp",
          "n": 6
         },
         {
-         "t": 260.34,
+         "t": 251.46,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -743,12 +743,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 291.67,
+         "t": 283.81,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 302.29,
+         "t": 294.34,
          "src": "shots/s8_0.webp",
          "n": 8
         }
@@ -803,42 +803,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 332.89,
+         "t": 322.86,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 375.8,
+         "t": 363.8,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 380.79,
+         "t": 368.36,
          "src": "shots/s8_2.webp",
          "n": 8
         },
         {
-         "t": 384.82,
+         "t": 372.14,
          "src": "shots/s8_3.webp",
          "n": 8
         },
         {
-         "t": 389.44,
+         "t": 376.61,
          "src": "shots/s8_4.webp",
          "n": 8
         },
         {
-         "t": 394.48,
+         "t": 380.39,
          "src": "shots/s8_5.webp",
          "n": 8
         },
         {
-         "t": 401.9,
+         "t": 386.22,
          "src": "shots/s8_6.webp",
          "n": 8
         },
         {
-         "t": 406.25,
+         "t": 392.49,
          "src": "shots/s9_0.webp",
          "n": 9
         }
@@ -872,32 +872,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 406.73,
+         "t": 392.67,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 421.11,
+         "t": 406.18,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 428.34,
+         "t": 414.63,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 436.28,
+         "t": 421.65,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 441.16,
+         "t": 425.82,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 455.18,
+         "t": 442.9,
          "src": "shots/s11_0.webp",
          "n": 11
         }
@@ -1032,42 +1032,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 455.66,
+         "t": 443.08,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 462.6,
+         "t": 450.29,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 467.13,
+         "t": 455.51,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 469.62,
+         "t": 458.24,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 474.9,
+         "t": 462.77,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 478.24,
+         "t": 466.54,
          "src": "shots/s11_5.webp",
          "n": 11
         },
         {
-         "t": 481.21,
+         "t": 470.4,
          "src": "shots/s11_6.webp",
          "n": 11
         },
         {
-         "t": 485.35,
+         "t": 474.35,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -1177,17 +1177,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 506.36,
+         "t": 494.92,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 506.51,
+         "t": 495.07,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 516.93,
+         "t": 505.47,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1390,17 +1390,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 533.61,
+         "t": 524.25,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 533.76,
+         "t": 524.4,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 545.79,
+         "t": 535.34,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1427,17 +1427,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 563.53,
+         "t": 554.72,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 563.68,
+         "t": 554.87,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 584.29,
+         "t": 575.63,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1720,7 +1720,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 584.62,
+         "t": 575.96,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1997,7 +1997,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 605.03,
+         "t": 596.39,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -2161,17 +2161,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 637.06,
+         "t": 627.41,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 637.21,
+         "t": 627.56,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 656.57,
+         "t": 646.61,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -2241,17 +2241,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 682.85,
+         "t": 672.72,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 683.0,
+         "t": 672.87,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 703.1,
+         "t": 692.62,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -2307,17 +2307,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 733.0,
+         "t": 722.34,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 733.05,
+         "t": 722.39,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 737.92,
+         "t": 727.34,
          "src": "shots/s18_1.webp",
          "n": 18
         }
@@ -2449,12 +2449,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 773.82,
+         "t": 762.72,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 777.94,
+         "t": 766.54,
          "src": "shots/s19_0.webp",
          "n": 19
         }
@@ -2509,12 +2509,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 792.58,
+         "t": 780.15,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 837.1,
+         "t": 824.24,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -2540,7 +2540,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 853.08,
+         "t": 841.61,
          "src": "shots/s20_0.webp",
          "n": 20
         }

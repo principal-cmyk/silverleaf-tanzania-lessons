@@ -6,14 +6,14 @@
  "subject": "Islamic Knowledge",
  "term": 1,
  "week": 2,
- "minutes": 16,
+ "minutes": 17,
  "lang": "en",
  "about": "What religion means in Islam, its three parts from the Hadith of Jibril, and why there is no compulsion in religion.",
  "start": {
   "kicker": "Form One Islamic Knowledge",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "What religion means in Islam, its three parts from the Hadith of Jibril, and why there is no compulsion in religion. About 16 minutes of teaching, plus your working time."
+   "What religion means in Islam, its three parts from the Hadith of Jibril, and why there is no compulsion in religion. About 17 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Have your notebook and a pen. If you have it, keep your Islamic Knowledge Student’s Book near you (Sub-topic 1.1(b), the section on Religion). The pictures and readings need the internet.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 983.22
+  "duration": 992.22
  },
  "assets": {
   "audio": "audio.m4a",
@@ -102,17 +102,17 @@
          "n": 1
         },
         {
-         "t": 28.02,
+         "t": 30.26,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 65.61,
+         "t": 67.41,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 98.47,
+         "t": 99.6,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -145,32 +145,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 122.83,
+         "t": 123.27,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 122.98,
+         "t": 123.42,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 142.42,
+         "t": 142.35,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 152.28,
+         "t": 151.99,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 158.79,
+         "t": 158.47,
          "src": "shots/s5_2.webp",
          "n": 5
         },
         {
-         "t": 173.55,
+         "t": 173.17,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -178,7 +178,7 @@
        "of": 22
       }
      ],
-     "title": "Listen and look (1 of 3)"
+     "title": "Listen and look (1 of 4)"
     }
    ]
   },
@@ -270,22 +270,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 174.03,
+         "t": 173.35,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 204.02,
+         "t": 204.47,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 217.25,
+         "t": 218.84,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 245.47,
+         "t": 246.55,
          "src": "shots/s8_0.webp",
          "n": 8
         }
@@ -311,17 +311,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 264.14,
+         "t": 265.28,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 264.29,
+         "t": 265.43,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 286.28,
+         "t": 285.98,
          "src": "shots/s9_0.webp",
          "n": 9
         }
@@ -329,7 +329,7 @@
        "of": 22
       }
      ],
-     "title": "Listen and look (1 of 2)"
+     "title": "Listen and look (1 of 3)"
     }
    ]
   },
@@ -407,7 +407,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 286.61,
+         "t": 286.31,
          "src": "shots/s9_0.webp",
          "n": 9
         }
@@ -499,47 +499,47 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 314.12,
+         "t": 314.8,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 314.27,
+         "t": 314.95,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 319.41,
+         "t": 320.89,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 326.17,
+         "t": 328.04,
          "src": "shots/s9_3.webp",
          "n": 9
         },
         {
-         "t": 334.39,
+         "t": 337.64,
          "src": "shots/s9_4.webp",
          "n": 9
         },
         {
-         "t": 344.89,
+         "t": 348.41,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 352.69,
+         "t": 356.69,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 363.58,
+         "t": 366.98,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 375.0,
+         "t": 378.34,
          "src": "shots/s10_3.webp",
          "n": 10
         }
@@ -623,22 +623,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 398.37,
+         "t": 400.27,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 412.35,
+         "t": 415.68,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 423.3,
+         "t": 427.3,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 427.15,
+         "t": 431.15,
          "src": "shots/s11_2.webp",
          "n": 11
         }
@@ -718,17 +718,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 449.66,
+         "t": 453.54,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 449.81,
+         "t": 453.69,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 459.76,
+         "t": 463.61,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -882,27 +882,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 486.91,
+         "t": 490.2,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 487.06,
+         "t": 490.35,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 491.08,
+         "t": 494.37,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 497.77,
+         "t": 501.06,
          "src": "shots/s12_3.webp",
          "n": 12
         },
         {
-         "t": 507.67,
+         "t": 512.59,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1031,37 +1031,37 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 529.47,
+         "t": 534.34,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 551.1,
+         "t": 556.1,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 561.87,
+         "t": 567.5,
          "src": "shots/s13_2.webp",
          "n": 13
         },
         {
-         "t": 574.16,
+         "t": 577.88,
          "src": "shots/s13_3.webp",
          "n": 13
         },
         {
-         "t": 585.25,
+         "t": 588.4,
          "src": "shots/s13_4.webp",
          "n": 13
         },
         {
-         "t": 596.07,
+         "t": 599.5,
          "src": "shots/s13_5.webp",
          "n": 13
         },
         {
-         "t": 607.75,
+         "t": 610.2,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1182,17 +1182,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 629.65,
+         "t": 633.52,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 629.8,
+         "t": 633.67,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 642.94,
+         "t": 650.7,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1204,12 +1204,49 @@
     },
     {
      "id": "s12",
-     "type": "ask",
+     "type": "talk",
      "narration": [
       "Part a: religion is a complete way of life, revealed by Allah, glory be to Him.",
       "Part b:",
       "Islam, Iman and Ihsan.",
-      "They come from the Hadith of Jibril, Muslim 8.",
+      "They come from the Hadith of Jibril, Muslim 8."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 677.72,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 677.87,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 695.6,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
       "Now we Elaborate.",
       "In Round 1, you write examples of how religion guides daily life.",
       "Think about your own day.",
@@ -1219,7 +1256,7 @@
      "cp": "C10",
      "questions": [
       {
-       "id": "s12-C10-1",
+       "id": "s13-C10-1",
        "prompt": "An example at home",
        "context": "Religion in daily life",
        "kind": "write",
@@ -1227,7 +1264,7 @@
        "mode": "write"
       },
       {
-       "id": "s12-C10-2",
+       "id": "s13-C10-2",
        "prompt": "An example at school",
        "context": "Religion in daily life",
        "kind": "write",
@@ -1235,7 +1272,7 @@
        "mode": "write"
       },
       {
-       "id": "s12-C10-3",
+       "id": "s13-C10-3",
        "prompt": "An example at the market",
        "context": "Religion in daily life",
        "kind": "write",
@@ -1270,17 +1307,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 669.36,
-         "src": "shots/s15_0.webp",
-         "n": 15
-        },
-        {
-         "t": 669.51,
-         "src": "shots/s15_1.webp",
-         "n": 15
-        },
-        {
-         "t": 686.55,
+         "t": 695.93,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1289,16 +1316,9 @@
       }
      ],
      "title": "Religion in daily life"
-    }
-   ]
-  },
-  {
-   "id": "elaborate",
-   "name": "Elaborate",
-   "minutes": 3,
-   "screens": [
+    },
     {
-     "id": "s13",
+     "id": "s14",
      "type": "ask",
      "narration": [
       "Here are some examples.",
@@ -1319,7 +1339,7 @@
      "cp": "C11",
      "questions": [
       {
-       "id": "s13-C11-1",
+       "id": "s14-C11-1",
        "prompt": "Praying Salah on time is an example of which part of religion?",
        "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
        "kind": "choice",
@@ -1354,7 +1374,7 @@
        ]
       },
       {
-       "id": "s13-C11-2",
+       "id": "s14-C11-2",
        "prompt": "Being sure that Allah sees is an example of which part?",
        "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
        "kind": "choice",
@@ -1389,7 +1409,7 @@
        ]
       },
       {
-       "id": "s13-C11-3",
+       "id": "s14-C11-3",
        "prompt": "Sitting an exam honestly, even when the teacher is not there, is an example of which part?",
        "hint": "Look at the three parts of religion again, each with its short meaning. Which meaning fits each example?",
        "kind": "choice",
@@ -1445,27 +1465,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 706.82,
+         "t": 717.26,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 706.97,
+         "t": 717.41,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 712.7,
+         "t": 725.34,
          "src": "shots/s16_2.webp",
          "n": 16
         },
         {
-         "t": 716.94,
+         "t": 729.58,
          "src": "shots/s16_3.webp",
          "n": 16
         },
         {
-         "t": 727.9,
+         "t": 741.02,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1476,7 +1496,7 @@
      "title": "An example for each part"
     },
     {
-     "id": "s14",
+     "id": "s15",
      "type": "ask",
      "narration": [
       "Islam is the five pillars.",
@@ -1496,7 +1516,7 @@
      "cp": "C12",
      "questions": [
       {
-       "id": "s14-C12-1",
+       "id": "s15-C12-1",
        "prompt": "The meaning of religion from the Islamic point of view",
        "kind": "write",
        "model": "A complete way of life revealed by Allah (S.W), covering faith, worship and character (Qur'an 3:19).",
@@ -1505,7 +1525,7 @@
        "mode": "write"
       },
       {
-       "id": "s14-C12-2",
+       "id": "s15-C12-2",
        "prompt": "The three parts of religion",
        "context": "The big question: meaning, parts, examples",
        "kind": "write",
@@ -1515,7 +1535,7 @@
        "mode": "write"
       },
       {
-       "id": "s14-C12-3",
+       "id": "s15-C12-3",
        "prompt": "One example of each part",
        "context": "The big question: meaning, parts, examples",
        "kind": "write",
@@ -1552,27 +1572,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 758.37,
+         "t": 769.57,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 758.52,
+         "t": 769.72,
          "src": "shots/s17_1.webp",
          "n": 17
         },
         {
-         "t": 765.5,
+         "t": 775.4,
          "src": "shots/s17_2.webp",
          "n": 17
         },
         {
-         "t": 774.7,
+         "t": 784.57,
          "src": "shots/s17_3.webp",
          "n": 17
         },
         {
-         "t": 790.47,
+         "t": 800.61,
          "src": "shots/s18_0.webp",
          "n": 18
         }
@@ -1583,7 +1603,7 @@
      "title": "The big question: meaning, parts, examples"
     },
     {
-     "id": "s15",
+     "id": "s16",
      "type": "talk",
      "narration": [
       "Now check your answer with the model answer.",
@@ -1602,32 +1622,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 818.93,
+         "t": 829.48,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 818.98,
+         "t": 829.53,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 826.98,
+         "t": 837.5,
          "src": "shots/s19_1.webp",
          "n": 19
         },
         {
-         "t": 840.12,
+         "t": 849.76,
          "src": "shots/s19_2.webp",
          "n": 19
         },
         {
-         "t": 858.28,
+         "t": 867.96,
          "src": "shots/s19_3.webp",
          "n": 19
         },
         {
-         "t": 865.16,
+         "t": 874.54,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -1645,7 +1665,7 @@
    "minutes": 2,
    "screens": [
     {
-     "id": "s16",
+     "id": "s17",
      "type": "ask",
      "narration": [
       "Now we Evaluate.",
@@ -1659,7 +1679,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s16-C13-1",
+       "id": "s17-C13-1",
        "prompt": "1. What is religion from the Islamic point of view?",
        "kind": "choice",
        "options": [
@@ -1674,7 +1694,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C13-2",
+       "id": "s17-C13-2",
        "prompt": "2. Name the three parts of religion according to the Hadith of Jibril.",
        "kind": "choice",
        "options": [
@@ -1689,7 +1709,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C13-3",
+       "id": "s17-C13-3",
        "prompt": "3. What does Qur'an 2:256 say about compelling people in religion?",
        "kind": "choice",
        "options": [
@@ -1704,7 +1724,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C13-4",
+       "id": "s17-C13-4",
        "prompt": "4. True or false: 'Religion is only Salah and Sawm.' Explain.",
        "kind": "choice",
        "options": [
@@ -1719,7 +1739,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C13-5",
+       "id": "s17-C13-5",
        "prompt": "5. Explain the meaning of religion from the Islamic point of view, name its three parts and give one example of each part.",
        "kind": "write",
        "model": "Meaning + three parts + an example of each part.",
@@ -1757,7 +1777,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 865.49,
+         "t": 874.87,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -1768,7 +1788,7 @@
      "title": "Exit ticket"
     },
     {
-     "id": "s17",
+     "id": "s18",
      "type": "ask",
      "narration": [
       "Here are the answers to the exit ticket.",
@@ -1793,7 +1813,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s17-C14-1",
+       "id": "s18-C14-1",
        "prompt": "Why does religion touch a person's whole life, not only Salah? Answer in one sentence.",
        "kind": "write",
        "model": "Because religion has worship, faith and character that guide all decisions: personal life, family, the economy and society.",
@@ -1817,42 +1837,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 886.05,
+         "t": 896.32,
          "src": "shots/s20_0.webp",
          "n": 20
         },
         {
-         "t": 886.1,
+         "t": 896.37,
          "src": "shots/s21_0.webp",
          "n": 21
         },
         {
-         "t": 889.31,
+         "t": 899.58,
          "src": "shots/s21_1.webp",
          "n": 21
         },
         {
-         "t": 900.4,
+         "t": 910.67,
          "src": "shots/s21_2.webp",
          "n": 21
         },
         {
-         "t": 904.32,
+         "t": 915.28,
          "src": "shots/s21_3.webp",
          "n": 21
         },
         {
-         "t": 908.83,
+         "t": 919.79,
          "src": "shots/s21_4.webp",
          "n": 21
         },
         {
-         "t": 917.25,
+         "t": 929.69,
          "src": "shots/s21_5.webp",
          "n": 21
         },
         {
-         "t": 931.58,
+         "t": 940.88,
          "src": "shots/s22_0.webp",
          "n": 22
         }
@@ -1863,7 +1883,7 @@
      "title": "The guiding question"
     },
     {
-     "id": "s18",
+     "id": "s19",
      "type": "talk",
      "narration": [
       "Religion has faith, worship and character, and they guide all our decisions.",
@@ -1877,7 +1897,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 963.58,
+         "t": 972.64,
          "src": "shots/s22_0.webp",
          "n": 22
         }

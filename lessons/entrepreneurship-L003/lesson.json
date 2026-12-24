@@ -6,14 +6,14 @@
  "subject": "Entrepreneurship",
  "term": 1,
  "week": 1,
- "minutes": 16,
+ "minutes": 15,
  "lang": "en",
  "about": "How to spot a problem worth solving at school, and how to note it down with who, where, how often and evidence, ready for a safe walk on your own.",
  "start": {
   "kicker": "Form One Entrepreneurship",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "How to spot a problem worth solving at school, and how to note it down with who, where, how often and evidence, ready for a safe walk on your own. About 16 minutes of teaching, plus your working time."
+   "How to spot a problem worth solving at school, and how to note it down with who, where, how often and evidence, ready for a safe walk on your own. About 15 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Have your exercise book and a pencil. The walk comes after the lesson: ask a teacher first, and stay inside the school grounds. The links in this lesson need the internet.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 943.37
+  "duration": 925.85
  },
  "assets": {
   "audio": "audio.m4a",
@@ -95,17 +95,17 @@
          "n": 1
         },
         {
-         "t": 36.66,
+         "t": 35.28,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 52.04,
+         "t": 49.63,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 68.02,
+         "t": 65.25,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -154,12 +154,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 90.76,
+         "t": 90.7,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 105.99,
+         "t": 105.86,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -263,17 +263,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 124.11,
+         "t": 122.01,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 124.26,
+         "t": 122.16,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 135.74,
+         "t": 133.31,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -367,12 +367,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 252.52,
+         "t": 242.88,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 263.17,
+         "t": 253.47,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -384,7 +384,7 @@
     },
     {
      "id": "s05",
-     "type": "ask",
+     "type": "talk",
      "narration": [
       "Stay inside the grounds, and note only what you can see from there.",
       "A problem on the road can wait for another day, with an adult.",
@@ -392,7 +392,44 @@
       "You need the internet.",
       "First, a video from FuseSchool called Entrepreneur explained in five minutes.",
       "Watch minutes one to three.",
-      "Second, a reading about young entrepreneurs in Tanzania, and how they turned problems into businesses.",
+      "Second, a reading about young entrepreneurs in Tanzania, and how they turned problems into businesses."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 308.48,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 318.34,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 339.46,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
       "Now we Explain.",
       "Think about the notes you will write on your walk.",
       "Some are useful, and some are not.",
@@ -403,7 +440,7 @@
      "cp": "C5",
      "questions": [
       {
-       "id": "s05-C5-1",
+       "id": "s06-C5-1",
        "prompt": "Three students write about water. Which note is best?",
        "hint": "Which note could a stranger use to find the problem, and check it?",
        "kind": "choice",
@@ -453,17 +490,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 319.91,
-         "src": "shots/s7_0.webp",
-         "n": 7
-        },
-        {
-         "t": 329.8,
-         "src": "shots/s8_0.webp",
-         "n": 8
-        },
-        {
-         "t": 352.92,
+         "t": 339.64,
          "src": "shots/s9_0.webp",
          "n": 9
         }
@@ -472,16 +499,9 @@
       }
      ],
      "title": "Which note is best?"
-    }
-   ]
-  },
-  {
-   "id": "explain",
-   "name": "Explain",
-   "minutes": 5,
-   "screens": [
+    },
     {
-     "id": "s06",
+     "id": "s07",
      "type": "ask",
      "narration": [
       "A good note says who, where and how often.",
@@ -502,7 +522,7 @@
      "cp": "C6",
      "questions": [
       {
-       "id": "s06-C6-1",
+       "id": "s07-C6-1",
        "prompt": "Which of these problems passes all three tests?",
        "hint": "Test each problem against the three tests in the Reader, one at a time.",
        "kind": "choice",
@@ -555,17 +575,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 371.38,
+         "t": 360.89,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 371.53,
+         "t": 361.04,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 389.9,
+         "t": 379.32,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -576,7 +596,7 @@
      "title": "Pass the three tests"
     },
     {
-     "id": "s07",
+     "id": "s08",
      "type": "ask",
      "narration": [
       "The queue is shared by many people, it happens every break, and it costs time.",
@@ -594,7 +614,7 @@
      "cp": "C7",
      "questions": [
       {
-       "id": "s07-C7-1",
+       "id": "s08-C7-1",
        "prompt": "Half of the rice on the plates is thrown away at lunch, every day. Which kind of campus problem is this?",
        "hint": "Think about what is being lost in this problem.",
        "kind": "choice",
@@ -644,32 +664,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 432.52,
+         "t": 421.2,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 443.45,
+         "t": 431.8,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 446.74,
+         "t": 435.09,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 452.18,
+         "t": 440.53,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 456.73,
+         "t": 445.08,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 463.34,
+         "t": 451.69,
          "src": "shots/s11_4.webp",
          "n": 11
         }
@@ -680,7 +700,7 @@
      "title": "What kind of problem?"
     },
     {
-     "id": "s08",
+     "id": "s09",
      "type": "ask",
      "narration": [
       "It is waste, because food is lost.",
@@ -704,7 +724,7 @@
      "cp": "C8",
      "questions": [
       {
-       "id": "s08-C8-1",
+       "id": "s09-C8-1",
        "prompt": "A classmate says: The tap queue is terrible, everyone hates it. What would turn this opinion into evidence?",
        "hint": "Think about what another person could check for themselves.",
        "kind": "choice",
@@ -757,42 +777,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 491.8,
+         "t": 479.81,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 500.49,
+         "t": 488.11,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 507.4,
+         "t": 494.37,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 514.02,
+         "t": 500.99,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 525.83,
+         "t": 512.88,
          "src": "shots/s12_3.webp",
          "n": 12
         },
         {
-         "t": 533.56,
+         "t": 520.61,
          "src": "shots/s12_4.webp",
          "n": 12
         },
         {
-         "t": 542.02,
+         "t": 529.07,
          "src": "shots/s12_5.webp",
          "n": 12
         },
         {
-         "t": 547.57,
+         "t": 534.62,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -803,7 +823,7 @@
      "title": "Opinion or evidence"
     },
     {
-     "id": "s09",
+     "id": "s10",
      "type": "ask",
      "narration": [
       "First, a problem is not anything I dislike.",
@@ -821,7 +841,7 @@
      "cp": "C9",
      "questions": [
       {
-       "id": "s09-C9-1",
+       "id": "s10-C9-1",
        "prompt": "A problem is anything I dislike, so ‘I dislike maths’ is a business problem. True or false?",
        "hint": "Think about the three tests, and check the sentence against them.",
        "kind": "choice",
@@ -868,27 +888,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 570.5,
+         "t": 556.07,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 570.65,
+         "t": 556.22,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 581.31,
+         "t": 566.85,
          "src": "shots/s13_2.webp",
          "n": 13
         },
         {
-         "t": 595.02,
+         "t": 579.34,
          "src": "shots/s13_3.webp",
          "n": 13
         },
         {
-         "t": 601.86,
+         "t": 587.53,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -899,7 +919,7 @@
      "title": "True or false?"
     },
     {
-     "id": "s10",
+     "id": "s11",
      "type": "ask",
      "narration": [
       "False.",
@@ -912,7 +932,7 @@
      "cp": "C10",
      "questions": [
       {
-       "id": "s10-C10-1",
+       "id": "s11-C10-1",
        "prompt": "Which two things can an entrepreneur do to find a business opportunity in the community?",
        "hint": "Think about how an entrepreneur finds out what people need.",
        "kind": "choice",
@@ -965,17 +985,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 618.05,
+         "t": 603.42,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 618.2,
+         "t": 603.57,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 629.42,
+         "t": 613.72,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -986,7 +1006,7 @@
      "title": "Finding an opportunity"
     },
     {
-     "id": "s11",
+     "id": "s12",
      "type": "ask",
      "narration": [
       "Observing the problems people face, and listening to complaints, or asking people what they need.",
@@ -1001,21 +1021,21 @@
      "cp": "C11",
      "questions": [
       {
-       "id": "s11-C11-1",
+       "id": "s12-C11-1",
        "prompt": "Who has the problem?",
        "kind": "write",
        "model": "Form One learners",
        "mode": "write"
       },
       {
-       "id": "s11-C11-2",
+       "id": "s12-C11-2",
        "prompt": "Where does it happen?",
        "kind": "write",
        "model": "At the dining-area tap",
        "mode": "write"
       },
       {
-       "id": "s11-C11-3",
+       "id": "s12-C11-3",
        "prompt": "How often does it happen?",
        "kind": "write",
        "model": "Every break",
@@ -1049,17 +1069,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 644.99,
+         "t": 628.31,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 645.14,
+         "t": 628.46,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 656.32,
+         "t": 639.61,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1074,10 +1094,10 @@
   {
    "id": "elaborate",
    "name": "Elaborate",
-   "minutes": 3,
+   "minutes": 2,
    "screens": [
     {
-     "id": "s12",
+     "id": "s13",
      "type": "ask",
      "narration": [
       "A full note names the people, the place, and how often.",
@@ -1095,7 +1115,7 @@
      "cp": "C12",
      "questions": [
       {
-       "id": "s12-C12-1",
+       "id": "s13-C12-1",
        "prompt": "Three students write about the same long queue. Why does that matter?",
        "hint": "Think about who else has the same problem, and what that means for a business.",
        "kind": "choice",
@@ -1146,12 +1166,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 677.43,
+         "t": 662.65,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 700.01,
+         "t": 684.18,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1162,7 +1182,7 @@
      "title": "Many notes, one problem"
     },
     {
-     "id": "s13",
+     "id": "s14",
      "type": "ask",
      "narration": [
       "When many people name the same problem, it is common.",
@@ -1175,7 +1195,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s13-C13-1",
+       "id": "s14-C13-1",
        "prompt": "Problem one, and one reason",
        "context": "Your best two problems",
        "kind": "write",
@@ -1183,7 +1203,7 @@
        "mode": "write"
       },
       {
-       "id": "s13-C13-2",
+       "id": "s14-C13-2",
        "prompt": "Problem two, and one reason",
        "context": "Your best two problems",
        "kind": "write",
@@ -1213,7 +1233,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 720.73,
+         "t": 704.17,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1224,7 +1244,7 @@
      "title": "Your best two problems"
     },
     {
-     "id": "s14",
+     "id": "s15",
      "type": "ask",
      "narration": [
       "A good reason uses the tests: many people have it, it happens often, or it costs a lot.",
@@ -1241,7 +1261,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s14-C14-1",
+       "id": "s15-C14-1",
        "prompt": "Choose one problem at a place you know at school. Say who has it, where it is, and how often it happens.",
        "kind": "write",
        "model": "A queue at the tap: Form One learners have it, at the dining-area tap, every break.",
@@ -1250,7 +1270,7 @@
        "mode": "write"
       },
       {
-       "id": "s14-C14-2",
+       "id": "s15-C14-2",
        "prompt": "Name one piece of evidence you could collect there.",
        "kind": "write",
        "model": "A count: for example, 12 learners waiting at the tap at 10:05. A photo or a sketch with a caption is also good.",
@@ -1281,27 +1301,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 746.43,
+         "t": 728.82,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 752.91,
+         "t": 735.3,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 761.7,
+         "t": 743.96,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 764.26,
+         "t": 746.52,
          "src": "shots/s18_2.webp",
          "n": 18
         },
         {
-         "t": 767.01,
+         "t": 749.27,
          "src": "shots/s18_3.webp",
          "n": 18
         }
@@ -1312,7 +1332,7 @@
      "title": "The big question: a campus problem"
     },
     {
-     "id": "s15",
+     "id": "s16",
      "type": "ask",
      "narration": [
       "Here is a model answer.",
@@ -1327,7 +1347,7 @@
      "cp": "C15",
      "questions": [
       {
-       "id": "s15-C15-1",
+       "id": "s16-C15-1",
        "prompt": "Which code do you give yourself?",
        "kind": "choice",
        "options": [
@@ -1353,12 +1373,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 782.68,
+         "t": 764.41,
          "src": "shots/s18_3.webp",
          "n": 18
         },
         {
-         "t": 782.73,
+         "t": 764.46,
          "src": "shots/s19_0.webp",
          "n": 19
         }
@@ -1369,7 +1389,7 @@
      "title": "Mark your own answer"
     },
     {
-     "id": "s16",
+     "id": "s17",
      "type": "ask",
      "narration": [
       "If something is missing, add it now.",
@@ -1381,7 +1401,7 @@
      "cp": "C16",
      "questions": [
       {
-       "id": "s16-C16-1",
+       "id": "s17-C16-1",
        "prompt": "1. Which are the three tests for a problem worth solving?",
        "kind": "choice",
        "options": [
@@ -1395,7 +1415,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C16-2",
+       "id": "s17-C16-2",
        "prompt": "2. Which is the best example of a good problem note?",
        "kind": "choice",
        "options": [
@@ -1410,7 +1430,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C16-3",
+       "id": "s17-C16-3",
        "prompt": "3. Which two are kinds of evidence you can collect on a problem walk?",
        "kind": "choice",
        "options": [
@@ -1425,7 +1445,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C16-4",
+       "id": "s17-C16-4",
        "prompt": "4. Why is ‘I dislike maths’ not a business problem?",
        "kind": "choice",
        "options": [
@@ -1440,7 +1460,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s16-C16-5",
+       "id": "s17-C16-5",
        "prompt": "5. What is the Problem Bank used for?",
        "kind": "choice",
        "options": [
@@ -1482,12 +1502,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 812.97,
+         "t": 793.77,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 820.75,
+         "t": 802.04,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -1505,7 +1525,7 @@
    "minutes": 2,
    "screens": [
     {
-     "id": "s17",
+     "id": "s18",
      "type": "ask",
      "narration": [
       "Now check your answers.",
@@ -1530,7 +1550,7 @@
      "cp": "C17",
      "questions": [
       {
-       "id": "s17-C17-1",
+       "id": "s18-C17-1",
        "prompt": "What problems do people around us have that a business could solve?",
        "kind": "write",
        "model": "People around us have problems such as long queues, litter, wasted food and lost time. A business could solve a problem that many people have, that happens often, and that costs them something.",
@@ -1554,37 +1574,37 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 830.95,
+         "t": 812.56,
          "src": "shots/s20_0.webp",
          "n": 20
         },
         {
-         "t": 833.55,
+         "t": 815.16,
          "src": "shots/s20_1.webp",
          "n": 20
         },
         {
-         "t": 839.8,
+         "t": 821.41,
          "src": "shots/s20_2.webp",
          "n": 20
         },
         {
-         "t": 851.8,
+         "t": 833.38,
          "src": "shots/s20_3.webp",
          "n": 20
         },
         {
-         "t": 856.19,
+         "t": 838.72,
          "src": "shots/s20_4.webp",
          "n": 20
         },
         {
-         "t": 861.8,
+         "t": 844.33,
          "src": "shots/s20_5.webp",
          "n": 20
         },
         {
-         "t": 884.3,
+         "t": 866.11,
          "src": "shots/s21_0.webp",
          "n": 21
         }
@@ -1595,7 +1615,7 @@
      "title": "Our guiding question"
     },
     {
-     "id": "s18",
+     "id": "s19",
      "type": "talk",
      "narration": [
       "Say your answer aloud, in one sentence.",
@@ -1609,17 +1629,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 915.8,
+         "t": 899.33,
          "src": "shots/s21_0.webp",
          "n": 21
         },
         {
-         "t": 915.95,
+         "t": 899.48,
          "src": "shots/s21_1.webp",
          "n": 21
         },
         {
-         "t": 928.81,
+         "t": 912.31,
          "src": "shots/s22_0.webp",
          "n": 22
         }

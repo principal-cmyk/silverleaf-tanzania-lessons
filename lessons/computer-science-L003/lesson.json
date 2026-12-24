@@ -6,14 +6,14 @@
  "subject": "Computer Science",
  "term": 1,
  "week": 2,
- "minutes": 16,
+ "minutes": 15,
  "lang": "en",
  "about": "Three branches of Computer Science: what artificial intelligence, data science and software engineering do, and why a real project needs more than one.",
  "start": {
   "kicker": "Form One Computer Science",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "Three branches of Computer Science: what artificial intelligence, data science and software engineering do, and why a real project needs more than one. About 16 minutes of teaching, plus your working time."
+   "Three branches of Computer Science: what artificial intelligence, data science and software engineering do, and why a real project needs more than one. About 15 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Computer Science Student’s Book: you read page 3. The links under the video need the internet, but you can finish the lesson without them.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 934.89
+  "duration": 906.11
  },
  "assets": {
   "audio": "audio.m4a",
@@ -33,7 +33,7 @@
   {
    "id": "engage",
    "name": "Engage",
-   "minutes": 2,
+   "minutes": 4,
    "screens": [
     {
      "id": "s01",
@@ -91,22 +91,22 @@
          "n": 1
         },
         {
-         "t": 27.15,
+         "t": 25.3,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 44.66,
+         "t": 42.57,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 61.51,
+         "t": 58.84,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 65.22,
+         "t": 62.25,
          "src": "shots/s4_1.webp",
          "n": 4
         }
@@ -185,17 +185,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 90.97,
+         "t": 88.85,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 91.12,
+         "t": 89.0,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 102.58,
+         "t": 100.53,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -204,14 +204,7 @@
       }
      ],
      "title": "Learning to recognise a face"
-    }
-   ]
-  },
-  {
-   "id": "explore",
-   "name": "Explore",
-   "minutes": 3,
-   "screens": [
+    },
     {
      "id": "s03",
      "type": "ask",
@@ -369,32 +362,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 135.01,
+         "t": 133.79,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 135.16,
+         "t": 133.94,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 141.7,
+         "t": 141.43,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 160.07,
+         "t": 159.26,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 177.01,
+         "t": 176.14,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 196.24,
+         "t": 195.3,
          "src": "shots/s6_3.webp",
          "n": 6
         }
@@ -403,7 +396,14 @@
       }
      ],
      "title": "Sort the nine task cards"
-    },
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
     {
      "id": "s04",
      "type": "ask",
@@ -477,17 +477,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 231.12,
+         "t": 225.95,
          "src": "shots/s6_3.webp",
          "n": 6
         },
         {
-         "t": 231.27,
+         "t": 226.1,
          "src": "shots/s6_4.webp",
          "n": 6
         },
         {
-         "t": 264.75,
+         "t": 257.23,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -502,7 +502,7 @@
   {
    "id": "explain",
    "name": "Explain",
-   "minutes": 6,
+   "minutes": 5,
    "screens": [
     {
      "id": "s05",
@@ -649,12 +649,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 290.9,
+         "t": 282.03,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 296.32,
+         "t": 287.45,
          "src": "shots/s8_0.webp",
          "n": 8
         }
@@ -743,17 +743,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 323.94,
+         "t": 315.13,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 343.64,
+         "t": 336.08,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 362.43,
+         "t": 353.95,
          "src": "shots/s8_2.webp",
          "n": 8
         }
@@ -787,32 +787,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 376.95,
+         "t": 369.17,
          "src": "shots/s8_2.webp",
          "n": 8
         },
         {
-         "t": 377.1,
+         "t": 369.32,
          "src": "shots/s8_3.webp",
          "n": 8
         },
         {
-         "t": 392.48,
+         "t": 385.26,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 408.27,
+         "t": 401.75,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 420.01,
+         "t": 412.94,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 426.17,
+         "t": 419.1,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -848,67 +848,67 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 426.65,
+         "t": 419.28,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 436.14,
+         "t": 430.61,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 438.14,
+         "t": 432.61,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 441.0,
+         "t": 435.47,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 443.94,
+         "t": 438.41,
          "src": "shots/s10_4.webp",
          "n": 10
         },
         {
-         "t": 448.37,
+         "t": 442.84,
          "src": "shots/s10_5.webp",
          "n": 10
         },
         {
-         "t": 463.0,
+         "t": 455.47,
          "src": "shots/s10_6.webp",
          "n": 10
         },
         {
-         "t": 468.02,
+         "t": 460.49,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 474.77,
+         "t": 466.94,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 478.71,
+         "t": 470.88,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 482.69,
+         "t": 474.86,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 485.93,
+         "t": 478.1,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 498.37,
+         "t": 490.51,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -990,37 +990,37 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 498.85,
+         "t": 490.69,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 508.66,
+         "t": 501.06,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 513.76,
+         "t": 507.1,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 517.73,
+         "t": 511.98,
          "src": "shots/s12_3.webp",
          "n": 12
         },
         {
-         "t": 523.61,
+         "t": 518.45,
          "src": "shots/s12_4.webp",
          "n": 12
         },
         {
-         "t": 528.81,
+         "t": 522.71,
          "src": "shots/s12_5.webp",
          "n": 12
         },
         {
-         "t": 534.5,
+         "t": 526.99,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1138,17 +1138,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 552.97,
+         "t": 545.55,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 553.12,
+         "t": 545.7,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 565.43,
+         "t": 557.73,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1223,17 +1223,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 591.19,
+         "t": 580.91,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 591.34,
+         "t": 581.06,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 608.63,
+         "t": 597.81,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1242,7 +1242,14 @@
       }
      ],
      "title": "Who builds the app?"
-    },
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 5,
+   "screens": [
     {
      "id": "s12",
      "type": "ask",
@@ -1309,17 +1316,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 619.97,
+         "t": 608.5,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 620.12,
+         "t": 608.65,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 627.77,
+         "t": 614.7,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1328,14 +1335,7 @@
       }
      ],
      "title": "One sentence for each branch"
-    }
-   ]
-  },
-  {
-   "id": "elaborate",
-   "name": "Elaborate",
-   "minutes": 5,
-   "screens": [
+    },
     {
      "id": "s13",
      "type": "ask",
@@ -1382,27 +1382,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 656.11,
+         "t": 642.73,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 656.26,
+         "t": 642.88,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 666.08,
+         "t": 652.09,
          "src": "shots/s16_2.webp",
          "n": 16
         },
         {
-         "t": 672.17,
+         "t": 658.18,
          "src": "shots/s16_3.webp",
          "n": 16
         },
         {
-         "t": 685.69,
+         "t": 669.36,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1488,17 +1488,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 710.2,
+         "t": 691.19,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 710.35,
+         "t": 691.34,
          "src": "shots/s17_1.webp",
          "n": 17
         },
         {
-         "t": 729.16,
+         "t": 709.81,
          "src": "shots/s18_0.webp",
          "n": 18
         }
@@ -1558,17 +1558,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 773.32,
+         "t": 752.49,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 776.58,
+         "t": 755.75,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 782.3,
+         "t": 761.74,
          "src": "shots/s19_1.webp",
          "n": 19
         }
@@ -1685,12 +1685,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 832.48,
+         "t": 810.16,
          "src": "shots/s19_1.webp",
          "n": 19
         },
         {
-         "t": 836.6,
+         "t": 813.98,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -1745,12 +1745,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 849.12,
+         "t": 825.05,
          "src": "shots/s20_0.webp",
          "n": 20
         },
         {
-         "t": 884.02,
+         "t": 857.06,
          "src": "shots/s21_0.webp",
          "n": 21
         }
@@ -1775,12 +1775,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 908.86,
+         "t": 880.98,
          "src": "shots/s21_0.webp",
          "n": 21
         },
         {
-         "t": 914.73,
+         "t": 886.55,
          "src": "shots/s22_0.webp",
          "n": 22
         }

@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 825.53
+  "duration": 817.22
  },
  "assets": {
   "audio": "audio.m4a",
@@ -33,7 +33,7 @@
   {
    "id": "engage",
    "name": "Engage",
-   "minutes": 3,
+   "minutes": 2,
    "screens": [
     {
      "id": "s01",
@@ -91,17 +91,17 @@
          "n": 1
         },
         {
-         "t": 30.94,
+         "t": 30.82,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 47.2,
+         "t": 46.54,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 58.33,
+         "t": 57.09,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -183,17 +183,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 78.31,
+         "t": 80.64,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 78.46,
+         "t": 80.79,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 93.75,
+         "t": 97.57,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -202,7 +202,14 @@
       }
      ],
      "title": "A radio in a village shop"
-    },
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
     {
      "id": "s03",
      "type": "ask",
@@ -291,42 +298,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 125.81,
+         "t": 129.7,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 125.96,
+         "t": 129.85,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 133.25,
+         "t": 137.14,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 141.1,
+         "t": 144.44,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 143.82,
+         "t": 147.16,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 149.05,
+         "t": 152.39,
          "src": "shots/s6_3.webp",
          "n": 6
         },
         {
-         "t": 152.33,
+         "t": 155.67,
          "src": "shots/s6_4.webp",
          "n": 6
         },
         {
-         "t": 155.85,
+         "t": 159.19,
          "src": "shots/s6_5.webp",
          "n": 6
         }
@@ -335,14 +342,7 @@
       }
      ],
      "title": "Poster: one device from your trip"
-    }
-   ]
-  },
-  {
-   "id": "explore",
-   "name": "Explore",
-   "minutes": 3,
-   "screens": [
+    },
     {
      "id": "s04",
      "type": "ask",
@@ -448,12 +448,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 185.54,
+         "t": 188.43,
          "src": "shots/s6_5.webp",
          "n": 6
         },
         {
-         "t": 192.62,
+         "t": 195.21,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -596,7 +596,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 235.02,
+         "t": 237.12,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -743,62 +743,62 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 273.74,
+         "t": 274.28,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 288.83,
+         "t": 289.34,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 297.25,
+         "t": 298.08,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 299.36,
+         "t": 300.19,
          "src": "shots/s8_2.webp",
          "n": 8
         },
         {
-         "t": 303.14,
+         "t": 303.97,
          "src": "shots/s8_3.webp",
          "n": 8
         },
         {
-         "t": 307.58,
+         "t": 308.93,
          "src": "shots/s8_4.webp",
          "n": 8
         },
         {
-         "t": 314.59,
+         "t": 315.09,
          "src": "shots/s8_5.webp",
          "n": 8
         },
         {
-         "t": 322.54,
+         "t": 321.99,
          "src": "shots/s8_6.webp",
          "n": 8
         },
         {
-         "t": 328.01,
+         "t": 326.61,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 337.5,
+         "t": 336.13,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 341.1,
+         "t": 339.73,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 353.38,
+         "t": 353.6,
          "src": "shots/s9_3.webp",
          "n": 9
         }
@@ -888,22 +888,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 392.11,
+         "t": 391.17,
          "src": "shots/s9_3.webp",
          "n": 9
         },
         {
-         "t": 400.14,
+         "t": 399.2,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 411.55,
+         "t": 411.56,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 416.26,
+         "t": 416.27,
          "src": "shots/s10_2.webp",
          "n": 10
         }
@@ -1104,37 +1104,37 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 441.44,
+         "t": 441.32,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 448.97,
+         "t": 448.4,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 451.69,
+         "t": 450.82,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 459.64,
+         "t": 458.65,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 464.62,
+         "t": 463.95,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 470.84,
+         "t": 470.19,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 477.49,
+         "t": 475.98,
          "src": "shots/s11_5.webp",
          "n": 11
         }
@@ -1250,12 +1250,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 493.42,
+         "t": 490.57,
          "src": "shots/s11_5.webp",
          "n": 11
         },
         {
-         "t": 497.5,
+         "t": 494.35,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -1368,17 +1368,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 512.46,
+         "t": 509.02,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 512.61,
+         "t": 509.17,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 523.73,
+         "t": 520.26,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1456,17 +1456,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 540.65,
+         "t": 540.3,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 540.8,
+         "t": 540.45,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 547.98,
+         "t": 547.33,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1590,17 +1590,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 567.79,
+         "t": 570.01,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 567.94,
+         "t": 570.16,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 583.42,
+         "t": 582.63,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1668,17 +1668,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 618.96,
+         "t": 618.42,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 619.11,
+         "t": 618.57,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 627.27,
+         "t": 626.26,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1772,17 +1772,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 648.56,
+         "t": 647.55,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 648.71,
+         "t": 647.7,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 660.0,
+         "t": 658.66,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1835,17 +1835,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 691.62,
+         "t": 688.18,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 691.67,
+         "t": 688.23,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 693.68,
+         "t": 690.24,
          "src": "shots/s18_1.webp",
          "n": 18
         }
@@ -1860,7 +1860,7 @@
   {
    "id": "evaluate",
    "name": "Evaluate",
-   "minutes": 2,
+   "minutes": 1,
    "screens": [
     {
      "id": "s16",
@@ -1984,12 +1984,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 734.49,
+         "t": 728.76,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 738.74,
+         "t": 733.01,
          "src": "shots/s19_0.webp",
          "n": 19
         }
@@ -2045,12 +2045,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 750.76,
+         "t": 744.42,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 792.69,
+         "t": 786.31,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -2073,7 +2073,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 813.91,
+         "t": 806.92,
          "src": "shots/s20_0.webp",
          "n": 20
         }

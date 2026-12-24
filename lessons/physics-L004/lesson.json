@@ -6,14 +6,14 @@
  "subject": "Physics",
  "term": 1,
  "week": 2,
- "minutes": 15,
+ "minutes": 14,
  "lang": "en",
  "about": "A field trip you make on your own: six devices from a garage, a maize mill and a health centre, and the branch of Physics behind each one.",
  "start": {
   "kicker": "Form One Physics",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "A field trip you make on your own: six devices from a garage, a maize mill and a health centre, and the branch of Physics behind each one. About 15 minutes of teaching, plus your working time."
+   "A field trip you make on your own: six devices from a garage, a maize mill and a health centre, and the branch of Physics behind each one. About 14 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Physics Student’s Book. The links in this lesson need the internet.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 878.2
+  "duration": 862.39
  },
  "assets": {
   "audio": "audio.m4a",
@@ -91,17 +91,17 @@
          "n": 1
         },
         {
-         "t": 27.17,
+         "t": 26.63,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 42.81,
+         "t": 40.67,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 53.55,
+         "t": 51.38,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -187,17 +187,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 74.15,
+         "t": 71.39,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 74.3,
+         "t": 71.54,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 83.93,
+         "t": 80.84,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -285,22 +285,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 116.18,
+         "t": 113.65,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 116.33,
+         "t": 113.8,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 127.72,
+         "t": 123.15,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 152.68,
+         "t": 147.17,
          "src": "shots/s6_1.webp",
          "n": 6
         }
@@ -441,12 +441,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 176.92,
+         "t": 173.34,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 193.34,
+         "t": 188.16,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -646,7 +646,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 218.39,
+         "t": 214.08,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -834,7 +834,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 311.13,
+         "t": 300.4,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -859,17 +859,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 373.76,
+         "t": 363.9,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 389.16,
+         "t": 379.43,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 395.59,
+         "t": 385.38,
          "src": "shots/s9_0.webp",
          "n": 9
         }
@@ -955,12 +955,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 396.07,
+         "t": 385.56,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 403.03,
+         "t": 391.89,
          "src": "shots/s9_1.webp",
          "n": 9
         }
@@ -996,52 +996,52 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 422.07,
+         "t": 410.34,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 422.22,
+         "t": 410.49,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 430.8,
+         "t": 419.04,
          "src": "shots/s9_3.webp",
          "n": 9
         },
         {
-         "t": 444.53,
+         "t": 432.51,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 451.14,
+         "t": 439.4,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 453.78,
+         "t": 442.17,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 456.15,
+         "t": 444.54,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 458.34,
+         "t": 446.73,
          "src": "shots/s10_4.webp",
          "n": 10
         },
         {
-         "t": 463.66,
+         "t": 452.05,
          "src": "shots/s10_5.webp",
          "n": 10
         },
         {
-         "t": 492.33,
+         "t": 478.53,
          "src": "shots/s11_0.webp",
          "n": 11
         }
@@ -1136,42 +1136,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 492.81,
+         "t": 478.71,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 499.56,
+         "t": 485.93,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 505.79,
+         "t": 492.2,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 511.54,
+         "t": 498.1,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 517.9,
+         "t": 504.34,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 525.0,
+         "t": 510.76,
          "src": "shots/s11_5.webp",
          "n": 11
         },
         {
-         "t": 531.61,
+         "t": 517.16,
          "src": "shots/s11_6.webp",
          "n": 11
         },
         {
-         "t": 539.4,
+         "t": 524.45,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -1283,17 +1283,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 554.07,
+         "t": 542.87,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 554.22,
+         "t": 543.02,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 561.02,
+         "t": 549.52,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1372,17 +1372,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 577.74,
+         "t": 567.4,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 577.89,
+         "t": 567.55,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 590.97,
+         "t": 578.51,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1505,17 +1505,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 610.61,
+         "t": 598.77,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 610.76,
+         "t": 598.92,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 626.99,
+         "t": 614.25,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1698,17 +1698,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 649.64,
+         "t": 639.67,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 649.79,
+         "t": 639.82,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 666.92,
+         "t": 656.64,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1800,17 +1800,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 685.68,
+         "t": 675.65,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 685.83,
+         "t": 675.8,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 702.75,
+         "t": 691.46,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1866,27 +1866,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 739.05,
+         "t": 728.33,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 739.1,
+         "t": 728.38,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 745.11,
+         "t": 733.44,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 748.96,
+         "t": 737.64,
          "src": "shots/s18_2.webp",
          "n": 18
         },
         {
-         "t": 763.2,
+         "t": 751.82,
          "src": "shots/s18_3.webp",
          "n": 18
         }
@@ -2018,12 +2018,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 775.41,
+         "t": 763.98,
          "src": "shots/s18_3.webp",
          "n": 18
         },
         {
-         "t": 780.63,
+         "t": 770.3,
          "src": "shots/s19_0.webp",
          "n": 19
         }
@@ -2089,12 +2089,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 791.22,
+         "t": 780.58,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 832.9,
+         "t": 820.52,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -2120,7 +2120,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 850.39,
+         "t": 837.61,
          "src": "shots/s20_0.webp",
          "n": 20
         }

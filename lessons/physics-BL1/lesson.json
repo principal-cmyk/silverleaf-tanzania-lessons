@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 781.98
+  "duration": 764.51
  },
  "assets": {
   "audio": "audio.m4a",
@@ -128,22 +128,22 @@
          "n": 1
         },
         {
-         "t": 41.81,
+         "t": 38.26,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 72.59,
+         "t": 66.64,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 89.44,
+         "t": 82.61,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 96.6,
+         "t": 88.91,
          "src": "shots/s4_1.webp",
          "n": 4
         }
@@ -168,22 +168,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 119.96,
+         "t": 114.73,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 120.11,
+         "t": 114.88,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 126.76,
+         "t": 122.32,
          "src": "shots/s4_3.webp",
          "n": 4
         },
         {
-         "t": 140.33,
+         "t": 135.37,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -191,7 +191,7 @@
        "of": 11
       }
      ],
-     "title": "Listen and look (1 of 3)"
+     "title": "Listen and look (1 of 2)"
     }
    ]
   },
@@ -248,27 +248,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 140.81,
+         "t": 135.56,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 173.48,
+         "t": 165.51,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 179.35,
+         "t": 171.37,
          "src": "shots/s5_2.webp",
          "n": 5
         },
         {
-         "t": 182.4,
+         "t": 174.42,
          "src": "shots/s5_3.webp",
          "n": 5
         },
         {
-         "t": 185.83,
+         "t": 177.85,
          "src": "shots/s5_4.webp",
          "n": 5
         }
@@ -387,12 +387,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 206.36,
+         "t": 198.52,
          "src": "shots/s5_4.webp",
          "n": 5
         },
         {
-         "t": 224.06,
+         "t": 219.67,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -467,17 +467,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 250.02,
+         "t": 246.68,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 250.17,
+         "t": 246.83,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 262.25,
+         "t": 259.49,
          "src": "shots/s6_2.webp",
          "n": 6
         }
@@ -542,17 +542,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 281.67,
+         "t": 279.58,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 281.82,
+         "t": 279.73,
          "src": "shots/s6_3.webp",
          "n": 6
         },
         {
-         "t": 294.75,
+         "t": 292.3,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -647,12 +647,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 318.54,
+         "t": 314.6,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 324.67,
+         "t": 319.7,
          "src": "shots/s7_1.webp",
          "n": 7
         }
@@ -726,12 +726,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 362.54,
+         "t": 357.39,
          "src": "shots/s7_1.webp",
          "n": 7
         },
         {
-         "t": 362.69,
+         "t": 357.54,
          "src": "shots/s7_2.webp",
          "n": 7
         }
@@ -804,42 +804,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 387.68,
+         "t": 382.3,
          "src": "shots/s7_2.webp",
          "n": 7
         },
         {
-         "t": 387.83,
+         "t": 382.45,
          "src": "shots/s7_3.webp",
          "n": 7
         },
         {
-         "t": 399.85,
+         "t": 392.27,
          "src": "shots/s7_4.webp",
          "n": 7
         },
         {
-         "t": 416.27,
+         "t": 408.63,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 422.88,
+         "t": 415.03,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 427.98,
+         "t": 420.13,
          "src": "shots/s8_2.webp",
          "n": 8
         },
         {
-         "t": 431.04,
+         "t": 423.19,
          "src": "shots/s8_3.webp",
          "n": 8
         },
         {
-         "t": 435.01,
+         "t": 427.16,
          "src": "shots/s8_4.webp",
          "n": 8
         }
@@ -872,17 +872,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 455.6,
+         "t": 448.59,
          "src": "shots/s8_4.webp",
          "n": 8
         },
         {
-         "t": 466.21,
+         "t": 459.1,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 516.09,
+         "t": 508.67,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -890,7 +890,7 @@
        "of": 11
       }
      ],
-     "title": "Listen and look (1 of 2)"
+     "title": "Listen and look"
     }
    ]
   },
@@ -962,7 +962,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 516.57,
+         "t": 508.85,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -1037,7 +1037,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 536.58,
+         "t": 530.91,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -1110,7 +1110,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 559.46,
+         "t": 553.79,
          "src": "shots/s10_0.webp",
          "n": 10
         }
@@ -1178,12 +1178,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 582.11,
+         "t": 576.45,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 594.21,
+         "t": 587.75,
          "src": "shots/s10_1.webp",
          "n": 10
         }
@@ -1195,54 +1195,12 @@
     },
     {
      "id": "s15",
-     "type": "talk",
+     "type": "ask",
      "narration": [
       "15 minus 10 leaves 5.",
       "At 10 minutes, your teacher says, 5 minutes left.",
       "At 15 minutes, it is pens down, and your teacher collects the papers.",
-      "Remember: work alone, write the unit, and show what you know."
-     ],
-     "blocks": [
-      {
-       "kind": "slide",
-       "steps": [
-        {
-         "t": 614.22,
-         "src": "shots/s10_1.webp",
-         "n": 10
-        },
-        {
-         "t": 614.37,
-         "src": "shots/s10_2.webp",
-         "n": 10
-        },
-        {
-         "t": 622.14,
-         "src": "shots/s10_3.webp",
-         "n": 10
-        },
-        {
-         "t": 632.17,
-         "src": "shots/s11_0.webp",
-         "n": 11
-        }
-       ],
-       "of": 11
-      }
-     ],
-     "title": "Listen and look"
-    }
-   ]
-  },
-  {
-   "id": "evaluate",
-   "name": "Evaluate",
-   "minutes": 2,
-   "screens": [
-    {
-     "id": "s16",
-     "type": "ask",
-     "narration": [
+      "Remember: work alone, write the unit, and show what you know.",
       "Now we Evaluate.",
       "A goal is something you want to reach.",
       "In Kiswahili, a goal is lengo.",
@@ -1256,7 +1214,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s16-C13-1",
+       "id": "s15-C13-1",
        "prompt": "In Physics this year I want to…",
        "kind": "write",
        "model": "A goal that says what you want to learn or do, for example: understand how electricity reaches my home.",
@@ -1280,7 +1238,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 632.65,
+         "t": 607.71,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 607.86,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 614.63,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 624.63,
          "src": "shots/s11_0.webp",
          "n": 11
         }
@@ -1289,9 +1262,16 @@
       }
      ],
      "title": "Your goal for Physics"
-    },
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
     {
-     "id": "s17",
+     "id": "s16",
      "type": "ask",
      "narration": [
       "Here is an example: understand how electricity reaches my home.",
@@ -1306,7 +1286,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s17-C14-1",
+       "id": "s16-C14-1",
        "prompt": "What is Physics about?",
        "kind": "write",
        "model": "",
@@ -1315,7 +1295,7 @@
        "mode": "write"
       },
       {
-       "id": "s17-C14-2",
+       "id": "s16-C14-2",
        "prompt": "How will you learn it this year?",
        "kind": "write",
        "model": "Physics explains everyday things such as boats, boda boda motorbikes, solar panels and lightning. I will learn it by applying Physics in daily life, conducting experiments, and evaluating and using information.",
@@ -1346,12 +1326,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 665.68,
+         "t": 658.16,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 665.83,
+         "t": 658.31,
          "src": "shots/s11_1.webp",
          "n": 11
         }
@@ -1362,7 +1342,7 @@
      "title": "The big question: what Physics is, how you learn it"
     },
     {
-     "id": "s18",
+     "id": "s17",
      "type": "ask",
      "narration": [
       "Compare your answer with this.",
@@ -1378,7 +1358,7 @@
      "cp": "C15",
      "questions": [
       {
-       "id": "s18-C15-1",
+       "id": "s17-C15-1",
        "prompt": "1. Which sentence is true?",
        "kind": "choice",
        "options": [
@@ -1392,7 +1372,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s18-C15-2",
+       "id": "s17-C15-2",
        "prompt": "2. One of your three competences is to",
        "kind": "choice",
        "options": [
@@ -1406,7 +1386,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s18-C15-3",
+       "id": "s17-C15-3",
        "prompt": "3. Which rule keeps you safe in a Physics room?",
        "kind": "choice",
        "options": [
@@ -1420,7 +1400,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s18-C15-4",
+       "id": "s17-C15-4",
        "prompt": "4. The baseline check is",
        "context": "Exit ticket",
        "kind": "choice",
@@ -1435,7 +1415,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s18-C15-5",
+       "id": "s17-C15-5",
        "prompt": "5. One goal for Physics this year",
        "kind": "write",
        "model": "Any honest goal, for example: In Physics this year I want to understand how electricity reaches my home.",
@@ -1473,7 +1453,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 698.2,
+         "t": 687.96,
          "src": "shots/s11_1.webp",
          "n": 11
         }
@@ -1484,7 +1464,7 @@
      "title": "Exit ticket"
     },
     {
-     "id": "s19",
+     "id": "s18",
      "type": "talk",
      "narration": [
       "Question one:",
@@ -1505,7 +1485,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 732.23,
+         "t": 722.78,
          "src": "shots/s11_1.webp",
          "n": 11
         }

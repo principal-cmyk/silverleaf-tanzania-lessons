@@ -1,0 +1,1365 @@
+{
+ "format": 1,
+ "code": "business-studies-BL1",
+ "legacyId": "Business Studies BL1",
+ "title": "Orientation to Business Studies",
+ "subject": "Business Studies",
+ "term": 1,
+ "week": 1,
+ "minutes": 15,
+ "lang": "en",
+ "about": "A bottle of water, how the baseline check works, your three chapters, and a business near your home.",
+ "start": {
+  "kicker": "Form One Business Studies",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "A bottle of water, how the baseline check works, your three chapters, and a business near your home. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book and a pen or pencil. Have your Business Studies Student’s Book ready for one short reading stop. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 906.13
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "talk",
+     "narration": [
+      "Hello, and welcome to Form One Business Studies.",
+      "I will guide you through this lesson.",
+      "This is your first Business Studies lesson.",
+      "You will think about a bottle of water, look at your Student’s Book, and learn how your lessons work.",
+      "You will also hear how the baseline check works.",
+      "You do the baseline check later, in class, on paper.",
+      "This lesson does not show you any question from it.",
+      "You only need your exercise book and a pen or pencil.",
+      "Your Business Studies Student’s Book helps too.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "Every Business Studies lesson has five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about a bottle of water, hear how the baseline check works, look at your Student’s Book, and write about a business near your home.",
+      "Keep one question in mind.",
+      "What is Business Studies, and what do I already know about business?"
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 42.06,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 69.71,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Welcome"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "By the end, you will know that Business Studies has 2 periods a week, of 40 minutes each, and that every lesson follows five stages.",
+      "You will know that every lesson ends with an exit ticket, and that the baseline check is not a report mark.",
+      "It shows what you already know.",
+      "You will know that your business notebook holds your notes, the course map, and all your exit tickets, in date order.",
+      "Then you will be able to state the five stages in order, name one business near your home, and set up your notebook.",
+      "Let’s begin with a puzzle.",
+      "Imagine a bottle of water in one hand, and a 500 shilling coin in the other.",
+      "Think about four questions.",
+      "The first question is about the maker of the water.",
+      "The second is about the seller.",
+      "Think for a moment.",
+      "Who made the bottle of water?",
+      "And who sold it to a customer?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s02-C1-1",
+       "prompt": "Who made the bottle of water?",
+       "hint": "Think about where bottles are filled, and where you go to buy one.",
+       "kind": "choice",
+       "options": [
+        "The shop owner",
+        "A factory or company",
+        "The customer"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s02-C1-2",
+       "prompt": "Who sold it to a customer?",
+       "hint": "Think about where bottles are filled, and where you go to buy one.",
+       "kind": "choice",
+       "options": [
+        "A shop or kiosk",
+        "A factory worker",
+        "A school teacher"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 69.89,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 105.52,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 116.85,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 120.39,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Who made it? Who sold it?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "A factory made it, and a shop sold it.",
+      "A kiosk, a small stall by the road, can sell it too.",
+      "The third question asks who bought it.",
+      "A customer did, a person like you.",
+      "Customer is mteja in Kiswahili.",
+      "The fourth question is the most important one.",
+      "You can read it on the screen.",
+      "Think for a moment.",
+      "Why did the factory make the water, and why did the shop sell it?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s03-C2-1",
+       "prompt": "Why did the factory make the water, and the shop sell it?",
+       "hint": "Think about why anyone runs a business, instead of giving things away.",
+       "kind": "choice",
+       "options": [
+        "To give water away for free",
+        "Because the teacher told them",
+        "To earn money"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 133.68,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 133.83,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 151.88,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Why did each person do it?"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "They did it to earn money.",
+      "Another word for this is profit, or faida in Kiswahili.",
+      "You will learn exactly what profit means later.",
+      "For now, remember that people do business to earn money.",
+      "Now let’s say what you found in one sentence.",
+      "Look at the sentence on the screen.",
+      "Business is about, blank, and, blank.",
+      "Think for a moment.",
+      "Which two words fit the gaps?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "Business is about ___ and ___.",
+       "hint": "Think about what happens between a seller and a customer at a shop.",
+       "kind": "choice",
+       "options": [
+        "Lending and borrowing",
+        "Buying and selling",
+        "Reading and writing"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 168.1,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 184.07,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Complete the sentence about business"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Business is about buying and selling.",
+      "Say it aloud, twice.",
+      "Now look at the question on the screen.",
+      "Think about the bottle of water again, and about everyone it passed through.",
+      "Think for a moment.",
+      "How many people worked on the bottle before it reached you?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "How many people worked on the bottle before it reached you?",
+       "kind": "choice",
+       "options": [
+        "Only one person",
+        "No people at all",
+        "Two or more people"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 201.9,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "People behind the bottle"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Two or more.",
+      "The maker filled the bottle, a transporter carried it to the shop, and the seller handed it to you.",
+      "That is three people, and there may be more.",
+      "Soon, in class, you will do a baseline check on paper.",
+      "Think about why your teacher gives it to you.",
+      "Think for a moment.",
+      "What is the baseline check for?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "What is the baseline check for?",
+       "hint": "Think about why a teacher wants to know this before the lessons start.",
+       "kind": "choice",
+       "options": [
+        "To give you a mark for your school report",
+        "To find out who writes the fastest",
+        "To show your teacher what you already know"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 230.39,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 230.54,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "What is the baseline check for?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s07",
+     "type": "talk",
+     "narration": [
+      "Now we Explore.",
+      "The baseline check is not a report mark.",
+      "It shows your teacher what you already know, so that they can plan good lessons for you.",
+      "In class, the paper is given out face down.",
+      "First, write your name at the top.",
+      "Then turn it over, and begin.",
+      "You work alone, and in silence.",
+      "You have 8 minutes, for 10 items.",
+      "They are about buying, selling and money.",
+      "If you do not know an answer, you write the words “I don’t know yet”.",
+      "That is an honest answer, and it helps your teacher."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 257.12,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 257.17,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 295.25,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 5,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "This year you study three chapters of Business Studies.",
+      "You will meet them in a moment.",
+      "First, find them in your own book.",
+      "Open your Student’s Book at the contents page.",
+      "It is called Table of Contents, and it is near the front.",
+      "Look at the chapter titles, and the topics under each one.",
+      "Look at the page numbers too.",
+      "Pause the video now, and look.",
+      "Then press play, and answer.",
+      "Which page does Chapter Two begin on?",
+      "Which page does the Glossary begin on?",
+      "And which topic in Chapter One do you want to read first?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s08-C6-1",
+       "prompt": "The page where Chapter Two begins",
+       "kind": "text",
+       "a": "^\\s*(?:page\\s*|p\\.?\\s*)?13\\s*$",
+       "eg": "13",
+       "mode": "quiz"
+      },
+      {
+       "id": "s08-C6-2",
+       "prompt": "The page where the Glossary begins",
+       "kind": "text",
+       "a": "^\\s*(?:page\\s*|p\\.?\\s*)?39\\s*$",
+       "eg": "39",
+       "mode": "quiz"
+      },
+      {
+       "id": "s08-C6-3",
+       "prompt": "A topic in Chapter One that you want to read first",
+       "kind": "write",
+       "model": "Any honest choice from the contents page.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 295.43,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 17
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Business Studies Student’s Book Form One",
+       "where": "Open your textbook and do the activity described below, then answer.",
+       "look": "Open the contents page, called Table of Contents, near the front of the book. Find where Chapter Two begins, and where the Glossary begins.",
+       "at": 100000000
+      }
+     ],
+     "title": "Student’s Book: the contents page"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Chapter Two begins on page 13, and the Glossary begins on page 39.",
+      "If your numbers are different, look again.",
+      "The contents page is a map of your book.",
+      "Use it to find any chapter quickly.",
+      "And use the Glossary at the back whenever a business word is new to you.",
+      "Chapter One is Introduction to Business Studies.",
+      "You learn what a business is, what goods and services are, and what needs and wants are.",
+      "You also meet scarcity, and the Business Club.",
+      "Chapter Two is Entrepreneurship.",
+      "It is about how people start new businesses.",
+      "You learn about creativity, skills and theories, and you go on a field trip.",
+      "Chapter Three is Sole Proprietorship.",
+      "It is about a business owned by one person, like many dukas in Tanzania.",
+      "Now a quick check.",
+      "Think about each chapter again.",
+      "Think for a moment.",
+      "Your cousin wants to learn how people start new businesses.",
+      "Which chapter should they read first?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Your cousin wants to learn how people start new businesses. Which chapter should they read first?",
+       "hint": "Read the short line under each chapter title again.",
+       "kind": "choice",
+       "options": [
+        "Chapter One",
+        "Chapter Two",
+        "Chapter Three"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 336.55,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 356.53,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 372.58,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 386.35,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Which chapter should you read?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Chapter Two, Entrepreneurship.",
+      "An entrepreneur is a person who starts a new business.",
+      "Chapter One is about what a business is, and Chapter Three is about a business that one person owns.",
+      "Now the five steps of every Business Studies lesson.",
+      "You saw them on the menu.",
+      "Let’s look at what each one means.",
+      "Engage.",
+      "We start with something interesting, like the bottle of water.",
+      "Explore.",
+      "You try a task.",
+      "In class today, your task is the baseline check.",
+      "Explain.",
+      "Your teacher teaches the key points.",
+      "Elaborate.",
+      "You practise what you have learnt.",
+      "Evaluate.",
+      "You answer an exit ticket, so that your teacher knows what you learnt.",
+      "Every lesson ends with an exit ticket, like the one you will answer at the end of this lesson.",
+      "Sometimes, in class, you work in a group.",
+      "In a group, everyone has a job, so that the work is shared fairly.",
+      "There are four jobs, and each one is different.",
+      "Think for a moment.",
+      "Which job is to write down the group’s answers?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "Which job is to write down the group’s answers?",
+       "hint": "Think about the person who needs a pencil and paper most.",
+       "kind": "choice",
+       "options": [
+        "Timekeeper",
+        "Leader",
+        "Reporter",
+        "Recorder"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 413.62,
+         "src": "shots/s7_3.webp",
+         "n": 7
+        },
+        {
+         "t": 427.51,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 437.17,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 442.6,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 449.62,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 453.98,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 457.43,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 470.47,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "A job in the group"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "The leader keeps everyone on task.",
+      "The recorder writes the group’s answers.",
+      "That is the job you were looking for.",
+      "The timekeeper watches the time.",
+      "The reporter speaks for the group.",
+      "When you study alone, like today, you do all four jobs yourself.",
+      "Now five new words for your exercise book.",
+      "They are business, customer, profit, seller and baseline.",
+      "Some of them you may know in Kiswahili.",
+      "Think for a moment.",
+      "Which Kiswahili word means business?",
+      "And which Kiswahili word means profit?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "Business",
+       "context": "Two Kiswahili words",
+       "hint": "Think about the Kiswahili words you hear when people talk about shops and money.",
+       "kind": "choice",
+       "options": [
+        "Mteja",
+        "Biashara",
+        "Faida"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C9-2",
+       "prompt": "Profit",
+       "context": "Two Kiswahili words",
+       "hint": "Think about the Kiswahili words you hear when people talk about shops and money.",
+       "kind": "choice",
+       "options": [
+        "Muuzaji",
+        "Mteja",
+        "Faida"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 491.8,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 491.95,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 495.34,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 500.17,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 503.3,
+         "src": "shots/s9_4.webp",
+         "n": 9
+        },
+        {
+         "t": 510.8,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Two Kiswahili words"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Business is biashara.",
+      "Customer is mteja.",
+      "Profit is faida.",
+      "Seller is muuzaji.",
+      "Baseline is tathmini ya awali.",
+      "Say each word aloud, in English and in Kiswahili.",
+      "Then copy all five into your exercise book.",
+      "Time for a quick check.",
+      "Think back to the five steps of every lesson.",
+      "Think for a moment.",
+      "Which list shows the five stages of our lesson in the right order?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Put the five stages in order",
+       "hint": "Think back to the five cards, from the first to the last.",
+       "kind": "choice",
+       "options": [
+        "Explore, Engage, Explain, Elaborate, Evaluate",
+        "Engage, Explore, Elaborate, Explain, Evaluate",
+        "Engage, Explore, Explain, Elaborate, Evaluate"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 535.43,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 535.58,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 538.24,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 541.1,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 543.82,
+         "src": "shots/s10_4.webp",
+         "n": 10
+        },
+        {
+         "t": 546.64,
+         "src": "shots/s10_5.webp",
+         "n": 10
+        },
+        {
+         "t": 556.8,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Put the five stages in order"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "Engage, Explore, Explain, Elaborate, Evaluate.",
+      "Say them aloud, once.",
+      "Now we Elaborate.",
+      "This is round one.",
+      "Think about your walk to school.",
+      "List five businesses that you pass, and say what each one sells.",
+      "You have 3 minutes.",
+      "Look at the model on the screen.",
+      "Mama Halima’s duka sells sugar, soap and flour.",
+      "It says what the shop sells, not only its name.",
+      "Pause the video now, and write your list in your exercise book.",
+      "Then press play, and answer.",
+      "Name one business that you pass on your way to school, and say what it sells."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "A business you pass on your way to school",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C11-2",
+       "prompt": "What it sells",
+       "context": "A business on your way to school",
+       "kind": "write",
+       "model": "Say what it sells, for example: sugar, soap and flour.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 571.44,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 571.59,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 578.3,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "A business on your way to school"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Good.",
+      "Always say what a business sells, not only its name.",
+      "Round two.",
+      "People pay for many different things.",
+      "Look at the two headings on the screen.",
+      "Think about what belongs under each heading.",
+      "Think for a moment.",
+      "Is a new bicycle a thing, or work done for you?",
+      "And is a mechanic mending your bicycle a thing, or work done for you?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "A new bicycle",
+       "context": "Which kind is it?",
+       "hint": "Ask yourself: can I hold it in my hand, or is a person doing a job for me?",
+       "kind": "choice",
+       "options": [
+        "A thing you can touch",
+        "Work done for you"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "A mechanic mending your bicycle",
+       "hint": "Ask yourself: can I hold it in my hand, or is a person doing a job for me?",
+       "kind": "choice",
+       "options": [
+        "Work done for you",
+        "A thing you can touch"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 616.75,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 622.67,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Which kind is it?"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are six examples.",
+      "Sugar, phones and clothes are things.",
+      "You can touch them.",
+      "Hair cutting, a boda boda ride and tailoring are work done for us.",
+      "A person does a job for you.",
+      "A new bicycle is a thing, and a mechanic mending it is work done for you.",
+      "In Chapter One, you will learn the proper names for these two kinds.",
+      "They are goods and services.",
+      "Now the big question of today.",
+      "Work alone, and in silence.",
+      "It is about a business near your home.",
+      "A good answer has three parts.",
+      "First, name a business near your home.",
+      "Second, say what it sells.",
+      "Third, say who buys from it.",
+      "Pause the video now, and write your answer in your exercise book, in full sentences.",
+      "Then press play, and answer below.",
+      "Name one business near your home.",
+      "What does it sell, and who buys from it?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "A business near your home",
+       "context": "The big question: a business near your home",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-2",
+       "prompt": "What it sells",
+       "context": "The big question: a business near your home",
+       "kind": "write",
+       "model": "",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s15-C13-3",
+       "prompt": "Who buys from it",
+       "context": "The big question: a business near your home",
+       "kind": "write",
+       "model": "For example: Mama Halima’s duka is near my home. It sells sugar, soap and flour. People who live nearby buy from it.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 648.43,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 648.58,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 677.02,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 688.48,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 692.25,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 695.28,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "The big question: a business near your home"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Now compare your answer with a model, and mark your own work in a different colour.",
+      "Here is the first part.",
+      "Mama Halima’s duka is near my home.",
+      "Here are the second and third parts.",
+      "It sells sugar, soap and flour.",
+      "People who live nearby buy from it.",
+      "Did you name a business, say what it sells, and say who buys from it?",
+      "Think for a moment.",
+      "How many of the three parts did you write?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "How many of the three parts did you write?",
+       "kind": "choice",
+       "options": [
+        "All three parts",
+        "Two parts",
+        "One part, or none yet"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 714.11,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 714.16,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 720.6,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 728.72,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If a part is missing, add it now, in a different colour.",
+      "Then you can see what you added.",
+      "Now we Evaluate.",
+      "Take out your new exercise book.",
+      "This is your Business Notebook.",
+      "On the cover, write BUSINESS NOTEBOOK, your name and Form One.",
+      "On the first page, copy the course map.",
+      "That is the list of your three chapters.",
+      "Your notebook holds your notes, the course map, and all your exit tickets, in date order.",
+      "Now write your answer to the big question again in your notebook, neatly.",
+      "You have 3 minutes.",
+      "Pause the video now, and do it.",
+      "Then press play, and answer.",
+      "Is your Business Notebook ready, with the cover written, the course map copied, and your answer in it?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "My Business Notebook is",
+       "context": "Is your notebook ready?",
+       "kind": "choice",
+       "options": [
+        "Yes: cover, course map and my answer",
+        "Nearly: one part is missing",
+        "Not yet"
+       ],
+       "a": 0,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 752.45,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 759.29,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Is your notebook ready?"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Well done.",
+      "Keep your notebook safe.",
+      "You will use it in every lesson.",
+      "Let’s go back to the guiding question on the screen.",
+      "Think for a moment.",
+      "What is Business Studies?",
+      "And what do you already know about business?"
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "What is Business Studies?",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "What do you already know about business?",
+       "kind": "write",
+       "model": "Business Studies is about how people buy, sell and earn money. I already see businesses near my home every day.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 803.3,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 808.04,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Back to the guiding question"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Business Studies is about how people buy, sell and earn money.",
+      "You already know a lot, because you see businesses near your home every day.",
+      "Now your exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s19-C17-1",
+       "prompt": "1. The five stages of a lesson, in order",
+       "kind": "choice",
+       "options": [
+        "Engage, Elaborate, Explore, Explain, Evaluate",
+        "Engage, Explore, Explain, Elaborate, Evaluate",
+        "Evaluate, Engage, Explore, Explain, Elaborate"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-2",
+       "prompt": "2. On the baseline check you are not sure of an answer. What do you write?",
+       "kind": "choice",
+       "options": [
+        "Nothing: I leave it empty",
+        "My friend’s answer",
+        "I don’t know yet"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-3",
+       "prompt": "3. How many chapters does Form One Business Studies have?",
+       "kind": "choice",
+       "options": [
+        "Two",
+        "Five",
+        "Three"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-4",
+       "prompt": "4. What does your Business Notebook hold?",
+       "kind": "choice",
+       "options": [
+        "Only the baseline paper",
+        "Your notes, the course map and all your exit tickets",
+        "Only your friend’s work"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C17-5",
+       "prompt": "5. One business near your home, and what it sells",
+       "kind": "write",
+       "model": "Any business, with what it sells. For example: Mama Halima’s duka sells sugar, soap and flour.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 822.7,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "Question one:",
+      "Engage, Explore, Explain, Elaborate, Evaluate.",
+      "Question two: you write the words “I don’t know yet”.",
+      "Question three:",
+      "Form One Business Studies has three chapters.",
+      "Question four: your notebook holds your notes, the course map, and all your exit tickets.",
+      "Question five: any business near your home is a good answer, with what it sells.",
+      "Well done.",
+      "Here are your next steps.",
+      "In class, you do the baseline check on paper, alone and in silence.",
+      "Keep your notebook with you, with the course map at the front.",
+      "And look at the businesses near your home.",
+      "What does each one sell?",
+      "Business Studies has five steps in every lesson, three chapters this year, and an exit ticket to show what you learnt.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 845.69,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 876.01,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        }
+       ],
+       "of": 17
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [],
+ "vocab": []
+}

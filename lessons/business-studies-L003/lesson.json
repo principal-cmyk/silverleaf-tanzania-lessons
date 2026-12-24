@@ -1,0 +1,1491 @@
+{
+ "format": 1,
+ "code": "business-studies-L003",
+ "legacyId": "Business Studies L003",
+ "title": "Exchange and consumption",
+ "subject": "Business Studies",
+ "term": 1,
+ "week": 2,
+ "minutes": 15,
+ "lang": "en",
+ "about": "From the farm to your table: exchange, barter, consumption and the four business processes.",
+ "start": {
+  "kicker": "Form One Business Studies",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "From the farm to your table: exchange, barter, consumption and the four business processes. About 15 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The extra video and reading under the video need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 898.99
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Business Studies.",
+      "I will guide you through this lesson.",
+      "Today we follow a product from the farm to your table.",
+      "You will need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind.",
+      "What happens to a product between the farm and our table?",
+      "By the end, you will name the four business processes in order, and explain how one depends on another.",
+      "You will also use rice from Mbeya to explain all four.",
+      "Now we Engage.",
+      "Last night, many of you ate ugali.",
+      "In the last lesson, you learned that maize is produced, then distributed.",
+      "Think about the whole life story of your ugali, from the farm to your plate.",
+      "Think for a moment.",
+      "What happens to the maize between the farm and your plate?",
+      "Write the steps in order."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "What happens to the maize between the farm and your plate? Write the steps in order.",
+       "kind": "write",
+       "model": "For example: the maize is grown on a farm, a lorry carries it to the market or shop, my mother buys the flour with money, and we cook and eat the ugali.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 22.79,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 39.41,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 52.31,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The life story of ugali"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Here is one life story.",
+      "The maize is produced on a farm.",
+      "Then it is distributed.",
+      "A lorry carries it to a shop.",
+      "Now your mother is at the shop.",
+      "Think about it.",
+      "When your mother pays money at the shop for the flour, what do we call that?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "When your mother pays money at the shop for the flour, what do we call that?",
+       "hint": "Think about what happens between a shopkeeper and a customer.",
+       "kind": "choice",
+       "options": [
+        "Production",
+        "Distribution",
+        "Exchange"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 79.18,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 79.33,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 85.46,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Paying for the flour"
+    },
+    {
+     "id": "s03",
+     "type": "talk",
+     "narration": [
+      "We call it exchange.",
+      "Buying and selling is called exchange.",
+      "And last, the family eats the ugali.",
+      "We say that it is consumed.",
+      "Now say the story aloud.",
+      "It was produced, distributed, exchanged and consumed.",
+      "Say it aloud, twice.",
+      "Buying and selling is exchange.",
+      "Today we learn what exchange and consumption mean."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 103.86,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 104.01,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 109.49,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 115.83,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 132.08,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 139.31,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look (1 of 2)"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "Now we Explore.",
+      "Every product has a journey.",
+      "Let us follow a packet of tea, from green leaf to black cup.",
+      "Four kinds of activity happen on the way: making, moving, selling and using.",
+      "Think for a moment.",
+      "Match each step with making, moving, selling or using.",
+      "One: a factory dries and packs the tea.",
+      "Two: a lorry carries it to a shop.",
+      "Three: the shopkeeper sells it.",
+      "Four: the family drinks it."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s04-C3-1",
+       "prompt": "A factory dries the tea leaves and packs them",
+       "hint": "For each step, ask what is being done to the tea.",
+       "kind": "choice",
+       "options": [
+        "Making it",
+        "Moving it",
+        "Selling it",
+        "Using it"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-2",
+       "prompt": "A lorry carries the packets to a shop",
+       "hint": "For each step, ask what is being done to the tea.",
+       "kind": "choice",
+       "options": [
+        "Selling it",
+        "Moving it",
+        "Using it",
+        "Making it"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-3",
+       "prompt": "The shopkeeper sells a packet to a family",
+       "hint": "For each step, ask what is being done to the tea.",
+       "kind": "choice",
+       "options": [
+        "Using it",
+        "Making it",
+        "Selling it",
+        "Moving it"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s04-C3-4",
+       "prompt": "The family drinks the tea at breakfast",
+       "hint": "For each step, ask what is being done to the tea.",
+       "kind": "choice",
+       "options": [
+        "Moving it",
+        "Selling it",
+        "Making it",
+        "Using it"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 139.79,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The journey of tea"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "The factory is making.",
+      "The lorry is moving.",
+      "The shop is selling.",
+      "The family is using the tea.",
+      "In business words, that is production, distribution, exchange and consumption.",
+      "Now Activity 1.1 in your Student’s Book.",
+      "In class, you ask your classmates.",
+      "Today, ask yourself.",
+      "Which products do you commonly consume?",
+      "To consume means to use, or to eat.",
+      "Why do people make them?",
+      "Write three products that you commonly consume.",
+      "Then say why people make them."
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s05-C4-1",
+       "prompt": "Three products that you commonly consume",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s05-C4-2",
+       "prompt": "Why do people make (manufacture) these products?",
+       "kind": "write",
+       "model": "Because people need them, and the makers earn money by selling them.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 178.48,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 192.22,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Activity 1.1: products and reasons"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Many families consume rice, milk, soap and bread.",
+      "People make them because we need them, and the makers earn money by selling them.",
+      "Now choose one product: rice from Mbeya, milk from Njombe, fish from Lake Victoria, or bananas from Kagera.",
+      "On paper, write each activity from the farm to the user, and who does it.",
+      "Take four minutes.",
+      "Pause the video now, and make your chart.",
+      "Then press play, and answer.",
+      "Which product did you choose?",
+      "Write two activities from your chart, and who does each one."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s06-C5-1",
+       "prompt": "The product you chose",
+       "context": "Your journey chart",
+       "kind": "write",
+       "model": "",
+       "mode": "write"
+      },
+      {
+       "id": "s06-C5-2",
+       "prompt": "Two activities from your chart, and who does each one",
+       "kind": "write",
+       "model": "For example, with fish: a fisherman catches it; a lorry driver carries it to the market; a trader sells it; a family cooks and eats it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 218.02,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 228.77,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Your journey chart"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Here is an example with milk.",
+      "The farmer milks the cow.",
+      "That is making.",
+      "The milk is cooled at a centre.",
+      "Making too.",
+      "A pick-up carries it.",
+      "Moving.",
+      "A shop sells it.",
+      "Selling.",
+      "A child drinks it.",
+      "Using.",
+      "Does your chart show all four?",
+      "There is an extra video about tea, and an extra reading about barter.",
+      "Both links are under the video.",
+      "Before we explain, read your Student’s Book, at pages two and three.",
+      "Find the part called Business processes.",
+      "Read about exchange and consumption, and look at the school uniform example.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "In the uniform example, what happens in the exchange phase?",
+      "What does the book say that exchange lets consumers do?",
+      "And name one service that people consume."
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s07-C6-1",
+       "prompt": "In the school uniform example, what happens in the exchange phase?",
+       "hint": "Read the school uniform example on page 3 again, and the part on exchange on page 2.",
+       "kind": "choice",
+       "options": [
+        "A textile factory makes the uniform",
+        "Someone buys the uniform at the market with money",
+        "The uniform is moved from the factory to the market",
+        "The student wears the uniform to school"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-2",
+       "prompt": "According to the book, exchange makes it possible for consumers to…",
+       "hint": "Read the school uniform example on page 3 again, and the part on exchange on page 2.",
+       "kind": "choice",
+       "options": [
+        "produce everything that they need",
+        "avoid paying for what they need",
+        "use things that they do not make themselves"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C6-3",
+       "prompt": "One service that the book says people consume",
+       "hint": "Read the school uniform example on page 3 again, and the part on exchange on page 2.",
+       "kind": "write",
+       "model": "For example: the work of doctors, teachers or taxi drivers.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 261.22,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 261.37,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 267.66,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 271.45,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 275.08,
+         "src": "shots/s8_4.webp",
+         "n": 8
+        },
+        {
+         "t": 278.61,
+         "src": "shots/s8_5.webp",
+         "n": 8
+        },
+        {
+         "t": 285.03,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 22
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Business Studies for Secondary Schools, Student’s Book Form One, Chapter One",
+       "where": "Open your textbook at pages 2–3. Read them, then answer below.",
+       "look": "Read the part on exchange on page 2 and the part on consumption on page 3. Then read the school uniform example on page 3 and find its four phases.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: business processes"
+    },
+    {
+     "id": "s08",
+     "type": "talk",
+     "narration": [
+      "In the uniform example, someone buys the uniform at the market with money.",
+      "That is exchange.",
+      "The book says exchange lets consumers use things they do not produce.",
+      "People also consume services, such as the work of doctors and teachers."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 329.06,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 349.07,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Now we Explain.",
+      "Exchange is the buying and selling of goods and services between two or more parties.",
+      "In Kiswahili, ubadilishanaji.",
+      "Exchange can use money.",
+      "You give a shopkeeper 1,000 shillings, and she gives you bread.",
+      "Or it can use barter.",
+      "In Kiswahili, kubadilishana bidhaa.",
+      "Barter means goods for goods, with no money.",
+      "A farmer gives maize to a fisherman, and gets fish.",
+      "Barter is still used in some villages in Tanzania.",
+      "Here is a story.",
+      "Bi Neema lived near Lake Tanganyika.",
+      "She grew maize, but she had no fish.",
+      "Her neighbour, Mzee Saidi, was a fisherman.",
+      "He had fish, but no maize.",
+      "Bi Neema gave him a bag of maize, and he gave her six fish.",
+      "No money was used.",
+      "One day, Bi Neema wanted fish again.",
+      "But Mzee Saidi did not want maize.",
+      "He wanted soap.",
+      "Bi Neema had no soap, so she went home without fish.",
+      "Think for a moment.",
+      "Why could Bi Neema not get fish the second time?",
+      "And how does money solve this problem?"
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s09-C7-1",
+       "prompt": "Why could Bi Neema not get fish the second time?",
+       "hint": "Think about what each person wanted in the second part of the story.",
+       "kind": "choice",
+       "options": [
+        "Mzee Saidi had no fish left",
+        "Mzee Saidi did not want the maize that she had",
+        "Bi Neema forgot to carry maize to the lake"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s09-C7-2",
+       "prompt": "How does money solve this problem?",
+       "hint": "Think about what each person wanted in the second part of the story.",
+       "kind": "choice",
+       "options": [
+        "With money, fish become free",
+        "Bi Neema can pay with money, and Mzee Saidi can use it to buy soap",
+        "With money, nobody needs to want anything"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 349.55,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 362.17,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 369.96,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Barter: the second time"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "Mzee Saidi did not want what Bi Neema had.",
+      "With barter, both people must want what the other has.",
+      "With money, Bi Neema can pay for the fish.",
+      "Then Mzee Saidi can buy soap from someone else.",
+      "Now consumption.",
+      "In Kiswahili, ulaji, or utumiaji.",
+      "A mother buys bread.",
+      "The family eats it.",
+      "The family members are the final users.",
+      "We call them the consumers.",
+      "In Kiswahili, mtumiaji.",
+      "The book says that consumption is using goods and services to satisfy human needs and wants.",
+      "Be careful.",
+      "The buyer is not always the consumer.",
+      "Think for a moment.",
+      "A shopkeeper buys twenty loaves of bread to sell in her shop.",
+      "Is she the consumer of that bread?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s10-C8-1",
+       "prompt": "A shopkeeper buys twenty loaves of bread to sell in her shop. Is she the consumer of that bread?",
+       "hint": "Ask yourself who is the final user of the bread.",
+       "kind": "choice",
+       "options": [
+        "Yes, because she bought it",
+        "No, because she will sell it again",
+        "Yes, because she owns the shop"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 437.64,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 455.43,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 463.76,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 474.46,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Who is the consumer?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "She buys the bread to sell it again.",
+      "She is not the final user.",
+      "The people who eat the bread are the consumers.",
+      "Now let us put the four processes together, with rice.",
+      "First, production.",
+      "A farmer grows the rice.",
+      "Second, distribution.",
+      "A lorry carries it to a shop.",
+      "Third, exchange.",
+      "The family buys it with money.",
+      "Fourth, consumption.",
+      "The family cooks and eats it.",
+      "Now the rice is finished.",
+      "Think for a moment.",
+      "When the family has eaten all the rice, what happens next in the circle?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s11-C9-1",
+       "prompt": "The family has eaten all the rice. What happens next in the circle?",
+       "hint": "Think about what the family will want when the rice is finished.",
+       "kind": "choice",
+       "options": [
+        "The circle stops, because consumption is the last step",
+        "The shop sells the same rice again to the same family",
+        "People need more rice, so farmers produce more"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 499.16,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 509.67,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 514.12,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 518.8,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 523.96,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 530.09,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The rice has been eaten"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "People need more rice, so farmers produce more.",
+      "We are back at production.",
+      "Demand means that people want to buy something.",
+      "Consumption creates demand, and demand brings production again.",
+      "Here are five new words.",
+      "Say each one aloud.",
+      "Exchange.",
+      "In Kiswahili, ubadilishanaji.",
+      "Consumption.",
+      "In Kiswahili, ulaji, or utumiaji.",
+      "Barter.",
+      "In Kiswahili, kubadilishana bidhaa.",
+      "Consumer.",
+      "In Kiswahili, mtumiaji.",
+      "Money.",
+      "In Kiswahili, fedha.",
+      "Now say all five words aloud, twice.",
+      "Now check yourself.",
+      "Here is a statement about exchange and money.",
+      "Think for a moment.",
+      "True or false?",
+      "Exchange only happens when money is used."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s12-C10-1",
+       "prompt": "Exchange only happens when money is used.",
+       "hint": "Think back to the story of Bi Neema and Mzee Saidi.",
+       "kind": "choice",
+       "options": [
+        "That is true",
+        "That is false"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 548.53,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 548.68,
+         "src": "shots/s12_5.webp",
+         "n": 12
+        },
+        {
+         "t": 564.09,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 569.39,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 574.36,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 580.03,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 584.99,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 588.9,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 602.35,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "True or false: exchange and money"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "Barter, swapping goods for goods, is also exchange.",
+      "Here is an exam-style question, in the style of Necta.",
+      "It is worth eight marks, so give detail.",
+      "Write it in your book first, then type it here.",
+      "Using an example of rice, explain the four business processes."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s13-C11-1",
+       "prompt": "Using an example of rice, explain the four business processes",
+       "kind": "write",
+       "model": "Production: the farmer grows rice in Mbeya. Distribution: a lorry takes it to a wholesaler and a duka. Exchange: the family buys it with money. Consumption: the family cooks and eats it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 618.61,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 618.76,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 625.49,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The four processes with rice"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "Check each mark point on the screen.",
+      "Did you name each process, and give a rice example for each?",
+      "Add any missing point in a different colour.",
+      "Now we Elaborate.",
+      "Round one: draw four boxes, and put each activity from your journey chart into the right box.",
+      "Then choose one lesson you learned.",
+      "For example: if there is no transport, the fish will rot.",
+      "Now practise with fish.",
+      "Think for a moment.",
+      "Put each activity into the right box.",
+      "One: a fisherman catches fish in Lake Victoria.",
+      "Two: a lorry takes the fish to Mwanza.",
+      "Three: a trader sells the fish for money.",
+      "Four: the family eats the fish."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s14-C12-1",
+       "prompt": "A fisherman catches fish in Lake Victoria",
+       "hint": "Look at the four boxes, then ask what is happening to the fish in each step.",
+       "kind": "choice",
+       "options": [
+        "The production box",
+        "The distribution box",
+        "The exchange box",
+        "The consumption box"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-2",
+       "prompt": "A lorry takes the fish to a market in Mwanza",
+       "hint": "Look at the four boxes, then ask what is happening to the fish in each step.",
+       "kind": "choice",
+       "options": [
+        "The exchange box",
+        "The distribution box",
+        "The consumption box",
+        "The production box"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-3",
+       "prompt": "A trader sells the fish to a family for money",
+       "hint": "Look at the four boxes, then ask what is happening to the fish in each step.",
+       "kind": "choice",
+       "options": [
+        "The consumption box",
+        "The production box",
+        "The exchange box",
+        "The distribution box"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s14-C12-4",
+       "prompt": "The family cooks and eats the fish",
+       "hint": "Look at the four boxes, then ask what is happening to the fish in each step.",
+       "kind": "choice",
+       "options": [
+        "The distribution box",
+        "The exchange box",
+        "The production box",
+        "The consumption box"
+       ],
+       "a": 3,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 645.52,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 645.67,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 656.91,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Fish from Lake Victoria: the four boxes"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "The fisherman is production.",
+      "The lorry is distribution.",
+      "The trader is exchange.",
+      "The family eating the fish is consumption.",
+      "Each process depends on the one before it.",
+      "Without distribution, there can be no exchange.",
+      "Round two.",
+      "The four processes make a circle, but a circle can break.",
+      "Think of one problem for each process.",
+      "Think for a moment.",
+      "Which problem breaks the circle at the exchange step?"
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s15-C13-1",
+       "prompt": "Which problem breaks the circle at the exchange step?",
+       "hint": "Think about what exchange means, and what people need in order to buy.",
+       "kind": "choice",
+       "options": [
+        "A drought, so nothing grows",
+        "Bad roads, so no lorry can come",
+        "People have no money to buy goods",
+        "The product is spoiled"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 701.52,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 723.25,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Where can the circle break?"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "If people have no money, there is no exchange.",
+      "A drought means no production.",
+      "Bad roads mean no distribution.",
+      "A spoiled product means no consumption.",
+      "Now the Ultimate Assessment Question.",
+      "Work on your own, and write your answer in your exercise book.",
+      "Show every step.",
+      "Using rice from Mbeya, explain the four business processes from the farm to your family’s table."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s16-C14-1",
+       "prompt": "Your explanation: one sentence for each of the four processes",
+       "kind": "write",
+       "model": "Production: the farmer grows the rice in Mbeya. Distribution: a lorry takes it to a wholesaler and the duka. Exchange: the family buys it with money. Consumption: the family cooks and eats it.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 742.62,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 742.77,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 757.28,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "The big question: rice from Mbeya"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "After the model answer, you can mark your work with three codes.",
+      "A tick: every step is there.",
+      "S: a step is missing.",
+      "R: read the lesson again.",
+      "Check your answer against the model.",
+      "Production: the farmer grows the rice in Mbeya.",
+      "Distribution: a lorry takes it to a wholesaler and the duka.",
+      "Exchange: the family buys it with money.",
+      "Consumption: the family cooks and eats it.",
+      "Is the family the consumer in your answer?",
+      "How many of the four points did you write?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s17-C15-1",
+       "prompt": "How many of the four points did you write?",
+       "kind": "choice",
+       "options": [
+        "All four",
+        "Three of them",
+        "Two or fewer"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 775.33,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 780.04,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 783.5,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 786.15,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 789.32,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 792.53,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 797.04,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 803.15,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 806.34,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Add any missing point in a different colour.",
+      "Now we Evaluate.",
+      "Answer the five questions of the exit ticket on your own, in silence.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s18-C16-1",
+       "prompt": "1. The four business processes in order",
+       "kind": "choice",
+       "options": [
+        "Production, exchange, distribution, consumption",
+        "Distribution, production, consumption, exchange",
+        "Production, distribution, exchange, consumption"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-2",
+       "prompt": "2. What is exchange?",
+       "kind": "choice",
+       "options": [
+        "Using goods and services to satisfy needs and wants",
+        "Buying and selling goods and services between two or more parties",
+        "Moving goods from where they are produced to where they are needed"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-3",
+       "prompt": "3. One example of barter in your community",
+       "kind": "write",
+       "model": "For example: maize for fish, or labour for food.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s18-C16-4",
+       "prompt": "4. Who is the consumer when your mother buys bread for the family?",
+       "kind": "choice",
+       "options": [
+        "The shopkeeper who sold the bread",
+        "The family members who eat the bread",
+        "Only the mother, because she paid"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s18-C16-5",
+       "prompt": "5. Why would production be useless without consumption?",
+       "kind": "choice",
+       "options": [
+        "No one would use the goods, so producers would earn nothing and stop",
+        "Goods would become too cheap to sell",
+        "Distribution would become easier"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 817.54,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 820.57,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "One: production, distribution, exchange, consumption.",
+      "Two: buying and selling of goods and services between two or more parties.",
+      "Three: any barter, such as maize for fish.",
+      "Four: the family members who eat the bread.",
+      "Five: with no consumers, producers earn nothing, and they stop.",
+      "Well done.",
+      "For homework, answer the business processes questions in Exercise 1.1, on page three of your Student’s Book.",
+      "Question three is about them.",
+      "Now go back to the guiding question.",
+      "What happens to a product between the farm and our table?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s19-C17-1",
+       "prompt": "What happens to a product between the farm and our table?",
+       "kind": "write",
+       "model": "It is produced, distributed, exchanged and consumed: production, distribution, exchange, consumption.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 832.4,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 832.55,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 837.95,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 844.55,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 848.52,
+         "src": "shots/s20_4.webp",
+         "n": 20
+        },
+        {
+         "t": 853.33,
+         "src": "shots/s20_5.webp",
+         "n": 20
+        },
+        {
+         "t": 860.22,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "What happens to a product?"
+    },
+    {
+     "id": "s20",
+     "type": "talk",
+     "narration": [
+      "A product is produced, distributed, exchanged and consumed: a circle.",
+      "You will find the links for the photo, the video and the reading under the video.",
+      "Thank you, and see you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 880.68,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 880.83,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 887.74,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 22
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "Sh171V_u_QU",
+   "start": 0,
+   "title": "▶ From green leaf to black cup: the journey of tea",
+   "url": "https://www.youtube.com/watch?v=Sh171V_u_QU"
+  },
+  {
+   "kind": "article",
+   "title": "Barter (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Barter_trade",
+   "outlet": "en.wikipedia.org",
+   "look": "Read the page and find the part that matches this lesson."
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Maize stock at a market in Songea, Tanzania",
+   "url": "https://commons.wikimedia.org/wiki/File:Maize_stock_arrangements,Songea,Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  }
+ ],
+ "vocab": []
+}

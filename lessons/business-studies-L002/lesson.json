@@ -1,0 +1,1597 @@
+{
+ "format": 1,
+ "code": "business-studies-L002",
+ "legacyId": "Business Studies L002",
+ "title": "Production and distribution",
+ "subject": "Business Studies",
+ "term": 1,
+ "week": 2,
+ "minutes": 17,
+ "lang": "en",
+ "about": "Two business processes: how a product is made, and how it gets from the maker to the buyer.",
+ "start": {
+  "kicker": "Form One Business Studies",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "Two business processes: how a product is made, and how it gets from the maker to the buyer. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 999.16
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Business Studies.",
+      "I will guide you through this lesson.",
+      "Today we study two business processes: production and distribution.",
+      "You need your exercise book, a pencil and your Student’s Book.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five stages:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Keep one question in mind.",
+      "How does a product get from where it is made to where we buy it?",
+      "By the end, you will know what production and distribution are.",
+      "You will draw the chain that brings a product from the farm to the shop, and explain why distribution is needed.",
+      "Now we Engage.",
+      "This packet of tea began as a green leaf on a hill in Mufindi, hundreds of kilometres from here.",
+      "Today it is in a duka near you.",
+      "The tea passed through many hands on its journey.",
+      "Think for a moment.",
+      "How did this tea get from a hill in Mufindi to a duka near you?",
+      "Name the people it passed through."
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "How did this tea get from a hill in Mufindi to a duka near you? Name the people it passed through.",
+       "kind": "write",
+       "model": "A picker picked the green leaves on the hill, workers at a factory dried and packed the tea, a lorry driver carried it to town, and a shopkeeper sold it in a duka.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 24.41,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 39.14,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 52.84,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 65.01,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "How did the tea get here?"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "First, a picker picks the green leaves.",
+      "Then a factory dries and packs the tea.",
+      "A lorry driver carries it to town.",
+      "A shopkeeper sells it in a duka.",
+      "And then it reaches you.",
+      "All of these people handled the tea.",
+      "Here is a sentence frame to use all lesson:",
+      "First it is, blank, then it is, blank.",
+      "For example:",
+      "First it is picked, then it is dried.",
+      "Say it aloud, twice.",
+      "Now a quick check.",
+      "Think for a moment.",
+      "Which of these people handled the tea on its way to the duka?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which of these people handled the tea on its way to the duka?",
+       "hint": "Think back over the journey of the tea, from the hill to the duka, one step at a time.",
+       "kind": "choice",
+       "options": [
+        "A doctor at a hospital",
+        "A lorry driver",
+        "A bank manager"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 82.65,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 86.99,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 91.5,
+         "src": "shots/s4_3.webp",
+         "n": 4
+        },
+        {
+         "t": 94.65,
+         "src": "shots/s4_4.webp",
+         "n": 4
+        },
+        {
+         "t": 98.15,
+         "src": "shots/s4_5.webp",
+         "n": 4
+        },
+        {
+         "t": 103.54,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Who handled the tea?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The lorry driver did, and so did the picker, the factory worker and the shopkeeper.",
+      "Now we Explore.",
+      "Six cards about maize are on your screen, in a mixed-up order.",
+      "Card D: a lorry carries flour from Songea to Dar es Salaam.",
+      "Card K: a farmer in Songea plants maize seeds.",
+      "Card R: the duka of Mama Rehema sells small packets of flour to families.",
+      "Card M: the dry maize is ground into flour at a mill.",
+      "Card W: a wholesaler at Kariakoo sells bags of flour to shopkeepers.",
+      "Card T: farmers harvest the maize cobs and dry them.",
+      "Think about which card has to come first.",
+      "Think for a moment.",
+      "Type the six card letters in the right order, from the first thing to the last thing."
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Type the six card letters in the right order, from the first thing to the last thing.",
+       "hint": "Ask yourself what must happen before the maize can be milled, and start with that card.",
+       "kind": "text",
+       "a": "^\\s*k[^a-z]*t[^a-z]*m[^a-z]*d[^a-z]*w[^a-z]*r\\s*$",
+       "eg": "K, T, M, D, W, R",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 135.64,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 135.79,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 142.35,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Order the six maize cards"
+    },
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "The right order is K, T, M, D, W, R: plant, harvest, mill, lorry, wholesaler, duka.",
+      "Now look at the cards in that order.",
+      "Think about what happens to the maize in each one.",
+      "Think for a moment.",
+      "Some cards show the maize being made.",
+      "Other cards show it being moved to people.",
+      "Which card is the last one where the maize is being made?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "Some cards show the maize being MADE. Other cards show it being MOVED to people. Which card is the last one where the maize is being made?",
+       "hint": "Look at what each card does to the maize. Which is the last card that changes the maize itself?",
+       "kind": "choice",
+       "options": [
+        "D, the lorry",
+        "T, the harvest",
+        "M, the mill"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 198.54,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Where does the making stop?"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Here are the cards in the right order.",
+      "The line goes after card M, the mill.",
+      "That is the last card where the maize is being made.",
+      "Planting, harvesting and milling are making.",
+      "The lorry, the wholesaler and the duka are moving.",
+      "Both have business names, and you will meet them soon.",
+      "There is an extra video about tea in Mufindi, and an extra reading about sunflower in Singida.",
+      "They are for after the lesson.",
+      "The links are under the video, and you need the internet.",
+      "Now imagine workers on a tea hill.",
+      "Think for a moment.",
+      "Workers are picking tea leaves on a hill in Mufindi.",
+      "Are they making the tea, moving it, or selling it?"
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Workers are picking tea leaves on a hill in Mufindi. What are they doing?",
+       "hint": "Think about the six maize cards. Does picking change the crop, or carry it to people?",
+       "kind": "choice",
+       "options": [
+        "Moving the tea to the shops",
+        "Making the tea",
+        "Selling the tea to families"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 231.48,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 231.53,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 234.78,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 242.0,
+         "src": "shots/s7_2.webp",
+         "n": 7
+        },
+        {
+         "t": 254.46,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Picking tea leaves"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "They are making the tea, because they are growing and picking it.",
+      "Now a short case study.",
+      "Read it on your screen while I read it aloud.",
+      "Mzee Juma grows sunflower and sells the seed.",
+      "A small mill presses it into oil.",
+      "Trader Bi Amina takes 300 containers by lorry to a big shop in Dodoma.",
+      "The big shop sells to small shops.",
+      "Your mother buys one litre at the duka.",
+      "Think about the journey of the oil.",
+      "Think for a moment.",
+      "Which people produce the oil?",
+      "And which people move the oil to your home?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Which people PRODUCE the oil?",
+       "hint": "Read the story again. For each person, ask: does this person make the oil, or only carry it or sell it on?",
+       "kind": "choice",
+       "options": [
+        "Bi Amina and the big shop",
+        "Mzee Juma and the oil mill",
+        "The big shop and the duka"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s06-C6-2",
+       "prompt": "Which people MOVE the oil to your home?",
+       "hint": "Read the story again. For each person, ask: does this person make the oil, or only carry it or sell it on?",
+       "kind": "choice",
+       "options": [
+        "Mzee Juma and the oil mill",
+        "Mzee Juma and Bi Amina",
+        "Bi Amina, the big shop and the duka"
+       ],
+       "a": 2,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 284.29,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 289.12,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Sunflower oil: who does what?"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Mzee Juma and the oil mill produce the oil.",
+      "Bi Amina, the big shop and the duka move it to your home.",
+      "Now we Explain.",
+      "Open your Student’s Book at Chapter One, and find the heading Business processes, on page two.",
+      "Read the parts about production and distribution, and look at the example for each.",
+      "Look at the pictures too.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read page two, then answer the questions on your screen."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Which company’s sugar does the book use as its example of distribution?",
+       "hint": "Find the headings Production and Distribution on page 2. Read the example under each one, and look closely at the pictures of Figure 1.1.",
+       "kind": "choice",
+       "options": [
+        "Kilombero Sugar Company",
+        "Mtibwa Sugar Company",
+        "Kagera Sugar Company"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "In the book’s example of production, what does a tailor transform into clothes?",
+       "hint": "Find the headings Production and Distribution on page 2. Read the example under each one, and look closely at the pictures of Figure 1.1.",
+       "kind": "choice",
+       "options": [
+        "Fabric",
+        "Maize flour",
+        "Sugarcane"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-3",
+       "prompt": "Which of these businesses is shown in Figure 1.1?",
+       "hint": "Find the headings Production and Distribution on page 2. Read the example under each one, and look closely at the pictures of Figure 1.1.",
+       "kind": "choice",
+       "options": [
+        "A sugar factory",
+        "A bus station",
+        "A fruits vendor"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-4",
+       "prompt": "In your own words: what does the book say that distribution is?",
+       "hint": "Find the headings Production and Distribution on page 2. Read the example under each one, and look closely at the pictures of Figure 1.1.",
+       "kind": "write",
+       "model": "Moving goods and services from where they are produced to where they are needed for consumption.",
+       "mode": "write"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 329.41,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 329.56,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 337.81,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 24
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Business Studies Student’s Book Form One",
+       "where": "Open your textbook at page 2. Read it, then answer below.",
+       "look": "Find the heading Business processes. Read the parts called Production and Distribution, and notice the example the book gives for each one. Look at Figure 1.1 on the same page too.",
+       "at": 100000000
+      }
+     ],
+     "title": "Your book: production and distribution"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 6,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "The book’s example of distribution is sugar from Mtibwa Sugar Company.",
+      "Its example of production is a tailor, who transforms fabric into clothes.",
+      "Figure 1.1 shows a fruits vendor, among others.",
+      "The book says that business activities involve four processes: production, distribution, exchange and consumption.",
+      "Today we learn the first two.",
+      "Now production.",
+      "The book says: production is transforming raw materials into finished products to satisfy human needs and wants.",
+      "Production, uzalishaji.",
+      "Say it aloud, twice.",
+      "Raw materials are what we start with.",
+      "Here, it is fabric.",
+      "The tailor transforms the fabric into clothing.",
+      "But production is not only factories.",
+      "A farmer growing maize is producing.",
+      "So is a fisherman on Lake Victoria.",
+      "So is a tailor sewing a school uniform.",
+      "And a hairdresser is producing a service.",
+      "Look at the question at the bottom of your screen.",
+      "Think for a moment.",
+      "Is a teacher teaching a class doing production?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "Is a teacher teaching a class doing production?",
+       "hint": "Look again at the last example on the slide: the hairdresser.",
+       "kind": "choice",
+       "options": [
+        "Yes: the teacher produces a service, education",
+        "No: teachers do not make anything",
+        "No: production is only done in factories"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 363.46,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 380.41,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 392.37,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 418.51,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 422.58,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 428.55,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 432.08,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 435.35,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Is teaching production?"
+    },
+    {
+     "id": "s09",
+     "type": "ask",
+     "narration": [
+      "Yes.",
+      "A teacher produces a service, education.",
+      "Production includes services as well as goods.",
+      "Now distribution.",
+      "The book says: distribution is moving goods and services from where they are produced to where they are needed for consumption.",
+      "Distribution, usambazaji.",
+      "Say it aloud, twice.",
+      "The book’s example is sugar, moved from the factory to wholesalers, retailers and consumers.",
+      "Three kinds of people do distribution.",
+      "First, the transporter, such as a lorry driver or a boda boda rider.",
+      "Second, the wholesaler, who buys a very large amount, like 500 bags of flour, and sells large amounts to shopkeepers.",
+      "Third, the retailer, like the duka near your home, who sells small amounts, like one kilogram, to families.",
+      "Now an example that is not on the slide.",
+      "Think for a moment.",
+      "Which of these is a retailer?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s09-C9-1",
+       "prompt": "Which of these is a retailer?",
+       "hint": "Think about how much each person sells, and who buys from them.",
+       "kind": "choice",
+       "options": [
+        "A trader who buys 500 bags of rice and sells 50 bags to each shop",
+        "Mama Neema, who sells rice by the cup to her neighbours",
+        "A boda boda rider who carries onions to a market"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 452.07,
+         "src": "shots/s11_5.webp",
+         "n": 11
+        },
+        {
+         "t": 461.76,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 490.15,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 498.2,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 507.96,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Who is the retailer?"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "It is Mama Neema.",
+      "She sells small amounts to her neighbours.",
+      "The trader who sells fifty bags to each shop is a wholesaler, and the boda boda rider is a transporter.",
+      "Now let us see why distribution matters.",
+      "A farmer lives in Songea, and a family lives in Dar es Salaam, many hundreds of kilometres apart.",
+      "A lorry can carry goods between them.",
+      "Think for a moment.",
+      "Why do we need distribution?",
+      "Write two sentences, and give an example from Tanzania."
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s10-C10-1",
+       "prompt": "Write two sentences: why do we need distribution? Give an example from Tanzania.",
+       "kind": "write",
+       "model": "Producers and buyers are often far apart. For example, a farmer in Songea cannot sell one kilogram of maize to every family in Dar es Salaam. Distribution brings goods to people on time and in small amounts. Without it, goods spoil or stay where people cannot buy them.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 526.92,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 539.17,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        },
+        {
+         "t": 551.02,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Why do we need distribution?"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "The farmer cannot sell one kilogram to every family in Tanzania.",
+      "That is impossible!",
+      "Distribution brings goods to people on time, and in small amounts.",
+      "Without it, goods spoil, or stay where people cannot buy them.",
+      "Now we put it all into one chain.",
+      "Say each word aloud as it appears.",
+      "It begins with the producer.",
+      "This is production.",
+      "Next comes transport.",
+      "Then the wholesaler.",
+      "Then the retailer.",
+      "These three are distribution.",
+      "At the end comes the consumer, who uses the product.",
+      "Copy the chain into your exercise book.",
+      "Here are five new words, in English and in Kiswahili.",
+      "Say each one aloud.",
+      "Production: uzalishaji.",
+      "Distribution: usambazaji.",
+      "Producer: mzalishaji.",
+      "Wholesaler: mfanyabiashara wa jumla.",
+      "Retailer: mfanyabiashara wa rejareja.",
+      "Now a check.",
+      "Think about the town, and about the factory far away.",
+      "Think for a moment.",
+      "What would happen to sugar prices and to the dukas in our town if lorries could not reach Kilombero for a month?"
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s11-C11-1",
+       "prompt": "What would happen to the price of sugar in the dukas in town?",
+       "hint": "Think about what happens in town when no new sugar arrives, and what happens at the factory when sugar cannot leave.",
+       "kind": "choice",
+       "options": [
+        "It would rise, because sugar would run out",
+        "It would fall, because there would be too much sugar",
+        "It would stay the same"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s11-C11-2",
+       "prompt": "What would happen to the sugar at the factory in Kilombero?",
+       "hint": "Think about what happens in town when no new sugar arrives, and what happens at the factory when sugar cannot leave.",
+       "kind": "choice",
+       "options": [
+        "The factory would sell more sugar than before",
+        "The sugar would pile up and the factory would lose money",
+        "The sugar would reach the dukas by another way at once"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 565.15,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 565.3,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 571.71,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 576.55,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 581.03,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 587.53,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 592.85,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 595.75,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 597.7,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 602.73,
+         "src": "shots/s14_5.webp",
+         "n": 14
+        },
+        {
+         "t": 609.82,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 616.4,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 619.57,
+         "src": "shots/s15_2.webp",
+         "n": 15
+        },
+        {
+         "t": 623.39,
+         "src": "shots/s15_3.webp",
+         "n": 15
+        },
+        {
+         "t": 625.95,
+         "src": "shots/s15_4.webp",
+         "n": 15
+        },
+        {
+         "t": 630.57,
+         "src": "shots/s15_5.webp",
+         "n": 15
+        },
+        {
+         "t": 634.62,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "No lorries for a month"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "Sugar would run out in the dukas, and its price would rise.",
+      "At the factory, the sugar would pile up, and the factory would lose money.",
+      "Now spot the mistake.",
+      "Read the statement about bread on your screen.",
+      "Think for a moment.",
+      "True or false?",
+      "A shop that only sells bread but does not bake it is not part of any business process."
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s12-C12-1",
+       "prompt": "A shop that only sells bread but does not bake it is not part of any business process.",
+       "hint": "Ask yourself what the shop does to help the bread reach the people who eat it.",
+       "kind": "choice",
+       "options": [
+        "True",
+        "False"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 655.05,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 655.2,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 665.59,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The bread shop: true or false?"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "The shop is a retailer, the last link that brings the bread to the people who eat it.",
+      "So it is part of distribution.",
+      "Now an exam-style question, like those in Necta.",
+      "It is worth four marks.",
+      "Write your answer in your exercise book, then type it on your screen.",
+      "Think for a moment.",
+      "Briefly explain the terms production and distribution."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s13-C13-1",
+       "prompt": "Production is...",
+       "context": "Explain production and distribution",
+       "kind": "write",
+       "model": "Transforming raw materials into finished products to satisfy human needs and wants.",
+       "mode": "write"
+      },
+      {
+       "id": "s13-C13-2",
+       "prompt": "Distribution is...",
+       "context": "Explain production and distribution",
+       "kind": "write",
+       "model": "Moving goods and services from where they are produced to where they are needed for consumption.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 686.18,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 686.33,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 696.73,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Explain production and distribution"
+    },
+    {
+     "id": "s14",
+     "type": "talk",
+     "narration": [
+      "Production is transforming raw materials into finished products to satisfy needs and wants.",
+      "Distribution is moving goods and services from where they are produced to where they are needed.",
+      "Check each part of your answer, and add any part that is missing."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 718.45,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 718.6,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 737.46,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Listen and look"
+    }
+   ]
+  },
+  {
+   "id": "elaborate",
+   "name": "Elaborate",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Now we Elaborate.",
+      "Round one uses the sunflower oil case study.",
+      "Imagine a chain of five boxes from the farm in Singida to your home.",
+      "Think for a moment.",
+      "Which box comes right after the oil mill?",
+      "Which boxes are production?",
+      "And which boxes are distribution?"
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "In the chain for sunflower oil, which box comes right after the oil mill?",
+       "hint": "Follow the oil through the case study, one step at a time. Ask who makes it and who only moves it.",
+       "kind": "choice",
+       "options": [
+        "The big shop in Dodoma",
+        "The duka near your home",
+        "Trader Bi Amina, with her lorry to Dodoma"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "Which boxes are PRODUCTION?",
+       "hint": "Follow the oil through the case study, one step at a time. Ask who makes it and who only moves it.",
+       "kind": "choice",
+       "options": [
+        "The farmer and the oil mill",
+        "The oil mill and the trader",
+        "The big shop and the duka"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s15-C14-3",
+       "prompt": "Which boxes are DISTRIBUTION?",
+       "hint": "Follow the oil through the case study, one step at a time. Ask who makes it and who only moves it.",
+       "kind": "choice",
+       "options": [
+        "The farmer, the oil mill and the trader",
+        "The trader, the big shop and the duka",
+        "Only the trader"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 737.79,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Round one: the sunflower chain"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "The chain begins with the farmer in Singida, who grows the sunflower.",
+      "Then the oil mill, which presses the seeds.",
+      "These two boxes are production.",
+      "Next, Trader Bi Amina, with her lorry to Dodoma.",
+      "Then the big shop in Dodoma.",
+      "And last, the duka.",
+      "The trader, the big shop and the duka are distribution.",
+      "Round two.",
+      "Think about the ways goods travel around Tanzania, and where each way is used.",
+      "Think for a moment.",
+      "List three ways goods are transported in Tanzania, and say where each one is used."
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "List three ways goods are transported in Tanzania, and say where each one is used.",
+       "kind": "write",
+       "model": "For example: a lorry on the roads between regions; a train on the SGR or TAZARA railway for long distances; a boat or ship on Lake Victoria or to Zanzibar; a boda boda or bicycle in villages and for short distances.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 762.93,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 763.08,
+         "src": "shots/s19_1.webp",
+         "n": 19
+        },
+        {
+         "t": 768.8,
+         "src": "shots/s19_2.webp",
+         "n": 19
+        },
+        {
+         "t": 774.63,
+         "src": "shots/s19_3.webp",
+         "n": 19
+        },
+        {
+         "t": 779.69,
+         "src": "shots/s19_4.webp",
+         "n": 19
+        },
+        {
+         "t": 783.12,
+         "src": "shots/s19_5.webp",
+         "n": 19
+        },
+        {
+         "t": 790.08,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Ways to move goods"
+    },
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "A lorry, on roads between regions.",
+      "A train, on the SGR or Tazara railways, for long distances.",
+      "A boat or ship, on Lake Victoria and to Zanzibar.",
+      "A boda boda or bicycle, in villages and for short distances.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Work on your own.",
+      "Draw your chain in your exercise book, then type the boxes of your chain on your screen.",
+      "Draw the chain that brings sugar from a farm in Kilombero to a shop near your school.",
+      "Label production and distribution."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "Write the chain that brings sugar from a farm in Kilombero to a shop near your school, from the first box to the last. Use arrows.",
+       "kind": "write",
+       "model": "Farmer in Kilombero (sugarcane) → sugar factory → transporter (lorry) → wholesaler → retailer (shop near school). The consumer, your family, uses the sugar.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C16-2",
+       "prompt": "Which boxes are production, and which are distribution?",
+       "kind": "write",
+       "model": "Production: the farmer grows sugarcane and the factory makes sugar. Distribution: the lorry carries it, a wholesaler stores it, and a retailer sells it near the school.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 809.22,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 809.37,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 829.91,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The big question: sugar from Kilombero"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "After the model answer, you will mark your own work with a code.",
+      "A tick means everything is correct.",
+      "S means a step is missing.",
+      "R means study this again.",
+      "Here is the model answer.",
+      "Check your chain against it.",
+      "A farmer in Kilombero grows sugarcane.",
+      "The sugar factory makes the sugar.",
+      "These two boxes are production.",
+      "A transporter carries it by lorry.",
+      "In the end, your family, the consumer, uses the sugar.",
+      "A wholesaler stores it.",
+      "And a retailer sells it in a shop near your school.",
+      "The lorry, the wholesaler and the retailer are distribution.",
+      "Add any missing step now, in a different colour.",
+      "Compare your chain with the model answer.",
+      "Which code do you give yourself?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s18-C17-1",
+       "prompt": "Compare your chain with the model answer. Which code do you give yourself?",
+       "kind": "choice",
+       "options": [
+        "All correct",
+        "A step is missing",
+        "I need to study this again"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 855.58,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 855.73,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 863.08,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 865.83,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 868.24,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 873.48,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        },
+        {
+         "t": 876.56,
+         "src": "shots/s22_2.webp",
+         "n": 22
+        },
+        {
+         "t": 881.87,
+         "src": "shots/s22_3.webp",
+         "n": 22
+        },
+        {
+         "t": 889.16,
+         "src": "shots/s22_4.webp",
+         "n": 22
+        },
+        {
+         "t": 891.36,
+         "src": "shots/s22_5.webp",
+         "n": 22
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Mark your own answer"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 1,
+   "screens": [
+    {
+     "id": "s19",
+     "type": "ask",
+     "narration": [
+      "Well done for checking your own work.",
+      "Now we Evaluate.",
+      "This is the exit ticket.",
+      "Answer the five questions on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C18",
+     "questions": [
+      {
+       "id": "s19-C18-1",
+       "prompt": "1. What is production?",
+       "kind": "choice",
+       "options": [
+        "Moving goods from where they are made to where they are needed",
+        "Transforming raw materials into finished products to satisfy human needs and wants",
+        "Buying and selling goods in a market"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C18-2",
+       "prompt": "2. What is distribution?",
+       "kind": "choice",
+       "options": [
+        "Moving goods and services from where they are produced to where they are needed for consumption",
+        "Making goods from raw materials",
+        "Using goods to satisfy our needs"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C18-3",
+       "prompt": "3. Which of these is an example of production in Tanzania?",
+       "kind": "choice",
+       "options": [
+        "A lorry carrying flour to Dar es Salaam",
+        "A duka selling sugar",
+        "A farmer growing maize"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C18-4",
+       "prompt": "4. What is the role of a retailer in distribution?",
+       "kind": "choice",
+       "options": [
+        "It grows crops and sells them to the mill",
+        "It buys from a wholesaler and sells small amounts to consumers",
+        "It carries goods by lorry between regions"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s19-C18-5",
+       "prompt": "5. What would happen to tomato farmers in Iringa if lorries stopped going to Dar es Salaam?",
+       "kind": "choice",
+       "options": [
+        "Their tomatoes would rot, prices would fall and they would lose income",
+        "They would earn more money for their tomatoes",
+        "Nothing would change for them"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 910.66,
+         "src": "shots/s22_5.webp",
+         "n": 22
+        },
+        {
+         "t": 913.94,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s20",
+     "type": "ask",
+     "narration": [
+      "Question one: production is transforming raw materials into finished products to satisfy needs and wants.",
+      "Question two: distribution is moving goods and services to where they are needed.",
+      "Question three: any example of production, such as farming, fishing or tailoring.",
+      "Question four: a retailer buys from a wholesaler, and sells small amounts to consumers.",
+      "Question five: the tomatoes would rot, prices would fall, and farmers would lose income.",
+      "Now back to the guiding question.",
+      "Think for a moment.",
+      "How does a product get from where it is made to where we buy it?"
+     ],
+     "cp": "C19",
+     "questions": [
+      {
+       "id": "s20-C19-1",
+       "prompt": "How does a product get from where it is made to where we buy it?",
+       "kind": "write",
+       "model": "Production makes the product; distribution moves it through transporters, wholesalers and retailers to the people who need it.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 927.4,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 927.55,
+         "src": "shots/s23_1.webp",
+         "n": 23
+        },
+        {
+         "t": 936.23,
+         "src": "shots/s23_2.webp",
+         "n": 23
+        },
+        {
+         "t": 942.31,
+         "src": "shots/s23_3.webp",
+         "n": 23
+        },
+        {
+         "t": 948.5,
+         "src": "shots/s23_4.webp",
+         "n": 23
+        },
+        {
+         "t": 954.91,
+         "src": "shots/s23_5.webp",
+         "n": 23
+        },
+        {
+         "t": 961.89,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "From the maker to the buyer"
+    },
+    {
+     "id": "s21",
+     "type": "talk",
+     "narration": [
+      "Production makes the product.",
+      "Distribution moves it through transporters, wholesalers and retailers to the people who need it.",
+      "For homework, read about exchange and consumption in Chapter One of your Student’s Book.",
+      "Next lesson we learn these last two processes.",
+      "Thank you for working so well.",
+      "See you in class."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 975.98,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        },
+        {
+         "t": 976.13,
+         "src": "shots/s24_1.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "video",
+   "id": "KokvFMKmHVg",
+   "start": 0,
+   "title": "▶ Mufindi tea plantations tour, Tanzania",
+   "url": "https://www.youtube.com/watch?v=KokvFMKmHVg"
+  },
+  {
+   "kind": "picture",
+   "title": "Photo: Tea plantations in Njombe, Tanzania (Wikimedia)",
+   "url": "https://commons.wikimedia.org/wiki/File:Tea_plantations_in_Luewa_District,_Njombe_Region,_Tanzania.JPG",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: The sunflower business in Singida region (research summary)",
+   "url": "https://www.gov.uk/research-for-development-outputs/the-political-economy-of-sunflower-in-tanzania-a-case-of-singida-region",
+   "outlet": "gov.uk",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

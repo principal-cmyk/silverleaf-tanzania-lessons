@@ -1,0 +1,1515 @@
+{
+ "format": 1,
+ "code": "business-studies-L001",
+ "legacyId": "Business Studies L001",
+ "title": "What is a business?",
+ "subject": "Business Studies",
+ "term": 1,
+ "week": 1,
+ "minutes": 17,
+ "lang": "en",
+ "about": "What makes an activity a business: profit, goods and services, and a three-step test.",
+ "start": {
+  "kicker": "Form One Business Studies",
+  "intro": [
+   "This lesson is read by an AI copy of a human voice.",
+   "What makes an activity a business: profit, goods and services, and a three-step test. About 17 minutes of teaching, plus your working time."
+  ],
+  "bullets": [
+   "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The links in this lesson need the internet.",
+   "The lesson stops when it is your turn. Answer to go on.",
+   "You can go back and listen again at any time."
+  ]
+ },
+ "voice": {
+  "source": "live",
+  "duration": 996.67
+ },
+ "assets": {
+  "audio": "audio.m4a",
+  "shots": "shots/"
+ },
+ "stages": [
+  {
+   "id": "engage",
+   "name": "Engage",
+   "minutes": 3,
+   "screens": [
+    {
+     "id": "s01",
+     "type": "ask",
+     "narration": [
+      "Hello, and welcome to Form One Business Studies.",
+      "I will guide you through this lesson.",
+      "Today we ask: what is a business?",
+      "And what business activities are around us?",
+      "You need your exercise book, a pencil and your Business Studies Student’s Book.",
+      "You will read a page of your book.",
+      "There are also links under the video, for after the lesson.",
+      "When the video stops, it is your turn.",
+      "Let’s begin.",
+      "We have five steps:",
+      "Engage, Explore, Explain, Elaborate and Evaluate.",
+      "Today you will think about two cooks, sort eight activities, read your book, and learn a three-step test.",
+      "Keep one question in mind.",
+      "What makes an activity a business?",
+      "By the end, you will know what a business is, and what profit means.",
+      "You will sort activities into business and not business, and list five businesses near your school.",
+      "At the end, you will explain why one woman who sells food is running a business, but a mother who cooks for her family is not.",
+      "Now we Engage.",
+      "Every morning, many people in your community leave home, to do different things.",
+      "Think about your own street or village.",
+      "Think for a moment.",
+      "Why do people leave home every morning?"
+     ],
+     "cp": "C1",
+     "questions": [
+      {
+       "id": "s01-C1-1",
+       "prompt": "One reason why people leave home every morning",
+       "kind": "write",
+       "model": "To work and earn money, to buy food, to go to school, or to look after the family.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 0.0,
+         "src": "shots/s1_0.webp",
+         "n": 1
+        },
+        {
+         "t": 32.68,
+         "src": "shots/s2_0.webp",
+         "n": 2
+        },
+        {
+         "t": 52.11,
+         "src": "shots/s3_0.webp",
+         "n": 3
+        },
+        {
+         "t": 73.13,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Why people leave home in the morning"
+    },
+    {
+     "id": "s02",
+     "type": "ask",
+     "narration": [
+      "Many people leave home to work and earn money.",
+      "Others go to buy food, or to study.",
+      "Some go to a busy market, like Kariakoo in Dar es Salaam, where people are buying and selling.",
+      "There is a photo of it under the video.",
+      "Now look at the picture.",
+      "Both women cook.",
+      "The woman on the left cooks for her family, at home.",
+      "The woman on the right cooks, and sells her food at the bus stand.",
+      "Think for a moment.",
+      "Both women cook.",
+      "Which one is doing business?"
+     ],
+     "cp": "C2",
+     "questions": [
+      {
+       "id": "s02-C2-1",
+       "prompt": "Which woman is doing business?",
+       "kind": "choice",
+       "options": [
+        "The woman who cooks for her family at home",
+        "Both women, because both of them cook",
+        "The woman who cooks and sells at the bus stand"
+       ],
+       "a": 2,
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 94.52,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Both women cook: who is doing business?"
+    },
+    {
+     "id": "s03",
+     "type": "ask",
+     "narration": [
+      "The woman on the right sells her food.",
+      "The coin shows 500 shillings, the price of a cup of chai.",
+      "The yellow label says: yes, for profit.",
+      "The woman on the left cooks for her family.",
+      "Nobody pays her.",
+      "There is no sale.",
+      "So the mama lishe, the woman who sells food, is doing business.",
+      "The mother at home is not.",
+      "Here is a sentence to learn:",
+      "A business aims to make profit.",
+      "Say it aloud, twice.",
+      "Now think about the woman at the bus stand.",
+      "Think for a moment.",
+      "How do you know that she is doing business?"
+     ],
+     "cp": "C3",
+     "questions": [
+      {
+       "id": "s03-C3-1",
+       "prompt": "Why is the woman at the bus stand doing business?",
+       "hint": "Look at the sentence on the slide, and think about what the woman does with her food.",
+       "kind": "choice",
+       "options": [
+        "She cooks very early in the morning",
+        "She sells her food to earn money",
+        "She cooks for many people"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 133.7,
+         "src": "shots/s4_0.webp",
+         "n": 4
+        },
+        {
+         "t": 133.85,
+         "src": "shots/s4_1.webp",
+         "n": 4
+        },
+        {
+         "t": 146.32,
+         "src": "shots/s4_2.webp",
+         "n": 4
+        },
+        {
+         "t": 157.73,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "How do you know she is doing business?"
+    }
+   ]
+  },
+  {
+   "id": "explore",
+   "name": "Explore",
+   "minutes": 4,
+   "screens": [
+    {
+     "id": "s04",
+     "type": "ask",
+     "narration": [
+      "She sells her food to earn money.",
+      "That money is profit.",
+      "Now we Explore.",
+      "Here are eight cards.",
+      "Each card shows something that people do.",
+      "Sort them.",
+      "For each card, ask three questions.",
+      "Who pays?",
+      "Who earns?",
+      "And what is the aim?",
+      "Think for a moment.",
+      "How many of the eight cards show a business?",
+      "And which one of the three activities on your screen is not a business?"
+     ],
+     "cp": "C4",
+     "questions": [
+      {
+       "id": "s04-C4-1",
+       "prompt": "How many of the eight cards show a business?",
+       "hint": "Go through the cards one by one, and for each ask: who pays, who earns, and what is the aim?",
+       "kind": "text",
+       "a": "\\b(5|five)\\b",
+       "eg": "5: vegetables, tailor, lorry, stationery shop and private clinic",
+       "mode": "check"
+      },
+      {
+       "id": "s04-C4-2",
+       "prompt": "Which of these is NOT a business?",
+       "hint": "Go through the cards one by one, and for each ask: who pays, who earns, and what is the aim?",
+       "kind": "choice",
+       "options": [
+        "Treating patients in a private clinic",
+        "Playing football for fun",
+        "Running a stationery shop"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 184.44,
+         "src": "shots/s5_0.webp",
+         "n": 5
+        },
+        {
+         "t": 184.59,
+         "src": "shots/s5_1.webp",
+         "n": 5
+        },
+        {
+         "t": 190.19,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Sort the eight cards"
+    },
+    {
+     "id": "s05",
+     "type": "ask",
+     "narration": [
+      "Five cards are businesses: selling vegetables, the tailor, the lorry, the stationery shop, and the private clinic.",
+      "In each one, someone pays, and the owner earns.",
+      "Three cards are not: cleaning our classroom, singing in the church choir, and playing football.",
+      "Nobody sells anything.",
+      "Now look.",
+      "The yellow cards are businesses.",
+      "The grey cards are not.",
+      "Under the video, there are two more links.",
+      "One is a short video of a market near Lushoto, in Tanzania.",
+      "When you watch it, call out each business you see.",
+      "The other is a reading, called, What is business?",
+      "You need the internet for them, so look at them after the lesson.",
+      "Now a short story.",
+      "Read it on your screen.",
+      "Mama Neema cooks for her family, and nobody pays her.",
+      "Mama Asha cooks, and sells at the bus stand.",
+      "She spent 15,000 shillings on flour, sugar, oil and charcoal.",
+      "She sold food for 25,000 shillings.",
+      "Think about the two cooks.",
+      "Think for a moment.",
+      "Which one is running a business?",
+      "Write one sentence, and use the words, sell, and, profit."
+     ],
+     "cp": "C5",
+     "questions": [
+      {
+       "id": "s05-C5-1",
+       "prompt": "Which cook is running a business? Write one sentence, using the words sell and profit",
+       "kind": "write",
+       "model": "Mama Asha is running a business, because she sells food to customers to earn profit.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 222.55,
+         "src": "shots/s6_0.webp",
+         "n": 6
+        },
+        {
+         "t": 245.33,
+         "src": "shots/s6_1.webp",
+         "n": 6
+        },
+        {
+         "t": 251.31,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 271.01,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "One sentence about the two cooks"
+    },
+    {
+     "id": "s06",
+     "type": "ask",
+     "narration": [
+      "Mama Asha is running a business.",
+      "She sells food to customers, to earn profit.",
+      "Mama Neema does not sell her cooking.",
+      "Now Mama Asha’s day, in a chart.",
+      "Profit is the money from sales, after you take away the costs.",
+      "First, the costs.",
+      "She spent 15,000 shillings.",
+      "Now the sales.",
+      "She sold food for 25,000 shillings.",
+      "Think for a moment.",
+      "What was Mama Asha’s profit?"
+     ],
+     "cp": "C6",
+     "questions": [
+      {
+       "id": "s06-C6-1",
+       "prompt": "Mama Asha sold food for 25,000 shillings. Her costs were 15,000 shillings. What was her profit, in shillings?",
+       "hint": "Profit is the money from sales, after the costs are taken away.",
+       "kind": "text",
+       "a": "\\b10[,. ]?000\\b",
+       "eg": "10,000 shillings (25,000 − 15,000)",
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 308.2,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 308.35,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 316.91,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 326.17,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 332.43,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Mama Asha: sales and costs"
+    },
+    {
+     "id": "s07",
+     "type": "ask",
+     "narration": [
+      "Sales, 25,000 shillings, minus costs, 15,000 shillings, equals profit:",
+      "10,000 shillings.",
+      "She uses it to pay school fees, and to buy more flour for tomorrow.",
+      "Now we Explain.",
+      "First, we use your Student’s Book.",
+      "Open your Student’s Book at page one.",
+      "Find the part called, The concept of a business.",
+      "Read what a business is.",
+      "Look for the small businesses, the service businesses, and the large businesses that it names.",
+      "Then look at Figure 1.1 on page two.",
+      "Pause the video now, and read.",
+      "Then press play, and answer.",
+      "Your turn.",
+      "Read pages one and two, then answer the questions on your screen."
+     ],
+     "cp": "C7",
+     "questions": [
+      {
+       "id": "s07-C7-1",
+       "prompt": "Figure 1.1 shows three business activities. Which one is in the figure?",
+       "hint": "Read the part called The concept of a business again, on page 1, and look closely at the three pictures in Figure 1.1 on page 2.",
+       "kind": "choice",
+       "options": [
+        "A boda boda rider with a passenger",
+        "A carpenter making furniture",
+        "A hairdresser at a salon"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-2",
+       "prompt": "Which of these does your book give as an example of a service business?",
+       "hint": "Read the part called The concept of a business again, on page 1, and look closely at the three pictures in Figure 1.1 on page 2.",
+       "kind": "choice",
+       "options": [
+        "Selling fresh fruits",
+        "Ship building",
+        "Photography"
+       ],
+       "a": 2,
+       "mode": "check"
+      },
+      {
+       "id": "s07-C7-3",
+       "prompt": "Which of these does your book call a large business?",
+       "hint": "Read the part called The concept of a business again, on page 1, and look closely at the three pictures in Figure 1.1 on page 2.",
+       "kind": "choice",
+       "options": [
+        "Sugar industries",
+        "Carpentry",
+        "Small retail shops"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 350.1,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 350.25,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 364.81,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        }
+       ],
+       "of": 24
+      },
+      {
+       "kind": "book",
+       "meta": "Textbook",
+       "title": "Business Studies Student’s Book Form One",
+       "where": "Open your textbook at pages 1–2. Read them, then answer below.",
+       "look": "Read the part called The concept of a business, on page 1, and look at Figure 1.1 on page 2. Look for the small businesses, the service businesses and the large businesses that the book names, and for the three pictures in the figure.",
+       "at": 100000000
+      }
+     ],
+     "title": "Textbook: the concept of a business"
+    }
+   ]
+  },
+  {
+   "id": "explain",
+   "name": "Explain",
+   "minutes": 8,
+   "screens": [
+    {
+     "id": "s08",
+     "type": "ask",
+     "narration": [
+      "Your book names small businesses such as small shops, street sellers of fresh fruits, and carpentry.",
+      "Service businesses include photography and translating.",
+      "Large businesses include supermarkets, mobile phone companies and sugar industries.",
+      "Figure 1.1 shows a small shop, a fruits vendor, and a carpenter making furniture.",
+      "Now read the definition on your screen.",
+      "A business is an economic activity that produces, or buys and sells, goods and services, to earn profit by satisfying customers’ needs.",
+      "Your book uses slightly different words, but the meaning is the same.",
+      "Say the definition aloud, twice.",
+      "Key idea one: produces, or buys and sells.",
+      "That means making things, or trading them.",
+      "Key idea two: goods and services.",
+      "These are things, and work, that are done for us.",
+      "Key idea three: to earn profit.",
+      "That is the aim of the owner.",
+      "Underline the three key ideas in your notebook.",
+      "Now two important words: goods and services.",
+      "Goods are things we can touch.",
+      "Services are things that are done for us.",
+      "Sugar is a good.",
+      "A haircut is a service.",
+      "Shoes are goods.",
+      "A boda boda ride is a service.",
+      "A phone is a good.",
+      "An M-Pesa transfer is a service.",
+      "Now try some of your own.",
+      "Think for a moment.",
+      "Is each one a good, or a service?"
+     ],
+     "cp": "C8",
+     "questions": [
+      {
+       "id": "s08-C8-1",
+       "prompt": "1. A school bag",
+       "context": "Goods or services?",
+       "hint": "For each one, ask: can I touch it, or is it something done for me?",
+       "kind": "choice",
+       "options": [
+        "A good",
+        "A service"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-2",
+       "prompt": "2. A doctor treating a patient",
+       "hint": "For each one, ask: can I touch it, or is it something done for me?",
+       "kind": "choice",
+       "options": [
+        "A good",
+        "A service"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s08-C8-3",
+       "prompt": "3. A bottle of cooking oil",
+       "context": "Goods or services?",
+       "hint": "For each one, ask: can I touch it, or is it something done for me?",
+       "kind": "choice",
+       "options": [
+        "A service",
+        "A good"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 399.22,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 451.01,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 457.97,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 464.84,
+         "src": "shots/s10_3.webp",
+         "n": 10
+        },
+        {
+         "t": 474.33,
+         "src": "shots/s11_0.webp",
+         "n": 11
+        },
+        {
+         "t": 487.96,
+         "src": "shots/s11_1.webp",
+         "n": 11
+        },
+        {
+         "t": 492.94,
+         "src": "shots/s11_2.webp",
+         "n": 11
+        },
+        {
+         "t": 498.5,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Goods or services?"
+    },
+    {
+     "id": "s09",
+     "type": "talk",
+     "narration": [
+      "A school bag is a good.",
+      "A doctor treating a patient is a service.",
+      "A bottle of cooking oil is a good.",
+      "Profit is the money from sales, minus all costs.",
+      "In Kiswahili, goods are bidhaa, services are huduma, and profit is faida.",
+      "Here is a tool: the three-step business test.",
+      "We will test a boda boda rider, who carries passengers for money.",
+      "Step one: what is done?",
+      "The rider carries passengers.",
+      "Step two: is something sold?",
+      "Yes.",
+      "The rider sells rides.",
+      "Step three: is the aim profit?",
+      "Yes.",
+      "The rider wants to earn money.",
+      "Steps two and three are both yes.",
+      "So this is a business.",
+      "If step two or step three is no, it is not a business.",
+      "Now, the businesses around your school."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 514.94,
+         "src": "shots/s11_3.webp",
+         "n": 11
+        },
+        {
+         "t": 523.16,
+         "src": "shots/s11_4.webp",
+         "n": 11
+        },
+        {
+         "t": 532.97,
+         "src": "shots/s12_0.webp",
+         "n": 12
+        },
+        {
+         "t": 541.78,
+         "src": "shots/s12_1.webp",
+         "n": 12
+        },
+        {
+         "t": 547.33,
+         "src": "shots/s12_2.webp",
+         "n": 12
+        },
+        {
+         "t": 555.05,
+         "src": "shots/s12_3.webp",
+         "n": 12
+        },
+        {
+         "t": 561.76,
+         "src": "shots/s12_4.webp",
+         "n": 12
+        },
+        {
+         "t": 571.18,
+         "src": "shots/s13_0.webp",
+         "n": 13
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Listen and look"
+    },
+    {
+     "id": "s10",
+     "type": "ask",
+     "narration": [
+      "A duka sells goods.",
+      "A mama lishe sells food.",
+      "A boda boda rider sells a transport service.",
+      "An M-Pesa agent gives a money service.",
+      "A salon gives a hair service.",
+      "A carpenter makes furniture.",
+      "Now five new words.",
+      "Say each word, then listen to the Kiswahili.",
+      "Business.",
+      "In Kiswahili, biashara.",
+      "Activity.",
+      "In Kiswahili, shughuli.",
+      "Goods.",
+      "In Kiswahili, bidhaa.",
+      "Services.",
+      "In Kiswahili, huduma.",
+      "Profit.",
+      "In Kiswahili, faida.",
+      "Now say the five English words aloud, twice.",
+      "Now three quick checks.",
+      "Check one.",
+      "A farmer grows maize, only to feed her family.",
+      "Think for a moment.",
+      "Is a farmer who grows maize only to feed her family running a business?"
+     ],
+     "cp": "C9",
+     "questions": [
+      {
+       "id": "s10-C9-1",
+       "prompt": "Is a farmer who grows maize only to feed her family running a business?",
+       "hint": "Use the three-step test from the lesson, one step at a time.",
+       "kind": "choice",
+       "options": [
+        "Yes, because she works hard on her farm",
+        "No, because none of the maize is sold",
+        "Yes, because maize is a useful crop"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 574.5,
+         "src": "shots/s13_1.webp",
+         "n": 13
+        },
+        {
+         "t": 577.58,
+         "src": "shots/s13_2.webp",
+         "n": 13
+        },
+        {
+         "t": 579.95,
+         "src": "shots/s13_3.webp",
+         "n": 13
+        },
+        {
+         "t": 584.38,
+         "src": "shots/s13_4.webp",
+         "n": 13
+        },
+        {
+         "t": 587.7,
+         "src": "shots/s13_5.webp",
+         "n": 13
+        },
+        {
+         "t": 590.52,
+         "src": "shots/s13_6.webp",
+         "n": 13
+        },
+        {
+         "t": 592.65,
+         "src": "shots/s14_0.webp",
+         "n": 14
+        },
+        {
+         "t": 598.72,
+         "src": "shots/s14_1.webp",
+         "n": 14
+        },
+        {
+         "t": 603.22,
+         "src": "shots/s14_2.webp",
+         "n": 14
+        },
+        {
+         "t": 607.65,
+         "src": "shots/s14_3.webp",
+         "n": 14
+        },
+        {
+         "t": 611.64,
+         "src": "shots/s14_4.webp",
+         "n": 14
+        },
+        {
+         "t": 615.65,
+         "src": "shots/s14_5.webp",
+         "n": 14
+        },
+        {
+         "t": 628.03,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "A farmer and her maize"
+    },
+    {
+     "id": "s11",
+     "type": "ask",
+     "narration": [
+      "No.",
+      "Nothing is sold.",
+      "Check two: spot the mistake.",
+      "Someone says:",
+      "A teacher at a government school in Arusha earns a salary, so she is running a business.",
+      "Think for a moment.",
+      "Is that statement true, or false?"
+     ],
+     "cp": "C10",
+     "questions": [
+      {
+       "id": "s11-C10-1",
+       "prompt": "“A teacher at a government school in Arusha earns a salary, so she is running a business.” Is this true or false?",
+       "hint": "Use the three-step test from the lesson, one step at a time.",
+       "kind": "choice",
+       "options": [
+        "True: she earns money, so she runs a business",
+        "False: she is employed for a salary",
+        "True: teaching is a service"
+       ],
+       "a": 1,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 646.32,
+         "src": "shots/s15_0.webp",
+         "n": 15
+        },
+        {
+         "t": 646.47,
+         "src": "shots/s15_1.webp",
+         "n": 15
+        },
+        {
+         "t": 649.33,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "A teacher at a government school"
+    },
+    {
+     "id": "s12",
+     "type": "ask",
+     "narration": [
+      "It is false.",
+      "She is employed for a salary.",
+      "She does not own the school, and she does not sell anything to earn profit.",
+      "Check three is exam style.",
+      "In an exam, you may read:",
+      "Define the term business.",
+      "Two marks.",
+      "Write your own answer.",
+      "Think for a moment.",
+      "Define the term business.",
+      "Write your answer, then check it."
+     ],
+     "cp": "C11",
+     "questions": [
+      {
+       "id": "s12-C11-1",
+       "prompt": "Define the term business (2 marks)",
+       "kind": "write",
+       "model": "A business is an economic activity that produces, or buys and sells, goods and services to earn profit by satisfying customers’ needs.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 669.52,
+         "src": "shots/s16_0.webp",
+         "n": 16
+        },
+        {
+         "t": 669.67,
+         "src": "shots/s16_1.webp",
+         "n": 16
+        },
+        {
+         "t": 679.44,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Define the term business"
+    },
+    {
+     "id": "s13",
+     "type": "ask",
+     "narration": [
+      "One mark is for: an economic activity that produces, or buys and sells, goods and services.",
+      "One mark is for: to earn profit by satisfying customers’ needs.",
+      "Round one.",
+      "Here are four new activities.",
+      "For each one, use the three steps.",
+      "One: a fisherman in Kigoma sells his catch at the market.",
+      "Two: a girl fetches water for her grandmother.",
+      "Three: a youth charges 200 shillings to charge phones, with his solar panel.",
+      "Four: pupils sweep their classroom.",
+      "Think for a moment.",
+      "Is each activity a business, or not?"
+     ],
+     "cp": "C12",
+     "questions": [
+      {
+       "id": "s13-C12-1",
+       "prompt": "1. A fisherman in Kigoma sells his catch at the market.",
+       "hint": "Take the activities one at a time, and use the three steps from the lesson on each one.",
+       "kind": "choice",
+       "options": [
+        "A business",
+        "Not a business"
+       ],
+       "a": 0,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-2",
+       "prompt": "2. A girl fetches water for her grandmother.",
+       "hint": "Take the activities one at a time, and use the three steps from the lesson on each one.",
+       "kind": "choice",
+       "options": [
+        "A business",
+        "Not a business"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-3",
+       "prompt": "3. A youth charges 200 shillings to charge phones with his solar panel.",
+       "hint": "Take the activities one at a time, and use the three steps from the lesson on each one.",
+       "kind": "choice",
+       "options": [
+        "Not a business",
+        "A business"
+       ],
+       "a": 1,
+       "mode": "check"
+      },
+      {
+       "id": "s13-C12-4",
+       "prompt": "4. Pupils sweep their classroom.",
+       "hint": "Take the activities one at a time, and use the three steps from the lesson on each one.",
+       "kind": "choice",
+       "options": [
+        "Not a business",
+        "A business"
+       ],
+       "a": 0,
+       "mode": "check"
+      }
+     ],
+     "gate": "check",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 701.13,
+         "src": "shots/s17_0.webp",
+         "n": 17
+        },
+        {
+         "t": 701.28,
+         "src": "shots/s17_1.webp",
+         "n": 17
+        },
+        {
+         "t": 715.18,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Round one: business or not?"
+    },
+    {
+     "id": "s14",
+     "type": "ask",
+     "narration": [
+      "One: a business.",
+      "He sells fish to earn money.",
+      "Two: not a business.",
+      "She helps her grandmother, and nobody pays her.",
+      "Three: a business.",
+      "The youth sells a phone charging service.",
+      "Four: not a business.",
+      "The pupils sweep their own classroom, and nobody pays them.",
+      "Round two.",
+      "On your own, think about the businesses in your street or village.",
+      "Think for a moment.",
+      "List five businesses in your street or village, and say what each one sells."
+     ],
+     "cp": "C13",
+     "questions": [
+      {
+       "id": "s14-C13-1",
+       "prompt": "List five businesses in your street or village, and say what each one sells",
+       "kind": "write",
+       "model": "For example: a duka sells sugar and soap; a mama lishe sells cooked food; a salon gives hair services; a tailor makes clothes; a boda boda rider sells transport.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 751.2,
+         "src": "shots/s18_0.webp",
+         "n": 18
+        },
+        {
+         "t": 751.35,
+         "src": "shots/s18_1.webp",
+         "n": 18
+        },
+        {
+         "t": 755.11,
+         "src": "shots/s18_2.webp",
+         "n": 18
+        },
+        {
+         "t": 761.16,
+         "src": "shots/s18_3.webp",
+         "n": 18
+        },
+        {
+         "t": 767.83,
+         "src": "shots/s18_4.webp",
+         "n": 18
+        },
+        {
+         "t": 774.28,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Five businesses near you"
+    },
+    {
+     "id": "s15",
+     "type": "ask",
+     "narration": [
+      "Here are some ideas.",
+      "A duka sells goods such as sugar and soap.",
+      "A mama lishe sells cooked food.",
+      "A salon gives hair services.",
+      "A tailor makes clothes for customers.",
+      "Now the big question, the Ultimate Assessment Question.",
+      "Work alone, and write your answer in your exercise book.",
+      "Show every step.",
+      "These codes will help you check your answer later.",
+      "A tick means all correct.",
+      "The code S means a step is missing.",
+      "The code R means look at the lesson again.",
+      "Pause the video now, and write your answer.",
+      "Then press play.",
+      "Mama Neema cooks food for her family.",
+      "Mama Asha cooks food and sells it at the bus stand.",
+      "Who is running a business?",
+      "Explain."
+     ],
+     "cp": "C14",
+     "questions": [
+      {
+       "id": "s15-C14-1",
+       "prompt": "(a) Who is running a business?",
+       "kind": "choice",
+       "options": [
+        "Only Mama Neema",
+        "Both of them",
+        "Only Mama Asha"
+       ],
+       "a": 2,
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "quiz"
+      },
+      {
+       "id": "s15-C14-2",
+       "prompt": "(b) Explain your answer in two sentences.",
+       "kind": "write",
+       "model": "Mama Asha is running a business. She cooks and sells food at the bus stand, and customers pay her, so she earns profit. Mama Neema cooks for her family. Nobody pays her, so there is no sale and no profit.",
+       "group": "uaq",
+       "label": "The big question",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 792.39,
+         "src": "shots/s19_0.webp",
+         "n": 19
+        },
+        {
+         "t": 808.24,
+         "src": "shots/s20_0.webp",
+         "n": 20
+        },
+        {
+         "t": 821.74,
+         "src": "shots/s20_1.webp",
+         "n": 20
+        },
+        {
+         "t": 824.3,
+         "src": "shots/s20_2.webp",
+         "n": 20
+        },
+        {
+         "t": 827.98,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "The big question: two cooks"
+    },
+    {
+     "id": "s16",
+     "type": "ask",
+     "narration": [
+      "Let us check your answer.",
+      "Mama Neema is not running a business.",
+      "She cooks for her family.",
+      "Mama Asha is running a business.",
+      "She cooks, and sells at the bus stand.",
+      "Nobody pays Mama Neema.",
+      "But customers pay Mama Asha.",
+      "For Mama Neema, there is no sale, and no profit.",
+      "Mama Asha earns profit.",
+      "How many of the three points did your answer have?"
+     ],
+     "cp": "C15",
+     "questions": [
+      {
+       "id": "s16-C15-1",
+       "prompt": "Your answer should say who is running a business, that she sells, and that she earns profit. How many of these three points did you write?",
+       "kind": "choice",
+       "options": [
+        "All three points",
+        "Two points",
+        "One point or none yet"
+       ],
+       "mode": "reflect"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 849.11,
+         "src": "shots/s20_3.webp",
+         "n": 20
+        },
+        {
+         "t": 849.16,
+         "src": "shots/s21_0.webp",
+         "n": 21
+        },
+        {
+         "t": 851.4,
+         "src": "shots/s21_1.webp",
+         "n": 21
+        },
+        {
+         "t": 862.6,
+         "src": "shots/s21_2.webp",
+         "n": 21
+        },
+        {
+         "t": 867.24,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Mark your own answer to the big question"
+    }
+   ]
+  },
+  {
+   "id": "evaluate",
+   "name": "Evaluate",
+   "minutes": 2,
+   "screens": [
+    {
+     "id": "s17",
+     "type": "ask",
+     "narration": [
+      "If you missed a point, add it now, in a different colour.",
+      "Now we Evaluate, with your exit ticket.",
+      "Answer the five questions on your screen, on your own.",
+      "Then you will hear the answers.",
+      "Answer all five questions on your own."
+     ],
+     "cp": "C16",
+     "questions": [
+      {
+       "id": "s17-C16-1",
+       "prompt": "1. What is a business?",
+       "kind": "choice",
+       "options": [
+        "Any work that people do every day, at home or at work, to help their families and their neighbours to live well",
+        "An economic activity that produces, or buys and sells, goods and services to earn profit by satisfying customers’ needs",
+        "A place where people go to buy goods and services, and where the owner is paid for the things that are sold"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C16-2",
+       "prompt": "2. Give two examples of businesses in your community.",
+       "kind": "write",
+       "model": "Any two real businesses, for example a duka and a salon.",
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "write"
+      },
+      {
+       "id": "s17-C16-3",
+       "prompt": "3. Is a boda boda rider who carries passengers for money doing business? Why?",
+       "kind": "choice",
+       "options": [
+        "No, because he does not sell goods",
+        "No, because riding is not hard work",
+        "Yes, because he sells a service for money"
+       ],
+       "a": 2,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C16-4",
+       "prompt": "4. Sort these: selling milk, helping a neighbour carry water for free, repairing phones for money.",
+       "kind": "choice",
+       "options": [
+        "Business, not a business, business",
+        "Business, business, not a business",
+        "Not a business, not a business, business"
+       ],
+       "a": 0,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      },
+      {
+       "id": "s17-C16-5",
+       "prompt": "5. Why is cooking for your family not a business, but cooking at a hotel is?",
+       "kind": "choice",
+       "options": [
+        "The hotel is bigger than a family home",
+        "The hotel aims at profit, but the family meal is not sold",
+        "Hotel food is cooked more carefully"
+       ],
+       "a": 1,
+       "group": "exit",
+       "label": "Exit ticket",
+       "mode": "quiz"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 878.53,
+         "src": "shots/s21_3.webp",
+         "n": 21
+        },
+        {
+         "t": 882.78,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Exit ticket"
+    },
+    {
+     "id": "s18",
+     "type": "ask",
+     "narration": [
+      "Question one: a business is an economic activity that produces, or buys and sells, goods and services, to earn profit by satisfying customers’ needs.",
+      "Question two: any two businesses are fine.",
+      "For example, a duka and a salon.",
+      "Question three: yes.",
+      "A boda boda rider sells a service for money.",
+      "Question four: selling milk is a business.",
+      "Helping a neighbour carry water for free is not.",
+      "Repairing phones for money is a business.",
+      "Question five: the purpose is different.",
+      "The hotel aims at profit.",
+      "The family meal is not sold.",
+      "Count your correct answers.",
+      "Four or five: you are ready for the next lesson.",
+      "Fewer: go over the Explain part again.",
+      "For homework, read The concept of a business in your Student’s Book again, on page one.",
+      "Last of all, answer our guiding question.",
+      "Think for a moment.",
+      "What makes an activity a business?"
+     ],
+     "cp": "C17",
+     "questions": [
+      {
+       "id": "s18-C17-1",
+       "prompt": "What makes an activity a business?",
+       "kind": "write",
+       "model": "A business is an economic activity that produces, or buys and sells, goods and services to earn profit.",
+       "mode": "write"
+      }
+     ],
+     "gate": "any",
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 895.94,
+         "src": "shots/s22_0.webp",
+         "n": 22
+        },
+        {
+         "t": 896.09,
+         "src": "shots/s22_1.webp",
+         "n": 22
+        },
+        {
+         "t": 907.07,
+         "src": "shots/s22_2.webp",
+         "n": 22
+        },
+        {
+         "t": 915.25,
+         "src": "shots/s22_3.webp",
+         "n": 22
+        },
+        {
+         "t": 921.43,
+         "src": "shots/s22_4.webp",
+         "n": 22
+        },
+        {
+         "t": 935.16,
+         "src": "shots/s22_5.webp",
+         "n": 22
+        },
+        {
+         "t": 953.59,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "What makes an activity a business?"
+    },
+    {
+     "id": "s19",
+     "type": "talk",
+     "narration": [
+      "A business is an economic activity that produces, or buys and sells, goods and services, to earn profit.",
+      "The links for this lesson are under the video: the photo of Kariakoo market, the video of a market near Lushoto, and the reading called, What is business?",
+      "Well done, and goodbye."
+     ],
+     "blocks": [
+      {
+       "kind": "slide",
+       "steps": [
+        {
+         "t": 973.63,
+         "src": "shots/s23_0.webp",
+         "n": 23
+        },
+        {
+         "t": 973.78,
+         "src": "shots/s23_1.webp",
+         "n": 23
+        },
+        {
+         "t": 981.75,
+         "src": "shots/s24_0.webp",
+         "n": 24
+        }
+       ],
+       "of": 24
+      }
+     ],
+     "title": "Wrapping up"
+    },
+    {
+     "id": "results",
+     "type": "results",
+     "title": "Your results"
+    }
+   ]
+  }
+ ],
+ "links": [
+  {
+   "kind": "picture",
+   "title": "Photo: Kariakoo Market",
+   "url": "https://commons.wikimedia.org/wiki/File:Kariakoo_Market.jpg",
+   "outlet": "Wikimedia Commons",
+   "look": "See the original photo, who took it and under which licence."
+  },
+  {
+   "kind": "video",
+   "id": "Rg_sSgs90lw",
+   "start": 0,
+   "title": "▶ A market near Lushoto, Tanzania",
+   "url": "https://www.youtube.com/watch?v=Rg_sSgs90lw"
+  },
+  {
+   "kind": "notes",
+   "title": "Reading: What is business? (Lumen Learning, Introduction to Business)",
+   "url": "https://content.one.lumenlearning.com/introductiontobusiness/chapter/dig-deeper-what-is-business/",
+   "outlet": "content.one.lumenlearning.com",
+   "look": "Read the notes for this topic and compare them with the lesson."
+  }
+ ],
+ "vocab": []
+}

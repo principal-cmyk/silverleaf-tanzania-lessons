@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 733.99
+  "duration": 715.24
  },
  "assets": {
   "audio": "audio.m4a",
@@ -33,7 +33,7 @@
   {
    "id": "engage",
    "name": "Engage",
-   "minutes": 3,
+   "minutes": 4,
    "screens": [
     {
      "id": "s01",
@@ -105,32 +105,32 @@
          "n": 1
         },
         {
-         "t": 29.23,
+         "t": 28.54,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 50.79,
+         "t": 49.14,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 75.76,
+         "t": 73.19,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 80.22,
+         "t": 77.54,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 82.66,
+         "t": 79.98,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 85.51,
+         "t": 82.83,
          "src": "shots/s4_3.webp",
          "n": 4
         }
@@ -198,22 +198,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 110.41,
+         "t": 108.14,
          "src": "shots/s4_3.webp",
          "n": 4
         },
         {
-         "t": 117.74,
+         "t": 115.77,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 121.85,
+         "t": 119.88,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 125.97,
+         "t": 123.4,
          "src": "shots/s5_2.webp",
          "n": 5
         }
@@ -298,12 +298,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 136.99,
+         "t": 133.31,
          "src": "shots/s5_2.webp",
          "n": 5
         },
         {
-         "t": 137.14,
+         "t": 133.46,
          "src": "shots/s5_3.webp",
          "n": 5
         }
@@ -325,45 +325,13 @@
     },
     {
      "id": "s04",
-     "type": "talk",
+     "type": "ask",
      "narration": [
       "The speaker says your brain is like a muscle.",
       "It gets stronger when it struggles.",
       "The video says it grows the most when you get a question wrong, and then look at why.",
       "So a mistake is not the end.",
-      "It is a chance to learn."
-     ],
-     "blocks": [
-      {
-       "kind": "slide",
-       "steps": [
-        {
-         "t": 176.16,
-         "src": "shots/s5_3.webp",
-         "n": 5
-        },
-        {
-         "t": 195.41,
-         "src": "shots/s6_0.webp",
-         "n": 6
-        }
-       ],
-       "of": 16
-      }
-     ],
-     "title": "Listen and look"
-    }
-   ]
-  },
-  {
-   "id": "explore",
-   "name": "Explore",
-   "minutes": 1,
-   "screens": [
-    {
-     "id": "s05",
-     "type": "ask",
-     "narration": [
+      "It is a chance to learn.",
       "Now we Explore.",
       "Sort your mistakes into three piles.",
       "The letter C means careless.",
@@ -380,7 +348,7 @@
      "cp": "C4",
      "questions": [
       {
-       "id": "s05-C4-1",
+       "id": "s04-C4-1",
        "prompt": "Which letter fits it?",
        "kind": "choice",
        "options": [
@@ -391,7 +359,7 @@
        "mode": "reflect"
       },
       {
-       "id": "s05-C4-2",
+       "id": "s04-C4-2",
        "prompt": "The mistake, and why it is that letter",
        "kind": "write",
        "model": "For example: I wrote 8 + 7 = 14. It is careless, because I know how to add and I rushed.",
@@ -418,22 +386,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 195.74,
+         "t": 169.68,
+         "src": "shots/s5_3.webp",
+         "n": 5
+        },
+        {
+         "t": 186.34,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 201.59,
+         "t": 192.41,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 213.46,
+         "t": 202.75,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 219.54,
+         "t": 208.14,
          "src": "shots/s6_3.webp",
          "n": 6
         }
@@ -451,7 +424,7 @@
    "minutes": 3,
    "screens": [
     {
-     "id": "s06",
+     "id": "s05",
      "type": "ask",
      "narration": [
       "There is no wrong choice here.",
@@ -465,7 +438,7 @@
      "cp": "C5",
      "questions": [
       {
-       "id": "s06-C5-1",
+       "id": "s05-C5-1",
        "prompt": "Right answer",
        "context": "34 × 26 is not 864. What is the right answer?",
        "hint": "Split 26 into 20 and 6.",
@@ -492,17 +465,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 236.63,
+         "t": 226.31,
          "src": "shots/s6_3.webp",
          "n": 6
         },
         {
-         "t": 243.19,
+         "t": 232.97,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 248.26,
+         "t": 239.11,
          "src": "shots/s7_1.webp",
          "n": 7
         }
@@ -513,7 +486,7 @@
      "title": "34 × 26 is not 864. What is the right answer?"
     },
     {
-     "id": "s07",
+     "id": "s06",
      "type": "ask",
      "narration": [
       "Rework it slowly.",
@@ -528,7 +501,7 @@
      "cp": "C6",
      "questions": [
       {
-       "id": "s07-C6-1",
+       "id": "s06-C6-1",
        "prompt": "Which calculation checks 34 × 26 = 884?",
        "hint": "Use the opposite of multiplying.",
        "kind": "choice",
@@ -556,22 +529,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 261.29,
+         "t": 251.58,
          "src": "shots/s7_1.webp",
          "n": 7
         },
         {
-         "t": 261.44,
+         "t": 251.73,
          "src": "shots/s7_2.webp",
          "n": 7
         },
         {
-         "t": 268.28,
+         "t": 257.96,
          "src": "shots/s7_3.webp",
          "n": 7
         },
         {
-         "t": 276.18,
+         "t": 265.82,
          "src": "shots/s7_4.webp",
          "n": 7
         }
@@ -582,7 +555,7 @@
      "title": "Which calculation checks 34 × 26 = 884?"
     },
     {
-     "id": "s08",
+     "id": "s07",
      "type": "ask",
      "narration": [
       "The check is 884 ÷ 26 = 34.",
@@ -596,7 +569,7 @@
      "cp": "C7",
      "questions": [
       {
-       "id": "s08-C7-1",
+       "id": "s07-C7-1",
        "prompt": "The learner",
        "context": "6,000 − 2,458 = 4,458: what went wrong?",
        "hint": "Look at the digits in the ones column, then regroup.",
@@ -610,7 +583,7 @@
        "mode": "check"
       },
       {
-       "id": "s08-C7-2",
+       "id": "s07-C7-2",
        "prompt": "The right answer",
        "context": "6,000 − 2,458 = 4,458: what went wrong?",
        "hint": "Look at the digits in the ones column, then regroup.",
@@ -640,22 +613,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 290.05,
+         "t": 277.73,
          "src": "shots/s7_4.webp",
          "n": 7
         },
         {
-         "t": 290.2,
+         "t": 277.88,
          "src": "shots/s7_5.webp",
          "n": 7
         },
         {
-         "t": 300.89,
+         "t": 288.02,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 304.08,
+         "t": 291.21,
          "src": "shots/s8_1.webp",
          "n": 8
         }
@@ -666,7 +639,7 @@
      "title": "6,000 − 2,458 = 4,458: what went wrong?"
     },
     {
-     "id": "s09",
+     "id": "s08",
      "type": "ask",
      "narration": [
       "In each column, the learner took the small digit from the big digit.",
@@ -683,7 +656,7 @@
      "cp": "C8",
      "questions": [
       {
-       "id": "s09-C8-1",
+       "id": "s08-C8-1",
        "prompt": "One half = how many tenths?",
        "hint": "Cut the whole into ten equal parts and count.",
        "kind": "text",
@@ -692,7 +665,7 @@
        "mode": "check"
       },
       {
-       "id": "s09-C8-2",
+       "id": "s08-C8-2",
        "prompt": "One fifth = how many tenths?",
        "hint": "Cut the whole into ten equal parts and count.",
        "kind": "text",
@@ -701,7 +674,7 @@
        "mode": "check"
       },
       {
-       "id": "s09-C8-3",
+       "id": "s08-C8-3",
        "prompt": "So the sum is",
        "context": "Add one half and one fifth",
        "hint": "Cut the whole into ten equal parts and count.",
@@ -738,22 +711,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 319.9,
+         "t": 307.89,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 320.05,
+         "t": 308.04,
          "src": "shots/s8_2.webp",
          "n": 8
         },
         {
-         "t": 326.28,
+         "t": 314.52,
          "src": "shots/s8_3.webp",
          "n": 8
         },
         {
-         "t": 333.75,
+         "t": 323.31,
          "src": "shots/s8_4.webp",
          "n": 8
         }
@@ -764,7 +737,7 @@
      "title": "Add one half and one fifth"
     },
     {
-     "id": "s10",
+     "id": "s09",
      "type": "ask",
      "narration": [
       "One half is five tenths, and one fifth is two tenths.",
@@ -792,7 +765,7 @@
      "cp": "C9",
      "questions": [
       {
-       "id": "s10-C9-1",
+       "id": "s09-C9-1",
        "prompt": "You forgot to carry a 1: which letter?",
        "hint": "You know the method well. What happened?",
        "kind": "choice",
@@ -820,52 +793,52 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 353.79,
+         "t": 344.09,
          "src": "shots/s8_4.webp",
          "n": 8
         },
         {
-         "t": 362.08,
+         "t": 351.5,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 368.19,
+         "t": 357.61,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 374.54,
+         "t": 363.03,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 385.44,
+         "t": 374.17,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 390.28,
+         "t": 379.01,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 392.89,
+         "t": 381.62,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 397.85,
+         "t": 386.58,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 401.53,
+         "t": 390.26,
          "src": "shots/s10_4.webp",
          "n": 10
         },
         {
-         "t": 404.8,
+         "t": 393.53,
          "src": "shots/s10_5.webp",
          "n": 10
         }
@@ -883,7 +856,7 @@
    "minutes": 4,
    "screens": [
     {
-     "id": "s11",
+     "id": "s10",
      "type": "ask",
      "narration": [
       "It is C, for careless.",
@@ -896,7 +869,7 @@
      "cp": "C10",
      "questions": [
       {
-       "id": "s11-C10-1",
+       "id": "s10-C10-1",
        "prompt": "0.7 × 0.3 = 2.1",
        "context": "Label three mistakes: C, M or K",
        "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
@@ -910,7 +883,7 @@
        "mode": "check"
       },
       {
-       "id": "s11-C10-2",
+       "id": "s10-C10-2",
        "prompt": "−5 + 9 = −14",
        "context": "Label three mistakes: C, M or K",
        "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
@@ -924,7 +897,7 @@
        "mode": "check"
       },
       {
-       "id": "s11-C10-3",
+       "id": "s10-C10-3",
        "prompt": "300 + 400 = 800",
        "context": "Label three mistakes: C, M or K",
        "hint": "Ask: is it a slip, the wrong steps, or an idea not yet understood?",
@@ -959,12 +932,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 428.86,
+         "t": 418.04,
          "src": "shots/s10_5.webp",
          "n": 10
         },
         {
-         "t": 435.26,
+         "t": 423.61,
          "src": "shots/s11_0.webp",
          "n": 11
         }
@@ -975,7 +948,7 @@
      "title": "Label three mistakes: C, M or K"
     },
     {
-     "id": "s12",
+     "id": "s11",
      "type": "ask",
      "narration": [
       "The first one is M: the decimal places are wrong.",
@@ -991,7 +964,7 @@
      "cp": "C11",
      "questions": [
       {
-       "id": "s12-C11-1",
+       "id": "s11-C11-1",
        "prompt": "6,000 − 2,458",
        "context": "Work out four answers",
        "hint": "Check each one: add back, or think about the size of the answer.",
@@ -1001,7 +974,7 @@
        "mode": "check"
       },
       {
-       "id": "s12-C11-2",
+       "id": "s11-C11-2",
        "prompt": "0.7 × 0.3",
        "context": "Work out four answers",
        "hint": "Check each one: add back, or think about the size of the answer.",
@@ -1011,7 +984,7 @@
        "mode": "check"
       },
       {
-       "id": "s12-C11-3",
+       "id": "s11-C11-3",
        "prompt": "−5 + 9",
        "context": "Work out four answers",
        "hint": "Check each one: add back, or think about the size of the answer.",
@@ -1021,7 +994,7 @@
        "mode": "check"
       },
       {
-       "id": "s12-C11-4",
+       "id": "s11-C11-4",
        "prompt": "25% of 60,000",
        "context": "Work out four answers",
        "hint": "Check each one: add back, or think about the size of the answer.",
@@ -1063,27 +1036,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 449.72,
+         "t": 438.62,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 449.87,
+         "t": 438.77,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 459.2,
+         "t": 449.48,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 466.73,
+         "t": 457.64,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 473.09,
+         "t": 463.16,
          "src": "shots/s12_0.webp",
          "n": 12
         }
@@ -1094,7 +1067,7 @@
      "title": "Work out four answers"
     },
     {
-     "id": "s13",
+     "id": "s12",
      "type": "ask",
      "narration": [
       "First, 6,000 − 2,458 = 3,542.",
@@ -1117,7 +1090,7 @@
      "cp": "C12",
      "questions": [
       {
-       "id": "s13-C12-1",
+       "id": "s12-C12-1",
        "prompt": "Cost of all the chairs, in shillings",
        "hint": "Find the cost of all the chairs first, then take away what is paid.",
        "kind": "text",
@@ -1126,7 +1099,7 @@
        "mode": "check"
       },
       {
-       "id": "s13-C12-2",
+       "id": "s12-C12-2",
        "prompt": "Money still owed, in shillings",
        "hint": "Find the cost of all the chairs first, then take away what is paid.",
        "kind": "text",
@@ -1135,7 +1108,7 @@
        "mode": "check"
       },
       {
-       "id": "s13-C12-3",
+       "id": "s12-C12-3",
        "prompt": "A check",
        "context": "35 chairs and a deposit",
        "hint": "Find the cost of all the chairs first, then take away what is paid.",
@@ -1174,32 +1147,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 485.11,
+         "t": 474.49,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 485.26,
+         "t": 474.64,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 501.83,
+         "t": 491.52,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 508.82,
+         "t": 498.51,
          "src": "shots/s12_3.webp",
          "n": 12
         },
         {
-         "t": 514.82,
+         "t": 504.51,
          "src": "shots/s12_4.webp",
          "n": 12
         },
         {
-         "t": 526.34,
+         "t": 514.12,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1210,7 +1183,7 @@
      "title": "35 chairs and a deposit"
     },
     {
-     "id": "s14",
+     "id": "s13",
      "type": "ask",
      "narration": [
       "The learner added, but we must subtract.",
@@ -1231,7 +1204,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s14-C13-1",
+       "id": "s13-C13-1",
        "prompt": "My target",
        "context": "The one thing that will help your Maths most",
        "kind": "write",
@@ -1241,7 +1214,7 @@
        "mode": "write"
       },
       {
-       "id": "s14-C13-2",
+       "id": "s13-C13-2",
        "prompt": "How I know (my evidence)",
        "context": "The one thing that will help your Maths most",
        "kind": "write",
@@ -1273,42 +1246,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 549.93,
+         "t": 538.99,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 550.08,
+         "t": 539.14,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 559.9,
+         "t": 546.7,
          "src": "shots/s13_2.webp",
          "n": 13
         },
         {
-         "t": 564.06,
+         "t": 550.86,
          "src": "shots/s13_3.webp",
          "n": 13
         },
         {
-         "t": 578.32,
+         "t": 567.3,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 585.5,
+         "t": 574.48,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 592.42,
+         "t": 581.4,
          "src": "shots/s14_2.webp",
          "n": 14
         },
         {
-         "t": 597.12,
+         "t": 586.1,
          "src": "shots/s14_3.webp",
          "n": 14
         }
@@ -1319,7 +1292,7 @@
      "title": "The one thing that will help your Maths most"
     },
     {
-     "id": "s15",
+     "id": "s14",
      "type": "ask",
      "narration": [
       "A good target names one topic or habit.",
@@ -1336,7 +1309,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s15-C14-1",
+       "id": "s14-C14-1",
        "prompt": "1. C, M and K stand for",
        "context": "Exit ticket",
        "kind": "choice",
@@ -1351,7 +1324,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-2",
+       "id": "s14-C14-2",
        "prompt": "2. Correct 168 ÷ 12 = 13",
        "context": "Exit ticket",
        "kind": "text",
@@ -1362,7 +1335,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-3",
+       "id": "s14-C14-3",
        "prompt": "3. 0.9 × 0.2 = 1.8 is which mistake?",
        "kind": "choice",
        "options": [
@@ -1376,7 +1349,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-4",
+       "id": "s14-C14-4",
        "prompt": "4. Correct 1/3 + 1/5 = 2/8",
        "context": "Exit ticket",
        "kind": "text",
@@ -1387,7 +1360,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-5",
+       "id": "s14-C14-5",
        "prompt": "5. My action plan, with my evidence",
        "kind": "write",
        "model": "For example: I will practise subtraction with regrouping for ten minutes, twice a week, because I often make that mistake.",
@@ -1429,12 +1402,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 612.69,
+         "t": 601.53,
          "src": "shots/s14_3.webp",
          "n": 14
         },
         {
-         "t": 622.43,
+         "t": 610.94,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1452,7 +1425,7 @@
    "minutes": 1,
    "screens": [
     {
-     "id": "s16",
+     "id": "s15",
      "type": "ask",
      "narration": [
       "One: careless, method and knowledge.",
@@ -1474,7 +1447,7 @@
      "cp": "C15",
      "questions": [
       {
-       "id": "s16-C15-1",
+       "id": "s15-C15-1",
        "prompt": "My answer",
        "context": "How can mistakes help you learn?",
        "kind": "write",
@@ -1499,12 +1472,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 661.3,
+         "t": 646.87,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 709.97,
+         "t": 692.59,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1515,7 +1488,7 @@
      "title": "How can mistakes help you learn?"
     },
     {
-     "id": "s17",
+     "id": "s16",
      "type": "talk",
      "narration": [
       "Mistakes show me what to learn next.",
@@ -1527,12 +1500,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 722.83,
+         "t": 705.06,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 722.98,
+         "t": 705.21,
          "src": "shots/s16_1.webp",
          "n": 16
         }

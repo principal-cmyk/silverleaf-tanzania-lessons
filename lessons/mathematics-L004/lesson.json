@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 800.53
+  "duration": 783.24
  },
  "assets": {
   "audio": "audio.m4a",
@@ -122,37 +122,37 @@
          "n": 1
         },
         {
-         "t": 20.53,
+         "t": 19.29,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 34.17,
+         "t": 33.95,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 41.48,
+         "t": 40.96,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 52.76,
+         "t": 51.75,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 57.46,
+         "t": 56.45,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 62.81,
+         "t": 61.8,
          "src": "shots/s4_3.webp",
          "n": 4
         },
         {
-         "t": 67.07,
+         "t": 66.06,
          "src": "shots/s4_4.webp",
          "n": 4
         }
@@ -249,37 +249,37 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 76.76,
+         "t": 74.98,
          "src": "shots/s4_4.webp",
          "n": 4
         },
         {
-         "t": 76.91,
+         "t": 75.13,
          "src": "shots/s4_5.webp",
          "n": 4
         },
         {
-         "t": 91.14,
+         "t": 89.03,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 93.7,
+         "t": 91.59,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 97.1,
+         "t": 94.99,
          "src": "shots/s5_2.webp",
          "n": 5
         },
         {
-         "t": 100.96,
+         "t": 98.85,
          "src": "shots/s5_3.webp",
          "n": 5
         },
         {
-         "t": 105.93,
+         "t": 103.52,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -312,27 +312,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 123.7,
+         "t": 120.74,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 123.85,
+         "t": 120.89,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 137.21,
+         "t": 134.22,
          "src": "shots/s6_2.webp",
          "n": 6
         },
         {
-         "t": 144.09,
+         "t": 140.8,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 157.37,
+         "t": 154.22,
          "src": "shots/s8_0.webp",
          "n": 8
         }
@@ -340,7 +340,7 @@
        "of": 23
       }
      ],
-     "title": "Listen and look (1 of 2)"
+     "title": "Listen and look"
     }
    ]
   },
@@ -434,7 +434,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 157.7,
+         "t": 154.55,
          "src": "shots/s8_0.webp",
          "n": 8
         }
@@ -455,7 +455,7 @@
     },
     {
      "id": "s05",
-     "type": "talk",
+     "type": "ask",
      "narration": [
       "Mathematics builds critical, analytical and logical thinking.",
       "A budget must match the funds collected.",
@@ -474,82 +474,7 @@
       "Which is better?",
       "Think for a moment.",
       "1 kilogram in small packets costs 2 × 1,600 = 3,200.",
-      "3,000 is less than 3,200, so the bag is the better buy."
-     ],
-     "blocks": [
-      {
-       "kind": "slide",
-       "steps": [
-        {
-         "t": 181.86,
-         "src": "shots/s8_0.webp",
-         "n": 8
-        },
-        {
-         "t": 192.81,
-         "src": "shots/s8_1.webp",
-         "n": 8
-        },
-        {
-         "t": 195.53,
-         "src": "shots/s8_2.webp",
-         "n": 8
-        },
-        {
-         "t": 198.43,
-         "src": "shots/s8_3.webp",
-         "n": 8
-        },
-        {
-         "t": 200.46,
-         "src": "shots/s9_0.webp",
-         "n": 9
-        },
-        {
-         "t": 207.45,
-         "src": "shots/s9_1.webp",
-         "n": 9
-        },
-        {
-         "t": 211.71,
-         "src": "shots/s9_2.webp",
-         "n": 9
-        },
-        {
-         "t": 223.36,
-         "src": "shots/s9_3.webp",
-         "n": 9
-        },
-        {
-         "t": 227.78,
-         "src": "shots/s10_0.webp",
-         "n": 10
-        },
-        {
-         "t": 246.71,
-         "src": "shots/s10_1.webp",
-         "n": 10
-        },
-        {
-         "t": 254.43,
-         "src": "shots/s10_2.webp",
-         "n": 10
-        },
-        {
-         "t": 260.12,
-         "src": "shots/s11_0.webp",
-         "n": 11
-        }
-       ],
-       "of": 23
-      }
-     ],
-     "title": "Listen and look"
-    },
-    {
-     "id": "s06",
-     "type": "ask",
-     "narration": [
+      "3,000 is less than 3,200, so the bag is the better buy.",
       "Key point three is careers.",
       "A nurse gives 5 millilitres of medicine for every 10 kilograms of body mass.",
       "How much for a 30 kilogram child?",
@@ -569,7 +494,7 @@
      "cp": "C4",
      "questions": [
       {
-       "id": "s06-C4-1",
+       "id": "s05-C4-1",
        "prompt": "You earn £9 an hour and get a 5% pay rise. What is your new pay, in pounds?",
        "hint": "Watch again from the question about 9 pounds an hour.",
        "kind": "text",
@@ -578,7 +503,7 @@
        "mode": "check"
       },
       {
-       "id": "s06-C4-2",
+       "id": "s05-C4-2",
        "prompt": "How did he find 5% of £9?",
        "hint": "Watch again from the question about 9 pounds an hour.",
        "kind": "choice",
@@ -591,7 +516,7 @@
        "mode": "check"
       },
       {
-       "id": "s06-C4-3",
+       "id": "s05-C4-3",
        "prompt": "In the UK, how many adults struggled with this question?",
        "hint": "Watch again from the question about 9 pounds an hour.",
        "kind": "choice",
@@ -604,7 +529,7 @@
        "mode": "check"
       },
       {
-       "id": "s06-C4-4",
+       "id": "s05-C4-4",
        "prompt": "What is maths anxiety?",
        "hint": "Watch again from the question about 9 pounds an hour.",
        "kind": "choice",
@@ -617,7 +542,7 @@
        "mode": "check"
       },
       {
-       "id": "s06-C4-5",
+       "id": "s05-C4-5",
        "prompt": "Name one job he did before he became a maths teacher",
        "hint": "Watch again from the question about 9 pounds an hour.",
        "kind": "text",
@@ -657,27 +582,82 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 260.45,
+         "t": 178.32,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 188.94,
+         "src": "shots/s8_1.webp",
+         "n": 8
+        },
+        {
+         "t": 191.66,
+         "src": "shots/s8_2.webp",
+         "n": 8
+        },
+        {
+         "t": 194.56,
+         "src": "shots/s8_3.webp",
+         "n": 8
+        },
+        {
+         "t": 196.29,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 203.29,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 207.54,
+         "src": "shots/s9_2.webp",
+         "n": 9
+        },
+        {
+         "t": 215.59,
+         "src": "shots/s9_3.webp",
+         "n": 9
+        },
+        {
+         "t": 219.71,
+         "src": "shots/s10_0.webp",
+         "n": 10
+        },
+        {
+         "t": 237.5,
+         "src": "shots/s10_1.webp",
+         "n": 10
+        },
+        {
+         "t": 245.22,
+         "src": "shots/s10_2.webp",
+         "n": 10
+        },
+        {
+         "t": 250.61,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 276.81,
+         "t": 267.89,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 279.86,
+         "t": 270.94,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 282.07,
+         "t": 273.15,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 284.55,
+         "t": 275.63,
          "src": "shots/s11_4.webp",
          "n": 11
         }
@@ -698,7 +678,7 @@
      "title": "Video: a man who loves Maths"
     },
     {
-     "id": "s07",
+     "id": "s06",
      "type": "ask",
      "narration": [
       "The new pay is 9 pounds 45: find 10%, then halve it.",
@@ -719,7 +699,7 @@
      "cp": "C5",
      "questions": [
       {
-       "id": "s07-C5-1",
+       "id": "s06-C5-1",
        "prompt": "Price of one soap in the 3-soap offer, in shillings",
        "hint": "Find the price of one soap in each offer.",
        "kind": "text",
@@ -728,7 +708,7 @@
        "mode": "check"
       },
       {
-       "id": "s07-C5-2",
+       "id": "s06-C5-2",
        "prompt": "The better buy is",
        "context": "3 soaps for TZS 2,400, or 1 soap for TZS 850?",
        "hint": "Find the price of one soap in each offer.",
@@ -761,42 +741,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 315.29,
+         "t": 306.94,
          "src": "shots/s11_4.webp",
          "n": 11
         },
         {
-         "t": 334.24,
+         "t": 324.7,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 338.62,
+         "t": 329.07,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 342.23,
+         "t": 332.69,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 345.43,
+         "t": 335.89,
          "src": "shots/s12_3.webp",
          "n": 12
         },
         {
-         "t": 352.28,
+         "t": 342.74,
          "src": "shots/s12_4.webp",
          "n": 12
         },
         {
-         "t": 355.14,
+         "t": 345.6,
          "src": "shots/s12_5.webp",
          "n": 12
         },
         {
-         "t": 366.19,
+         "t": 356.35,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -807,7 +787,7 @@
      "title": "3 soaps for TZS 2,400, or 1 soap for TZS 850?"
     },
     {
-     "id": "s08",
+     "id": "s07",
      "type": "ask",
      "narration": [
       "2,400 ÷ 3 = 800 shillings for each soap.",
@@ -820,7 +800,7 @@
      "cp": "C6",
      "questions": [
       {
-       "id": "s08-C6-1",
+       "id": "s07-C6-1",
        "prompt": "The dose in ml (5 ml for every 10 kg)",
        "hint": "How many lots of 10 kg are there in 40 kg?",
        "kind": "text",
@@ -846,22 +826,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 381.66,
+         "t": 371.23,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 381.81,
+         "t": 371.38,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 387.68,
+         "t": 377.25,
          "src": "shots/s13_2.webp",
          "n": 13
         },
         {
-         "t": 396.46,
+         "t": 385.71,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -872,7 +852,7 @@
      "title": "The dose for a 40 kg patient"
     },
     {
-     "id": "s09",
+     "id": "s08",
      "type": "ask",
      "narration": [
       "40 ÷ 10 = 4 lots, and 4 × 5 = 20 millilitres.",
@@ -889,7 +869,7 @@
      "cp": "C7",
      "questions": [
       {
-       "id": "s09-C7-1",
+       "id": "s08-C7-1",
        "prompt": "True or false?",
        "hint": "Compare the price of 1 kg in each pack.",
        "kind": "choice",
@@ -901,7 +881,7 @@
        "mode": "check"
       },
       {
-       "id": "s09-C7-2",
+       "id": "s08-C7-2",
        "prompt": "Price of 1 kg in the 2 kg pack, in shillings",
        "hint": "Compare the price of 1 kg in each pack.",
        "kind": "text",
@@ -930,32 +910,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 408.74,
+         "t": 397.93,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 408.89,
+         "t": 398.08,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 416.21,
+         "t": 405.4,
          "src": "shots/s14_2.webp",
          "n": 14
         },
         {
-         "t": 418.83,
+         "t": 408.02,
          "src": "shots/s14_3.webp",
          "n": 14
         },
         {
-         "t": 420.97,
+         "t": 410.16,
          "src": "shots/s14_4.webp",
          "n": 14
         },
         {
-         "t": 427.14,
+         "t": 416.4,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -966,7 +946,7 @@
      "title": "“2 kg for TZS 6,400 is cheaper than 1 kg for TZS 3,100”"
     },
     {
-     "id": "s10",
+     "id": "s09",
      "type": "ask",
      "narration": [
       "It is false.",
@@ -982,7 +962,7 @@
      "cp": "C8",
      "questions": [
       {
-       "id": "s10-C8-1",
+       "id": "s09-C8-1",
        "prompt": "Savings, in shillings",
        "context": "A family earns TZS 350,000 and spends TZS 287,500",
        "hint": "First subtract. Then: savings ÷ income × 100.",
@@ -992,7 +972,7 @@
        "mode": "check"
       },
       {
-       "id": "s10-C8-2",
+       "id": "s09-C8-2",
        "prompt": "Percentage of income saved (one decimal place)",
        "hint": "First subtract. Then: savings ÷ income × 100.",
        "kind": "text",
@@ -1023,22 +1003,22 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 447.74,
+         "t": 437.89,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 447.89,
+         "t": 438.04,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 457.76,
+         "t": 447.76,
          "src": "shots/s15_2.webp",
          "n": 15
         },
         {
-         "t": 464.89,
+         "t": 454.67,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1049,7 +1029,7 @@
      "title": "A family earns TZS 350,000 and spends TZS 287,500"
     },
     {
-     "id": "s11",
+     "id": "s10",
      "type": "ask",
      "narration": [
       "First subtract:",
@@ -1064,7 +1044,7 @@
      "cp": "C9",
      "questions": [
       {
-       "id": "s11-C9-1",
+       "id": "s10-C9-1",
        "prompt": "medicine dosage",
        "context": "Round 1: a career for each skill",
        "hint": "Think about what each worker does every day.",
@@ -1079,7 +1059,7 @@
        "mode": "check"
       },
       {
-       "id": "s11-C9-2",
+       "id": "s10-C9-2",
        "prompt": "angles",
        "context": "Round 1: a career for each skill",
        "hint": "Think about what each worker does every day.",
@@ -1094,7 +1074,7 @@
        "mode": "check"
       },
       {
-       "id": "s11-C9-3",
+       "id": "s10-C9-3",
        "prompt": "interest on savings",
        "context": "Round 1: a career for each skill",
        "hint": "Think about what each worker does every day.",
@@ -1109,7 +1089,7 @@
        "mode": "check"
       },
       {
-       "id": "s11-C9-4",
+       "id": "s10-C9-4",
        "prompt": "measuring cloth",
        "context": "Round 1: a career for each skill",
        "hint": "Think about what each worker does every day.",
@@ -1148,27 +1128,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 486.49,
+         "t": 475.79,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 486.64,
+         "t": 475.94,
          "src": "shots/s16_1.webp",
          "n": 16
         },
         {
-         "t": 496.38,
+         "t": 484.39,
          "src": "shots/s16_2.webp",
          "n": 16
         },
         {
-         "t": 503.42,
+         "t": 491.43,
          "src": "shots/s16_3.webp",
          "n": 16
         },
         {
-         "t": 511.96,
+         "t": 501.74,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1183,10 +1163,10 @@
   {
    "id": "elaborate",
    "name": "Elaborate",
-   "minutes": 5,
+   "minutes": 4,
    "screens": [
     {
-     "id": "s12",
+     "id": "s11",
      "type": "ask",
      "narration": [
       "Nurses and pharmacists work out medicine doses.",
@@ -1200,7 +1180,7 @@
      "cp": "C10",
      "questions": [
       {
-       "id": "s12-C10-1",
+       "id": "s11-C10-1",
        "prompt": "Your answer",
        "context": "Is the cheapest item always the best buy?",
        "hint": "Think of a cheap thing that breaks quickly.",
@@ -1213,7 +1193,7 @@
        "mode": "check"
       },
       {
-       "id": "s12-C10-2",
+       "id": "s11-C10-2",
        "prompt": "What should you compare?",
        "hint": "Think of a cheap thing that breaks quickly.",
        "kind": "choice",
@@ -1244,32 +1224,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 521.27,
+         "t": 511.51,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 521.42,
+         "t": 511.66,
          "src": "shots/s17_1.webp",
          "n": 17
         },
         {
-         "t": 525.71,
+         "t": 515.95,
          "src": "shots/s17_2.webp",
          "n": 17
         },
         {
-         "t": 529.64,
+         "t": 519.88,
          "src": "shots/s17_3.webp",
          "n": 17
         },
         {
-         "t": 532.89,
+         "t": 523.13,
          "src": "shots/s17_4.webp",
          "n": 17
         },
         {
-         "t": 535.85,
+         "t": 525.79,
          "src": "shots/s18_0.webp",
          "n": 18
         }
@@ -1280,7 +1260,7 @@
      "title": "Is the cheapest item always the best buy?"
     },
     {
-     "id": "s13",
+     "id": "s12",
      "type": "ask",
      "narration": [
       "No.",
@@ -1303,7 +1283,7 @@
      "cp": "C11",
      "questions": [
       {
-       "id": "s13-C11-1",
+       "id": "s12-C11-1",
        "prompt": "She earns TZS 150,000 a week. How does Mathematics help her decide whether she can save TZS 600,000?",
        "kind": "write",
        "model": "She compares income, spending and saving. 600,000 ÷ 150,000 = 4 weeks of all her earnings, but she cannot save everything.",
@@ -1312,7 +1292,7 @@
        "mode": "write"
       },
       {
-       "id": "s13-C11-2",
+       "id": "s12-C11-2",
        "prompt": "Choose an amount she could save each week. How many weeks would she need? Show your working.",
        "kind": "write",
        "model": "For example, if she saves TZS 50,000 a week: 600,000 ÷ 50,000 = 12 weeks.",
@@ -1343,52 +1323,52 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 546.49,
+         "t": 534.96,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 546.64,
+         "t": 535.11,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 553.19,
+         "t": 539.12,
          "src": "shots/s18_2.webp",
          "n": 18
         },
         {
-         "t": 555.99,
+         "t": 541.92,
          "src": "shots/s18_3.webp",
          "n": 18
         },
         {
-         "t": 561.82,
+         "t": 547.02,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 580.95,
+         "t": 567.41,
          "src": "shots/s19_1.webp",
          "n": 19
         },
         {
-         "t": 583.24,
+         "t": 569.7,
          "src": "shots/s19_2.webp",
          "n": 19
         },
         {
-         "t": 585.37,
+         "t": 571.83,
          "src": "shots/s19_3.webp",
          "n": 19
         },
         {
-         "t": 587.91,
+         "t": 574.37,
          "src": "shots/s19_4.webp",
          "n": 19
         },
         {
-         "t": 591.31,
+         "t": 577.77,
          "src": "shots/s19_5.webp",
          "n": 19
         }
@@ -1399,7 +1379,7 @@
      "title": "The big question (UAQ): Mama Zawadi"
     },
     {
-     "id": "s14",
+     "id": "s13",
      "type": "ask",
      "narration": [
       "Let's compare.",
@@ -1415,7 +1395,7 @@
      "cp": "C12",
      "questions": [
       {
-       "id": "s14-C12-1",
+       "id": "s13-C12-1",
        "prompt": "Which code do you give yourself?",
        "kind": "choice",
        "options": [
@@ -1443,27 +1423,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 599.95,
+         "t": 585.44,
          "src": "shots/s19_5.webp",
          "n": 19
         },
         {
-         "t": 600.0,
+         "t": 585.49,
          "src": "shots/s20_0.webp",
          "n": 20
         },
         {
-         "t": 601.61,
+         "t": 587.1,
          "src": "shots/s20_1.webp",
          "n": 20
         },
         {
-         "t": 620.26,
+         "t": 607.6,
          "src": "shots/s20_2.webp",
          "n": 20
         },
         {
-         "t": 624.91,
+         "t": 612.25,
          "src": "shots/s20_3.webp",
          "n": 20
         }
@@ -1474,7 +1454,7 @@
      "title": "Mark your own answer to the big question"
     },
     {
-     "id": "s15",
+     "id": "s14",
      "type": "ask",
      "narration": [
       "If something is missing, add it now.",
@@ -1485,7 +1465,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s15-C13-1",
+       "id": "s14-C13-1",
        "prompt": "1. Two ways you used Mathematics this morning",
        "hint": "Savings = income − expenses. Compare the price of 1 litre.",
        "kind": "write",
@@ -1493,7 +1473,7 @@
        "mode": "write"
       },
       {
-       "id": "s15-C13-2",
+       "id": "s14-C13-2",
        "prompt": "2. Savings, in shillings",
        "context": "Practice 1 to 3",
        "hint": "Savings = income − expenses. Compare the price of 1 litre.",
@@ -1503,7 +1483,7 @@
        "mode": "check"
       },
       {
-       "id": "s15-C13-3",
+       "id": "s14-C13-3",
        "prompt": "3. The better buy",
        "context": "Practice 1 to 3",
        "hint": "Savings = income − expenses. Compare the price of 1 litre.",
@@ -1516,7 +1496,7 @@
        "mode": "check"
       },
       {
-       "id": "s15-C13-4",
+       "id": "s14-C13-4",
        "prompt": "3. Price of 1 litre in the 2 L offer, in shillings",
        "hint": "Savings = income − expenses. Compare the price of 1 litre.",
        "kind": "text",
@@ -1555,12 +1535,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 639.08,
+         "t": 625.76,
          "src": "shots/s20_3.webp",
          "n": 20
         },
         {
-         "t": 642.62,
+         "t": 629.0,
          "src": "shots/s21_0.webp",
          "n": 21
         }
@@ -1571,7 +1551,7 @@
      "title": "Practice 1 to 3"
     },
     {
-     "id": "s16",
+     "id": "s15",
      "type": "ask",
      "narration": [
       "Question one: any two real uses, such as telling the time or counting bus fare.",
@@ -1584,7 +1564,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s16-C14-1",
+       "id": "s15-C14-1",
        "prompt": "4. Metres of cloth for 8 shirts",
        "hint": "Divide the price by what he saves each week.",
        "kind": "text",
@@ -1593,7 +1573,7 @@
        "mode": "check"
       },
       {
-       "id": "s16-C14-2",
+       "id": "s15-C14-2",
        "prompt": "5. Weeks Juma needs to save for the bicycle",
        "hint": "Divide the price by what he saves each week.",
        "kind": "text",
@@ -1602,7 +1582,7 @@
        "mode": "check"
       },
       {
-       "id": "s16-C14-3",
+       "id": "s15-C14-3",
        "prompt": "5. Weeks saved if he saves TZS 1,500 more each week",
        "hint": "Divide the price by what he saves each week.",
        "kind": "text",
@@ -1638,7 +1618,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 653.18,
+         "t": 640.08,
          "src": "shots/s21_0.webp",
          "n": 21
         }
@@ -1649,7 +1629,7 @@
      "title": "Practice 4 and 5: cloth and a bicycle"
     },
     {
-     "id": "s17",
+     "id": "s16",
      "type": "ask",
      "narration": [
       "Question four:",
@@ -1665,7 +1645,7 @@
      "cp": "C15",
      "questions": [
       {
-       "id": "s17-C15-1",
+       "id": "s16-C15-1",
        "prompt": "1. State three daily-life uses of Mathematics.",
        "kind": "write",
        "model": "For example, buying food, telling the time and measuring cloth.",
@@ -1674,7 +1654,7 @@
        "mode": "write"
       },
       {
-       "id": "s17-C15-2",
+       "id": "s16-C15-2",
        "prompt": "2. Income TZS 80,000; expenditure TZS 65,500. Savings, in shillings",
        "kind": "text",
        "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:14[\\s,.]?500)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
@@ -1684,7 +1664,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s17-C15-3",
+       "id": "s16-C15-3",
        "prompt": "3. Which is the better buy?",
        "kind": "choice",
        "options": [
@@ -1697,7 +1677,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s17-C15-4",
+       "id": "s16-C15-4",
        "prompt": "4. Name a career and one maths task it uses.",
        "kind": "write",
        "model": "For example, a nurse works out a dose; a tailor measures cloth.",
@@ -1706,7 +1686,7 @@
        "mode": "write"
       },
       {
-       "id": "s17-C15-5",
+       "id": "s16-C15-5",
        "prompt": "5. Mama Zawadi saves TZS 45,000 a week. How much will she have after 12 weeks?",
        "kind": "text",
        "a": "^\\s*(?:tzs|tshs?|shs?)?\\s*\\.?\\s*(?:540[\\s,.]?000)\\s*(?:tzs|tshs?|shs?|shillings?|/=|/-|=)?\\s*\\.?\\s*$",
@@ -1716,7 +1696,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s17-C15-6",
+       "id": "s16-C15-6",
        "prompt": "5. So will she have TZS 600,000 in 12 weeks?",
        "kind": "choice",
        "options": [
@@ -1767,12 +1747,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 683.87,
+         "t": 669.87,
          "src": "shots/s21_0.webp",
          "n": 21
         },
         {
-         "t": 711.29,
+         "t": 694.47,
          "src": "shots/s22_0.webp",
          "n": 22
         }
@@ -1783,7 +1763,7 @@
      "title": "Exit ticket"
     },
     {
-     "id": "s18",
+     "id": "s17",
      "type": "ask",
      "narration": [
       "One: any three uses, such as buying food, telling the time and measuring cloth.",
@@ -1804,7 +1784,7 @@
      "cp": "C16",
      "questions": [
       {
-       "id": "s18-C16-1",
+       "id": "s17-C16-1",
        "prompt": "My answer",
        "context": "How would your family’s day be different without Mathematics?",
        "kind": "write",
@@ -1829,12 +1809,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 721.08,
+         "t": 702.45,
          "src": "shots/s22_0.webp",
          "n": 22
         },
         {
-         "t": 763.08,
+         "t": 746.29,
          "src": "shots/s23_0.webp",
          "n": 23
         }
@@ -1845,7 +1825,7 @@
      "title": "How would your family’s day be different without Mathematics?"
     },
     {
-     "id": "s19",
+     "id": "s18",
      "type": "talk",
      "narration": [
       "Mathematics helps us check our change, plan our savings and choose the better buy.",
@@ -1856,12 +1836,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 791.75,
+         "t": 773.7,
          "src": "shots/s23_0.webp",
          "n": 23
         },
         {
-         "t": 791.9,
+         "t": 773.85,
          "src": "shots/s23_1.webp",
          "n": 23
         }

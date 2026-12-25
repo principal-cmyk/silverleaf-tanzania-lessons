@@ -483,7 +483,7 @@
    "questions": 22,
    "audio": true,
    "ready": true,
-   "screens": 18
+   "screens": 17
   },
   {
    "code": "english-L001",
@@ -1023,7 +1023,7 @@
    "questions": 34,
    "audio": true,
    "ready": true,
-   "screens": 17
+   "screens": 16
   },
   {
    "code": "mathematics-L001",
@@ -1083,7 +1083,7 @@
    "questions": 46,
    "audio": true,
    "ready": true,
-   "screens": 19
+   "screens": 18
   },
   {
    "code": "mathematics-L005",

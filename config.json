@@ -393,7 +393,7 @@
    "questions": 23,
    "audio": true,
    "ready": true,
-   "screens": 20
+   "screens": 18
   },
   {
    "code": "elimu-ya-dini-ya-kiislamu-L001",
@@ -423,7 +423,7 @@
    "questions": 38,
    "audio": true,
    "ready": true,
-   "screens": 17
+   "screens": 16
   },
   {
    "code": "elimu-ya-dini-ya-kiislamu-L003",
@@ -963,7 +963,7 @@
    "questions": 32,
    "audio": true,
    "ready": true,
-   "screens": 20
+   "screens": 19
   },
   {
    "code": "kiswahili-L005",

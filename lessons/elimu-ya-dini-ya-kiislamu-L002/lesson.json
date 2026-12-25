@@ -6,14 +6,14 @@
  "subject": "Elimu ya Dini ya Kiislamu",
  "term": 1,
  "week": 2,
- "minutes": 14,
+ "minutes": 13,
  "lang": "sw",
  "about": "Lengo la elimu katika Uislamu, umuhimu wa elimu, mgawanyo wa elimu katika faradhi ayn na faradhi kifaya, na uhusiano wa somo la Elimu ya Dini ya Kiislamu na masomo mengine.",
  "start": {
   "kicker": "Form One Elimu ya Dini ya Kiislamu",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "Lengo la elimu katika Uislamu, umuhimu wa elimu, mgawanyo wa elimu katika faradhi ayn na faradhi kifaya, na uhusiano wa somo la Elimu ya Dini ya Kiislamu na masomo mengine. About 14 minutes of teaching, plus your working time."
+   "Lengo la elimu katika Uislamu, umuhimu wa elimu, mgawanyo wa elimu katika faradhi ayn na faradhi kifaya, na uhusiano wa somo la Elimu ya Dini ya Kiislamu na masomo mengine. About 13 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Uwe na daftari la somo na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Elimu ya Dini ya Kiislamu Kidato cha Kwanza, kurasa za 4, 6 na 7, kwa sehemu mbili za kusoma kitabuni.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 844.86
+  "duration": 808.75
  },
  "assets": {
   "audio": "audio.m4a",
@@ -33,7 +33,7 @@
   {
    "id": "lesson",
    "name": "Lesson",
-   "minutes": 14,
+   "minutes": 13,
    "screens": [
     {
      "id": "s01",
@@ -88,37 +88,37 @@
          "n": 1
         },
         {
-         "t": 25.63,
+         "t": 23.59,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 32.97,
+         "t": 30.93,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 47.93,
+         "t": 45.56,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 54.3,
+         "t": 50.94,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 56.05,
+         "t": 52.69,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 57.8,
+         "t": 54.44,
          "src": "shots/s4_3.webp",
          "n": 4
         },
         {
-         "t": 59.83,
+         "t": 56.47,
          "src": "shots/s4_4.webp",
          "n": 4
         }
@@ -233,27 +233,27 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 78.04,
+         "t": 74.41,
          "src": "shots/s4_4.webp",
          "n": 4
         },
         {
-         "t": 78.19,
+         "t": 74.56,
          "src": "shots/s4_5.webp",
          "n": 4
         },
         {
-         "t": 90.37,
+         "t": 86.74,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 100.94,
+         "t": 97.01,
          "src": "shots/s5_1.webp",
          "n": 5
         },
         {
-         "t": 104.05,
+         "t": 100.12,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -445,12 +445,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 136.4,
+         "t": 130.69,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 149.23,
+         "t": 143.19,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -628,7 +628,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 188.79,
+         "t": 182.17,
          "src": "shots/s7_0.webp",
          "n": 7
         }
@@ -640,7 +640,7 @@
     },
     {
      "id": "s05",
-     "type": "talk",
+     "type": "ask",
      "narration": [
       "Tazama majibu kwenye skrini.",
       "Kufunga Ramadhani na tabia njema kwa wazazi ni faradhi 'ayn.",
@@ -650,52 +650,7 @@
       "Swali la haraka: kwa nini imani na swala ni faradhi 'ayn, lakini udaktari ni faradhi kifaya?",
       "Fikiri kidogo.",
       "Kwa sababu kila mtu anahitaji imani na swala, lakini jamii inahitaji baadhi tu ya madaktari.",
-      "Sasa tunafafanua."
-     ],
-     "blocks": [
-      {
-       "kind": "slide",
-       "steps": [
-        {
-         "t": 221.08,
-         "src": "shots/s7_0.webp",
-         "n": 7
-        },
-        {
-         "t": 221.23,
-         "src": "shots/s7_1.webp",
-         "n": 7
-        },
-        {
-         "t": 236.63,
-         "src": "shots/s8_0.webp",
-         "n": 8
-        },
-        {
-         "t": 243.65,
-         "src": "shots/s9_0.webp",
-         "n": 9
-        },
-        {
-         "t": 257.69,
-         "src": "shots/s9_1.webp",
-         "n": 9
-        },
-        {
-         "t": 267.07,
-         "src": "shots/s10_0.webp",
-         "n": 10
-        }
-       ],
-       "of": 23
-      }
-     ],
-     "title": "Listen and look"
-    },
-    {
-     "id": "s06",
-     "type": "ask",
-     "narration": [
+      "Sasa tunafafanua.",
       "Tuna maneno matano mapya.",
       "Faradhi 'ayn.",
       "Sema mara mbili.",
@@ -720,7 +675,7 @@
      "cp": "C5",
      "questions": [
       {
-       "id": "s06-C5-1",
+       "id": "s05-C5-1",
        "prompt": "Kwa mujibu wa somo letu, lengo kuu la elimu ya Kiislamu ni lipi?",
        "hint": "Kumbuka aya ya Qur'an tuliyoisoma kuhusu kuumbwa kwetu.",
        "kind": "choice",
@@ -770,37 +725,62 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 270.46,
+         "t": 214.28,
+         "src": "shots/s7_0.webp",
+         "n": 7
+        },
+        {
+         "t": 214.43,
+         "src": "shots/s7_1.webp",
+         "n": 7
+        },
+        {
+         "t": 227.16,
+         "src": "shots/s8_0.webp",
+         "n": 8
+        },
+        {
+         "t": 234.01,
+         "src": "shots/s9_0.webp",
+         "n": 9
+        },
+        {
+         "t": 248.22,
+         "src": "shots/s9_1.webp",
+         "n": 9
+        },
+        {
+         "t": 257.6,
          "src": "shots/s10_0.webp",
          "n": 10
         },
         {
-         "t": 273.3,
+         "t": 262.83,
          "src": "shots/s10_1.webp",
          "n": 10
         },
         {
-         "t": 286.43,
+         "t": 275.24,
          "src": "shots/s10_2.webp",
          "n": 10
         },
         {
-         "t": 301.04,
+         "t": 289.85,
          "src": "shots/s10_3.webp",
          "n": 10
         },
         {
-         "t": 314.55,
+         "t": 302.81,
          "src": "shots/s10_4.webp",
          "n": 10
         },
         {
-         "t": 326.48,
+         "t": 314.71,
          "src": "shots/s10_5.webp",
          "n": 10
         },
         {
-         "t": 339.01,
+         "t": 326.34,
          "src": "shots/s11_0.webp",
          "n": 11
         }
@@ -811,7 +791,7 @@
      "title": "Lengo kuu la elimu"
     },
     {
-     "id": "s07",
+     "id": "s06",
      "type": "ask",
      "narration": [
       "Lengo kuu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi, kama aya inavyosema.",
@@ -827,7 +807,7 @@
      "cp": "C6",
      "questions": [
       {
-       "id": "s07-C6-1",
+       "id": "s06-C6-1",
        "prompt": "Katika jamii isiyo na daktari hata mmoja, nini kinatokea kwa mujibu wa somo letu?",
        "hint": "Fikiria ni nani anayewajibika pale elimu ya faradhi kifaya inapokosa watu.",
        "kind": "choice",
@@ -877,32 +857,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 357.99,
+         "t": 344.32,
          "src": "shots/s11_0.webp",
          "n": 11
         },
         {
-         "t": 358.14,
+         "t": 344.47,
          "src": "shots/s11_1.webp",
          "n": 11
         },
         {
-         "t": 366.78,
+         "t": 353.11,
          "src": "shots/s11_2.webp",
          "n": 11
         },
         {
-         "t": 372.56,
+         "t": 358.89,
          "src": "shots/s11_3.webp",
          "n": 11
         },
         {
-         "t": 384.21,
+         "t": 370.51,
          "src": "shots/s12_0.webp",
          "n": 12
         },
         {
-         "t": 388.07,
+         "t": 374.07,
          "src": "shots/s12_1.webp",
          "n": 12
         }
@@ -913,7 +893,7 @@
      "title": "Wataalamu wakikosekana"
     },
     {
-     "id": "s08",
+     "id": "s07",
      "type": "ask",
      "narration": [
       "Hii ni faradhi kifaya, kama udaktari, uhandisi na ualimu.",
@@ -928,7 +908,7 @@
      "cp": "C7",
      "questions": [
       {
-       "id": "s08-C7-1",
+       "id": "s07-C7-1",
        "prompt": "Kitabu kinataja sababu ngapi za umuhimu wa somo hili?",
        "hint": "Soma tena ukurasa wa 6 hadi 7: hesabu sababu, kisha utafute sehemu ya somo la Hisabati.",
        "kind": "choice",
@@ -963,7 +943,7 @@
        ]
       },
       {
-       "id": "s08-C7-2",
+       "id": "s07-C7-2",
        "prompt": "Ujuzi wa kugawanya na sehemu unamsaidia mwanafunzi katika mahesabu ya nini?",
        "hint": "Soma tena ukurasa wa 6 hadi 7: hesabu sababu, kisha utafute sehemu ya somo la Hisabati.",
        "kind": "choice",
@@ -1016,17 +996,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 409.94,
+         "t": 395.89,
          "src": "shots/s12_1.webp",
          "n": 12
         },
         {
-         "t": 410.09,
+         "t": 396.04,
          "src": "shots/s12_2.webp",
          "n": 12
         },
         {
-         "t": 424.45,
+         "t": 410.37,
          "src": "shots/s13_0.webp",
          "n": 13
         }
@@ -1045,7 +1025,7 @@
      "title": "Kitabu cha Mwanafunzi: umuhimu wa somo"
     },
     {
-     "id": "s09",
+     "id": "s08",
      "type": "ask",
      "narration": [
       "Kitabu kinataja sababu sita.",
@@ -1063,7 +1043,7 @@
      "cp": "C8",
      "questions": [
       {
-       "id": "s09-C8-1",
+       "id": "s08-C8-1",
        "prompt": "Mtu anasema: Elimu ya dunia haina nafasi katika Uislamu. Kwa nini kauli hii si sahihi?",
        "hint": "Kumbuka makundi mawili ya elimu, kisha uamue elimu zenye manufaa kwa jamii zinaingia wapi.",
        "kind": "choice",
@@ -1113,32 +1093,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 459.4,
+         "t": 444.64,
          "src": "shots/s13_0.webp",
          "n": 13
         },
         {
-         "t": 478.24,
+         "t": 462.62,
          "src": "shots/s13_1.webp",
          "n": 13
         },
         {
-         "t": 481.26,
+         "t": 465.64,
          "src": "shots/s13_2.webp",
          "n": 13
         },
         {
-         "t": 484.9,
+         "t": 469.28,
          "src": "shots/s13_3.webp",
          "n": 13
         },
         {
-         "t": 489.64,
+         "t": 474.02,
          "src": "shots/s13_4.webp",
          "n": 13
         },
         {
-         "t": 493.21,
+         "t": 477.29,
          "src": "shots/s14_0.webp",
          "n": 14
         }
@@ -1149,7 +1129,7 @@
      "title": "Elimu ya dunia na Uislamu"
     },
     {
-     "id": "s10",
+     "id": "s09",
      "type": "ask",
      "narration": [
       "Kauli hiyo si kweli.",
@@ -1162,14 +1142,14 @@
      "cp": "C9",
      "questions": [
       {
-       "id": "s10-C9-1",
+       "id": "s09-C9-1",
        "prompt": "(a) Taja lengo la elimu kwa mtazamo wa Uislamu.",
        "kind": "write",
        "model": "Lengo la elimu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi.",
        "mode": "write"
       },
       {
-       "id": "s10-C9-2",
+       "id": "s09-C9-2",
        "prompt": "(b) Eleza tofauti kati ya faradhi 'ayn na faradhi kifaya, kwa mfano mmoja kila moja.",
        "kind": "write",
        "model": "Faradhi 'ayn ni elimu ya lazima kwa kila mtu, kwa mfano swala. Faradhi kifaya ni elimu inayotosha baadhi ya watu wakiitekeleza, kwa mfano udaktari.",
@@ -1198,17 +1178,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 512.46,
+         "t": 493.33,
          "src": "shots/s14_0.webp",
          "n": 14
         },
         {
-         "t": 512.61,
+         "t": 493.48,
          "src": "shots/s14_1.webp",
          "n": 14
         },
         {
-         "t": 524.32,
+         "t": 507.44,
          "src": "shots/s15_0.webp",
          "n": 15
         }
@@ -1219,7 +1199,7 @@
      "title": "Swali la mtindo wa NECTA"
     },
     {
-     "id": "s11",
+     "id": "s10",
      "type": "ask",
      "narration": [
       "Lengo la elimu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi.",
@@ -1234,7 +1214,7 @@
      "cp": "C10",
      "questions": [
       {
-       "id": "s11-C10-1",
+       "id": "s10-C10-1",
        "prompt": "Uhusiano wa Biolojia na Elimu ya Dini ya Kiislamu",
        "hint": "Kumbuka skrini ya masomo mengine: kila somo lina uhusiano wake na Elimu ya Dini ya Kiislamu.",
        "kind": "choice",
@@ -1272,7 +1252,7 @@
        ]
       },
       {
-       "id": "s11-C10-2",
+       "id": "s10-C10-2",
        "prompt": "Uhusiano wa Jiografia na Elimu ya Dini ya Kiislamu",
        "hint": "Kumbuka skrini ya masomo mengine: kila somo lina uhusiano wake na Elimu ya Dini ya Kiislamu.",
        "kind": "choice",
@@ -1310,7 +1290,7 @@
        ]
       },
       {
-       "id": "s11-C10-3",
+       "id": "s10-C10-3",
        "prompt": "Uhusiano wa Hisabati na Elimu ya Dini ya Kiislamu",
        "hint": "Kumbuka skrini ya masomo mengine: kila somo lina uhusiano wake na Elimu ya Dini ya Kiislamu.",
        "kind": "choice",
@@ -1348,7 +1328,7 @@
        ]
       },
       {
-       "id": "s11-C10-4",
+       "id": "s10-C10-4",
        "prompt": "Uhusiano wa Kiswahili na Elimu ya Dini ya Kiislamu",
        "hint": "Kumbuka skrini ya masomo mengine: kila somo lina uhusiano wake na Elimu ya Dini ya Kiislamu.",
        "kind": "choice",
@@ -1410,17 +1390,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 548.39,
+         "t": 529.72,
          "src": "shots/s15_0.webp",
          "n": 15
         },
         {
-         "t": 548.54,
+         "t": 529.87,
          "src": "shots/s15_1.webp",
          "n": 15
         },
         {
-         "t": 567.26,
+         "t": 546.54,
          "src": "shots/s16_0.webp",
          "n": 16
         }
@@ -1431,7 +1411,7 @@
      "title": "Uhusiano wa masomo na Elimu ya Dini"
     },
     {
-     "id": "s12",
+     "id": "s11",
      "type": "ask",
      "narration": [
       "Biolojia na kuumbwa.",
@@ -1446,7 +1426,7 @@
      "cp": "C11",
      "questions": [
       {
-       "id": "s12-C11-1",
+       "id": "s11-C11-1",
        "prompt": "Andika ushauri wa sentensi tatu kwa mwenzako anayesema: dini haihitaji kusoma.",
        "kind": "write",
        "model": "Mwenzangu, lengo la elimu ni kumjua Allaah (S.W) na kumwabudu kwa usahihi. Ibada hukubaliwa tukitekeleza kwa usahihi, na hili linahitaji elimu. Pia Allaah humwepesishia njia ya Pepo anayetafuta elimu.",
@@ -1470,12 +1450,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 589.99,
+         "t": 567.03,
          "src": "shots/s16_0.webp",
          "n": 16
         },
         {
-         "t": 602.86,
+         "t": 578.93,
          "src": "shots/s17_0.webp",
          "n": 17
         }
@@ -1486,7 +1466,7 @@
      "title": "Ushauri kwa mwenzako"
     },
     {
-     "id": "s13",
+     "id": "s12",
      "type": "ask",
      "narration": [
       "Ushauri mzuri una hoja za somo letu, kama lengo la elimu na njia ya Pepo kwa anayetafuta elimu.",
@@ -1498,7 +1478,7 @@
      "cp": "C12",
      "questions": [
       {
-       "id": "s13-C12-1",
+       "id": "s12-C12-1",
        "prompt": "Lengo la elimu kwa Muislamu ni nini?",
        "kind": "write",
        "model": "Kumjua Allaah (S.W) na kumwabudu kwa usahihi (aya ya hamsini na moja, hamsini na sita).",
@@ -1507,7 +1487,7 @@
        "mode": "write"
       },
       {
-       "id": "s13-C12-2",
+       "id": "s12-C12-2",
        "prompt": "Toa mifano miwili ya elimu ya faradhi 'ayn.",
        "kind": "write",
        "model": "Kwa mfano imani na swala (pia saumu, wudhu au tabia njema).",
@@ -1516,7 +1496,7 @@
        "mode": "write"
       },
       {
-       "id": "s13-C12-3",
+       "id": "s12-C12-3",
        "prompt": "Toa mifano miwili ya elimu ya faradhi kifaya.",
        "kind": "write",
        "model": "Kwa mfano udaktari na uhandisi (pia ualimu au kilimo).",
@@ -1552,12 +1532,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 621.42,
+         "t": 595.21,
          "src": "shots/s17_0.webp",
          "n": 17
         },
         {
-         "t": 630.2,
+         "t": 603.99,
          "src": "shots/s18_0.webp",
          "n": 18
         }
@@ -1568,7 +1548,7 @@
      "title": "Swali kuu la tathmini"
     },
     {
-     "id": "s14",
+     "id": "s13",
      "type": "ask",
      "narration": [
       "Baada ya jibu la mfano, utajikagua mwenyewe.",
@@ -1589,7 +1569,7 @@
      "cp": "C13",
      "questions": [
       {
-       "id": "s14-C13-1",
+       "id": "s13-C13-1",
        "prompt": "1. Imani na swala",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1634,7 +1614,7 @@
        ]
       },
       {
-       "id": "s14-C13-2",
+       "id": "s13-C13-2",
        "prompt": "2. Udaktari na uhandisi",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1679,7 +1659,7 @@
        ]
       },
       {
-       "id": "s14-C13-3",
+       "id": "s13-C13-3",
        "prompt": "3. Lengo la kuumbwa",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1724,7 +1704,7 @@
        ]
       },
       {
-       "id": "s14-C13-4",
+       "id": "s13-C13-4",
        "prompt": "4. Njia ya Pepo",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1769,7 +1749,7 @@
        ]
       },
       {
-       "id": "s14-C13-5",
+       "id": "s13-C13-5",
        "prompt": "5. Zaka na mirathi",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1814,7 +1794,7 @@
        ]
       },
       {
-       "id": "s14-C13-6",
+       "id": "s13-C13-6",
        "prompt": "6. Kutunza mazingira",
        "context": "Zoezi la kuoanisha",
        "hint": "Linganisha kila kipengele cha Safu A na jibu la Safu B, ukikumbuka ulichojifunza leo.",
@@ -1889,47 +1869,47 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 646.65,
+         "t": 619.26,
          "src": "shots/s18_0.webp",
          "n": 18
         },
         {
-         "t": 652.21,
+         "t": 624.82,
          "src": "shots/s18_1.webp",
          "n": 18
         },
         {
-         "t": 656.7,
+         "t": 629.31,
          "src": "shots/s18_2.webp",
          "n": 18
         },
         {
-         "t": 661.64,
+         "t": 634.25,
          "src": "shots/s18_3.webp",
          "n": 18
         },
         {
-         "t": 665.67,
+         "t": 637.98,
          "src": "shots/s19_0.webp",
          "n": 19
         },
         {
-         "t": 668.36,
+         "t": 640.67,
          "src": "shots/s19_1.webp",
          "n": 19
         },
         {
-         "t": 673.77,
+         "t": 646.08,
          "src": "shots/s19_2.webp",
          "n": 19
         },
         {
-         "t": 681.01,
+         "t": 652.47,
          "src": "shots/s19_3.webp",
          "n": 19
         },
         {
-         "t": 690.72,
+         "t": 660.59,
          "src": "shots/s20_0.webp",
          "n": 20
         }
@@ -1940,7 +1920,7 @@
      "title": "Zoezi la kuoanisha"
     },
     {
-     "id": "s15",
+     "id": "s14",
      "type": "ask",
      "narration": [
       "Imani na swala ni faradhi 'ayn.",
@@ -1957,7 +1937,7 @@
      "cp": "C14",
      "questions": [
       {
-       "id": "s15-C14-1",
+       "id": "s14-C14-1",
        "prompt": "1. Lengo kuu la elimu ya Kiislamu ni nini?",
        "kind": "choice",
        "options": [
@@ -1971,7 +1951,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-2",
+       "id": "s14-C14-2",
        "prompt": "2. Ni mfano upi wa elimu ya faradhi kwa kila Muislamu?",
        "kind": "choice",
        "options": [
@@ -1985,7 +1965,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-3",
+       "id": "s14-C14-3",
        "prompt": "3. Ni mfano upi wa elimu ya faradhi ya kutosheleza?",
        "kind": "choice",
        "options": [
@@ -1999,7 +1979,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-4",
+       "id": "s14-C14-4",
        "prompt": "4. Kweli au si kweli: Elimu ya dunia haina nafasi katika Uislamu.",
        "kind": "choice",
        "options": [
@@ -2012,7 +1992,7 @@
        "mode": "quiz"
       },
       {
-       "id": "s15-C14-5",
+       "id": "s14-C14-5",
        "prompt": "5. Jibu Swali Kuu la Tathmini: eleza lengo la elimu kwa Muislamu, na toa mifano miwili ya faradhi 'ayn na miwili ya faradhi kifaya.",
        "kind": "write",
        "model": "Lengo ni kumjua Allaah (S.W) na kumwabudu kwa usahihi (51:56). Faradhi 'ayn: imani na swala. Faradhi kifaya: udaktari na uhandisi.",
@@ -2050,42 +2030,42 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 710.99,
+         "t": 681.1,
          "src": "shots/s20_0.webp",
          "n": 20
         },
         {
-         "t": 711.14,
+         "t": 681.25,
          "src": "shots/s20_1.webp",
          "n": 20
         },
         {
-         "t": 714.68,
+         "t": 684.79,
          "src": "shots/s20_2.webp",
          "n": 20
         },
         {
-         "t": 719.85,
+         "t": 689.96,
          "src": "shots/s20_3.webp",
          "n": 20
         },
         {
-         "t": 725.81,
+         "t": 695.34,
          "src": "shots/s20_4.webp",
          "n": 20
         },
         {
-         "t": 729.58,
+         "t": 699.11,
          "src": "shots/s20_5.webp",
          "n": 20
         },
         {
-         "t": 733.04,
+         "t": 702.57,
          "src": "shots/s20_6.webp",
          "n": 20
         },
         {
-         "t": 736.87,
+         "t": 706.4,
          "src": "shots/s21_0.webp",
          "n": 21
         }
@@ -2096,7 +2076,7 @@
      "title": "Tiketi ya kutoka"
     },
     {
-     "id": "s16",
+     "id": "s15",
      "type": "ask",
      "narration": [
       "Hakiki majibu yako mwenyewe.",
@@ -2114,7 +2094,7 @@
      "cp": "C15",
      "questions": [
       {
-       "id": "s16-C15-1",
+       "id": "s15-C15-1",
        "prompt": "Kwa nini Muislamu anapaswa kusoma udaktari na pia elimu ya swala?",
        "kind": "write",
        "model": "Elimu ya swala ni faradhi 'ayn: kila Muislamu anaihitaji ili amwabudu Allaah (S.W) kwa usahihi. Udaktari ni faradhi kifaya: jamii inahitaji baadhi ya watu waliosomea udaktari, vinginevyo jamii nzima hupata dhambi.",
@@ -2138,47 +2118,47 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 752.31,
+         "t": 719.05,
          "src": "shots/s21_0.webp",
          "n": 21
         },
         {
-         "t": 752.36,
+         "t": 719.1,
          "src": "shots/s22_0.webp",
          "n": 22
         },
         {
-         "t": 756.78,
+         "t": 723.52,
          "src": "shots/s22_1.webp",
          "n": 22
         },
         {
-         "t": 763.15,
+         "t": 729.89,
          "src": "shots/s22_2.webp",
          "n": 22
         },
         {
-         "t": 769.07,
+         "t": 735.81,
          "src": "shots/s22_3.webp",
          "n": 22
         },
         {
-         "t": 777.67,
+         "t": 744.41,
          "src": "shots/s22_4.webp",
          "n": 22
         },
         {
-         "t": 784.22,
+         "t": 750.96,
          "src": "shots/s22_5.webp",
          "n": 22
         },
         {
-         "t": 791.39,
+         "t": 758.13,
          "src": "shots/s23_0.webp",
          "n": 23
         },
         {
-         "t": 802.34,
+         "t": 768.78,
          "src": "shots/s23_1.webp",
          "n": 23
         }
@@ -2189,7 +2169,7 @@
      "title": "Swali elekezi la leo"
     },
     {
-     "id": "s17",
+     "id": "s16",
      "type": "talk",
      "narration": [
       "Elimu ya swala ni faradhi 'ayn, kwa sababu kila Muislamu anaihitaji ili amwabudu Allaah (S.W) kwa usahihi.",
@@ -2202,7 +2182,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 821.56,
+         "t": 786.78,
          "src": "shots/s23_1.webp",
          "n": 23
         }

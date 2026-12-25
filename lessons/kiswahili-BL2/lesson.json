@@ -6,14 +6,14 @@
  "subject": "Kiswahili",
  "term": 1,
  "week": 1,
- "minutes": 16,
+ "minutes": 15,
  "lang": "sw",
  "about": "Upimaji wa awali ni wa nini, karatasi ina sehemu gani, na mazoea mazuri ya kusikiliza, kusoma na kuandika.",
  "start": {
   "kicker": "Form One Kiswahili",
   "intro": [
    "This lesson is read by an AI copy of a human voice.",
-   "Upimaji wa awali ni wa nini, karatasi ina sehemu gani, na mazoea mazuri ya kusikiliza, kusoma na kuandika. About 16 minutes of teaching, plus your working time."
+   "Upimaji wa awali ni wa nini, karatasi ina sehemu gani, na mazoea mazuri ya kusikiliza, kusoma na kuandika. About 15 minutes of teaching, plus your working time."
   ],
   "bullets": [
    "Uwe na daftari lako na kalamu au penseli. Upimaji wenyewe unafanyika darasani kwenye karatasi, kwa hiyo hakuna swali la upimaji linaloonyeshwa hapa.",
@@ -23,7 +23,7 @@
  },
  "voice": {
   "source": "live",
-  "duration": 956.83
+  "duration": 893.84
  },
  "assets": {
   "audio": "audio.m4a",
@@ -33,7 +33,7 @@
   {
    "id": "lesson",
    "name": "Lesson",
-   "minutes": 16,
+   "minutes": 15,
    "screens": [
     {
      "id": "s01",
@@ -114,7 +114,7 @@
          "n": 1
         },
         {
-         "t": 35.79,
+         "t": 29.95,
          "src": "shots/s2_0.webp",
          "n": 2
         }
@@ -199,17 +199,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 77.53,
+         "t": 73.43,
          "src": "shots/s2_0.webp",
          "n": 2
         },
         {
-         "t": 98.78,
+         "t": 93.83,
          "src": "shots/s3_0.webp",
          "n": 3
         },
         {
-         "t": 142.44,
+         "t": 136.68,
          "src": "shots/s4_0.webp",
          "n": 4
         }
@@ -293,32 +293,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 168.86,
+         "t": 166.48,
          "src": "shots/s4_0.webp",
          "n": 4
         },
         {
-         "t": 169.01,
+         "t": 166.63,
          "src": "shots/s4_1.webp",
          "n": 4
         },
         {
-         "t": 187.97,
+         "t": 183.41,
          "src": "shots/s4_2.webp",
          "n": 4
         },
         {
-         "t": 195.41,
+         "t": 189.58,
          "src": "shots/s4_3.webp",
          "n": 4
         },
         {
-         "t": 202.39,
+         "t": 195.89,
          "src": "shots/s4_4.webp",
          "n": 4
         },
         {
-         "t": 209.21,
+         "t": 201.46,
          "src": "shots/s4_5.webp",
          "n": 4
         }
@@ -403,12 +403,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 241.93,
+         "t": 232.46,
          "src": "shots/s4_5.webp",
          "n": 4
         },
         {
-         "t": 267.57,
+         "t": 255.33,
          "src": "shots/s5_0.webp",
          "n": 5
         }
@@ -490,12 +490,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 301.47,
+         "t": 286.7,
          "src": "shots/s5_0.webp",
          "n": 5
         },
         {
-         "t": 337.85,
+         "t": 321.41,
          "src": "shots/s6_0.webp",
          "n": 6
         }
@@ -574,12 +574,12 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 369.33,
+         "t": 350.68,
          "src": "shots/s6_0.webp",
          "n": 6
         },
         {
-         "t": 369.48,
+         "t": 350.83,
          "src": "shots/s6_1.webp",
          "n": 6
         }
@@ -655,7 +655,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 427.06,
+         "t": 404.42,
          "src": "shots/s6_1.webp",
          "n": 6
         }
@@ -731,7 +731,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 469.61,
+         "t": 444.53,
          "src": "shots/s6_1.webp",
          "n": 6
         }
@@ -818,17 +818,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 508.52,
+         "t": 479.13,
          "src": "shots/s6_1.webp",
          "n": 6
         },
         {
-         "t": 508.57,
+         "t": 479.18,
          "src": "shots/s7_0.webp",
          "n": 7
         },
         {
-         "t": 517.11,
+         "t": 488.28,
          "src": "shots/s7_1.webp",
          "n": 7
         }
@@ -905,7 +905,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 588.28,
+         "t": 550.02,
          "src": "shots/s7_1.webp",
          "n": 7
         }
@@ -1002,7 +1002,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 633.24,
+         "t": 589.58,
          "src": "shots/s7_1.webp",
          "n": 7
         }
@@ -1088,17 +1088,17 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 675.56,
+         "t": 627.92,
          "src": "shots/s7_1.webp",
          "n": 7
         },
         {
-         "t": 675.61,
+         "t": 627.97,
          "src": "shots/s8_0.webp",
          "n": 8
         },
         {
-         "t": 684.72,
+         "t": 635.57,
          "src": "shots/s8_1.webp",
          "n": 8
         }
@@ -1176,7 +1176,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 754.93,
+         "t": 705.81,
          "src": "shots/s8_1.webp",
          "n": 8
         }
@@ -1251,7 +1251,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 799.3,
+         "t": 743.96,
          "src": "shots/s8_1.webp",
          "n": 8
         }
@@ -1314,32 +1314,32 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 833.3,
+         "t": 776.99,
          "src": "shots/s8_1.webp",
          "n": 8
         },
         {
-         "t": 847.09,
+         "t": 791.93,
          "src": "shots/s9_0.webp",
          "n": 9
         },
         {
-         "t": 857.3,
+         "t": 800.8,
          "src": "shots/s9_1.webp",
          "n": 9
         },
         {
-         "t": 861.3,
+         "t": 804.8,
          "src": "shots/s9_2.webp",
          "n": 9
         },
         {
-         "t": 865.76,
+         "t": 809.26,
          "src": "shots/s9_3.webp",
          "n": 9
         },
         {
-         "t": 870.08,
+         "t": 813.58,
          "src": "shots/s9_4.webp",
          "n": 9
         }
@@ -1462,7 +1462,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 919.16,
+         "t": 859.39,
          "src": "shots/s9_4.webp",
          "n": 9
         }
@@ -1485,7 +1485,7 @@
        "kind": "slide",
        "steps": [
         {
-         "t": 945.18,
+         "t": 881.73,
          "src": "shots/s9_4.webp",
          "n": 9
         }

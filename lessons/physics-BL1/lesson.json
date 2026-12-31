@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book and a pen or pencil. Bring your Physics Student’s Book if you have it. The baseline check itself is done on paper in class, so nothing from it is shown here.",
+   "On one screen you can also try a simulation: a drawn laboratory where you look for things that are not safe. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -483,6 +484,20 @@
         }
        ],
        "of": 11
+      },
+      {
+       "kind": "sim",
+       "sim": "science-lab-safety",
+       "tab": "haz",
+       "at": 3,
+       "title": "Find the dangers in a school laboratory",
+       "intro": "This drawn laboratory has ten things that are not safe. Finding them shows you what can go wrong in a laboratory.",
+       "tasks": [
+        "Look at the picture and press anything that is not safe. If you cannot find one, press **Show me one**. A yellow ring shows where to look.",
+        "Read what the page says about each thing you press: why it is dangerous, and what to do.",
+        "Find at least five of the ten. Which ones could hurt a person badly?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Why a Physics room needs more rules"
@@ -1504,5 +1519,9 @@
   }
  ],
  "links": [],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: a drawn laboratory where you look for things that are not safe. It is extra practice. It does not replace your exercise book."
+ }
 }

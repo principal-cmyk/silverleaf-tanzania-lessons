@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>First lessons in chemistry</title>
+<meta name="claude:search" content="A virtual chemistry laboratory for the first weeks of Form One. Students find the chemicals in a kitchen, a farm and a clinic, put out four kinds of fire, choose apparatus, build a safe heating set-up and read a measuring cylinder. Also called a virtual lab for branches of chemistry, the fire triangle, fire extinguishers and laboratory apparatus.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1d2440;--soft:#56607f;--line:#d6dbea;--main:#2b3f8f;--stage:#f4e4c1;--tint:#eef1fa;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:210px;display:block}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="First lessons in chemistry simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>First lessons in chemistry</h1>
+  <div class="row" id="tabs"><button data-m="hom">Chemistry at home</button><button data-m="fir">Fire</button><button data-m="app">Choose apparatus</button><button data-m="set">Heat safely</button><button data-m="cyl">Read a cylinder</button><button data-m="prac">Practice</button></div>
+  <style>input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{white-space:pre-line}.ask label{font-weight:700}.say{min-height:5em}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}</style>
+  <section class="m" id="s-hom">
+   <p class="say" id="hS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Choose the kitchen, the farm or the clinic.</li><li>Press an object in the picture to see its chemical.</li><li>Decide which branch of chemistry studies it.</li><li>Find all six objects in each place.</li></ol></details>
+   <div class="row" data-g="pl"><b>Place</b><button data-v="k">Kitchen</button><button data-v="f">Farm</button><button data-v="c">Clinic</button></div>
+   <div class="row" id="hO"><b>Object</b></div>
+   <div class="row" id="hB"><b>Which branch of chemistry is this?</b></div>
+   <p id="hR" aria-live="polite"></p>
+   <table><thead><tr><th>Object</th><th>Chemical</th><th>Branch</th></tr></thead><tbody id="hT"></tbody></table>
+  </section>
+  <section class="m" id="s-fir">
+   <p class="say" id="fS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Choose a fire.</li><li>Choose what you will use to fight it.</li><li>See which side of the fire triangle is taken away.</li><li>Find every safe choice for each fire.</li></ol></details>
+   <div class="row" data-g="fk"><b>What is burning?</b><button data-v="wood">Wood or paper</button><button data-v="oil">Petrol on the floor</button><button data-v="pan">Cooking oil in a pan</button><button data-v="ele">Electrical socket</button></div>
+   <div class="row" id="fB"><b>What will you use?</b></div>
+   <div class="row"><button id="fN">Light the fire again</button></div>
+   <table><thead><tr><th>Fire</th><th>Used</th><th>Result</th></tr></thead><tbody id="fT"></tbody></table>
+  </section>
+  <section class="m" id="s-app">
+   <p class="say" id="aS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Read the job.</li><li>Press the piece of apparatus that does it best.</li><li>If you choose another one, read what it is really for and try again.</li></ol></details>
+   <div class="row" id="aB"><b>Apparatus</b></div>
+   <div class="row"><button id="aN">Next job</button></div>
+   <p id="aR" aria-live="polite"></p>
+  </section>
+  <section class="m" id="s-set">
+   <p class="say" id="sS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Build the set-up from the bench upwards.</li><li>Press the parts in the order you would place them.</li><li>Prepare yourself, then light the burner safely.</li></ol></details>
+   <div class="row" id="sB"><b>What is next?</b></div>
+   <div class="row"><button id="sN">Start again</button></div>
+   <p id="sR" aria-live="polite"></p>
+  </section>
+  <section class="m" id="s-cyl">
+   <p class="say" id="cS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Choose a cylinder. Look at the value of one small division.</li><li>Move your eye to the same level as the liquid.</li><li>Read the bottom of the curve and type the volume.</li></ol></details>
+   <div class="row" data-g="cz"><b>Measuring cylinder</b><button data-v="10">10 cm³</button><button data-v="50">50 cm³</button><button data-v="100">100 cm³</button></div>
+   <div class="row" data-g="ce"><b>Where is your eye?</b><button data-v="hi">Above the liquid</button><button data-v="ok">Level with the liquid</button><button data-v="lo">Below the liquid</button></div>
+   <div class="ask"><label for="cX">Volume, in cm³</label><div class="row"><input type="text" inputmode="decimal" id="cX" autocomplete="off"><button id="cC">Check</button><button id="cN">New volume</button></div><p id="cR" aria-live="polite"></p></div>
+   <table><thead><tr><th>Cylinder</th><th>Your reading</th><th>One division</th></tr></thead><tbody id="cT"></tbody></table>
+  </section>
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three">
+ <div><h3>Press the picture</h3><p>Press objects, fires and apparatus in the picture. Every action also has a button beside it.</p></div>
+ <div><h3>Wrong choices are safe here</h3><p>Try them. The page shows what would happen and explains why.</p></div>
+ <div><h3>Follow the yellow</h3><p>If you do not know what to do next, look for the yellow button or the dark line above the picture.</p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>The fire triangle</h2><div class="three">
+ <div><h3>Heat</h3><p>Water cools burning wood or paper until it is too cold to burn.</p></div>
+ <div><h3>Fuel</h3><p>Turning off the gas, or clearing dry grass, leaves nothing to burn.</p></div>
+ <div><h3>Oxygen</h3><p>A fire blanket, foam or carbon dioxide keeps air away from the fuel.</p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>In a real fire</h2><div class="two">
+ <div><ul><li>Shout a warning and get everyone out first.</li><li>Call for help. In Tanzania the fire service number is 114.</li></ul></div>
+ <div><ul><li>Fight a fire only if it is small and you have a clear way out behind you.</li><li>For an electrical fire, switch off at the main switch first if you can do it safely.</li></ul></div>
+</div></div></div>
+<div class="band" style="padding-top:0"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>Why must you never pour water on burning cooking oil?</summary><p>Water sinks into the hot oil and turns to steam at once. The steam throws burning oil out of the pan.</p></details>
+<details><summary>Which measures 25.0 cm³ more accurately, a beaker or a pipette?</summary><p>A pipette. The marks on a beaker are only a rough guide.</p></details>
+<details><summary>You look at a cylinder from above. Is your reading too high or too low?</summary><p>Too high. Your line of sight crosses the scale above the true level.</p></details>
+<details><summary>Why do we light the match before we open the gas tap?</summary><p>So that gas does not collect in the air before it is lit. A cloud of gas can explode.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>About this page</h2>
+<p>Some materials belong to more than one branch of chemistry. The page accepts the branch that fits best and gives the reason. School books list the branches in slightly different ways.</p>
+<p>Extinguisher colours and labels differ between countries, so always read the label. The size of the fires and the reading errors are drawn larger than in real life.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#1d2440';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+const rr=i=>{const v=Math.sin(i*12.9898+1)*43758.5;return v-Math.floor(v)},r2=v=>Math.round(v*100)/100,f2=v=>v.toFixed(2),sig=v=>+v.toPrecision(3),near=(a,b,t)=>Math.abs(a-b)<=t*Math.abs(b);
+const vary=(v,p)=>v*(1+(rnd()*2-1)*p),num=id=>{const s=$(id).value.trim().replace(',','.');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const col=(a,b,t)=>a.map((v,i)=>mix(v,b[i],cl(t))),css=(a,o=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${o})`;
+const rows=a=>a.map(r=>'<tr>'+r.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('');
+let hint={},tries={}; // short messages, and wrong attempts at each calculation
+// Judge a calculation against the student's own readings. The first miss gives a hint, the second the working.
+function judge(id,out,own,tol,good,help,work){const v=num(id);let s;if(isNaN(v)){tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Type your answer first. If you are stuck, press Check again to see the working.':'Here is the working:\n'+work}else if(near(v,own,tol)){s='Correct. '+good;tries[id]=0}else{tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Not yet. '+help:'Here is the working:\n'+work}$(out).textContent=s}
+// ---- Things on the bench
+function bench(y=300){const L=-ox/sc,T=-oy/sc,w=W/sc,b=H/sc+T;c.fillStyle='#f4e4c1';c.fillRect(L,T,w,y-T);
+  c.fillStyle='#e6cf9d';c.fillRect(L,y-9,w,9);const g=c.createLinearGradient(0,y,0,b);g.addColorStop(0,'#a3683a');g.addColorStop(1,'#6e3f1e');c.fillStyle=g;c.fillRect(L,y,w,b-y);
+  c.strokeStyle='rgba(60,28,8,.28)';c.lineWidth=1;for(let i=0;i<9;i++){const k=y+8+i*i*2.2+i*7;if(k<b){c.beginPath();c.moveTo(L,k);c.bezierCurveTo(L+w*.3,k+4,L+w*.6,k-4,L+w,k+2);c.stroke()}}c.fillStyle='#c78a52';c.fillRect(L,y,w,3)}
+const shade=(x,y,w)=>oval(x,y,w,w*.1+2,'rgba(40,18,4,.35)');
+const shine=(x,y,h,w=3)=>{c.fillStyle='rgba(255,255,255,.65)';box(x,y,w,h,w/2);c.fill()};
+const GL='#6f8fa3';
+function balance(x,y,m){shade(x,y+2,84);c.fillStyle='#39424f';box(x-70,y-6,16,7,2);c.fill();box(x+54,y-6,16,7,2);c.fill();c.beginPath();c.moveTo(x-66,y-46);c.lineTo(x+66,y-46);c.lineTo(x+80,y-4);c.lineTo(x-80,y-4);c.closePath();const g=c.createLinearGradient(0,y-46,0,y);g.addColorStop(0,'#fbfcfd');g.addColorStop(1,'#c3cad3');paint(g,'#77828f');
+  c.fillStyle='#b9c0c9';c.fillRect(x-12,y-58,24,13);oval(x,y-59,66,7,'#8b95a1');oval(x,y-61,66,7,'#e8ecf0');box(x-50,y-37,100,26,4);paint('#cfe3b5','#53604a');txt(f2(m)+' g',x+44,y-24,1,{bg:0,s:19,b:1,c:'#17240c'})}
+function heap(x,y,v,f,d){const w=13*Math.cbrt(v);if(w<1)return;c.beginPath();c.moveTo(x-w,y);c.bezierCurveTo(x-w*.6,y-w*.15,x-w*.35,y-w*.72,x,y-w*.72);c.bezierCurveTo(x+w*.35,y-w*.72,x+w*.6,y-w*.15,x+w,y);c.closePath();paint(f,d,1);c.save();c.clip();c.fillStyle=d;for(let i=0;i<w*2.4;i++){c.fillRect(x-w+rr(i)*w*2,y-rr(i+500)*w*.75,1.3,1.3)}c.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<w*1.6;i++)c.fillRect(x-w+rr(i+900)*w*2,y-rr(i+1400)*w*.75,1.4,1.4);c.restore()}
+function burner(x,y,on,hi,t){shade(x,y+2,36);c.beginPath();c.moveTo(x-28,y);c.lineTo(x+28,y);c.lineTo(x+16,y-10);c.lineTo(x-16,y-10);c.closePath();paint('#4c5866','#28303a');c.strokeStyle='#d3622b';c.lineWidth=6;c.beginPath();c.moveTo(x+14,y-8);c.bezierCurveTo(x+60,y-10,x+70,y+16,x+230,y+12);c.stroke();const g=c.createLinearGradient(x-6,0,x+6,0);g.addColorStop(0,'#9b7a34');g.addColorStop(.4,'#f3d98c');g.addColorStop(1,'#8b6a28');c.fillStyle=g;c.fillRect(x-6,y-52,12,44);c.fillStyle='#8a939d';c.fillRect(x-8,y-26,16,10);c.fillStyle='#1b2129';oval(x,y-21,3,hi?3.4:1.8,'#1b2129');
+  if(!on)return;const h=(hi?50:30)+Math.sin(t*17)*1.6;const F=(a,b,f)=>{c.beginPath();c.moveTo(x-a,y-52);c.bezierCurveTo(x-a*1.5,y-52-b*.5,x-a*.3,y-52-b*.8,x,y-52-b);c.bezierCurveTo(x+a*.3,y-52-b*.8,x+a*1.5,y-52-b*.5,x+a,y-52);c.closePath();c.fillStyle=f;c.fill()};F(7,h,'rgba(70,120,235,.55)');F(4,h*.5,'rgba(150,225,255,.9)')}
+function beaker(x,y,w,h,liq,f){shade(x,y+1,w*.55);c.fillStyle='rgba(255,255,255,.35)';box(x-w/2,y-h,w,h,5);c.fill();if(liq>0){c.fillStyle=f;box(x-w/2+2,y-h*liq,w-4,h*liq-2,4);c.fill();oval(x,y-h*liq,w/2-2,3,'rgba(255,255,255,.4)')}c.strokeStyle=GL;c.lineWidth=2;c.beginPath();c.moveTo(x-w/2-5,y-h-3);c.lineTo(x-w/2,y-h+3);c.lineTo(x-w/2,y-4);c.quadraticCurveTo(x-w/2,y,x-w/2+4,y);c.lineTo(x+w/2-4,y);c.quadraticCurveTo(x+w/2,y,x+w/2,y-4);c.lineTo(x+w/2,y-h);c.stroke();c.lineWidth=1;for(let i=1;i<5;i++){c.beginPath();c.moveTo(x+w/2-12,y-h*i*.19);c.lineTo(x+w/2-4,y-h*i*.19);c.stroke()}shine(x-w/2+6,y-h+8,h-20)}
+// Conical flask, base at y, height h, liquid level 0 to 1
+function conical(x,y,w,h,q,f){shade(x,y+1,w*.6);const P=()=>{c.beginPath();c.moveTo(x-w*.16,y-h);c.lineTo(x-w*.16,y-h*.68);c.lineTo(x-w*.5,y-8);c.quadraticCurveTo(x-w*.53,y,x-w*.44,y);c.lineTo(x+w*.44,y);c.quadraticCurveTo(x+w*.53,y,x+w*.5,y-8);c.lineTo(x+w*.16,y-h*.68);c.lineTo(x+w*.16,y-h)};P();c.fillStyle='rgba(255,255,255,.38)';c.fill();if(q>0){c.save();c.clip();c.fillStyle=f;c.fillRect(x-w,y-h*q,w*2,h*q);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(x-w,y-h*q,w*2,2);c.restore()}P();c.strokeStyle=GL;c.lineWidth=2;c.stroke();c.beginPath();c.moveTo(x-w*.2,y-h);c.lineTo(x+w*.2,y-h);c.lineWidth=3.4;c.stroke();c.save();c.translate(x-w*.3,y-h*.36);c.rotate(.47);shine(0,-h*.2,h*.46);c.restore()}
+function lens(x,y,r,f){c.save();c.beginPath();c.arc(x,y,r,0,7);c.fillStyle='#fff';c.fill();c.clip();f();c.restore();c.beginPath();c.arc(x,y,r,0,7);c.strokeStyle='#14233a';c.lineWidth=3.5;c.stroke()}
+function men(x,y,w,d,f,h){c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.lineTo(x+w,y+h);c.lineTo(x-w,y+h);c.closePath();c.fillStyle=f;c.fill();c.strokeStyle='rgba(20,60,110,.7)';c.lineWidth=1.6;c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.stroke()}
+function bottle(x,y,f,label,solid){shade(x,y,19);box(x-17,y-42,34,42,6);paint('rgba(255,255,255,.5)');c.fillStyle=f;box(x-15,y-(solid?24:32),30,solid?22:30,4);c.fill();box(x-17,y-42,34,42,6);paint(0,GL,1.8);box(x-9,y-52,18,10,2);paint('#2b2030');shine(x-13,y-36,28,2.4);txt(label,x,y+10,0,{s:8.6,b:1})}
+const TX=112,TY=372; // the big test tube, bottom centre
+function tubeP(x=TX,y=TY,w=25,h=172){c.beginPath();c.moveTo(x-w,y-h);c.lineTo(x-w,y-w);c.arc(x,y-w,w,Math.PI,0,true);c.lineTo(x+w,y-h)}
+// liquid colour, cloud 0-1, layer [height, colour], fizz 0-1, steam
+function testTube(t,o){const {liq=0,f='#fff',cloud=0,cf=[255,255,255],lay=0,lf=[255,255,255],fizz=0,smoke=0,metal=0}=o,y=TY-liq*128;
+  c.fillStyle='rgba(70,40,18,.35)';oval(TX,TY+3,34,5,'rgba(40,18,4,.35)');tubeP();c.fillStyle='rgba(255,255,255,.42)';c.fill();c.save();tubeP();c.clip();
+  if(liq>0){c.fillStyle=f;c.fillRect(TX-30,y,60,140);if(cloud>0){c.fillStyle=css(cf,.88*cloud);c.fillRect(TX-30,y,60,140);for(let i=0;i<46;i++)dot(TX-25+rr(i)*50,y+5+((rr(i+60)+t*.05)%1)*(TY-y),1.4+rr(i+9)*2,css(cf.map(v=>v*.9),cloud))}c.fillStyle='rgba(255,255,255,.4)';c.fillRect(TX-30,y,60,2)}
+  if(lay>0){const L=TY-lay*46;c.beginPath();c.moveTo(TX-30,TY+4);c.lineTo(TX-30,L);for(let i=0;i<=10;i++)c.lineTo(TX-30+i*6,L+(rr(i+3)-.5)*4);c.lineTo(TX+30,TY+4);c.fillStyle=css(lf);c.fill();for(let i=0;i<50;i++){c.fillStyle=css(lf.map(v=>v*(rr(i)>.5?.82:1.1)));c.fillRect(TX-25+rr(i+20)*50,L+rr(i+40)*lay*46,1.6,1.6)}}
+  if(fizz>0&&liq>0)for(let i=0;i<40*fizz;i++){const u=(rr(i)+t*(.7+rr(i+5)*.6))%1;c.strokeStyle='rgba(255,255,255,.95)';c.lineWidth=1.1;c.beginPath();c.arc(TX-22+rr(i+70)*44,mix(TY-8,y+3,u),1.4+rr(i+8)*1.8,0,7);c.stroke()}
+  c.restore();tubeP();c.strokeStyle=GL;c.lineWidth=2.2;c.stroke();c.lineWidth=4;c.beginPath();c.moveTo(TX-28,TY-172);c.lineTo(TX+28,TY-172);c.stroke();shine(TX-19,TY-160,120,4);
+  if(smoke){for(let i=0;i<12;i++){const u=(i/12+t*.3)%1;c.globalAlpha=(1-u)*.55;dot(TX+Math.sin(i*2+u*5)*(5+u*16),TY-176-u*44,4+u*8,css(smoke))}c.globalAlpha=1}}
+function rackBack(){c.fillStyle='#8a5a34';box(56,296,112,12,3);c.fill();c.fillStyle='#6e4322';c.fillRect(60,300,8,78);c.fillRect(156,300,8,78);box(50,374,124,9,3);c.fill()}
+function shelfWood(){for(const y of[92,164]){c.fillStyle='#b67a45';c.fillRect(-ox/sc,y,W/sc,6);c.fillStyle='rgba(60,28,8,.25)';c.fillRect(-ox/sc,y+6,W/sc,3)}}
+const spot=i=>[35+(i%6)*66,i<6?92:164];
+function hotBurner(t,on){if(!on)return;c.save();c.translate(TX,TY+6);const h=20+Math.sin(t*17)*2;for(const [a,b,f] of[[9,h,'rgba(70,120,235,.6)'],[4,h*.55,'rgba(160,230,255,.95)']]){c.beginPath();c.moveTo(-a,18);c.quadraticCurveTo(-a*1.3,4,0,18-b*1.2);c.quadraticCurveTo(a*1.3,4,a,18);c.fillStyle=f;c.fill()}c.restore()}
+const stand=(x,y,h,ax,ay)=>{shade(x,y,34);box(x-34,y-9,68,9,3);paint('#3c4550');c.fillStyle='#8a939d';c.fillRect(x-3,y-h,6,h-8);c.fillStyle='#3c4550';c.fillRect(Math.min(x,ax),ay-3,Math.abs(ax-x),6);box(x-7,ay-8,14,16,3);c.fill()};
+const tripod=(x,y,t,on,hi=1)=>{shade(x,y,50);c.strokeStyle='#3c4550';c.lineWidth=5;c.lineCap='round';c.beginPath();c.moveTo(x-40,y-102);c.lineTo(x-50,y-2);c.moveTo(x+40,y-102);c.lineTo(x+50,y-2);c.stroke();c.fillStyle='#3c4550';c.fillRect(x-48,y-106,96,5);burner(x,y,on,hi,t)};
+const dish=(x,y,q,f)=>{c.beginPath();c.moveTo(x-40,y-22);c.quadraticCurveTo(x-30,y,x-10,y);c.lineTo(x+10,y);c.quadraticCurveTo(x+30,y,x+40,y-22);c.closePath();paint('#f7f5ef','#a79f8f',1.6);if(q>0){c.save();c.clip();c.fillStyle=f;c.fillRect(x-42,y-20*q,84,22);c.restore()}};
+const steam=(x,y,t,k=[235,240,244],n=12)=>{for(let i=0;i<n;i++){const u=(i/n+t*.3)%1;c.globalAlpha=(1-u)*.6;dot(x+Math.sin(i*2+u*5)*(6+u*18),y-u*80,4+u*9,css(k))}c.globalAlpha=1};
+// Small helpers used by the later chemistry pages.
+const up=s=>s[0].toUpperCase()+s.slice(1),shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(rnd()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const btns=(where,pre,o,fn)=>{for(const k in o){const b=document.createElement('button');b.id=pre+k;b.textContent=o[k];b.onclick=()=>{fn(k);sync()};$(where).append(b)}};
+const press=(pre,ks,on,off)=>{for(const k of ks){const b=$(pre+k);b.setAttribute('aria-pressed',!!on(k));b.disabled=!!off?.(k)}};
+const flame=(x,y,h,k,t,w=9)=>{for(const [a,q,f] of[[w,1,css(k,.8)],[w*.5,.55,'rgba(255,246,205,.9)']]){const H=h*q+Math.sin(t*16+a+x)*2;c.beginPath();c.moveTo(x-a,y);c.bezierCurveTo(x-a*1.6,y-H*.5,x-a*.3,y-H*.8,x,y-H);c.bezierCurveTo(x+a*.3,y-H*.8,x+a*1.6,y-H*.5,x+a,y);c.closePath();c.fillStyle=f;c.fill()}};
+Object.assign(S,{pl:'k',ob:'',got:[],fk:'wood',fu:'',fp:0,fl:1,fr:[],jo:0,ja:'',js:0,st:0,cz:'50',ce:'hi',cv:31,cr:[]});
+
+// ---- 1. Chemistry at home. [name, chemical, formula, branch, reason]
+const BR={org:'Organic',ino:'Inorganic',ana:'Analytical',phy:'Physical',bio:'Biochemistry'},BD0={org:'Organic chemistry studies carbon compounds.',ino:'Inorganic chemistry studies elements and compounds that are not organic, such as salts, acids and metals.',ana:'Analytical chemistry finds out what is in a sample and how much.',phy:'Physical chemistry studies energy, heat and how fast changes happen.',bio:'Biochemistry studies the chemicals and changes in living things.'};
+const PLC={k:['kitchen',[['salt','Table salt','sodium chloride','NaCl','ino','It is a salt that comes from the sea or from rock.'],['oil','Cooking oil','fats made of long carbon chains','','org','Its molecules are built on chains of carbon atoms.'],['soap','Bar of soap','sodium salts of fatty acids','','org','Soap is made from fats and oils, which are carbon compounds.'],['soda','Baking soda','sodium hydrogencarbonate','NaHCO₃','ino','It contains carbon, but carbonates are studied with the inorganic salts.'],['gas','Gas flame','propane and butane burning','','phy','Here we study how much heat the burning gives.'],['ugali','Ugali','starch, broken down to sugar in the body','','bio','Enzymes in saliva and in the gut change the starch.']]],
+ f:['farm',[['urea','Urea fertiliser','urea','CO(NH₂)₂','org','Urea is a carbon compound. It gives plants nitrogen.'],['lime','Farm lime','calcium carbonate','CaCO₃','ino','It is a mineral. It makes acid soil less acidic.'],['test','Soil test kit','an indicator that shows soil pH','','ana','It measures something about the sample.'],['comp','Compost heap','dead plants changed by microbes','','bio','Living microbes carry out the changes.'],['spray','Insect spray','carbon compounds that kill insects','','org','Most modern insecticides are carbon compounds.'],['dry','Maize drying in the sun','water leaving as vapour','H₂O','phy','Here we study heat and how fast water evaporates.']]],
+ c:['clinic',[['para','Paracetamol','paracetamol','C₈H₉NO₂','org','Most medicines are carbon compounds.'],['iod','Iodine solution','iodine','I₂','ino','Iodine is an element. It kills germs on the skin.'],['glu','Blood sugar meter','glucose in the blood is measured','C₆H₁₂O₆','ana','It finds how much glucose is in the sample.'],['alc','Hand sanitiser','ethanol','C₂H₅OH','org','Ethanol is an alcohol, a carbon compound.'],['cold','Instant cold pack','ammonium nitrate dissolving in water','NH₄NO₃','phy','Dissolving it takes in heat, so the pack gets cold.'],['ins','Insulin','a protein made in the body','','bio','It controls sugar in living bodies.']]]};
+btns('hB','b_',BR,k=>{const o=obj();if(!o)return;if(k===o[4]){if(!S.got.includes(S.pl+o[0]))S.got.push(S.pl+o[0]);hint.h=`Correct: ${BR[k].toLowerCase()}. ${o[5]}`}else hint.h=`Not ${BR[k].toLowerCase()}. ${BD0[k]} Think about what matters most here.`});
+const obj=()=>PLC[S.pl][1].find(o=>o[0]===S.ob),has=o=>S.got.includes(S.pl+o[0]);
+for(let i=0;i<6;i++){const b=document.createElement('button');b.id='o_'+i;b.onclick=()=>{S.ob=PLC[S.pl][1][i][0];const o=obj();hint.h=has(o)?`${BR[o[4]]}. ${o[5]}`:'';sync()};$('hO').append(b)}
+ON.pl=()=>{S.ob='';hint.h=''};
+const GR=[[72,196],[200,196],[328,196],[72,344],[200,344],[328,344]];
+const bag=(x,y,f,s)=>{shade(x,y,34);c.beginPath();c.moveTo(x-28,y-78);c.quadraticCurveTo(x,y-70,x+28,y-78);c.bezierCurveTo(x+36,y-40,x+34,y-10,x+30,y);c.lineTo(x-30,y);c.bezierCurveTo(x-34,y-10,x-36,y-40,x-28,y-78);c.closePath();paint(f,'#6d665a',1.6);txt(s,x,y-38,0,{b:1,s:10})},
+ jar=(x,y,f,cap,h=70)=>{shade(x,y,24);box(x-22,y-h,44,h,8);paint('rgba(255,255,255,.55)');c.fillStyle=f;box(x-20,y-h*.8,40,h*.78,6);c.fill();box(x-22,y-h,44,h,8);paint(0,GL,1.8);box(x-15,y-h-12,30,13,3);paint(cap)};
+const OB={salt:(x,y)=>{jar(x,y,'#fbfbfb','#2b3f8f',62);txt('SALT',x,y-28,0,{b:1})},oil:(x,y)=>jar(x,y,'rgba(238,190,50,.9)','#c8202f',88),soap:(x,y)=>{shade(x,y,36);box(x-34,y-26,68,26,9);paint('#8fc7e8','#4f8db0',1.6);shine(x-26,y-22,5,40);txt('SOAP',x,y-12,0,{bg:0,b:1})},soda:(x,y)=>{shade(x,y,28);box(x-26,y-72,52,72,3);paint('#e0702c','#8a3f12',1.6);txt('SODA',x,y-44,0,{b:1})},
+ gas:(x,y,t)=>{shade(x,y,40);box(x-40,y-22,80,22,4);paint('#59616d','#2c323a');c.fillStyle='#23282f';c.fillRect(x-30,y-28,60,6);for(let i=-2;i<3;i++)flame(x+i*12,y-28,24,[70,130,240],t+i,4)},ugali:(x,y)=>{shade(x,y,42);oval(x,y-6,42,9,'#4f8db0');oval(x,y-9,38,7,'#e9f3f8');c.beginPath();c.arc(x,y-10,27,Math.PI,0);paint('#fdf8ea','#d8ccac',1.4)},
+ urea:(x,y)=>bag(x,y,'#f4f6fa','UREA'),lime:(x,y)=>bag(x,y,'#d8cfae','LIME'),test:(x,y)=>{shade(x,y,36);box(x-36,y-24,72,24,4);paint('#2b3f8f');['#d0342c','#e89a2c','#5aa845','#2d6fb0'].forEach((f,i)=>{c.fillStyle='rgba(255,255,255,.8)';box(x-31+i*16,y-64,12,48,5);c.fill();c.fillStyle=f;box(x-30+i*16,y-46,10,29,4);c.fill()})},
+ comp:(x,y,t)=>{heap(x,y,34,'#5b3d22','#8a6a34');for(let i=0;i<9;i++){c.save();c.translate(x-28+rr(i)*56,y-4-rr(i+4)*18);c.rotate(rr(i+8)*6);oval(0,0,7,2.6,i%2?'#6f9a3a':'#b98a2f');c.restore()}steam(x,y-30,t,[235,235,230],6)},spray:(x,y)=>{jar(x,y,'#7fb84e','#2a2f38',70);c.fillStyle='#2a2f38';c.fillRect(x-22,y-92,30,10);c.fillRect(x-4,y-92,8,14);txt('SPRAY',x,y-32,0,{b:1})},
+ dry:(x,y)=>{shade(x,y,52);c.fillStyle='#b98a52';box(x-52,y-10,104,10,3);c.fill();for(let i=0;i<4;i++){const a=x-36+i*24;oval(a,y-22,8,16,'#f0c23a');c.fillStyle='rgba(150,100,10,.4)';for(let k=0;k<12;k++)c.fillRect(a-6+(k%3)*4.6,y-34+(k>>2)*8,2.6,3)}dot(x+38,y-74,13,'#ffcf33');for(let i=0;i<8;i++){const a=i*.785;c.strokeStyle='#ffcf33';c.lineWidth=2.4;c.beginPath();c.moveTo(x+38+Math.cos(a)*16,y-74+Math.sin(a)*16);c.lineTo(x+38+Math.cos(a)*21,y-74+Math.sin(a)*21);c.stroke()}},
+ para:(x,y)=>{shade(x,y,34);box(x-34,y-54,68,54,4);paint('#e8ecf0','#97a3b3',1.6);for(let i=0;i<6;i++){const a=x-22+(i%3)*22,b=y-39+(i>2?25:0);dot(a,b,8.5,'#c9d2dc');dot(a,b,6.6,'#fff')}},iod:(x,y)=>{jar(x,y,'#7a3a10','#22252c',58);txt('IODINE',x,y-26,0,{b:1})},
+ glu:(x,y)=>{shade(x,y,26);box(x-24,y-74,48,74,9);paint('#33415f','#1b2440');box(x-18,y-66,36,26,3);paint('#cfe3b5');txt('5.4',x,y-53,0,{bg:0,b:1,s:13});c.fillStyle='#fff';c.fillRect(x-5,y-10,10,16);dot(x,y+2,3.4,'#c8202f')},alc:(x,y)=>{jar(x,y,'rgba(150,205,235,.8)','#2b3f8f',74);c.fillStyle='#2b3f8f';c.fillRect(x-3,y-98,6,14);c.fillRect(x-18,y-100,22,6);txt('GEL',x,y-32,0,{b:1})},
+ cold:(x,y)=>{shade(x,y,38);box(x-38,y-48,76,48,12);paint('#5aa7dc','#2d6fa3',1.6);txt('COLD',x,y-24,0,{b:1})},ins:(x,y)=>{shade(x,y,22);jar(x-14,y,'rgba(225,238,246,.9)','#e0702c',46);c.save();c.translate(x+24,y-36);c.rotate(.3);box(-6,-28,12,48,2);paint('rgba(255,255,255,.75)',GL,1.6);c.fillStyle='#8a939d';c.fillRect(-1,20,2,18);c.fillRect(-8,-34,16,5);c.fillRect(-2,-44,4,12);c.restore()}};
+SC.hom={draw(t){const L=-ox/sc,T0=-oy/sc,w=W/sc,h=H/sc;if(S.pl==='f'){const g=c.createLinearGradient(0,T0,0,240);g.addColorStop(0,'#8fcbea');g.addColorStop(1,'#e8f5ee');c.fillStyle=g;c.fillRect(L,T0,w,h);c.beginPath();c.moveTo(L,130);c.quadraticCurveTo(80,70,200,128);c.quadraticCurveTo(320,80,L+w,130);c.lineTo(L+w,260);c.lineTo(L,260);c.fillStyle='#7fae6c';c.fill();c.fillStyle='#9a6a3a';c.fillRect(L,196,w,h);c.fillStyle='#86592e';c.fillRect(L,344,w,h);c.fillStyle='#6b9a45';c.fillRect(L,192,w,7)}else{c.fillStyle=S.pl==='k'?'#f8e6c8':'#e3f0f2';c.fillRect(L,T0,w,h);c.strokeStyle=S.pl==='k'?'rgba(170,120,60,.18)':'rgba(60,120,130,.16)';c.lineWidth=1;for(let x=Math.floor(L/40)*40;x<L+w;x+=40){c.beginPath();c.moveTo(x,T0);c.lineTo(x,T0+h);c.stroke()}for(let y=0;y<400;y+=40){c.beginPath();c.moveTo(L,y);c.lineTo(L+w,y);c.stroke()}for(const y of[196,344]){c.fillStyle=S.pl==='k'?'#a3683a':'#7d98a3';c.fillRect(L,y,w,12);c.fillStyle='rgba(0,0,0,.14)';c.fillRect(L,y+12,w,5)}}
+  PLC[S.pl][1].forEach((o,i)=>{const [x,y]=GR[i];if(S.ob===o[0]){c.fillStyle='rgba(255,201,60,.4)';box(x-58,y-108,116,112,12);c.fill()}OB[o[0]](x,y,t);txt((has(o)?'✓ ':'')+o[1],x,y+26,0,{b:has(o),s:9.6})});
+  txt(up(PLC[S.pl][0]),200,46,0,{b:1,s:15})},
+ text(){const o=obj(),l=PLC[S.pl][1],n=l.filter(has).length;let a,b;if(!o){a=n===6?`All six found in the ${PLC[S.pl][0]}`:'Where is the chemistry?';b=n===6?'Try another place.':`Press an object in the ${PLC[S.pl][0]}.`}else{a=o[1];b=`Chemical: ${o[2]}${o[3]?', '+o[3]:''}. `+(has(o)?'':'Which branch studies it?')}
+  say('hS',a,b);l.forEach((o,i)=>{$('o_'+i).textContent=o[1];$('o_'+i).setAttribute('aria-pressed',S.ob===o[0])});press('b_',Object.keys(BR),k=>o&&has(o)&&o[4]===k,()=>!o);$('hR').textContent=hint.h||'';const g=l.filter(has);put('hT',rows(g.length?g.map(o=>[o[1],o[3]||up(o[2]),BR[o[4]]]):[['Nothing found yet','','']]))}};
+
+// ---- 2. Fire. ok: 1 works, 0 does not, -1 dangerous. side taken away: h heat, f fuel, o oxygen
+const FI={wood:['Wood or paper',{wat:[1,'h','Water cools the wood until it is too cold to burn.'],foa:[1,'o','Foam covers the wood and also cools it.'],co2:[0,'','The flames die, but the wood stays hot and lights again when the gas blows away.'],pow:[1,'o','The powder stops the flames. Check that no hot embers are left.'],bla:[1,'o','A blanket works on a small fire. It keeps the air out.'],san:[1,'o','Sand covers the fuel and keeps the air out.']}],
+ oil:['Petrol',{wat:[-1,'','Petrol floats on water, so the water carries the burning petrol further.'],foa:[1,'o','Foam floats on the petrol and keeps the air out.'],co2:[1,'o','Carbon dioxide pushes the air away from the petrol.'],pow:[1,'o','Dry powder stops the flames quickly.'],bla:[0,'','The petrol has spread too far for a blanket.'],san:[1,'o','Dry sand covers the petrol and soaks it up.']}],
+ pan:['Cooking oil',{wat:[-1,'','The water turns to steam at once and throws burning oil out of the pan.'],foa:[-1,'','Ordinary foam contains water, so burning oil may splash out.'],co2:[-1,'','The strong jet can blow burning oil out of the pan.'],pow:[0,'','The flames stop, but the oil is still very hot and can light again.'],bla:[1,'o','A damp cloth or fire blanket keeps the air out. Turn off the heat and leave it covered until it is cold.'],san:[0,'','Sand thrown into the pan can splash the hot oil. Use a cover.']}],
+ ele:['Electrical fire',{wat:[-1,'','Water conducts electricity. You could get an electric shock.'],foa:[-1,'','Foam contains water, so you could get an electric shock.'],co2:[1,'o','Carbon dioxide does not conduct electricity and leaves nothing behind. Switch off the power as well.'],pow:[1,'o','Dry powder does not conduct electricity. Switch off the power as well.'],bla:[0,'','Do not touch it while the power is on. Switch off first.'],san:[0,'','Sand does not cover a socket on a wall.']}]};
+const FT2={wat:'Water',foa:'Foam',co2:'Carbon dioxide',pow:'Dry powder',bla:'Fire blanket',san:'Sand'},SI={h:'heat',f:'fuel',o:'oxygen'};
+const reFire=()=>{S.fu='';S.fp=0;S.fl=1};ON.fk=reFire;$('fN').onclick=()=>{reFire();sync()};
+btns('fB','x_',FT2,k=>{S.fu=k;S.fp=0;S.fl=1;S.run=true});
+{const b=document.createElement('button');b.id='x_off';b.textContent='Take the fuel away';b.onclick=()=>{S.fu='off';S.fp=0;S.fl=1;S.run=true;sync()};$('fB').append(b)}
+const FO={wood:[1,'f','You pull the unburnt wood away from the fire. The fire soon has nothing left to burn.'],oil:[0,'','You cannot pick up burning petrol. Cover it instead.'],pan:[1,'f','You turn off the gas. That takes away the heat and the burner’s fuel. Also cover the pan, because the hot oil can keep burning.'],ele:[1,'h','You switch off the power at the main switch. The heat from the current stops. This is always the first step.']};
+const fRes=()=>S.fu==='off'?FO[S.fk]:FI[S.fk][1][S.fu];
+SC.fir={step(dt){if(S.fu&&S.fp<1){S.fp=Math.min(1,S.fp+dt/3);const [k]=fRes();S.fl=k>0?1-S.fp:k?1+S.fp*.9:S.fp<.6?1-S.fp*1.2:.28+(S.fp-.6)*1.6;if(S.fp>=1){const n=FI[S.fk][0],u=S.fu==='off'?'Fuel or power off':FT2[S.fu];S.fr=S.fr.filter(r=>r[0]!==n||r[1]!==u).concat([[n,u,k>0?'Fire is out':k?'Dangerous':'Did not work']]).slice(-8)}}},
+ draw(t){const L=-ox/sc,w=W/sc,k=S.fk,X=130,q=S.fp;bench(330);if(k==='ele'){c.fillStyle='#e9d7b0';c.fillRect(L,-oy/sc,w,330+oy/sc);c.fillStyle='#d3bd8e';c.fillRect(L,318,w,12)}
+  let y=350;if(k==='wood'){for(let i=0;i<7;i++){c.save();c.translate(X-36+i*12,346-(i%3)*9);c.rotate((i%2?1:-1)*.35);box(-34,-6,68,12,5);paint(i%2?'#8a5a30':'#6e4524','#4a2c14',1.2);c.restore()}y=334}
+  else if(k==='oil'){oval(X,352,S.fu==='wat'&&q>.2?82+q*34:78,11,'rgba(60,50,70,.75)');y=350}else if(k==='pan'){c.fillStyle='#3a4048';c.fillRect(X+44,300,84,9);c.beginPath();c.moveTo(X-50,292);c.lineTo(X+50,292);c.lineTo(X+40,330);c.lineTo(X-40,330);c.closePath();paint('#4c545e','#23282e',1.8);oval(X,293,48,6,'#e2b13a');box(X-46,331,92,12,3);paint('#2c323a');if(!(S.fu==='off'&&q>.2))for(let i=-2;i<3;i++)flame(X+i*16,331,6,[70,130,240],t,3);y=292}
+  else{box(X-40,210,80,80,8);paint('#f8f6ee','#9c957f',2);dot(X,236,5,'#333');dot(X-15,262,5,'#333');dot(X+15,262,5,'#333');c.strokeStyle='#2a2a2e';c.lineWidth=6;c.beginPath();c.moveTo(X+14,262);c.bezierCurveTo(X+50,290,X+60,330,X+130,346);c.stroke();y=246}
+  // blanket or sand over the fuel
+  const f=S.fl,wd=k==='ele'?.7:k==='oil'?1.4:1;if(f>.03)for(let i=0;i<7;i++){const a=(i-3)*13*wd*(f>1?f:1);flame(X+a,y,(k==='ele'?52:88)*f*(1-Math.abs(i-3)*.17)+rr(i)*10,[255,120+i*8,30],t*.8+i*1.7,13*Math.min(1,.4+f*.6))}
+  if(f>.2&&k!=='ele'||k==='ele'&&f>.2)steam(X,y-90*f,t,[90,86,84],10);
+  const u=S.fu,live=u&&q<1;if(u==='bla'&&q>.1){c.beginPath();const h=mix(150,0,ss(.1,.5,q));c.moveTo(X-70,y+14-h);c.quadraticCurveTo(X-40,y-24-h,X,y-20-h);c.quadraticCurveTo(X+40,y-24-h,X+70,y+14-h);c.lineTo(X+62,y+24-h);c.quadraticCurveTo(X,y+6-h,X-62,y+24-h);c.closePath();paint('#c8402f','#7d2016',1.6)}
+  if(u==='san'&&q>.1&&k!=='ele')heap(X,y+10,24*q,'#dcbc7c','#a98648');
+  if(u==='foa'&&q>.15)for(let i=0;i<60*q;i++)dot(X+(rr(i)-.5)*130*wd,y+6-rr(i+7)*22,5+rr(i+3)*5,'rgba(255,255,255,.95)');
+  if(u&&u!=='bla'&&u!=='off'){const C={wat:'#c8202f',foa:'#c8202f',co2:'#c8202f',pow:'#c8202f'}[u],lab={wat:'WATER',foa:'FOAM',co2:'CO₂',pow:'POWDER'}[u],band={wat:'#fff',foa:'#f0dfae',co2:'#1c1c20',pow:'#2d62c8'}[u];if(C){shade(330,352,30);box(306,236,48,116,14);paint(C,'#7d1420',2);c.fillStyle=band;c.fillRect(306,262,48,16);txt(lab,330,306,0,{b:1,s:10});c.fillStyle='#22252c';c.fillRect(320,220,20,18);c.strokeStyle='#22252c';c.lineWidth=6;c.beginPath();c.moveTo(322,226);c.quadraticCurveTo(280,226,274,250);c.stroke()}
+   if(live&&C){const K={wat:[70,150,215],foa:[255,255,255],co2:[225,235,242],pow:[240,240,225]}[u];for(let i=0;i<50;i++){const v=(rr(i)+t*1.6)%1;c.globalAlpha=.85*(1-v*.5);dot(mix(272,X+(rr(i+5)-.5)*80,v),mix(252,y-20,v)+(rr(i+9)-.5)*34*v+Math.sin(v*3)*-16,u==='wat'?2.4:3+v*7,css(K))}c.globalAlpha=1}}
+  if(u==='wat'&&k==='ele'&&live){c.strokeStyle='#ffe23a';c.lineWidth=3;for(let j=0;j<3;j++){c.beginPath();for(let i=0;i<7;i++)c.lineTo(mix(X+20,270,i/6),mix(240,250,i/6)+(rr(i+j*9+Math.floor(t*22))-.5)*30);c.stroke()}}
+  if(u&&q>.2&&fRes()[0]<0)for(let i=0;i<14;i++){const v=(rr(i)+t*.9)%1,a=(rr(i+4)-.5)*190;if(k!=='ele')flame(X+a*v,y-Math.sin(v*3.1)*90,12,[255,140,40],t+i,4)}
+  // triangle
+  const tx=320,ty=66,out=u&&q>.5?fRes()[1]:'',P=[[tx,ty],[tx-62,ty+104],[tx+62,ty+104]],E=[['o',0,1,'Oxygen',tx-66,ty+42],['h',0,2,'Heat',tx+48,ty+42],['f',1,2,'Fuel',tx,ty+122]];if(!out){c.beginPath();P.forEach(p=>c.lineTo(...p));c.closePath();c.fillStyle='rgba(255,140,40,.35)';c.fill();flame(tx,ty+92,44,[255,130,30],t,11)}for(const [s,a,b,n,x,y2] of E){c.strokeStyle=s===out?'rgba(120,120,130,.45)':{o:'#2d6fb0',h:'#d0342c',f:'#7a5a2c'}[s];c.lineWidth=s===out?4:9;c.setLineDash(s===out?[5,7]:[]);c.lineCap='round';c.beginPath();c.moveTo(...P[a]);c.lineTo(...P[b]);c.stroke();c.setLineDash([]);txt(s===out?n+' gone':n,x,y2,0,{b:1})}
+  txt(FI[k][0],130,48,0,{b:1,s:14})},
+ text(){const u=S.fu;let a,b;if(!u){a='How will you put this fire out?';b='A fire needs heat, fuel and oxygen. Take one away and it goes out.'}else if(S.fp<1){a='Watch the fire';b='Which side of the triangle goes away?'}else{const [k,s,m]=fRes();a=k>0?'The fire is out'+(s?`: ${SI[s]} taken away`:''):k?'Danger! Never do this':'The fire is not out';b=m}
+  const ok=Object.values(FI[S.fk][1]).filter(v=>v[0]>0).length+(FO[S.fk][0]>0),g=S.fr.filter(r=>r[0]===FI[S.fk][0]&&r[2]==='Fire is out').length;if(S.fp>=1&&u)b+=` Safe choices found: ${g} of ${ok}.`;
+  say('fS',a,b);press('x_',[...Object.keys(FT2),'off'],k=>u===k,()=>u&&S.fp<1);put('fT',rows(S.fr.length?S.fr:[['Nothing tried yet','','']]))}};
+
+// ---- 3. Choosing apparatus
+const AP={cyl:['Measuring cylinder','measures a volume of liquid, such as 40 cm³'],pip:['Pipette','measures one fixed volume very accurately, such as 25.0 cm³'],bur:['Burette','lets out a liquid drop by drop and measures the volume used'],bea:['Beaker','holds and mixes liquids'],con:['Conical flask','holds a liquid while you swirl it, without spilling'],tub:['Test tube','holds or heats a small amount'],fun:['Filter funnel','holds filter paper to separate a solid from a liquid'],dis:['Evaporating dish','holds a solution while its water is boiled away'],ton:['Tongs','hold hot objects'],spa:['Spatula','picks up small amounts of powder'],mor:['Mortar and pestle','grind a solid into powder'],the:['Thermometer','measures temperature']};
+const JOB=[['Add acid drop by drop, and measure how much you used','bur'],['Crush lumps of salt into powder','mor'],['Pick up a hot crucible','ton'],['Measure exactly 25.0 cm³ of a solution','pip'],['Separate sand from water with filter paper','fun'],['Measure about 40 cm³ of water','cyl'],['Take a little copper sulphate powder from its bottle','spa'],['Heat a small amount of a salt','tub'],['Boil away the water from salt solution','dis'],['Find how hot the water is','the'],['Swirl an acid and an alkali without spilling','con'],['Mix 100 cm³ of water with some sugar','bea']];
+btns('aB','a_',Object.fromEntries(shuffle(Object.keys(AP)).map(k=>[k,AP[k][0]])),k=>{const j=JOB[S.jo];if(S.ja===j[1])return;if(k===j[1]){S.ja=k;S.js++;hint.a=`Correct. The ${AP[k][0].toLowerCase()} ${AP[k][1]}.`}else hint.a=`The ${AP[k][0].toLowerCase()} ${AP[k][1]}. ${k==='bea'&&['cyl','pip'].includes(j[1])?'Its marks are only a rough guide. ':''}Try another one.`});
+$('aN').onclick=()=>{S.jo=(S.jo+1)%JOB.length;if(!S.jo)S.js=0;S.ja='';hint.a='';sync()};
+const AO=Object.keys(AP),AG=i=>[52+(i%4)*98,152+Math.floor(i/4)*104];
+const AD={cyl:(x,y)=>{box(x-9,y-70,18,66,2);paint('rgba(150,200,228,.35)',GL,1.8);c.fillStyle='rgba(90,170,215,.6)';c.fillRect(x-8,y-40,16,35);c.fillStyle=GL;c.fillRect(x-17,y-4,34,4);for(let i=0;i<8;i++)c.fillRect(x+1,y-12-i*7,7,1)},pip:(x,y)=>{c.fillStyle='#e6f0f4';oval(x,y-38,7,16,'rgba(150,200,228,.7)');c.strokeStyle=GL;c.lineWidth=1.6;c.stroke();c.lineWidth=3;c.beginPath();c.moveTo(x,y-54);c.lineTo(x,y-78);c.moveTo(x,y-22);c.lineTo(x,y);c.stroke()},bur:(x,y)=>{box(x-6,y-78,12,58,1);paint('rgba(150,200,228,.6)',GL,1.6);for(let i=0;i<8;i++){c.fillStyle=GL;c.fillRect(x-5,y-72+i*6,6,1)}c.fillStyle='#2b3f8f';c.fillRect(x-11,y-19,22,5);c.strokeStyle=GL;c.lineWidth=2.4;c.beginPath();c.moveTo(x,y-14);c.lineTo(x,y);c.stroke()},bea:(x,y)=>beaker(x,y,44,50,.5,'rgba(90,170,215,.55)'),con:(x,y)=>conical(x,y,50,62,.35,'rgba(90,170,215,.55)'),tub:(x,y)=>{tubeP(x,y,8,66);paint('rgba(150,200,228,.35)',GL,1.8);c.fillStyle='rgba(90,170,215,.6)';box(x-7,y-28,14,27,7);c.fill()},
+ fun:(x,y)=>{c.beginPath();c.moveTo(x-26,y-62);c.lineTo(x+26,y-62);c.lineTo(x+3,y-32);c.lineTo(x+3,y);c.lineTo(x-3,y);c.lineTo(x-3,y-32);c.closePath();paint('rgba(255,255,255,.7)',GL,1.8)},dis:(x,y)=>dish(x,y,.3,'rgba(90,170,215,.6)'),ton:(x,y)=>{c.strokeStyle='#6b7480';c.lineWidth=4;c.lineCap='round';c.beginPath();c.moveTo(x-18,y-68);c.quadraticCurveTo(x+16,y-34,x-2,y);c.moveTo(x+18,y-68);c.quadraticCurveTo(x-16,y-34,x+2,y);c.stroke();dot(x,y-37,4,'#3c4550')},spa:(x,y)=>{c.save();c.translate(x,y-34);c.rotate(.5);c.fillStyle='#8a939d';c.fillRect(-2,-26,4,40);oval(0,20,6,14,'#a9b2bc');c.fillStyle='#6b4a2a';box(-4,-40,8,22,3);c.fill();c.restore()},
+ mor:(x,y)=>{c.save();c.translate(x+8,y-40);c.rotate(.5);box(-5,-26,10,48,5);paint('#efe9dc','#9a917d',1.4);c.restore();c.beginPath();c.moveTo(x-30,y-32);c.lineTo(x+30,y-32);c.quadraticCurveTo(x+26,y,x,y);c.quadraticCurveTo(x-26,y,x-30,y-32);c.closePath();paint('#f7f3e8','#9a917d',1.8)},the:(x,y)=>{box(x-4,y-76,8,66,4);paint('#fff',GL,1.4);dot(x,y-8,7,'#c8202f');c.fillStyle='#c8202f';c.fillRect(x-1.6,y-42,3.2,32)}};
+SC.app={draw(t){bench(360);for(const y of[152,256,360]){c.fillStyle='#b67a45';c.fillRect(-ox/sc,y,W/sc,6);c.fillStyle='rgba(60,28,8,.25)';c.fillRect(-ox/sc,y+6,W/sc,3)}AO.forEach((k,i)=>{const [x,y]=AG(i);if(S.ja===k){c.fillStyle='rgba(120,200,110,.45)';box(x-44,y-84,88,84,10);c.fill()}AD[k](x,y);if(S.lab)txt(AP[k][0].replace('Measuring c','C').replace('Evaporating d','D').replace(' and pestle',''),x,y+16,0,{s:8.4})});txt(`Job ${S.jo+1} of ${JOB.length}`,200,46,0,{b:1,s:13})},
+ text(){const j=JOB[S.jo];say('aS',j[0],S.ja?'Now go to the next job.':'Which piece of apparatus is best for this job?');$('aR').textContent=hint.a||'';press('a_',AO,k=>S.ja===k);$('aN').disabled=!S.ja;if(S.ja&&S.jo===JOB.length-1)say('aS','All the jobs are done',`You matched all ${JOB.length} jobs.`)}};
+
+// ---- 4. A safe heating set-up, in order
+const ST=[['gog','Put on goggles and tie back long hair','Protect your eyes before you touch anything.'],['mat','Heatproof mat','It protects the bench.'],['bur','Bunsen burner, air hole closed','It stands on the mat. A closed air hole gives a yellow flame that is easy to see.'],['tri','Tripod','It stands over the burner.'],['gau','Wire gauze','It spreads the heat and holds the beaker.'],['bea','Beaker of water','It stands on the gauze, so the heat is even.'],['mch','Light the match, then open the gas tap','Match first, then gas. Gas must not collect before it is lit.'],['air','Open the air hole to heat','Now the flame is blue, hot and clean.']];
+const SW={gog:'',mat:'You need to be ready first. Put on your goggles.',bur:'The burner must stand on something that does not burn.',tri:'The burner goes in place before the tripod stands over it.',gau:'The gauze needs something to rest on.',bea:'A beaker needs a flat, safe support. Without gauze it can crack or fall.',mch:'Do not light it yet. Finish the set-up first.',air:'Light the burner first, with the air hole closed.'};
+btns('sB','s_',Object.fromEntries(shuffle(ST).map(s=>[s[0],s[1]])),k=>{const n=ST[S.st];if(!n)return;if(k===n[0]){S.st++;hint.s=n[2]}else hint.s='Not yet. '+SW[k]});$('sN').onclick=()=>{S.st=0;hint.s='';sync()};
+SC.set={draw(t){bench();const n=S.st,X=200;if(n>1){box(X-92,344,184,10,3);paint('#cfc7b4','#8d8573',1.6)}if(n>3){c.strokeStyle='#3c4550';c.lineWidth=5;c.lineCap='round';c.beginPath();c.moveTo(X-44,238);c.lineTo(X-56,342);c.moveTo(X+44,238);c.lineTo(X+56,342);c.stroke();c.fillStyle='#3c4550';c.fillRect(X-52,234,104,5)}if(n>2){burner(X,344,n>7,1,t);if(n===7)flame(X,292,46,[255,180,40],t,10)}if(n>4){c.fillStyle='#9aa3ad';c.fillRect(X-46,229,92,4);c.fillStyle='#e9e4d8';c.fillRect(X-20,228,40,5)}if(n>5){beaker(X,229,84,88,.6,'rgba(150,200,228,.65)');if(n>7){for(let i=0;i<22;i++)dot(X-34+rr(i)*68,226-((rr(i+4)+t*.7)%1)*46,2,'rgba(255,255,255,.9)');steam(X,140,t)}}
+  if(n>0){c.save();c.translate(340,150);oval(0,0,36,42,'#8d5a3a');c.strokeStyle='#1d1512';c.lineWidth=13;c.beginPath();c.arc(0,-8,37,3.5,5.95);c.stroke();for(const s of[-1,1]){box(s*17-14,-12,28,21,7);paint('rgba(190,225,240,.8)','#2b3f8f',3)}c.strokeStyle='#5a2f1c';c.lineWidth=2;c.beginPath();c.arc(0,16,10,.4,2.7);c.stroke();c.restore()}
+  if(S.lab){if(n>1)lead('Heatproof mat',74,376,X-80,349);if(n>3)lead('Tripod',306,300,X+51,290);if(n>4)lead('Wire gauze',306,252,X+40,231);if(n>5)lead('Beaker',84,170,X-38,190);if(n>2)lead('Bunsen burner',88,320,X-8,316)}txt(n>7?'Heating safely':`Step ${n+1} of ${ST.length}`,200,48,0,{b:1,s:15})},
+ text(){const n=S.st;say('sS',n>7?'The set-up is safe':'Build a safe heating set-up',n>7?'The water is heating over a clean blue flame. When you leave the bench, turn back to the yellow flame or turn off the gas.':n?'What comes next?':'What should you do first?');$('sR').textContent=hint.s||'';press('s_',ST.map(s=>s[0]),k=>ST.findIndex(s=>s[0]===k)<n,k=>ST.findIndex(s=>s[0]===k)<n)}};
+
+// ---- 5. Reading a measuring cylinder: [step, numbered every, half-range in view]
+const CZ={10:[.2,1,1.3],50:[1,10,8],100:[1,10,9]},cNew=()=>{const z=+S.cz,[s]=CZ[z];S.cv=r2(Math.round((z*.25+rnd()*z*.6)/s)*s);S.ce='hi';hint.c='';$('cX').value='';$('cR').textContent='';tries.cX=0};ON.cz=cNew;$('cN').onclick=()=>{cNew();sync()};
+$('cC').onclick=()=>{const z=+S.cz,[s]=CZ[z],v=num('cX');if(S.ce!=='ok'&&!isNaN(v)){$('cR').textContent='Move your eye level with the liquid first. From above or below, the reading is wrong.';return}if(Math.abs(v-S.cv)<s*.26){$('cR').textContent='Correct. You read the bottom of the curve.';tries.cX=0;S.cr=[[z+' cm³',S.cv.toFixed(s<1?1:0)+' cm³',s+' cm³'],...S.cr].slice(0,5)}else judge('cX','cR',S.cv,.0001,'',`One small division is ${s} cm³. Read the bottom of the curve, not the edges.`,`One small division = ${s} cm³.\nThe bottom of the curve is at ${S.cv.toFixed(s<1?1:0)} cm³.`)};
+SC.cyl={draw(t){bench();const z=+S.cz,[s,big,R]=CZ[z],X=92,h=190,q=S.cv/z;shade(X,352,34);box(X-24,152,48,196,4);c.fillStyle='rgba(255,255,255,.5)';c.fill();c.fillStyle='rgba(60,140,215,.55)';c.fillRect(X-23,346-h*q*.95,46,h*q*.95);box(X-24,152,48,196,4);paint(0,GL,2);for(let i=1;i<=10;i++){c.fillStyle=GL;c.fillRect(X+8,346-h*.095*i,15,1.4);if(i%5===0)txt(''+z*i/10,X-6,346-h*.095*i,0,{bg:0,b:1})}box(X-38,346,76,7,2);paint('#7f9dac');shine(X-19,162,170);
+  const d={hi:-1,ok:0,lo:1}[S.ce],Y=205,CX=278,sh=d*.9*(z===10?.35:1.6); // parallax moves the scale against the liquid
+  lens(CX,Y,104,()=>{const k=104/R/1.05;c.fillStyle='rgba(238,244,248,1)';c.fillRect(CX-110,90,220,240);men(CX-20,Y+7,84,8,'rgba(60,140,215,.5)',130);c.strokeStyle='#1d2440';for(let i=Math.floor((S.cv-R*1.2)/s);i<=(S.cv+R*1.2)/s;i++){const v=r2(i*s);if(v<0||v>z)continue;const y=Y+7.8-(v-S.cv+sh)*k,m=Math.abs(v/big-Math.round(v/big))<1e-6,mid=Math.abs(v/(big/2)-Math.round(v/(big/2)))<1e-6;c.lineWidth=m?2.4:1.3;c.beginPath();c.moveTo(CX+64,y);c.lineTo(CX+64-(m?56:mid?40:26),y);c.stroke();if(m&&Math.abs(y-Y)<62)txt(''+v,CX+82,y,0,{bg:0,b:1,s:14})}});
+  // eye and line of sight
+  c.strokeStyle='#a32108';c.lineWidth=2;c.setLineDash([6,5]);const ly=346-h*q*.95,ey=ly+d*66;c.beginPath();c.moveTo(X+20,ly);c.lineTo(X+62,ly+d*34);c.stroke();c.setLineDash([]);const E=[X+70,ly+d*42];oval(E[0],E[1],15,9,'#fff');c.strokeStyle='#1d2440';c.lineWidth=2;c.stroke();dot(E[0]-4,E[1],5,'#5b3a1e');dot(E[0]-4,E[1],2.4,'#000');
+  txt(`${z} cm³ cylinder`,200,48,0,{b:1,s:15});if(S.lab)txt('Close view',CX,324)},
+ text(){const [s]=CZ[S.cz];say('cS',S.ce==='ok'?'Read the bottom of the curve':'Put your eye in the right place',S.ce==='ok'?'The curved surface is called the meniscus. First work out what one small division is worth.':S.ce==='hi'?'You are looking down. The reading looks too high.':'You are looking up. The reading looks too low.');put('cT',rows(S.cr.length?S.cr:[['No readings yet','','']]))}};
+
+// ---- Hands
+const NEXT={hom(){const l=PLC[S.pl][1],o=obj();if(o&&!has(o))return'';const i=l.findIndex(o=>!has(o));return i<0?'pl:'+(['k','f','c'].find(p=>PLC[p][1].some(o=>!S.got.includes(p+o[0])))||''):'o_'+i},fir(){return S.fu?S.fp>=1?'fN':'':''},app:()=>S.ja&&S.jo<JOB.length-1?'aN':'',set:()=>S.st>7?'':(hint.s||'').startsWith('Not')?'s_'+ST[S.st][0]:'',cyl:()=>S.ce!=='ok'?'ce:ok':/^Correct|working/.test($('cR').textContent)?'cN':'cC'};
+const TIP={fN:'Light it again and try another choice',aN:'Go to the next job','ce:ok':'Move your eye level with the liquid',cC:'Type the volume and check it',cN:'Try a new volume','pl:k':'Now try the kitchen','pl:f':'Now try the farm','pl:c':'Now try the clinic'};for(const s of ST)TIP['s_'+s[0]]='Try the step marked in yellow';
+const WAIT={hom:()=>obj()&&!has(obj())?'Choose the branch of chemistry':'All found',fir:()=>S.fu?'Watch the fire':'Choose what to use',app:()=>S.ja?'All the jobs are done':'Press the best apparatus for the job',set:()=>S.st>7?'Safe and ready':'Choose the next step',cyl:()=>''};
+const HANDS={hom:()=>GR.map(([x,y],i)=>({b:'o_'+i,r:[x-52,y-104,104,112],tip:'Press an object to see its chemical'})),fir:()=>[],app:()=>S.ja?[]:AO.map((k,i)=>({b:'a_'+k,r:[AG(i)[0]-44,AG(i)[1]-84,88,84]})),set:()=>[],cyl:()=>[]};
+const tabs0=$('tabs').onclick;$('tabs').onclick=e=>{noteT=0;tabs0(e)};
+let hold=null,over=null,note='',noteT=0;
+const things=()=>(HANDS[scene()]?.()||[]).filter(i=>!$(i.b).disabled),xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]};
+const pick=(x,y)=>things().find(({r})=>x>r[0]-5&&x<r[0]+r[2]+5&&y>r[1]-5&&y<r[1]+r[3]+5);
+const act=i=>{noteT=0;i.fn?i.fn():$(i.b).click()},tell=s=>{note=s;noteT=performance.now()+4500};
+cv.onclick=null;
+cv.addEventListener('touchstart',e=>{const t=e.touches[0];if(pick(...xy(t)))e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),i=pick(x,y);if(!i||e.button)return;try{cv.setPointerCapture(e.pointerId)}catch{}hold={i,x,y,X:x,Y:y,far:false}};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(hold){hold.x=x;hold.y=y;if(Math.hypot(x-hold.X,y-hold.Y)>8)hold.far=true}else over=pick(x,y);cv.style.cursor=hold?'grabbing':over?over.to?'grab':'pointer':''};
+cv.onpointerup=()=>{const h=hold;hold=null;cv.style.cursor='';if(!h)return;const i=h.i;if(!h.far||!i.to){if(i.drag)tell(`Drag it to ${i.to[3]}`);else act(i);return}
+ Math.hypot(h.x-i.to[0],h.y-i.to[1])<i.to[2]?act(i):tell(`Drop it on ${i.to[3]}`)};
+cv.onpointercancel=()=>{hold=null};
+// Ring round the next thing, the advice line, and the picture being carried.
+for(const k in HANDS){const D=SC[k].draw,X=SC[k].text;
+ SC[k].draw=t=>{D(t);const l=things(),n=NEXT[k](),i=l.find(v=>(v.n||v.b)===n);if(i&&!hold){const [x,y,w,h]=i.r,q=S.run?1.5+Math.sin(t*4)*1.5:0;c.strokeStyle='#ffc93c';c.lineWidth=3;box(x-4-q,y-4-q,w+8+q*2,h+8+q*2,10);c.stroke()}
+  if(hold?.i.to){const [x,y,r]=hold.i.to;c.setLineDash([7,6]);c.strokeStyle='#ffc93c';c.lineWidth=3.5;c.beginPath();c.arc(x,y,r*.62,0,7);c.stroke();c.setLineDash([]);if(hold.far)hold.i.g(hold.x,hold.y)}
+  const m=performance.now()<noteT?note:hold?.i.to?`Drop it on ${hold.i.to[3]}`:!S.run&&(WAIT[k]&&!n||n==='close')?'Paused. Press Play':i?.tip||(n?TIP[n]:WAIT[k]?.());if(m)txt(m,k==='tit'?275:200,16,0,{bg:'#14233a',c:'#fff',b:1,s:11})};
+ SC[k].text=()=>{X();const n=NEXT[k]();all(`#s-${k} button,#s-${k} input[type=text]`).forEach(b=>b.classList.toggle('go',!!n&&(b.id===n||b.parentNode.dataset.g+':'+b.dataset.v===n||n==='tI'&&b.id==='tJ'||n==='tF'&&b.id==='tG')))}}
+
+let BD=[];SC.brd={draw(){bench(330);const y=26,h=276;box(8,y,384,h,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(18,y+10,364,h-20);c.fillStyle='#d8d2c0';c.fillRect(150,y+h-4,34,5);c.fillStyle='#f3e27a';c.fillRect(196,y+h-4,20,5);BD.forEach((s,i)=>txt(s,30,y+40+i*32,-1,{bg:0,s:i?13.5:15,b:!i,c:i?'#f4f2e6':'#f3e27a'}));conical(70,384,62,52,.35,'rgba(34,115,216,.6)');beaker(330,384,50,44,.5,'rgba(242,190,43,.65)')}};
+const B=(q,a)=>[()=>{BD=q},()=>{BD=q.concat(a)}];
+Q=[
+['Which branch of chemistry finds out how much of a substance is in a sample?','brd',...B(['Examples','Soil test kit','Blood sugar meter'],['They measure a sample','This is analysis']),[['Analytical chemistry','It finds what is in a sample and how much.'],['Organic chemistry','It studies carbon compounds.'],['Physical chemistry','It studies energy and how fast changes happen.'],['Biochemistry','It studies the chemicals in living things.']]],
+['What are the three sides of the fire triangle?','brd',...B(['A fire needs three things'],['Heat','Fuel','Oxygen']),[['Heat, fuel and oxygen','Take one away and the fire goes out.'],['Heat, water and oxygen','Water does not help a fire to burn.'],['Fuel, smoke and heat','Smoke is made by the fire.'],['Oxygen, nitrogen and fuel','Nitrogen does not support burning.']]],
+['Cooking oil catches fire in a pan. What should you do?','brd',...B(['Burning oil is above 300 °C','Water boils at 100 °C'],['Water would turn to steam at once','Cover the pan to keep out air']),[['Turn off the heat and cover the pan','The fire has no fresh oxygen.'],['Pour water on it','The steam throws burning oil out.'],['Carry it outside','Moving air feeds the fire and the oil can spill.'],['Blow on it','That gives the fire more oxygen.']]],
+['Which extinguisher is safe on an electrical fire?','brd',...B(['Water conducts electricity','Foam contains water'],['Carbon dioxide does not conduct']),[['Carbon dioxide','It does not conduct electricity.'],['Water','It conducts, so you may get a shock.'],['Foam','It contains water.'],['Wet cloth','It conducts, so you may get a shock.']]],
+['Which apparatus measures exactly 25.0 cm³?','brd',...B(['Exactly 25.0 cm³','means one fixed, accurate volume'],['Pipette']),[['Pipette','It is made to deliver one accurate volume.'],['Beaker','Its marks are only a rough guide.'],['Test tube','It has no scale.'],['Conical flask','Its marks are only a rough guide.']]],
+['When you light a Bunsen burner, what comes first?','brd',...B(['Air hole closed'],['Light the match','Then open the gas tap']),[['Light the match','Then the gas is lit as soon as it comes out.'],['Open the gas tap fully','Gas would collect before it is lit.'],['Open the air hole','Start with it closed, for a safe yellow flame.'],['Put the beaker on','That is part of the set-up, not the lighting.']]],
+['There are 5 divisions between 30 and 40 on a cylinder. What is one division worth?','brd',...B(['From 30 to 40 is 10 cm³','There are 5 divisions'],['10 ÷ 5 = 2 cm³']),[['2 cm³','10 cm³ shared by 5 divisions.'],['5 cm³','That is the number of divisions.'],['1 cm³','That would need 10 divisions.'],['0.5 cm³','You divided 5 by 10.']]],
+['Where should your eye be when you read a measuring cylinder?','brd',...B(['From above: too high','From below: too low'],['Level with the bottom of the curve']),[['Level with the bottom of the curve','Then the line of sight is straight.'],['Above the liquid','The reading would be too high.'],['Below the liquid','The reading would be too low.'],['Anywhere, if the light is good','Position changes the reading.']]]];
+S.inp={};all('input[type=text]').forEach(e=>e.oninput=()=>S.inp[e.id]=e.value);let back=0;SC.brd.enter=()=>{if(!back++)for(const i in S.inp)$(i).value=S.inp[i]};
+$('cX').onkeydown=e=>{if(e.key==='Enter')$('cC').click()};cNew();
+begin('hom');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

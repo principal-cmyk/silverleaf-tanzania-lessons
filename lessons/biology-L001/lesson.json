@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Biology Student’s Book.",
+   "On two screens you can also try a simulation that tests things for the characteristics of life. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -361,6 +362,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "biology-living-things",
+       "tab": "liv",
+       "at": 5,
+       "title": "Test things to see if they are living",
+       "intro": "The simulation has eight things of its own, such as a goat, a stone and a fire. The idea is the same as in your lesson: test each thing for the characteristics of life, one by one.",
+       "tasks": [
+        "Press the goat, the first picture at the top. Press **Fast** if you want the tests to go quicker.",
+        "Press the tests one by one, from **Movement** to **Nutrition**. Read what happens each time, and watch the table by the picture.",
+        "Choose **Living** or **Not living**, and read the message.",
+        "Now test the fire, the stone, the bean seed and the firewood in the same way. The firewood is like the dry stick in your lesson. Which tests does each one pass?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Sort the eight things"
@@ -1023,6 +1039,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "biology-living-things",
+       "tab": "liv",
+       "at": 9,
+       "title": "Test a mushroom, one characteristic at a time",
+       "intro": "Test a mushroom for the characteristics of life, one at a time. The tests help you decide, not the colour.",
+       "tasks": [
+        "Press the mushroom, the sixth picture at the top.",
+        "Press the tests one by one, from **Movement** to **Nutrition**. Read the message each time.",
+        "Look at the table by the picture. How many of the seven tests did the mushroom pass?",
+        "Choose **Living** or **Not living**, and read the message.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Is a mushroom living?"
@@ -1891,5 +1922,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation that tests things for the characteristics of life. It is extra practice. It does not replace your exercise book."
+ }
 }

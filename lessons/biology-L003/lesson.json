@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Biology Student’s Book.",
+   "On one screen you can also try a simulation about jobs and the branches of Biology. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -576,6 +577,21 @@
         }
        ],
        "of": 19
+      },
+      {
+       "kind": "sim",
+       "sim": "biology-living-things",
+       "tab": "job",
+       "at": 6,
+       "title": "Match people at work to a branch of Biology",
+       "intro": "Each card shows a person at work, and you choose the branch of Biology that the person uses most. The messages tell you what each branch studies.",
+       "tasks": [
+        "Read the job on the card. Think: which branch does this person use most?",
+        "Press one of the six branch buttons, from **Botany** to **Anatomy**.",
+        "Read the message. If it begins with the words Not there, read the hint and try another branch.",
+        "Press **Next one** to go on. Try all twelve jobs if you can.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Match the last four pictures"
@@ -2221,5 +2237,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation about jobs and the branches of Biology. It is extra practice. It does not replace your exercise book."
+ }
 }

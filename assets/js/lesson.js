@@ -402,6 +402,23 @@
     };
     return fig;
   }
+  /* A simulation (a page of our own in assets/sims/): a card in the lesson, and the simulation opens in the reader panel with the tasks beside or above it.
+     The lesson, its voice and its answers carry on exactly where they were.
+     b: {sim, title, intro, tasks[], tab?, kicker?, button?, note?, tasksLabel?}   tab = the tab of the simulation that opens first (its #tabs button's data-m). */
+  function simNode(b) {
+    const root = window.BASE || '../', url = root + 'assets/sims/' + b.sim + '.html' + (b.tab ? '#t=' + encodeURIComponent(b.tab) : '');
+    const n = el('div', 'src sim');
+    const img = el('img', 'sim-thumb'); img.src = root + 'assets/sims/' + b.sim + '.jpg'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    img.addEventListener('error', () => { img.remove(); n.classList.add('nopic'); });
+    const body = el('div', 'sim-body');
+    body.append(el('div', 'meta', b.kicker || 'Try it yourself · Simulation'), el('h3', '', b.title));
+    if (b.intro) { const p = el('p', 'sim-intro'); p.append(rich(b.intro)); body.append(p); }
+    const go = el('button', 'btn primary small', b.button || 'Open the simulation'); go.type = 'button';
+    go.addEventListener('click', () => Reader.open({ type: 'sim', kindLabel: 'Simulation', title: b.title, url, tasks: b.tasks, tasksLabel: b.tasksLabel }, go));
+    body.append(go, el('p', 'hint', b.note || 'It opens inside the lesson. Press "Back to the lesson" when you have finished.'));
+    n.append(img, body);
+    return n;
+  }
   function blockNode(b) {
     let n;
     switch (b.kind) {
@@ -446,6 +463,7 @@
       case 'figure': n = figure(b); break;
       case 'gallery': n = el('div', 'b-gallery'); b.items.forEach(f => n.append(figure(f))); break;
       case 'video': n = Reader.videoNode(b); break;
+      case 'sim': n = simNode(b); break;
       case 'link': {
         n = el('div', 'src'); n.append(el('div', 'meta', [b.outlet, b.date].filter(Boolean).join(' · ')), el('h3', '', b.title));
         const a = el('a', 'btn small', 'Open it here'); a.href = b.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; Reader.link(a, { type: 'article', kindLabel: b.kindLabel, url: b.url, title: b.title, outlet: b.outlet, date: b.date, look: b.look, facts: b.facts }); n.append(a);
@@ -1037,9 +1055,11 @@
   function toQuestion(c) {                                       // the lesson stops when it is the learner's turn: the first open question comes into view
     if (REVIEW || !c.sc.questions) return;
     const k = c.sc.questions.findIndex(q => !(S.ans[q.id] && S.ans[q.id].done));
-    const w = k < 0 ? null : document.querySelectorAll('#screen .q')[k];
-    if (!w) return;
-    announce('The voice has finished. Answer the question below to go on.');
+    const w0 = k < 0 ? null : document.querySelectorAll('#screen .q')[k];
+    if (!w0) return;
+    const sim = document.querySelector('#screen .src.sim');     // a simulation card sits just above its question: bring the card into view, not only the question
+    const w = sim && !sim.hidden ? sim : w0;
+    announce(sim ? 'The voice has finished. You can try the simulation, then answer the question below to go on.' : 'The voice has finished. Answer the question below to go on.');
     const top = w.getBoundingClientRect().top;
     if (top > innerHeight - 160 || top < 60) w.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   }

@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book and a pen or pencil. The baseline check itself is done on paper in class, so nothing from it is shown here. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation: a drawn laboratory where you look for things that are not safe. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -619,6 +620,20 @@
         }
        ],
        "of": 19
+      },
+      {
+       "kind": "sim",
+       "sim": "science-lab-safety",
+       "tab": "haz",
+       "at": 16,
+       "title": "Look for dangers in a school laboratory",
+       "intro": "This drawn laboratory has ten things that are not safe. Finding some of them helps you to think about the rules a laboratory needs.",
+       "tasks": [
+        "Press anything in the picture that is not safe. If you cannot find one, press **Show me one**. A yellow ring shows where to look.",
+        "Read what the page says about each thing you press: why it is dangerous, and what to do.",
+        "Find at least four of the ten. Choose the one that worries you most.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "A rule for a laboratory"
@@ -1570,5 +1585,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: a drawn laboratory where you look for things that are not safe. It is extra practice. It does not replace your exercise book."
+ }
 }

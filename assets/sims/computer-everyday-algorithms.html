@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Algorithms in everyday life</title>
+<meta name="claude:search" content="Computer Science simulation on algorithms for Form One. Students put the steps for making tea, charging a phone and cooking ugali in order, run them in a kitchen scene, repair an algorithm with a missing or swapped step, and decide which instructions are clear enough for a machine. Also called sequencing, step by step instructions or sequence game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#13261c;--soft:#4c6255;--line:#d3e0d8;--main:#166534;--stage:#eef5ef;--tint:#ecf6ef;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{min-height:3em}.ask input{flex:1 1 8em}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Algorithms in everyday life simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Algorithms in everyday life</h1>
+  <div class="row" id="tabs"><button data-m="or">Order the steps</button><button data-m="fx">Find the fault</button><button data-m="cl">Clear instructions</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-or">
+   <p class="say" id="or_S" aria-live="polite"></p>
+<div class="row" data-g="orT"><b>Task</b><button data-v="tea">Make tea</button><button data-v="ph">Charge a phone</button><button data-v="ug">Cook ugali</button></div>
+<div class="row"><button id="or_G">Run the steps</button><button id="or_M">Show me one move</button><button id="or_Z">Mix them again</button></div>
+  </section>
+  <section class="m" id="s-fx">
+   <p class="say" id="fx_S" aria-live="polite"></p>
+<div class="row" data-g="fxT"><b>Algorithm</b><button data-v="a">Tea, version 1</button><button data-v="b">Phone, version 1</button><button data-v="c">Ugali, version 1</button><button data-v="d">Tea, version 2</button><button data-v="e">Phone, version 2</button><button data-v="f">Ugali, version 2</button></div>
+<div class="row"><button id="fx_G">Run the steps</button><button id="fx_M">Show me one move</button><button id="fx_Z">Mix them again</button></div>
+  </section>
+  <section class="m" id="s-cl">
+   <p class="say" id="cl_S" aria-live="polite"></p>
+<div class="row"><button id="cl_H">Help me with one</button><button id="cl_Z">Start again</button></div>
+  </section>
+
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three">
+ <div><h3>Drag it</h3><p>Move the cards and objects in the picture with a finger or the mouse. You can also press a card once and then press the place where it belongs. With a keyboard, press Tab until the picture is selected, use the arrow keys, and press the space bar to drop.</p></div>
+ <div><h3>Watch what happens</h3><p>The next button is yellow. The text beside the picture says what happened and why. “Pause” stops everything, and Slow makes every movement slower.</p></div>
+ <div><h3>A mistake is useful</h3><p>Nothing breaks when an answer is wrong. Read the reason, change one thing and try again. Then open Practice for questions with explanations.</p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Mistakes to catch in class</h2><div class="three">
+ <div><h3>“An algorithm is a computer program”</h3><p>An algorithm is the set of steps. It can be written on paper, long before anyone writes a program from it.</p></div>
+ <div><h3>“The order does not matter”</h3><p>The same cards in another order can burn the pot or leave the phone flat. The order decides the result.</p></div>
+ <div><h3>“The computer will know what I mean”</h3><p>A person fills in a missing step. A computer cannot guess, so every step must be there and must be exact.</p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>You light the stove and then remember the water. What will the simulation do?</summary><p>It stops at the first step that cannot work and tells you why. An empty pot on a flame burns.</p></details>
+<details><summary>Can two students have different orders and both be right?</summary><p>Yes, sometimes. You may switch on the socket before or after you join the cable to the phone. Other steps have only one possible place.</p></details>
+<details><summary>“Add some salt.” Is this a good step for a machine?</summary><p>No. “Some” has no exact meaning. “Add 1 teaspoon of salt” does.</p></details>
+<details><summary>If a step is missing, does the algorithm always stop?</summary><p>Not always. It may run to the end and give a wrong result, such as a cup of hot water without tea.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>This page is for Term I, week 2 (lessons 2 and 3), and it helps again in Term II, weeks 10 and 11, when the class returns to algorithms and their characteristics. It follows the definition in the Student's Book, Chapter 1: an algorithm is a set of instructions telling a computer what steps to take to solve a problem or perform a task.</p>
+<p>The page accepts every order that would work in a real kitchen, not only one. The three tasks are examples. Families cook ugali and tea in different ways, so let students write their own version and compare.</p>
+<p>Without computers: write the steps on strips of paper, mix them, and let one student act as the machine who does exactly what the strips say.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#13261c';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+// ---- Base kit, copied from src-maths/kit-maths.js: numbers, drawing, instruments, steps, dragging, questions
+const r2=v=>Math.round(v*100)/100,near=(a,b,t)=>Math.abs(a-b)<=t,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)];
+const nf=(v,d=2)=>{const s=(+v).toFixed(d);return(d?s.replace(/\.?0+$/,''):s).replace(/^-0$/,'0').replace('-','−')},tsh=v=>Math.round(v).toLocaleString('en-US');
+const sup=n=>String(n).replace(/[-−]/,'⁻').replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]),sub=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a*b/gcd(a,b),fr=(a,b)=>{const g=gcd(a,b)||1;if(b<0){a=-a;b=-b}return b/g===1?nf(a/g):nf(a/g)+'/'+b/g};
+const sgn=v=>v<0?'− '+nf(-v):'+ '+nf(v),par=v=>v<0?`(${nf(v)})`:nf(v),RAD=Math.PI/180;
+// a number as typed: 1,200 or 3/4 or −5 or 12 cm
+const num=id=>{let s=$(id).value.trim().replace(/[−–]/g,'-').replace(/\s/g,'').replace(/(\d),(?=\d{3}(\D|$))/g,'$1').replace(',','.').replace(/^[a-z]=/i,'');const m=/^(-?\d*\.?\d+)(?:\/(-?\d*\.?\d+))?(?:°|%|[a-z]+[²³]?)?$/i.exec(s);return m?m[2]?m[1]/m[2]:+m[1]:NaN};
+const BL='#1d4ed8',RE='#c2261a',GN='#15803d',OR='#d9660a',PU='#7e22ce',GY='#64748b';
+const T=(s,x,y,z=13,al=0,col,b)=>txt(String(s),x,y,al,{bg:0,s:z,c:col,b}),V=(s,x,y,z=13,al=0,col,b)=>{if(S.lab)txt(String(s),x,y,al,{s:z,c:col,b})};
+const L=(x,y,X,Y,f=INK,w=1.6,d)=>{c.save();if(d)c.setLineDash(d===1?[6,4]:d);c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke();c.restore()};
+const G=(p,f,s,w=1.6,open)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));if(!open)c.closePath();paint(f,s,w)};
+const fade=(a,f)=>{if(a<=0)return;c.save();c.globalAlpha*=cl(a);f();c.restore()};
+const bg=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+function paper(u=20,f='#fffdf5',g='#cfe0ee'){bg(f);const l=-ox/sc,t=-oy/sc,r=l+W/sc,b=t+H/sc;c.strokeStyle=g;c.lineWidth=.7;c.beginPath();for(let x=Math.ceil(l/u)*u;x<r;x+=u){c.moveTo(x,t);c.lineTo(x,b)}for(let y=Math.ceil(t/u)*u;y<b;y+=u){c.moveTo(l,y);c.lineTo(r,y)}c.stroke()}
+function wood(){bg('#b27a47');c.strokeStyle='rgba(70,34,8,.22)';c.lineWidth=1;const l=-ox/sc,w=W/sc;for(let y=-oy/sc+6,i=0;y<H/sc;y+=13+i%3*6,i++){c.beginPath();c.moveTo(l,y);c.bezierCurveTo(l+w*.3,y+5,l+w*.6,y-5,l+w,y+2);c.stroke()}}
+const sheet=(x=12,y=34,w=376,h=356)=>{c.fillStyle='rgba(40,18,4,.3)';box(x+3,y+4,w,h,3);c.fill();box(x,y,w,h,3);c.fillStyle='#fffef9';c.fill()};
+const sky=(y=300,g='#8fb564')=>{const s=c.createLinearGradient(0,-oy/sc,0,y);s.addColorStop(0,'#a9d6f2');s.addColorStop(1,'#eaf6fb');bg(s);c.fillStyle=g;c.fillRect(-ox/sc,y,W/sc,H/sc)};
+// Angle mark at (x,y) from a to b degrees, anticlockwise from the right
+const arcA=(x,y,r,a,b,s=OR,f,w=2)=>{if(f){c.beginPath();c.moveTo(x,y);c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.closePath();c.fillStyle=f;c.fill()}c.beginPath();c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.strokeStyle=s;c.lineWidth=w;c.stroke()};
+const pol=(x,y,r,a)=>[x+r*Math.cos(a*RAD),y-r*Math.sin(a*RAD)],bear=(x,y,X,Y)=>(Math.atan2(y-Y,X-x)/RAD+360)%360;
+const sq90=(x,y,a,s=11,f=INK)=>{const p=pol(x,y,s,a),q=pol(x,y,s,a+90);G([p,[p[0]+q[0]-x,p[1]+q[1]-y],q],null,f,1.4,1)};
+const at2=(p,q,t)=>[mix(p[0],q[0],t),mix(p[1],q[1],t)],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+// Graph axes. x,y are ranges, sx,sy the grid step, lx,ly the step of the numbers. Returns px,py and the way back ix,iy.
+function axes(o){const{l=42,r=386,t=44,b=366,x,y,sx=1,sy=1,lx=sx,ly=sy,nx='x',ny='y',fx=nf,fy=nf}=o,px=v=>l+(r-l)*(v-x[0])/(x[1]-x[0]),py=v=>b-(b-t)*(v-y[0])/(y[1]-y[0]);
+ c.fillStyle='#fff';c.fillRect(l,t,r-l,b-t);c.strokeStyle='#bcd8c4';c.lineWidth=.8;c.beginPath();for(let v=x[0];v<=x[1]+1e-6;v+=sx){c.moveTo(px(v),t);c.lineTo(px(v),b)}for(let v=y[0];v<=y[1]+1e-6;v+=sy){c.moveTo(l,py(v));c.lineTo(r,py(v))}c.stroke();
+ const X=cl(px(0),l,r),Y=cl(py(0),t,b);L(l,Y,r,Y,INK,1.8);L(X,t,X,b,INK,1.8);for(let v=Math.ceil(x[0]/lx)*lx;v<=x[1]+1e-6;v+=lx)if(Math.abs(v)>1e-9||x[0]===0)T(fx(v),px(v),Y+10,11);for(let v=Math.ceil(y[0]/ly)*ly;v<=y[1]+1e-6;v+=ly)if(Math.abs(v)>1e-9)T(fy(v),X-4,py(v),11,1);T(nx,r,Y-10,13,1,INK,1);T(ny,X+7,t+5,13,-1,INK,1);
+ return{px,py,ix:v=>x[0]+(v-l)/(r-l)*(x[1]-x[0]),iy:v=>y[0]+(b-v)/(b-t)*(y[1]-y[0]),l,r,t,b,x,y}}
+const inA=(A,f)=>{c.save();c.beginPath();c.rect(A.l,A.t,A.r-A.l,A.b-A.t);c.clip();f();c.restore()};
+const plot=(f,A,s=BL,w=2.6,a=A.x[0],b=A.x[1])=>inA(A,()=>{c.beginPath();let on=0;for(let i=0;i<=160;i++){const v=mix(a,b,i/160),y=f(v);if(!isFinite(y)||Math.abs(y)>1e4){on=0;continue}on?c.lineTo(A.px(v),A.py(y)):c.moveTo(A.px(v),A.py(y));on=1}c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()});
+// Instruments
+function pencil(x,y,a=-50){c.save();c.translate(x,y);c.rotate(a*RAD);c.fillStyle='#2b2b2b';G([[0,0],[5,-2],[5,2]],'#2b2b2b');G([[4,-2],[15,-5],[15,5],[4,2]],'#eac58f');c.fillStyle='#e0a010';c.fillRect(15,-5,62,10);c.fillStyle='#f6c945';c.fillRect(15,-2,62,4);c.fillStyle='#b9c0c9';c.fillRect(77,-5,7,10);box(84,-5,10,10,3);c.fillStyle='#e58a8a';c.fill();c.restore()}
+function ruler(x,y,a,n,u){c.save();c.translate(x,y);c.rotate(-a*RAD);c.fillStyle='rgba(247,214,120,.86)';c.fillRect(-8,0,n*u+16,30);c.strokeStyle='#9a6b12';c.lineWidth=1;c.strokeRect(-8,0,n*u+16,30);c.beginPath();for(let i=0;i<=n*10;i++){const k=i*u/10;if(u<20&&i%5)continue;c.moveTo(k,0);c.lineTo(k,i%10?i%5?4:7:11)}c.strokeStyle='#3b2606';c.stroke();for(let i=0;i<=n;i++)if(u>=15||i%2===0){c.font=`600 11px ${FT}`;c.fillStyle='#3b2606';c.textAlign='center';c.textBaseline='middle';c.fillText(i,i*u,20)}c.restore();c.textAlign='left'}
+function protractor(x,y,r,a=0){c.save();c.translate(x,y);c.rotate(-a*RAD);c.beginPath();c.arc(0,0,r,Math.PI,0);c.lineTo(r,12);c.lineTo(-r,12);c.closePath();paint('rgba(170,215,240,.42)','#2b6c93',1.4);c.strokeStyle='#123';for(let i=0;i<=180;i++){const m=i%10===0?13:i%5===0?9:5,k=-i*RAD;c.lineWidth=i%10?.6:1.2;c.beginPath();c.moveTo(r*Math.cos(k),r*Math.sin(k));c.lineTo((r-m)*Math.cos(k),(r-m)*Math.sin(k));c.stroke()}
+ c.textAlign='center';c.textBaseline='middle';for(let i=0;i<=180;i+=10){const k=-i*RAD;for(const [q,v,f] of[[r-20,180-i,'#123'],[r-37,i,RE]]){if(r<120&&i%20&&f===RE)continue;c.save();c.translate(q*Math.cos(k),q*Math.sin(k));c.rotate(k+Math.PI/2);c.font=`600 ${r>120?11:9}px ${FT}`;c.fillStyle=f;c.fillText(v,0,0);c.restore()}}
+ c.strokeStyle='#2b6c93';c.lineWidth=1.2;c.beginPath();c.moveTo(-r,0);c.lineTo(r,0);c.moveTo(0,-10);c.lineTo(0,8);c.stroke();c.restore();dot(x,y,2.4,RE);c.textAlign='left'}
+function compass(x,y,X,Y){const d=Math.hypot(X-x,Y-y),h=Math.sqrt(Math.max(400,150*150-d*d/4)),mx=(x+X)/2+h*.12,my=(y+Y)/2-h;c.lineCap='round';L(mx,my,x,y,'#8a96a3',6);L(mx,my,x,y,'#d7dee5',2.4);L(mx,my,X,Y,'#8a96a3',6);L(mx,my,X,Y,'#d7dee5',2.4);const e=at2([X,Y],[mx,my],.42);L(X,Y,e[0],e[1],'#e0a010',7);dot(X,Y,2.2,'#222');dot(x,y,2,'#222');L(mx,my,mx+2,my-18,'#4c5866',8);dot(mx,my,7,'#4c5866')}
+function person(x,y,h,f='#1d4ed8',dir=1,w=0){const u=h/10,k=Math.sin(w)*u*1.1;L(x,y-u*4.4,x-k-u*.3,y,'#26303d',u*1.1);L(x,y-u*4.4,x+k+u*.3,y,'#26303d',u*1.1);box(x-u*1.05,y-u*7.6,u*2.1,u*3.8,u*.6);c.fillStyle=f;c.fill();L(x,y-u*7,x+dir*u*1.3,y-u*5-k*.3,'#6b4226',u*.7);dot(x,y-u*8.8,u*1.15,'#6b4226');c.fillStyle='#1c1410';c.beginPath();c.arc(x,y-u*9.05,u*1.15,Math.PI,0);c.fill();dot(x+dir*u*.9,y-u*8.7,u*.22,'#6b4226')}
+// A page of working: lines appear one by one. a = [text, step it belongs to, colour]
+const work=(a,x,y,q,h=22,z=14)=>a.forEach(([s,n,f],i)=>fade(n?q(n)*3-1.6:1,()=>T(s,x,y+i*h,z,-1,f)));
+// ---- Tabs. tab(k,d): d.s start state, steps(z) list of [title,text,seconds], say(z), draw(z,q,t), grabs(z), quiz(z), tip(z), step(z,dt), on(z,id).
+// q(n) runs from 0 to 1 while step n happens and stays 1 afterwards.
+const TB={};let hold=null,over=null,sel=0,kb=false;
+S.inp={};S.rm=!S.run;S.run=true;
+const go=(k,i)=>{const z=S[k];z.i=i;z.p=S.rm?1:0;S.run=true;sync()},reset=k=>{const z=S[k];z.i=0;z.p=1};
+function newQ(k){const z=S[k],r=TB[k].quiz(z);z.Q={q:r[0],a:r[1],h:r[2],w:r[3],t:r[4]??Math.max(.006,Math.abs(r[1])*.006),alt:r[5]||[],n:0,ok:0};$(k+'_X').value='';S.inp[k+'_X']='';$(k+'_R').textContent=''}
+function check(k){const z=S[k],Q=z.Q,v=num(k+'_X');if(isNaN(v)&&!Q.n){Q.n=1;Q.r='Type a number first. If you are stuck, press Check again to see the working.'}else if(near(v,Q.a,Q.t)){Q.ok=1;Q.r='✓ Correct. '+Q.w}else{Q.n++;const m=Q.alt.find(a=>near(v,a[0],Q.t));Q.r=m&&Q.n<3?'Not yet. '+m[1]:Q.n<2?'Not yet. '+Q.h:'Here is the working: '+Q.w}$(k+'_R').textContent=Q.r}
+function tab(k,d){TB[k]=d;S[k]=Object.assign({i:0,p:1},d.s);const B=x=>$(k+'_'+x);
+ if(B('N')){B('N').onclick=()=>{const z=S[k],n=d.steps(z).length;if(z.p<1)z.p=1;else if(z.i<n-1)go(k,z.i+1)};B('B').onclick=()=>{const z=S[k];if(z.i)go(k,z.i-1);if(!z.i)z.p=1};B('Z').onclick=()=>{d.again?.(S[k]);reset(k);sync()}}
+ if(B('X')){B('C').onclick=()=>check(k);B('Y').onclick=()=>newQ(k);B('X').oninput=()=>S.inp[k+'_X']=B('X').value;B('X').onkeydown=e=>{if(e.key==='Enter')check(k)}}
+ all(`#s-${k} input[type=range],#s-${k} [data-g]`).forEach(e=>{const id=e.id||e.dataset.g;ON[id]=()=>{const z=S[k];if(d.steps)reset(k);d.on?.(z,id)};if(e.id&&!OUT[id])OUT[id]=v=>nf(v)});
+ SC[k]={enter(){const z=S[k];sel=0;d.enter?.(z);if(B('X')){if(!z.Q)newQ(k);else{B('X').value=S.inp[k+'_X']||'';B('R').textContent=z.Q.r||''}put(k+'_Q',z.Q.q)}},
+  step(dt){const z=S[k],s=d.steps?.(z)[z.i];if(z.p<1)z.p=Math.min(1,z.p+dt/(s?.[2]||1.5));d.step?.(z,dt)},
+  draw(t){const z=S[k],q=n=>z.i>n?1:z.i===n?ss(0,1,z.p):0;c.lineCap='butt';d.draw(z,q,t);const g=d.grabs?.(z)||[],G0=hold&&g[hold.j]||null;
+   g.forEach((h,j)=>{if(h.own)return;const r=h.r||9,a=S.run&&!z.used?3+Math.sin(t*3)*3:0,on=hold?.j===j||kb&&sel===j;if(a||on){c.beginPath();c.arc(h.x,h.y,r+3+a,0,7);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()}dot(h.x,h.y,r,h.f||OR);c.lineWidth=2.5;c.strokeStyle='#fff';c.stroke()});
+   const s=d.steps?.(z),m=!S.run?'Paused. Press Play':G0?G0.tip:d.tip?.(z)||(s&&z.i<s.length-1&&z.p>=1?'Press “Next step”':g.length&&!z.used?g[0].tip:'');if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:12})},
+  text(){const z=S[k],s=d.steps?.(z),a=d.say?.(z)||s?.[z.i];if(a)say(k+'_S',a[0],a[1]);if(B('N')){const e=z.i>=s.length-1;B('N').disabled=e&&z.p>=1;B('N').textContent=e?'All steps shown':z.i?'Next step':'Show me, step by step';B('N').classList.toggle('go',!e);B('B').disabled=!z.i}
+   if(B('X')){put(k+'_Q',z.Q.q);const e=!B('N')||z.i>=s.length-1;B('C').classList.toggle('go',e&&!z.Q.ok&&!!B('X').value);B('Y').classList.toggle('go',e&&!!z.Q.ok)}}}}
+const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]},gr=()=>TB[scene()]?.grabs?.(S[scene()])||[];
+const pick=(x,y)=>{let b=-1,m=1e9;gr().forEach((h,j)=>{const d=Math.hypot(x-h.x,y-h.y);if((h.w?Math.abs(x-h.x)<h.w/2+3&&Math.abs(y-h.y)<h.h/2+3:d<(h.r||9)+15)&&d<m){m=d;b=j}});return b};
+const moved=(h,x,y)=>{S[scene()].used=1;h.mv?.(x,y);sync()};
+cv.onclick=null;cv.tabIndex=0;cv.style.touchAction='pan-y';
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0]))>=0)e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),j=pick(x,y);kb=false;if(e.button)return;if(j<0){TB[scene()]?.tap?.(S[scene()],x,y);sync();return}try{cv.setPointerCapture(e.pointerId)}catch{}const h=gr()[j];hold={j,dx:h.x-x,dy:h.y-y,X:x,Y:y,far:0};sel=j};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(!hold){cv.style.cursor=pick(x,y)>=0?'grab':'';return}cv.style.cursor='grabbing';if(Math.hypot(x-hold.X,y-hold.Y)>4)hold.far=1;const h=gr()[hold.j];if(hold.far&&h)moved(h,x+hold.dx,y+hold.dy)};
+cv.onpointerup=e=>{const o=hold;hold=null;cv.style.cursor='';if(!o)return;const h=gr()[o.j];if(!h)return;if(o.far)h.end?.(...xy(e));else if(h.fn){S[scene()].used=1;h.fn();sync()}};cv.onpointercancel=()=>{hold=null};
+cv.onkeydown=e=>{const g=gr();if(!g.length)return;sel%=g.length;const h=g[sel],d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d&&h.mv){e.preventDefault();kb=true;const n=h.st||4;moved(h,h.x+d[0]*n,h.y+d[1]*n);if(!e.repeat)h.key?.()}else if(e.key==='Enter'){e.preventDefault();if(kb||g.length<2){if(h.fn&&!h.mv){h.fn();sync()}else sel=(sel+1)%g.length}kb=true}else if(e.key===' '&&(h.fn||h.end)){e.preventDefault();h.fn?h.fn():h.end(h.x,h.y);sync()}};cv.onblur=()=>{kb=false};
+const btn=(id,f)=>{$(id).onclick=()=>{f();sync()}};
+// Practice questions are worked on a blackboard
+let BD=[];SC.brd={draw(){bg('#e9dcc0');box(6,34,388,330,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(16,44,368,310);c.fillStyle='#c78a52';c.fillRect(6,364,388,9);c.fillStyle='#fff';c.fillRect(150,360,34,5);c.fillStyle='#f3e27a';c.fillRect(196,360,20,5);BD.forEach((s,i)=>txt(s,30,70+i*31,-1,{bg:0,s:i?15:16,b:!i,c:i?'#f4f2e6':'#f3e27a'}))}};
+const BQ=(q,b,a,o)=>[q,'brd',()=>{BD=b},()=>{BD=b.concat(a)},o]; // question, board before, board after, options (the first is right)
+// ---- Activity engines shared by the Computer Science and new-subject pages: wrapped text, cards, orderer, sorter
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+function lines(s,w,z,b){const px=Math.max(13,z*sc)/sc;c.font=`${b?700:500} ${px}px ${FT}`;const o=[];for(const q of String(s).split('\n')){let l='';for(const t of q.split(' ')){const n=l?l+' '+t:t;if(l&&c.measureText(n).width>w){o.push(l);l=t}else l=n}o.push(l)}return[o,px*1.2]}
+// Wrapped text centred on y, or starting at y when top is set. Returns its height.
+function para(s,x,y,w,z=13,al=0,col,b,top){const [o,h]=lines(s,w,z,b),y0=top?y+h/2:y-(o.length-1)*h/2;o.forEach((l,i)=>T(l,x,y0+i*h,z,al,col,b));return o.length*h}
+// A paper card. o: f fill, s edge, c text colour, z text size, al -1 for left, b bold, lw edge width, in left space for a picture
+function card(x,y,w,h,s,o={}){c.fillStyle='rgba(30,20,10,.2)';box(x+1.5,y+2.5,w,h,6);c.fill();box(x,y,w,h,6);paint(o.f||'#fff',o.s||'#8b97a8',o.lw||1.3);const i=o.in||0,m=w-12-i;let z=o.z||13;for(;z>9;z--){const l=lines(s,m,z,o.b);if(l[0].length*l[1]<=h)break}para(s,o.al===-1?x+7+i:x+i+(w-i)/2,y+h/2,m,z,o.al||0,o.c,o.b)}
+const ring=(x,y,w,h,t,on)=>{const q=on?2:S.run?1.5+Math.sin(t*4)*1.5:1;c.strokeStyle='#ffc93c';c.lineWidth=3.5;box(x-2-q,y-2-q,w+4+2*q,h+4+2*q,9);c.stroke()};
+const tick=(x,y,s=7,ok=1)=>{dot(x,y,s,ok?'#1d7a35':'#b3261e');c.strokeStyle='#fff';c.lineWidth=s*.28;c.lineCap='round';c.lineJoin='round';c.beginPath();if(ok){c.moveTo(x-s*.45,y+s*.02);c.lineTo(x-s*.1,y+s*.4);c.lineTo(x+s*.5,y-s*.35)}else{c.moveTo(x-s*.38,y-s*.38);c.lineTo(x+s*.38,y+s*.38);c.moveTo(x+s*.38,y-s*.38);c.lineTo(x-s*.38,y+s*.38)}c.stroke();c.lineCap='butt'};
+const lx=()=>-ox/sc,rx=()=>400+ox/sc,ty=()=>-oy/sc,by=()=>400+oy/sc,wide=(y,h,f)=>{c.fillStyle=f;c.fillRect(lx(),y,rx()-lx(),h)};
+/* ORDERER. orderer(k,{list(z):[{id,t,need:{otherId:'what goes wrong without it'}}], scene(z,done,cur,p,t), ask:[title,text], good:[title,text], y0, sec, bank(z)})
+   The steps can be in any order that satisfies every need. z.miss = id of a step left out, which the student must bring back from the bank. */
+function orderer(k,d){const y0=d.y0||196,dx=d.x0||10,dw=d.w||380;
+ const L_=z=>d.list(z),N=z=>z.o.length,ht=z=>Math.min(d.h||28,(396-y0-(z.bank.length?46:0))/N(z)),Y=(z,j)=>y0+j*ht(z);
+ const init=z=>{const l=L_(z);z.miss=d.miss?.(z)??null;const ids=l.map((_,i)=>i).filter(i=>l[i].id!==z.miss);let o=d.start?.(z)||shuf(ids),n=0;while(!d.start&&n++<20&&!fail(z,o))o=shuf(ids);z.o=o;z.bank=z.miss?shuf([l.findIndex(v=>v.id===z.miss),...(d.decoys?.(z)||[]).map(t=>t)]):[];z.r=-1;z.rp=0;z.f=null;z.ok=0;z.d=null;z.msg=0;z.sel=-1};
+ const fail=(z,o)=>{const l=L_(z),s=new Set;for(let j=0;j<o.length;j++){const v=l[o[j]];for(const n in v.need||{})if(!s.has(n))return{j,n,m:v.need[n]};s.add(v.id)}return null};
+ const stop=z=>{z.r=-1;z.rp=0;z.f=null;z.ok=0;z.msg=0};
+ const run=z=>{stop(z);z.d=null;z.r=0;z.used=1;S.run=true};
+ const slot=(z,y)=>cl(Math.floor((y-y0)/ht(z)),0,N(z)-1);
+ const help=z=>{stop(z);z.used=1;const l=L_(z);if(z.bank.length){const i=l.findIndex(v=>v.id===z.miss);z.bank=[];z.o.push(i);z.msg=['The missing step is back',`“${l[i].t}”. Now put it in its place.`];return}const f=fail(z,z.o);if(!f){z.msg=['The order is right already','Press “Run the steps”.'];return}
+  // bring the step that is needed to just before the one that needs it
+  const i=l.findIndex(v=>v.id===f.n),a=z.o.indexOf(i);if(a<0){z.msg=['A step is missing',f.m];return}z.o.splice(a,1);z.o.splice(f.j,0,i);z.msg=['One card moved',`“${l[i].t}” must come before “${l[z.o[f.j+1]].t}”.`]};
+ tab(k,{s:d.s||{},on(z,id){init(z);d.on?.(z,id)},enter(z){if(!z.o)init(z);d.enter?.(z)},
+  step(z,dt){if(z.r>=0&&!z.f&&!z.ok){if(z.rp===0){const f=fail(z,z.o);if(f&&f.j===z.r)z.f=f}if(!z.f){z.rp+=dt/(d.sec||1.5);if(z.rp>=1){z.rp=0;z.r++;if(z.r>=N(z)){z.r=N(z)-1;z.rp=1;z.ok=1}}}}d.step?.(z,dt)},
+  say(z){const l=L_(z),v=z.r>=0?l[z.o[z.r]]:null;$(k+'_G').disabled=z.r>=0&&!z.f&&!z.ok;$(k+'_G').textContent=z.f||z.ok?'Run again':'Run the steps';$(k+'_G').classList.toggle('go',!z.f&&z.r<0&&!!z.used&&!z.bank.length);$(k+'_Z').classList.toggle('go',!!z.ok);
+   if(z.f)return[`It stopped at step ${z.f.j+1}`,z.f.m+(z.miss&&z.bank.length?' A step is missing. Find it among the yellow cards.':' Move a card and run it again.')];if(z.ok)return typeof d.good==='function'?d.good(z):d.good;if(v)return[`Step ${z.r+1}: ${v.t}`,v.say||'Watch the picture.'];return z.msg||(typeof d.ask==='function'?d.ask(z):d.ask)},
+  tip:z=>z.r>=0&&!z.f&&!z.ok?'':z.f?'Move a card, then run it again':z.ok?'':z.bank.length?'Drag the missing step into the list':'Drag the cards into the right order',
+  draw(z,q,t){const l=L_(z),D=new Set;const n=z.ok?N(z):Math.max(0,z.r);for(let j=0;j<n;j++)D.add(l[z.o[j]].id);const cur=z.r>=0&&!z.ok?l[z.o[z.r]].id:null;d.scene(z,D,cur,z.f?0:z.rp,t,z.f);const h=ht(z);c.fillStyle='#e7dcc6';c.fillRect(lx(),y0-6,rx()-lx(),by()-y0+6);
+   z.o.forEach((i,j)=>{if(z.d&&z.d.i===i)return;const y=Y(z,j),bad=z.f&&z.f.j===j,on=z.r===j&&!z.ok,ok=z.ok||z.r>j;card(dx+26,y,dw-26,h-4,l[i].t,{al:-1,z:13,f:bad?'#fbdcd6':on?'#fff1c2':ok?'#e4f4e4':'#fff',s:bad?'#b3261e':on?'#c98a00':ok?'#1d7a35':'#a1937a'});if(bad||ok)tick(dx+12,y+h/2-2,9,!bad);else{T(j+1,dx+12,y+h/2-2,14,0,'#5a4a30',1)}if(z.sel===i)ring(dx+26,y,dw-26,h-4,t,1)});
+   if(z.bank.length){const w=(dw-8*(z.bank.length-1))/z.bank.length;z.bank.forEach((b,j)=>{if(z.d&&z.d.b===j)return;card(dx+j*(w+8),y0+N(z)*h+4,w,38,typeof b==='string'?b:l[b].t,{f:'#ffe48f',s:'#a87900',z:12});if(z.sel===-2-j)ring(dx+j*(w+8),y0+N(z)*h+4,w,38,t,1)})}
+   if(z.d&&hold){const s=z.d.i!=null&&z.d.i>=0?l[z.d.i].t:typeof z.bank[z.d.b]==='string'?z.bank[z.d.b]:l[z.bank[z.d.b]].t;c.globalAlpha=.95;card(z.d.x-(z.d.b!=null?80:(dw-26)/2),z.d.y-h/2,z.d.b!=null?160:dw-26,z.d.b!=null?38:h-4,s,{al:z.d.b!=null?0:-1,f:'#fff6d8',s:'#c98a00',lw:2.4});c.globalAlpha=1}
+   d.top?.(z,D,cur,t)},
+  grabs(z){if(z.r>=0&&!z.f&&!z.ok)return[];const h=ht(z),w=(dw-8*(z.bank.length-1))/Math.max(1,z.bank.length);
+   return[...z.o.map((i,j)=>({x:dx+26+(dw-26)/2,y:Y(z,j)+h/2-2,w:dw+20,h:h-4,own:1,st:h,i,tip:'Let go where this step belongs',
+     mv(x,y){if(z.f||z.ok||z.r>=0)stop(z);z.msg=0;const f=hold?z.d?.i??i:i;if(hold)z.d={i:f,x,y};const a=z.o.indexOf(f),b=slot(z,y);if(a!==b){z.o.splice(a,1);z.o.splice(b,0,f);if(!hold)sel=b}},end(){z.d=null},
+     fn(){if(z.sel<=-2){place(z,-2-z.sel,j);z.sel=-1;return}if(z.sel>=0&&z.sel!==i){stop(z);const a=z.o.indexOf(z.sel);z.o.splice(a,1);z.o.splice(j,0,z.sel);z.sel=-1}else z.sel=z.sel===i?-1:i}})),
+    ...z.bank.map((b,j)=>({x:dx+j*(w+8)+w/2,y:y0+N(z)*h+23,w,h:38,own:1,st:14,tip:'Drop it into the list',mv(x,y){z.d={b:j,x,y}},end(){const y=z.d?.y??0;z.d=null;if(y<y0+N(z)*h&&y>y0-20)place(z,j,cl(Math.round((y-y0)/h),0,N(z)))},fn(){z.sel=-2-j}}))]}
+ });
+ function place(z,j,at){const b=z.bank[j];stop(z);if(typeof b==='string'){z.bank.splice(j,1);z.msg=['That is not the missing step',`“${b}” does not repair the algorithm. Run it, see where it stops and try another card.`];return}z.bank=[];z.o.splice(at,0,b);z.msg=['You found the missing step','Is it in the right place? Press “Run the steps” to see.']}
+ btn(k+'_G',()=>run(S[k]));btn(k+'_M',()=>help(S[k]));btn(k+'_Z',()=>{d.again?.(S[k]);const u=S[k].used;init(S[k]);S[k].used=u});S[k].init=()=>init(S[k])}
+/* SORTER. sorter(k,{set(z):{bins:[{n,x,y,w,h,f,s}],items:[[text,bin,why,hint]]}, ask, good(z), back(z,t), show, ty, ch, put(z,item,bin,j,b)}) */
+function sorter(k,d){const sh=d.show||3,Ty=d.ty||344,ch=d.ch||46,cw=(384-8*(sh-1))/sh;
+ const st=z=>d.set(z),left=z=>z.q.filter(i=>z.at[i]<0),init=z=>{const n=st(z).items.length;z.q=shuf([...Array(n).keys()]);z.at=Array(n).fill(-1);z.bad=new Set;z.msg=0;z.sel=-1;z.d=null;z.last=-1;z.lt=0};
+ const drop=(z,i,x,y)=>{const s=st(z),b=s.bins.findIndex(b=>x>b.x-4&&x<b.x+b.w+4&&y>b.y-4&&y<b.y+b.h+4);z.sel=-1;if(b<0)return;const v=s.items[i];z.used=1;if([].concat(v[1]).includes(b)){z.at[i]=b;z.last=i;z.lt=1;z.msg=['✓ '+(v[4]||v[0]),v[2]]}else{z.bad.add(i);z.msg=[`Not “${s.bins[b].n}”`,'“'+v[0]+'” does not belong there. '+(v[3]||s.bins[b].no||'Read the two groups again and try another one.')]}};
+ tab(k,{set_:d.set,s:d.s||{},on(z,id){init(z);d.on?.(z,id)},enter(z){if(!z.q)init(z);d.enter?.(z)},step(z,dt){if(z.lt>0)z.lt=Math.max(0,z.lt-dt*1.2);d.step?.(z,dt)},
+  say(z){const n=st(z).items.length,l=left(z).length;$(k+'_H').disabled=!l;$(k+'_Z').classList.toggle('go',!l);if(!l){const g=typeof d.good==='function'?d.good(z):d.good,r=n-z.bad.size;return[g[0],`${r} of ${n} right the first time. `+g[1]]}if(z.msg)return[z.msg[0],z.msg[1]+` ${l} left.`];return typeof d.ask==='function'?d.ask(z):d.ask},
+  tip:z=>z.sel>=0?'Now press the group where it belongs':left(z).length?d.tipText||'Drag each card to its group':'',tap(z,x,y){if(z.sel>=0)drop(z,z.sel,x,y)},
+  draw(z,q,t){const s=st(z);if(d.back)d.back(z,t);else bg('#f3ead9');s.bins.forEach((b,n)=>{box(b.x,b.y,b.w,b.h,8);if(b.f!==0)paint(b.f||'rgba(255,255,255,.85)',b.s||'#6b7686',2);if(b.pic)b.pic(z,b,t);else if(b.n&&b.t!==0){para(b.n,b.x+b.w/2,b.y+5,b.w-10,14,0,b.s,1,1)}
+    const a=z.q.filter(i=>z.at[i]===n).sort((p,q)=>0);const top=b.y+(b.top||(b.n?lines(b.n,b.w-10,14,1)[0].length*17+8:6));if(d.put)a.forEach((i,j)=>d.put(z,s.items[i],b,j,i===z.last?z.lt:0,a.length));else{const cap=Math.max(1,Math.floor((b.y+b.h-top-2)/16.5)),two=a.length>cap&&b.w>200,m=two?2:1,A=a.slice(-cap*m);A.forEach((i,j)=>{const cx=b.x+(j%m+.5)*b.w/m,cy=top+8+Math.floor(j/m)*16.5;if(i===z.last&&z.lt>0){c.globalAlpha=z.lt;c.fillStyle='#ffe48f';box(b.x+4+(j%m)*b.w/m,cy-8,b.w/m-8,16,4);c.fill();c.globalAlpha=1}T(s.items[i][5]||s.items[i][0],cx,cy,12,0)})}});
+   if(z.sel>=0||hold&&z.d)s.bins.forEach(b=>{c.setLineDash([7,5]);c.strokeStyle='#ffc93c';c.lineWidth=3;box(b.x,b.y,b.w,b.h,8);c.stroke();c.setLineDash([])});
+   left(z).slice(0,sh).forEach((i,j)=>{if(z.d&&z.d.i===i&&hold)return;const x=8+j*(cw+8);if(z.d&&z.d.i===i){card(z.d.x-cw/2,z.d.y-ch/2,cw,ch,s.items[i][0],{f:'#fff6d8',s:'#c98a00',lw:2.4});return}card(x,Ty,cw,ch,s.items[i][0],{f:z.bad.has(i)?'#fdeee9':'#fffdf4',s:'#8a6a2a'});if(z.sel===i)ring(x,Ty,cw,ch,t,1)});
+   if(z.d&&hold)card(z.d.x-cw/2,z.d.y-ch/2,cw,ch,s.items[z.d.i][0],{f:'#fff6d8',s:'#c98a00',lw:2.4});d.top?.(z,t)},
+  grabs(z){const s=st(z);return left(z).slice(0,sh).map((i,j)=>{const at=z.d&&z.d.i===i?z.d:{x:8+j*(cw+8)+cw/2,y:Ty+ch/2};return{x:at.x,y:at.y,w:cw,h:ch,own:1,st:22,tip:'Drop it in the group where it belongs',mv(x,y){z.sel=-1;z.d={i,x:cl(x,10,390),y:cl(y,20,390)}},end(){const p=z.d;z.d=null;if(p)drop(z,i,p.x,p.y)},fn(){z.sel=z.sel===i?-1:i}}})}});
+ btn(k+'_Z',()=>init(S[k]));btn(k+'_H',()=>{const z=S[k],i=left(z)[0];if(i==null)return;const s=st(z),v=s.items[i],b=[].concat(v[1])[0];z.bad.add(i);z.at[i]=b;z.last=i;z.lt=1;z.used=1;z.msg=[`${v[0]}: ${s.bins[b].n}`,v[2]]});S[k].init=()=>init(S[k])}
+// Practice on the blackboard, from [question, [board lines], [right, why], [wrong, why] x3]
+const PQ=a=>a.map(([q,b,...o])=>BQ(q,b,['✓ '+o[0][0]].slice(0,o[0][2]?0:1).concat(o[0][2]||[]),o));
+// ---- Drawings of everyday things, used by several pages
+const flame=(x,y,s,t)=>{for(const [d,f,k] of[[-9,'#2f6fe0',1],[0,'#3d86ff',1.25],[9,'#2f6fe0',1]]){const h=s*k*(1+.12*Math.sin(t*9+d));c.beginPath();c.moveTo(x+d*s/12-s*.28,y);c.quadraticCurveTo(x+d*s/12-s*.3,y-h*.6,x+d*s/12,y-h);c.quadraticCurveTo(x+d*s/12+s*.3,y-h*.6,x+d*s/12+s*.28,y);c.fillStyle=f;c.fill()}};
+const steam=(x,y,n,t,h=40)=>{c.lineCap='round';for(let i=0;i<n;i++){const p=(t*.35+i/n)%1,X=x+(i-(n-1)/2)*13;c.globalAlpha=(1-p)*.55;c.strokeStyle='#fff';c.lineWidth=5;c.beginPath();c.moveTo(X,y-p*h);c.quadraticCurveTo(X+6*Math.sin(t*2+i),y-p*h-8,X,y-p*h-16);c.stroke()}c.globalAlpha=1;c.lineCap='butt'};
+const table=(y=150,f='#a86f3d')=>{wide(y,14,f);c.fillStyle='rgba(0,0,0,.18)';c.fillRect(lx(),y+11,rx()-lx(),3)};
+const room=(w='#dfeaf0',fl='#c8b08a',y=150)=>{bg(w);wide(y,by()-y,fl)};
+function phone(x,y,h,scr,f='#20262e'){const w=h*.5;box(x-w/2,y-h/2,w,h,h*.08);paint(f,'#0d1116',1);box(x-w/2+h*.035,y-h/2+h*.07,w-h*.07,h*.84,h*.03);c.fillStyle='#e9f2fb';c.fill();c.save();c.beginPath();c.rect(x-w/2+h*.035,y-h/2+h*.07,w-h*.07,h*.84);c.clip();scr?.(x-w/2+h*.035,y-h/2+h*.07,w-h*.07,h*.84);c.restore()}
+function screen(x,y,w,h,scr,f='#262d36'){c.fillStyle='#3a434f';c.fillRect(x+w/2-w*.05,y+h,w*.1,h*.16);box(x+w*.3,y+h*1.14,w*.4,h*.06,2);c.fill();box(x,y,w,h,5);paint(f,'#11161c',1);c.save();box(x+5,y+5,w-10,h-10,2);c.fillStyle='#eaf3fb';c.fill();c.clip();scr?.(x+5,y+5,w-10,h-10);c.restore()}
+function tree(x,y,h,f='#2f7d3a'){c.fillStyle='#7a5230';c.fillRect(x-h*.05,y-h*.45,h*.1,h*.45);dot(x,y-h*.68,h*.3,f);dot(x-h*.2,y-h*.52,h*.21,f);dot(x+h*.2,y-h*.52,h*.21,f)}
+Object.assign(S,{orT:'tea',fxT:'a'});
+const TASK={
+tea:[{id:'fill',t:'Pour 2 cups of water into the pot',say:'The pot has water now.'},
+ {id:'stove',t:'Light the stove and put the pot on it',need:{fill:'You put an empty pot on the flame. It would burn.'},say:'The flame heats the water.'},
+ {id:'boil',t:'Wait until the water boils',need:{stove:'You are waiting for water to boil, but nothing is heating it.'},say:'Bubbles and steam show that the water is boiling.'},
+ {id:'leaf',t:'Add 2 teaspoons of tea leaves',need:{fill:'The tea leaves fell into a dry pot.',boil:'The tea leaves are in water that is not boiling. The tea will be weak.'},say:'The water turns brown.'},
+ {id:'off',t:'Turn off the stove',need:{stove:'The stove is not on yet.',leaf:'You turned the stove off before the tea was made.'},say:'The flame is out, so it is safe to lift the pot.'},
+ {id:'pour',t:'Pour the tea through a sieve into a cup',need:{leaf:'You poured plain water into the cup. There is no tea in it.',off:'You lifted the pot while the flame was still burning. That is not safe.'},say:'The sieve catches the leaves.'},
+ {id:'sug',t:'Stir 1 teaspoon of sugar into the cup',need:{pour:'You are stirring sugar in an empty cup.'},say:'The tea is ready.'}],
+ph:[{id:'plug',t:'Push the charger into the socket',say:'The charger is in the socket. The switch is still off.'},
+ {id:'on',t:'Switch the socket on',need:{plug:'The switch is on, but there is no charger in the socket. Plug in first, then switch on.'},say:'Electricity now reaches the charger.'},
+ {id:'cab',t:'Join the cable to the phone',need:{plug:'The cable has no charger behind it yet.'},say:'The phone is joined to the charger.'},
+ {id:'sign',t:'Check that the charging sign shows',need:{cab:'There is no charging sign, because the cable is not in the phone.',on:'There is no charging sign, because the socket is switched off.'},say:'The sign shows that the phone is charging.'},
+ {id:'full',t:'Wait until the battery shows 100%',need:{sign:'You waited, but nobody checked that the phone was charging.'},say:'The battery fills slowly.'},
+ {id:'out',t:'Switch the socket off',need:{full:'You stopped before the battery was full.'},say:'The socket is safe again.'},
+ {id:'take',t:'Take the cable out of the phone',need:{full:'You took the cable out before the battery was full.',out:'The socket is still on. Switch it off first.'},say:'The phone is ready to use.'}],
+ug:[{id:'fill',t:'Pour 1 litre of water into the pot',say:'The pot has water now.'},
+ {id:'stove',t:'Light the stove and put the pot on it',need:{fill:'You put an empty pot on the flame. It would burn.'},say:'The flame heats the water.'},
+ {id:'boil',t:'Wait until the water boils',need:{stove:'You are waiting for water to boil, but nothing is heating it.'},say:'Bubbles and steam show that the water is boiling.'},
+ {id:'uji',t:'Stir in 1 cup of maize flour to make thin porridge',need:{fill:'The flour fell into a dry pot.',boil:'The flour went into water that is not boiling. It makes lumps.'},say:'The thin porridge starts to bubble.'},
+ {id:'stir',t:'Add 2 more cups of flour and stir until stiff',need:{uji:'All the flour went in at once, so it made lumps. Make thin porridge first.'},say:'It gets thick and hard to stir.'},
+ {id:'low',t:'Leave it on a low flame for 3 minutes',need:{stir:'There is no stiff ugali in the pot yet.'},say:'It finishes cooking.'},
+ {id:'serve',t:'Turn off the stove and serve on a plate',need:{low:'The ugali is still raw inside.'},say:'The ugali is ready.'}]};
+const KG={tea:'You made a cup of tea',ph:'The phone is charged',ug:'The ugali is ready'};
+const pot=(x,y,f,lvl,t,b)=>{c.fillStyle='#8d99a6';box(x-46,y-44,92,44,8);c.fill();c.fillStyle='#b8c2cc';box(x-46,y-44,92,10,4);c.fill();L(x-46,y-34,x-62,y-34,'#5c6874',5);L(x+46,y-34,x+62,y-34,'#5c6874',5);if(lvl>0){c.fillStyle=f;c.beginPath();c.ellipse(x,y-40,40,7*Math.min(1,lvl*1.5),0,0,7);c.fill();if(b)for(let i=0;i<6;i++){const p=(t*1.3+i*.37)%1;c.globalAlpha=1-p;dot(x-28+i*11,y-41-p*3,1.5+p*3,'#fff');c.globalAlpha=1}}};
+const stoveD=(x,y,on,t)=>{c.fillStyle='#3d4650';box(x-52,y,104,22,4);c.fill();L(x-40,y-3,x-40,y+2,'#20262e',4);L(x+40,y-3,x+40,y+2,'#20262e',4);if(on)flame(x,y+3,15,t);dot(x+36,y+12,4,on?'#ffb020':'#89939e')};
+const cup=(x,y,f,l)=>{c.fillStyle='#fff';c.beginPath();c.moveTo(x-20,y-32);c.lineTo(x+20,y-32);c.lineTo(x+14,y);c.lineTo(x-14,y);c.closePath();paint('#fff','#7c8a98',1.6);c.beginPath();c.arc(x+21,y-19,8,-1.3,1.5);c.strokeStyle='#7c8a98';c.lineWidth=3;c.stroke();if(l>0){c.save();c.beginPath();c.moveTo(x-19,y-31);c.lineTo(x+19,y-31);c.lineTo(x+13,y-1);c.lineTo(x-13,y-1);c.clip();c.fillStyle=f;c.fillRect(x-20,y-l*27,40,30);c.restore()}};
+function kitchen(z,D,cur,p,t,ug){room('#f6e7cd','#c79a66',158);c.fillStyle='#bfe0f2';box(18,26,64,58,3);paint('#bfe0f2','#8a5a34',5);L(50,26,50,84,'#8a5a34',3);L(18,55,82,55,'#8a5a34',3);table(150,'#8a5a34');
+ const on=(D.has('stove')||cur==='stove'&&p>.4)&&!D.has('off')&&!D.has('serve')&&!(cur==='off'&&p>.5)&&!(cur==='serve'&&p>.15),lift=cur==='pour'?ss(0,.25,p)*(1-ss(.8,1,p)):0,sx=190,has=D.has('fill')||cur==='fill',lvl=D.has('fill')?1:cur==='fill'?p:0,pot0=D.has('stove')?0:cur==='stove'?1-ss(0,.4,p):1,px=sx-88*pot0+lift*62,py=128+22*pot0-lift*34,bo=on&&(D.has('boil')||cur==='boil'&&p>.6);
+ stoveD(sx,128,on,t);let f='#8fc7ea';if(ug){const a=D.has('uji')?1:cur==='uji'?p:0,b=D.has('stir')?1:cur==='stir'?p:0;f=b>0?'#fbf5e2':a>0?'#eee9d6':f}else if(D.has('leaf')||cur==='leaf'&&p>.35)f='#8a4a1c';
+ c.save();c.translate(px,py);c.rotate(lift*.55);const gone=ug&&D.has('serve')||ug&&cur==='serve'&&p>.5;pot(0,0,f,gone?0:lvl*(D.has('pour')?.3:1),t,bo&&!lift);if(ug&&(D.has('stir')||cur==='stir'&&p>.7)&&!gone){c.beginPath();c.ellipse(0,-42,38,14,0,Math.PI,0);paint('#fdf8e8','#d9ceb0',1.2)}c.restore();
+ if(bo&&!lift)steam(px,py-50,4,t);
+ if(cur==='fill'&&p<.95){c.save();c.translate(px-2,60);c.rotate(-.9*ss(0,.25,p));box(-13,-22,26,42,4);paint('rgba(150,205,240,.6)','#4d86ab',2);c.restore();if(p>.2)L(px-18,62,px-14,108,'#8fc7ea',5)}
+ if((cur==='leaf'||cur==='uji'||cur==='stir')&&p<.6){const x=px+30-ss(0,.4,p)*20;L(x,70,x+38,52,'#8b949e',4);oval(x,72,9,5,'#c5cdd6');for(let i=0;i<7;i++)if(p>.25)dot(x-6+i*2,80+((p*160+i*9)%34),ug?1.8:1.4,ug?'#f4edd6':'#4a2a10')}
+ if(cur==='uji'||cur==='stir'){const a=Math.sin(t*7)*16;L(px+a,py-40,px+a*.5+12,py-108,'#b07a3c',7)}
+ if(!ug){const cl0=D.has('pour')?.9:cur==='pour'?ss(.35,.8,p)*.9:0;cup(330,150,'#a8602a',cl0);if(cur==='pour'&&p>.2&&p<.95){c.beginPath();c.arc(330,112,14,0,Math.PI);paint('#d5dbe1','#69747f',1.5);L(344,112,368,106,'#69747f',3);if(p>.32&&p<.82)L(306,96,330,112,'#a8602a',5),L(330,126,330,142,'#a8602a',3)}if(cur==='sug'){const a=Math.sin(t*8)*6;L(330+a,128,344+a*.4,84,'#9aa4ae',3.5)}if(D.has('pour'))steam(330,112,3,t,26)}
+ else{oval(330,150,44,8,'#fff');c.strokeStyle='#8f9aa6';c.lineWidth=1.5;c.stroke();const s=D.has('serve')?1:cur==='serve'?ss(.4,.9,p):0;if(s>0){c.beginPath();c.ellipse(330,149,30*s,34*s,0,Math.PI,0);paint('#fdf8e8','#d9ceb0',1.4);steam(330,118,3,t,24)}}
+ if(D.has('low')||cur==='low'||cur==='boil'){}if(cur==='boil'||cur==='low'){dot(110,56,19,'#fff');c.strokeStyle=INK;c.lineWidth=2.5;c.stroke();L(110,56,110+13*Math.sin(p*TAU),56-13*Math.cos(p*TAU),RE,2.5);L(110,56,110,48,INK,2.5)}}
+function charge(z,D,cur,p,t){room('#dce9f3','#b98f62',158);table(150);const pl=D.has('plug')?1:cur==='plug'?ss(0,.8,p):0,on=(D.has('on')||cur==='on'&&p>.5)&&!(D.has('out')||cur==='out'&&p>.5),cb=(D.has('cab')?1:cur==='cab'?ss(0,.8,p):0)*(D.has('take')?0:cur==='take'?1-ss(0,.8,p):1),lv=D.has('full')?1:cur==='full'?mix(.12,1,p):.12;
+ box(52,44,74,62,6);paint('#fff','#8a96a3',2);dot(75,66,3.4,'#333');c.fillStyle='#333';c.fillRect(70,80,4,9);c.fillRect(82,80,4,9);c.fillStyle='#333';c.fillRect(75,63,5,9);box(102,62,15,26,3);paint(on?'#e34b3a':'#e8ebee','#8a96a3',1.4);T(on?'on':'off',109,98,12);
+ const cx=mix(170,78,pl),cy=mix(134,78,pl);const phx=292,phy=96,ex=mix(218,phx,cb),ey=mix(140,phy+53,cb);c.beginPath();c.moveTo(cx,cy+18);c.bezierCurveTo(cx+10,150,ex-60,175,ex,ey+10);c.strokeStyle='#e9edf1';c.lineWidth=5;c.stroke();c.strokeStyle='#5a6672';c.lineWidth=2.6;c.stroke();box(cx-15,cy-18,30,36,6);paint('#2d3640','#0f1419',1.4);box(ex-5,ey-3,10,15,2);paint('#b9c2cb','#5a6672',1.2);
+ phone(phx,phy,106,(x,y,w,h)=>{c.fillStyle='#0f2436';c.fillRect(x,y,w,h);const live=on&&cb>.95&&pl===1;box(x+w/2-13,y+20,26,44,4);c.strokeStyle='#fff';c.lineWidth=2;c.stroke();c.fillStyle='#fff';c.fillRect(x+w/2-5,y+16,10,4);c.fillStyle=lv>.95?'#38c172':live?'#7bd88f':'#e8604c';c.fillRect(x+w/2-10.5,y+61.5-lv*39,21,lv*39);if(live){c.fillStyle='#ffd84a';c.beginPath();c.moveTo(x+w/2+3,y+27);c.lineTo(x+w/2-7,y+46);c.lineTo(x+w/2-1,y+46);c.lineTo(x+w/2-3,y+58);c.lineTo(x+w/2+7,y+39);c.lineTo(x+w/2+1,y+39);c.fill()}T(Math.round(lv*100)+'%',x+w/2,y+76,14,0,'#fff',1)});if(cur==='sign'){c.strokeStyle='#ffc93c';c.lineWidth=4;c.beginPath();c.arc(phx,88,34+Math.sin(t*6)*2,0,7);c.stroke()}}
+const SCN={tea:(z,D,cu,p,t)=>kitchen(z,D,cu,p,t),ug:(z,D,cu,p,t)=>kitchen(z,D,cu,p,t,1),ph:charge};
+orderer('or',{list:()=>TASK[S.orT],scene:(...a)=>SCN[S.orT](...a),ask:()=>['Put the steps in order',{tea:'The machine in this kitchen does exactly what the cards say, from top to bottom. Give it an order that makes a cup of tea.',ph:'The cards for charging a phone are mixed. Give them an order that works and is safe.',ug:'The cards for cooking ugali are mixed. Give them an order that works.'}[S.orT]],good:()=>[KG[S.orT],'Every step was there and in a working order. That is an algorithm: a set of steps, in order, that completes a task.']});
+const FX={a:['tea',null,['fill','stove','leaf','boil','off','pour','sug']],b:['ph',null,['plug','cab','sign','on','full','out','take']],c:['ug','boil'],d:['tea','leaf'],e:['ph','on'],f:['ug','uji']},DE={tea:['Wash the cup again','Close the kitchen window'],ph:['Turn the screen brighter','Send a message'],ug:['Buy more vegetables','Sweep the kitchen']},fz=()=>FX[S.fxT],fl=()=>TASK[fz()[0]];
+orderer('fx',{list:fl,miss:()=>fz()[1],decoys:()=>DE[fz()[0]],start:()=>(fz()[2]||fl().map(v=>v.id).filter(i=>i!==fz()[1])).map(i=>fl().findIndex(v=>v.id===i)),scene:(...a)=>SCN[fz()[0]](...a),ask:()=>['This algorithm has a mistake',fz()[1]?'One step is missing. Press “Run the steps” to see where it goes wrong, then drag the right yellow card into the list.':'Two steps are swapped. Press “Run the steps” to see where it goes wrong, then move one card.'],good:()=>['The algorithm works now',`${KG[fz()[0]]}. You ran it, found where it stopped, and repaired one thing. Programmers call this debugging.`]});
+S.fx.used=1;
+// ---- Clear or vague
+const CLI=[['Add 1 teaspoon of salt',0,'It gives the amount and what to add.'],['Add some salt',1,'How much is “some”? Each person would add a different amount.','“Some” is not an amount.'],['Walk 5 steps forward',0,'A number and a direction leave nothing to guess.'],['Walk over there',1,'A machine does not know where “there” is.'],['Wait 10 minutes',0,'The machine can measure 10 minutes.'],['Wait a little',1,'“A little” may be a minute or an hour.'],['If the light is red, stop',0,'It has a condition that is true or false, and one action.'],['Be careful at the road',1,'It does not say what to do.'],['Turn left at the post office',0,'It names one place and one direction.'],['Cook until it looks nice',1,'“Nice” means something different to each person.'],['Ring the bell at 7:30',0,'It gives one action at one exact time.'],['Ring the bell in the morning',1,'Morning has many minutes. Which one?']];
+const robot=(x,y,m,t)=>{box(x-26,y-60,52,36,8);paint('#dfe6ec','#4c5866',2);dot(x-11,y-43,5,m===1?'#e8a13a':'#1d7a35');dot(x+11,y-43,5,m===1?'#e8a13a':'#1d7a35');L(x-9,y-32,x+9,y-32,'#4c5866',2.4);L(x,y-60,x,y-72,'#4c5866',2.4);dot(x,y-74,4,m===1&&Math.sin(t*8)>0?'#ff5a3c':'#ffc93c');box(x-20,y-22,40,34,5);paint('#b9c6d2','#4c5866',2);L(x-20,y-14,x-34,y+4,'#4c5866',5);L(x+20,y-14,x+34,y+(m===1?-26:4),'#4c5866',5);if(m===1)T('?',x+42,y-66,24,0,'#b3261e',1)};
+sorter('cl',{set:()=>({bins:[{n:'A machine can do it',x:10,y:128,w:186,h:206,f:'#eaf7ec',s:'#1d7a35',no:'It leaves something to guess.'},{n:'Too vague',x:204,y:128,w:186,h:206,f:'#fdf0ea',s:'#b3410e',no:'It gives an exact action, so a machine can follow it.'}],items:CLI}),back(z,t){bg('#dbe9e0');wide(112,by()-112,'#c5d6cb');robot(200,98,z.msg&&z.last>=0&&z.lt>0&&CLI[z.last][1]===1?1:0,t)},ask:['Which steps could a machine follow?','A machine cannot guess. Drag each instruction to the group where it belongs.'],good:['Now you can write for a machine','A good step is clear, so it has only one meaning. Take one vague card and write it again so that a machine could follow it.']});
+Q=PQ([
+['What is an algorithm?',['Algorithm'],['A set of steps, in order, that completes a task','Everyday tasks have algorithms too, such as making tea.',['steps + order + a finish']],['A very fast computer','A computer follows algorithms, but it is not one.'],['A program that is already typed','A program is written from an algorithm. The algorithm can be on paper.'],['The screen of a computer','The screen is a piece of hardware.']],
+['A machine runs: 1. Light the stove. 2. Pour water into the pot. 3. Put the pot on the stove. What is wasted?',['1 Light the stove','2 Pour water','3 Pot on the stove'],['Gas, because the stove burns while nothing is on it','It works in the end, but the flame burns before the pot is ready.',['The result is right, but one','thing was wasted']],['Nothing, every order is the same','Look at what the stove does during step 2.'],['Water, because the pot has a hole','The steps do not say this.'],['Time, because step 3 is missing','Step 3 is there.']],
+['Which step is missing? 1. Open the tap. 2. Fill the bucket. 3. Carry the bucket home.',['1 Open the tap','2 Fill the bucket','3 Carry it home'],['Close the tap, between steps 2 and 3','Without it the water keeps running.',['2b Close the tap']],['Wash the bucket, after step 3','That may be useful, but the water would still run.'],['Open the tap again','It is already open.'],['Nothing is missing','A machine would leave the tap running, because nobody told it to close it.']],
+['Which instruction is clear enough for a machine?',['Clear = only one meaning'],['Boil the water for 5 minutes','It has one action and an exact time.',['5 minutes: no guessing']],['Boil the water for a while','“A while” has no exact length.'],['Make the water nice and hot','“Nice and hot” is different for each person.'],['Do the water','It does not say what to do with it.']],
+['A school bell follows one rule: ring at 7:30. What does it do at 7:00?',['Rule: ring at 7:30','Time now: 7:00'],['Nothing','The rule says 7:30, and the bell cannot decide by itself.',['7:00 is not 7:30, so no ring']],['It rings early to help','The bell has no wish to help. It follows its rule.'],['It asks the teacher','Nothing in the rule tells it to ask.'],['It rings softly','The rule has no soft ring.']],
+['Your algorithm gives a wrong result. What should you do first?',['Debugging'],['Follow it step by step and find where it goes wrong','Then change one thing and run it again.',['run, find, change one thing,','run again']],['Throw it away and start again','One small repair is often enough.'],['Change all the steps at once','Then you cannot tell which change helped.'],['Run it again without changes','The same steps give the same wrong result.']]
+]);
+begin('or');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

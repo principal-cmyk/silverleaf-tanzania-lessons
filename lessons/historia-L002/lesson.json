@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari, kalamu na Kitabu cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Utasoma Sura ya Kwanza, kurasa za pili hadi za tano.",
+   "Kwenye skrini moja unaweza pia kujaribu uigaji wa maamuzi ya shuleni. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1245,6 +1246,25 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "historia-maadili-maamuzi",
+       "tab": "sh",
+       "at": 6,
+       "title": "Fanya maamuzi manne ya shuleni",
+       "intro": "Kila uamuzi shuleni unagusa wengine. Utaona jinsi uaminifu na umoja wa darasa vinavyobadilika.",
+       "tasks": [
+        "Soma uamuzi wa kwanza, kisha chagua chaguo moja kati ya mawili.",
+        "Soma maneno karibu na picha. Tazama nyuso za wanafunzi na vipimo vya **Uaminifu** na **Umoja**.",
+        "Bonyeza **Uamuzi unaofuata** baada ya kila chaguo. Uamuzi wa nne unahusu majibu ya mtihani. Mwishoni bonyeza **Ona matokeo**.",
+        "Bonyeza **Rudi** au **Anza upya**, kisha jaribu chaguo jingine. Linganisha: nani anaumia, na nani anafaidika?",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Ushauri kwa kijana"
@@ -1713,5 +1733,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "Kwenye skrini moja unaweza pia kujaribu uigaji wa maamuzi ya shuleni. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+ }
 }

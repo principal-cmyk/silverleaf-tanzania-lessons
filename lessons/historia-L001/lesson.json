@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Unahitaji mtandao ukitaka kufungua viungo vilivyo chini ya video.",
+   "Kwenye skrini moja unaweza pia kujaribu uigaji wa mstari wa wakati. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1219,6 +1220,25 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "historia-mstari-wa-wakati",
+       "tab": "tf",
+       "at": 5,
+       "title": "Panga matukio kutoka ukoloni hadi Taifa",
+       "intro": "Mstari wa wakati unaonyesha matukio nane, kuanzia ukoloni hadi Taifa. Chagua tukio linalotangulia, kisha soma mwaka wake.",
+       "tasks": [
+        "Soma kadi tatu zilizo karibu na picha. Fikiri: tukio gani lilitangulia?",
+        "Buruta kadi hiyo juu, au ibonyeze. Ukikosea, soma maneno karibu na picha. Ukikwama, bonyeza **Nionyeshe hii**.",
+        "Kila ukipatia, soma mwaka na maelezo ya tukio. Tazama nukta yake kwenye mstari wa miaka.",
+        "Endelea hadi matukio yote nane. Angalia yapi yalitokea wakati wa ukoloni, na yapi baadaye.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Jedwali la ukoloni: mwaka na athari"
@@ -1778,5 +1798,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "Kwenye skrini moja unaweza pia kujaribu uigaji wa mstari wa wakati. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+ }
 }

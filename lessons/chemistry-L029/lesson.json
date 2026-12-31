@@ -18,6 +18,7 @@
   "bullets": [
    "Have your exercise book and a pencil.",
    "Never light a Bunsen burner on your own. Only in the laboratory, with your teacher.",
+   "In the Explore stage you can also try a Bunsen burner in a simulation. It is safe practice. It does not replace the laboratory.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -463,6 +464,19 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "bunsen-flames",
+       "at": 3,
+       "title": "Light the burner in the virtual laboratory",
+       "intro": "You cannot light a real burner here. Use the simulation instead. It is safe: nothing can burn you.",
+       "tasks": [
+        "First make your **prediction**. When the air hole is closed, is the flame yellow or blue?",
+        "In the simulation the air hole starts **closed**. Look at the flame. What colour is it?",
+        "Slide the **Air hole** slowly towards **Fully open**. Watch the flame change.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Predict: with the air hole closed, the flame is …"
@@ -530,6 +544,20 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "bunsen-flames",
+       "at": 6,
+       "title": "Which flame is hotter? Test it",
+       "intro": "Heat a test tube of water in each flame. The flame that boils the water faster is the hotter one.",
+       "tasks": [
+        "Under **Hold in the flame**, press **Test tube of water**.",
+        "Slide the **Air hole** to **Closed**. The tube heats in the yellow flame. Wait until the water boils. The time appears in the table by the picture.",
+        "Press **Fresh test tube**. Slide the **Air hole** to **Fully open**. Heat the water again, now in the blue flame.",
+        "Compare the two times. Which flame boiled the water faster?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Which flame is hotter?"
@@ -602,6 +630,19 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "bunsen-flames",
+       "at": 5,
+       "title": "See the soot for yourself",
+       "intro": "In the laboratory you hold a dish in the yellow flame. In the simulation you hold a test tube.",
+       "tasks": [
+        "Press **Test tube of water** and slide the **Air hole** to **Closed**. Hold the tube in the yellow flame.",
+        "Look at the outside of the glass. What do you see on it? The table also says how much soot there is.",
+        "Press **Fresh test tube**. Open the **Air hole** and heat the tube in the blue flame. Is there any soot now?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "What did you see on the dish held in the yellow flame?"
@@ -1807,5 +1848,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 3,
+  "note": "In the Explore stage you can also try a Bunsen burner in a simulation. It is safe practice. It does not replace the laboratory."
+ }
 }

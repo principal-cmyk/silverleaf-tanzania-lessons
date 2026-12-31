@@ -94,3 +94,11 @@ html.reader-open,html.reader-open body,html.theatre-open,html.theatre-open body{
 .r-zoom.on{overflow:auto;-webkit-overflow-scrolling:touch;max-height:calc(100dvh - 300px);border:1px solid var(--line);border-radius:10px;background:#fff}
 .r-zoom.on img{width:220%;max-width:none;max-height:none;min-height:0;border:0;border-radius:0}
 .r-zoom:focus-visible{outline:3px solid var(--focus,#0a4fb4);outline-offset:2px}
+
+/* the tasks above a simulation (reader.js simBody) */
+.r-tasks{flex:none;margin:0;padding:0 16px;background:var(--blue-l,#e3f0fb);border-bottom:1px solid #c5d6ef;max-height:30vh;overflow:auto}
+.r-tasks summary{cursor:pointer;font-weight:700;color:var(--navy,#002368);min-height:44px;display:flex;align-items:center}
+.r-tasks ol{margin:0 0 12px;padding-left:22px}
+.r-tasks li{margin:5px 0}
+@media (min-width:900px) and (hover:hover){.r-sim{flex-direction:row}.r-sim .r-frame{min-width:0}.r-tasks{width:300px;max-height:none;padding:0 18px 12px;border-bottom:0;border-right:1px solid #c5d6ef}}
+@media (max-width:899px),(hover:none){.r-tasks summary::after{content:' · tap to hide';font-weight:500;color:var(--muted)}.r-tasks:not([open]) summary::after{content:' · tap to show'}}

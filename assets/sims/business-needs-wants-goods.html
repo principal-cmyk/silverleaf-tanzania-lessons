@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Needs, wants and goods</title>
+<meta name="claude:search" content="Business Studies simulation on needs and wants, goods and services, free and economic goods, consumer and producer goods, perishable and durable goods, merit and demerit goods. Students sort picture cards, go shopping with 20,000 shillings and help a fish seller avoid a loss at 4 pm.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#241433;--soft:#5f4f70;--line:#e0d6ea;--main:#6a2c91;--stage:#b27a47;--tint:#f5eefa;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{min-height:3em}.ask input{flex:1 1 8em}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts,.opts{display:grid;gap:8px}.opts .ok{background:#e2f3e4;border-color:var(--ok)}.opts .no{background:#fbe6e1;border-color:var(--no)}.opts .mid{background:#fdf3d4;border-color:#b98900}.fb{min-height:4.5em}.ex{font-weight:700}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Needs, wants and goods simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Needs, wants and goods</h1>
+  <div class="row" id="tabs"><button data-m="nw">Needs and wants</button><button data-m="sh">Shopping</button><button data-m="gs">Goods or services</button><button data-m="tg">Types of goods</button><button data-m="fs">Fish seller at 4 pm</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-nw">
+   <p class="say" id="nw_S" aria-live="polite"></p>
+<div class="row" id="nw_K"></div><div class="top"><b id="nw_P"></b><output id="nw_W"></output></div><div class="row"><button id="nw_Z">Start again</button></div>
+  </section>
+  <section class="m" id="s-sh">
+   <p class="say" id="sh_S" aria-live="polite"></p>
+<div class="nums"><span>Money<strong>20,000</strong></span><span>Spent<strong id="sh1"></strong></span><span>Left<strong id="sh2"></strong></span></div>
+<div class="row" id="shB"></div>
+<div class="row"><button id="shC">Go home with the basket</button><button id="shZ">Start again</button></div>
+  </section>
+  <section class="m" id="s-gs">
+   <p class="say" id="gs_S" aria-live="polite"></p>
+<div class="row" id="gs_K"></div><div class="top"><b id="gs_P"></b><output id="gs_W"></output></div><div class="row"><button id="gs_Z">Start again</button></div>
+  </section>
+  <section class="m" id="s-tg">
+   <p class="say" id="tg_S" aria-live="polite"></p>
+<div class="row" data-g="tgK"><b>Sort into</b><button data-v="f">Free or economic</button><button data-v="c">Consumer or producer</button><button data-v="p">Perishable or durable</button><button data-v="m">Merit or demerit</button></div>
+<div class="row" id="tg_K"></div><div class="top"><b id="tg_P"></b><output id="tg_W"></output></div><div class="row"><button id="tg_Z">Start again</button></div>
+  </section>
+  <section class="m" id="s-fs">
+   <p class="say" id="fs_S" aria-live="polite"></p>
+<div><label class="top" for="fsP"><b>Price for 1 kg</b><output id="fsP-o"></output></label><input type="range" id="fsP" min="3000" max="7000" step="500"></div>
+<div class="row" data-g="fsL"><b>Fish left at 7 pm</b><button data-v="t">Throw it away</button><button data-v="i">Keep it on ice</button><button data-v="s">Smoke it</button></div>
+<div class="row"><button id="fsG">Sell from 4 pm to 7 pm</button></div>
+<table><thead><tr><th>Price</th><th>Sold</th><th>Left</th><th>Rest</th><th>Result</th></tr></thead><tbody id="fsT"></tbody></table>
+  </section>
+
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three">
+ <div><h3>Move things yourself</h3><p>Drag what has a yellow glow, with a finger or the mouse. With a keyboard, press Tab until the picture is selected, use the arrow keys to move and Space to let go. The buttons beside the picture do the same.</p></div>
+ <div><h3>Read before you go on</h3><p>The text beside the picture says what happened and why. The next thing to do is yellow. Slow makes every movement slower, and Pause stops it.</p></div>
+ <div><h3>Then check yourself</h3><p>Open Practice at the end. It tells you why an answer is right or wrong and shows it in the picture.</p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Mistakes to catch in class</h2><div class="three">
+ <div><h3>“A radio is a need because everyone has one”</h3><p>The test is not how many people have it. The test is: can I live without it?</p></div>
+ <div><h3>“Free goods are the things the government gives”</h3><p>Free goods come from nature in plenty, like air and sunlight. A free school book still cost somebody money.</p></div>
+ <div><h3>“Durable means expensive”</h3><p>A plastic bucket is cheap and lasts for years. Durable is about time, not price.</p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>Is a phone a need or a want?</summary><p>It depends on the person. A boda boda rider needs it for work. A pupil can live without it.</p></details>
+<details><summary>Water in a river is free. Why does water from a pipe have a price?</summary><p>Someone cleaned it, pumped it and built the pipe. It is now scarce and takes work, so it is an economic good.</p></details>
+<details><summary>At 4 pm a seller has 50 kg of fish. Is the highest price the best price?</summary><p>No. At a high price much of the fish is left, and fish spoils. Try three prices.</p></details>
+<details><summary>Is a hoe a consumer good or a producer good?</summary><p>A producer good. A farmer uses it to grow food for sale.</p></details>
+<details><summary>Why does a government tax cigarettes?</summary><p>They are demerit goods. A higher price makes fewer people use them.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>This page follows Business Studies Term I weeks 3 to 5 of the Form One 2027 schemes of work (needs and wants, goods and services, free and economic, consumer and producer, perishable and durable, merit and demerit goods), with the 20,000 shilling shopping question and the Kivukoni fish seller from those lessons.</p>
+<p>Some cards can go either way with a good reason, for example a car. Each card therefore names who uses the thing. Let students change the user and argue for a different basket.</p>
+<p>All prices are made up. In the fish market the number of buyers at each price is an invented rule. Fish on ice loses a tenth of its weight and sells the next day for 3,500 shillings a kilogram, and the ice costs 10,000. Smoked fish weighs less than half and sells for 8,000 a kilogram, and the firewood costs 6,000.</p>
+<h3 style="margin-top:28px">Key words</h3><table><thead><tr><th>English</th><th>Kiswahili</th><th>Meaning</th></tr></thead><tbody><tr><td>Need</td><td>Hitaji</td><td>Something you must have to live</td></tr><tr><td>Want</td><td>Matakwa</td><td>Something you would like but can live without</td></tr><tr><td>Goods</td><td>Bidhaa</td><td>Things you can touch, store and own</td></tr><tr><td>Services</td><td>Huduma</td><td>Work done for others that you cannot touch or store</td></tr><tr><td>Perishable</td><td>Inayoharibika haraka</td><td>Spoils quickly</td></tr><tr><td>Durable</td><td>Inayodumu</td><td>Lasts a long time</td></tr><tr><td>Merit goods</td><td>Bidhaa zenye manufaa</td><td>Good for the user and for society</td></tr><tr><td>Demerit goods</td><td>Bidhaa zenye madhara</td><td>Harm the user or others</td></tr></tbody></table></div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#241433';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+// ---- Shared by all mathematics pages: numbers, drawing, instruments, steps, dragging, questions
+const r2=v=>Math.round(v*100)/100,near=(a,b,t)=>Math.abs(a-b)<=t,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)];
+const nf=(v,d=2)=>{const s=(+v).toFixed(d);return(d?s.replace(/\.?0+$/,''):s).replace(/^-0$/,'0').replace('-','−')},tsh=v=>Math.round(v).toLocaleString('en-US');
+const sup=n=>String(n).replace(/[-−]/,'⁻').replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]),sub=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a*b/gcd(a,b),fr=(a,b)=>{const g=gcd(a,b)||1;if(b<0){a=-a;b=-b}return b/g===1?nf(a/g):nf(a/g)+'/'+b/g};
+const sgn=v=>v<0?'− '+nf(-v):'+ '+nf(v),par=v=>v<0?`(${nf(v)})`:nf(v),RAD=Math.PI/180;
+// a number as typed: 1,200 or 3/4 or −5 or 12 cm
+const num=id=>{let s=$(id).value.trim().replace(/[−–]/g,'-').replace(/\s/g,'').replace(/(\d),(?=\d{3}(\D|$))/g,'$1').replace(',','.').replace(/^[a-z]=/i,'');const m=/^(-?\d*\.?\d+)(?:\/(-?\d*\.?\d+))?(?:°|%|[a-z]+[²³]?)?$/i.exec(s);return m?m[2]?m[1]/m[2]:+m[1]:NaN};
+const BL='#1d4ed8',RE='#c2261a',GN='#15803d',OR='#d9660a',PU='#7e22ce',GY='#64748b';
+const T=(s,x,y,z=13,al=0,col,b)=>txt(String(s),x,y,al,{bg:0,s:z,c:col,b}),V=(s,x,y,z=13,al=0,col,b)=>{if(S.lab)txt(String(s),x,y,al,{s:z,c:col,b})};
+const L=(x,y,X,Y,f=INK,w=1.6,d)=>{c.save();if(d)c.setLineDash(d===1?[6,4]:d);c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke();c.restore()};
+const G=(p,f,s,w=1.6,open)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));if(!open)c.closePath();paint(f,s,w)};
+const fade=(a,f)=>{if(a<=0)return;c.save();c.globalAlpha*=cl(a);f();c.restore()};
+const bg=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+function paper(u=20,f='#fffdf5',g='#cfe0ee'){bg(f);const l=-ox/sc,t=-oy/sc,r=l+W/sc,b=t+H/sc;c.strokeStyle=g;c.lineWidth=.7;c.beginPath();for(let x=Math.ceil(l/u)*u;x<r;x+=u){c.moveTo(x,t);c.lineTo(x,b)}for(let y=Math.ceil(t/u)*u;y<b;y+=u){c.moveTo(l,y);c.lineTo(r,y)}c.stroke()}
+function wood(){bg('#b27a47');c.strokeStyle='rgba(70,34,8,.22)';c.lineWidth=1;const l=-ox/sc,w=W/sc;for(let y=-oy/sc+6,i=0;y<H/sc;y+=13+i%3*6,i++){c.beginPath();c.moveTo(l,y);c.bezierCurveTo(l+w*.3,y+5,l+w*.6,y-5,l+w,y+2);c.stroke()}}
+const sheet=(x=12,y=34,w=376,h=356)=>{c.fillStyle='rgba(40,18,4,.3)';box(x+3,y+4,w,h,3);c.fill();box(x,y,w,h,3);c.fillStyle='#fffef9';c.fill()};
+const sky=(y=300,g='#8fb564')=>{const s=c.createLinearGradient(0,-oy/sc,0,y);s.addColorStop(0,'#a9d6f2');s.addColorStop(1,'#eaf6fb');bg(s);c.fillStyle=g;c.fillRect(-ox/sc,y,W/sc,H/sc)};
+// Angle mark at (x,y) from a to b degrees, anticlockwise from the right
+const arcA=(x,y,r,a,b,s=OR,f,w=2)=>{if(f){c.beginPath();c.moveTo(x,y);c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.closePath();c.fillStyle=f;c.fill()}c.beginPath();c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.strokeStyle=s;c.lineWidth=w;c.stroke()};
+const pol=(x,y,r,a)=>[x+r*Math.cos(a*RAD),y-r*Math.sin(a*RAD)],bear=(x,y,X,Y)=>(Math.atan2(y-Y,X-x)/RAD+360)%360;
+const sq90=(x,y,a,s=11,f=INK)=>{const p=pol(x,y,s,a),q=pol(x,y,s,a+90);G([p,[p[0]+q[0]-x,p[1]+q[1]-y],q],null,f,1.4,1)};
+const at2=(p,q,t)=>[mix(p[0],q[0],t),mix(p[1],q[1],t)],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+// Graph axes. x,y are ranges, sx,sy the grid step, lx,ly the step of the numbers. Returns px,py and the way back ix,iy.
+function axes(o){const{l=42,r=386,t=44,b=366,x,y,sx=1,sy=1,lx=sx,ly=sy,nx='x',ny='y',fx=nf,fy=nf}=o,px=v=>l+(r-l)*(v-x[0])/(x[1]-x[0]),py=v=>b-(b-t)*(v-y[0])/(y[1]-y[0]);
+ c.fillStyle='#fff';c.fillRect(l,t,r-l,b-t);c.strokeStyle='#bcd8c4';c.lineWidth=.8;c.beginPath();for(let v=x[0];v<=x[1]+1e-6;v+=sx){c.moveTo(px(v),t);c.lineTo(px(v),b)}for(let v=y[0];v<=y[1]+1e-6;v+=sy){c.moveTo(l,py(v));c.lineTo(r,py(v))}c.stroke();
+ const X=cl(px(0),l,r),Y=cl(py(0),t,b);L(l,Y,r,Y,INK,1.8);L(X,t,X,b,INK,1.8);for(let v=Math.ceil(x[0]/lx)*lx;v<=x[1]+1e-6;v+=lx)if(Math.abs(v)>1e-9||x[0]===0)T(fx(v),px(v),Y+10,11);for(let v=Math.ceil(y[0]/ly)*ly;v<=y[1]+1e-6;v+=ly)if(Math.abs(v)>1e-9)T(fy(v),X-4,py(v),11,1);T(nx,r,Y-10,13,1,INK,1);T(ny,X+7,t+5,13,-1,INK,1);
+ return{px,py,ix:v=>x[0]+(v-l)/(r-l)*(x[1]-x[0]),iy:v=>y[0]+(b-v)/(b-t)*(y[1]-y[0]),l,r,t,b,x,y}}
+const inA=(A,f)=>{c.save();c.beginPath();c.rect(A.l,A.t,A.r-A.l,A.b-A.t);c.clip();f();c.restore()};
+const plot=(f,A,s=BL,w=2.6,a=A.x[0],b=A.x[1])=>inA(A,()=>{c.beginPath();let on=0;for(let i=0;i<=160;i++){const v=mix(a,b,i/160),y=f(v);if(!isFinite(y)||Math.abs(y)>1e4){on=0;continue}on?c.lineTo(A.px(v),A.py(y)):c.moveTo(A.px(v),A.py(y));on=1}c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()});
+// Instruments
+function pencil(x,y,a=-50){c.save();c.translate(x,y);c.rotate(a*RAD);c.fillStyle='#2b2b2b';G([[0,0],[5,-2],[5,2]],'#2b2b2b');G([[4,-2],[15,-5],[15,5],[4,2]],'#eac58f');c.fillStyle='#e0a010';c.fillRect(15,-5,62,10);c.fillStyle='#f6c945';c.fillRect(15,-2,62,4);c.fillStyle='#b9c0c9';c.fillRect(77,-5,7,10);box(84,-5,10,10,3);c.fillStyle='#e58a8a';c.fill();c.restore()}
+function ruler(x,y,a,n,u){c.save();c.translate(x,y);c.rotate(-a*RAD);c.fillStyle='rgba(247,214,120,.86)';c.fillRect(-8,0,n*u+16,30);c.strokeStyle='#9a6b12';c.lineWidth=1;c.strokeRect(-8,0,n*u+16,30);c.beginPath();for(let i=0;i<=n*10;i++){const k=i*u/10;if(u<20&&i%5)continue;c.moveTo(k,0);c.lineTo(k,i%10?i%5?4:7:11)}c.strokeStyle='#3b2606';c.stroke();for(let i=0;i<=n;i++)if(u>=15||i%2===0){c.font=`600 11px ${FT}`;c.fillStyle='#3b2606';c.textAlign='center';c.textBaseline='middle';c.fillText(i,i*u,20)}c.restore();c.textAlign='left'}
+function protractor(x,y,r,a=0){c.save();c.translate(x,y);c.rotate(-a*RAD);c.beginPath();c.arc(0,0,r,Math.PI,0);c.lineTo(r,12);c.lineTo(-r,12);c.closePath();paint('rgba(170,215,240,.42)','#2b6c93',1.4);c.strokeStyle='#123';for(let i=0;i<=180;i++){const m=i%10===0?13:i%5===0?9:5,k=-i*RAD;c.lineWidth=i%10?.6:1.2;c.beginPath();c.moveTo(r*Math.cos(k),r*Math.sin(k));c.lineTo((r-m)*Math.cos(k),(r-m)*Math.sin(k));c.stroke()}
+ c.textAlign='center';c.textBaseline='middle';for(let i=0;i<=180;i+=10){const k=-i*RAD;for(const [q,v,f] of[[r-20,180-i,'#123'],[r-37,i,RE]]){if(r<120&&i%20&&f===RE)continue;c.save();c.translate(q*Math.cos(k),q*Math.sin(k));c.rotate(k+Math.PI/2);c.font=`600 ${r>120?11:9}px ${FT}`;c.fillStyle=f;c.fillText(v,0,0);c.restore()}}
+ c.strokeStyle='#2b6c93';c.lineWidth=1.2;c.beginPath();c.moveTo(-r,0);c.lineTo(r,0);c.moveTo(0,-10);c.lineTo(0,8);c.stroke();c.restore();dot(x,y,2.4,RE);c.textAlign='left'}
+function compass(x,y,X,Y){const d=Math.hypot(X-x,Y-y),h=Math.sqrt(Math.max(400,150*150-d*d/4)),mx=(x+X)/2+h*.12,my=(y+Y)/2-h;c.lineCap='round';L(mx,my,x,y,'#8a96a3',6);L(mx,my,x,y,'#d7dee5',2.4);L(mx,my,X,Y,'#8a96a3',6);L(mx,my,X,Y,'#d7dee5',2.4);const e=at2([X,Y],[mx,my],.42);L(X,Y,e[0],e[1],'#e0a010',7);dot(X,Y,2.2,'#222');dot(x,y,2,'#222');L(mx,my,mx+2,my-18,'#4c5866',8);dot(mx,my,7,'#4c5866')}
+function person(x,y,h,f='#1d4ed8',dir=1,w=0){const u=h/10,k=Math.sin(w)*u*1.1;L(x,y-u*4.4,x-k-u*.3,y,'#26303d',u*1.1);L(x,y-u*4.4,x+k+u*.3,y,'#26303d',u*1.1);box(x-u*1.05,y-u*7.6,u*2.1,u*3.8,u*.6);c.fillStyle=f;c.fill();L(x,y-u*7,x+dir*u*1.3,y-u*5-k*.3,'#6b4226',u*.7);dot(x,y-u*8.8,u*1.15,'#6b4226');c.fillStyle='#1c1410';c.beginPath();c.arc(x,y-u*9.05,u*1.15,Math.PI,0);c.fill();dot(x+dir*u*.9,y-u*8.7,u*.22,'#6b4226')}
+// A page of working: lines appear one by one. a = [text, step it belongs to, colour]
+const work=(a,x,y,q,h=22,z=14)=>a.forEach(([s,n,f],i)=>fade(n?q(n)*3-1.6:1,()=>T(s,x,y+i*h,z,-1,f)));
+// ---- Tabs. tab(k,d): d.s start state, steps(z) list of [title,text,seconds], say(z), draw(z,q,t), grabs(z), quiz(z), tip(z), step(z,dt), on(z,id).
+// q(n) runs from 0 to 1 while step n happens and stays 1 afterwards.
+const TB={};let hold=null,over=null,sel=0,kb=false;
+S.inp={};S.rm=!S.run;S.run=true;
+const go=(k,i)=>{const z=S[k];z.i=i;z.p=S.rm?1:0;S.run=true;sync()},reset=k=>{const z=S[k];z.i=0;z.p=1};
+function newQ(k){const z=S[k],r=TB[k].quiz(z);z.Q={q:r[0],a:r[1],h:r[2],w:r[3],t:r[4]??Math.max(.006,Math.abs(r[1])*.006),alt:r[5]||[],n:0,ok:0};$(k+'_X').value='';S.inp[k+'_X']='';$(k+'_R').textContent=''}
+function check(k){const z=S[k],Q=z.Q,v=num(k+'_X');if(isNaN(v)&&!Q.n){Q.n=1;Q.r='Type a number first. If you are stuck, press Check again to see the working.'}else if(near(v,Q.a,Q.t)){Q.ok=1;Q.r='✓ Correct. '+Q.w}else{Q.n++;const m=Q.alt.find(a=>near(v,a[0],Q.t));Q.r=m&&Q.n<3?'Not yet. '+m[1]:Q.n<2?'Not yet. '+Q.h:'Here is the working: '+Q.w}$(k+'_R').textContent=Q.r}
+function tab(k,d){TB[k]=d;S[k]=Object.assign({i:0,p:1},d.s);const B=x=>$(k+'_'+x);
+ if(B('N')){B('N').onclick=()=>{const z=S[k],n=d.steps(z).length;if(z.p<1)z.p=1;else if(z.i<n-1)go(k,z.i+1)};B('B').onclick=()=>{const z=S[k];if(z.i)go(k,z.i-1);if(!z.i)z.p=1};B('Z').onclick=()=>{d.again?.(S[k]);reset(k);sync()}}
+ if(B('X')){B('C').onclick=()=>check(k);B('Y').onclick=()=>newQ(k);B('X').oninput=()=>S.inp[k+'_X']=B('X').value;B('X').onkeydown=e=>{if(e.key==='Enter')check(k)}}
+ all(`#s-${k} input[type=range],#s-${k} [data-g]`).forEach(e=>{const id=e.id||e.dataset.g;ON[id]=()=>{const z=S[k];if(d.steps)reset(k);d.on?.(z,id)};if(e.id&&!OUT[id])OUT[id]=v=>nf(v)});
+ SC[k]={enter(){const z=S[k];sel=0;d.enter?.(z);if(B('X')){if(!z.Q)newQ(k);else{B('X').value=S.inp[k+'_X']||'';B('R').textContent=z.Q.r||''}put(k+'_Q',z.Q.q)}},
+  step(dt){const z=S[k],s=d.steps?.(z)[z.i];if(z.p<1)z.p=Math.min(1,z.p+dt/(s?.[2]||1.5));d.step?.(z,dt)},
+  draw(t){const z=S[k],q=n=>z.i>n?1:z.i===n?ss(0,1,z.p):0;c.lineCap='butt';d.draw(z,q,t);const g=d.grabs?.(z)||[],G0=hold&&g[hold.j]||null;
+   g.forEach((h,j)=>{if(h.own)return;const r=h.r||9,a=S.run&&!z.used?3+Math.sin(t*3)*3:0,on=hold?.j===j||kb&&sel===j;if(a||on){c.beginPath();c.arc(h.x,h.y,r+3+a,0,7);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()}dot(h.x,h.y,r,h.f||OR);c.lineWidth=2.5;c.strokeStyle='#fff';c.stroke()});
+   const s=d.steps?.(z),m=!S.run?'Paused. Press Play':G0?G0.tip:d.tip?.(z)||(s&&z.i<s.length-1&&z.p>=1?'Press “Next step”':g.length&&!z.used?g[0].tip:'');if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:12})},
+  text(){const z=S[k],s=d.steps?.(z),a=d.say?.(z)||s?.[z.i];if(a)say(k+'_S',a[0],a[1]);if(B('N')){const e=z.i>=s.length-1;B('N').disabled=e&&z.p>=1;B('N').textContent=e?'All steps shown':z.i?'Next step':'Show me, step by step';B('N').classList.toggle('go',!e);B('B').disabled=!z.i}
+   if(B('X')){put(k+'_Q',z.Q.q);const e=!B('N')||z.i>=s.length-1;B('C').classList.toggle('go',e&&!z.Q.ok&&!!B('X').value);B('Y').classList.toggle('go',e&&!!z.Q.ok)}}}}
+const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]},gr=()=>TB[scene()]?.grabs?.(S[scene()])||[];
+const pick=(x,y)=>{let b=-1,m=1e9;gr().forEach((h,j)=>{const w=h.w||0,d=Math.hypot(Math.max(0,Math.abs(x-h.x)-w),h.hh?Math.max(0,Math.abs(y-h.y)-h.hh):y-h.y);if(d<(h.r||9)+15&&d<m){m=d;b=j}});return b};
+const moved=(h,x,y)=>{S[scene()].used=1;h.mv?.(x,y);sync()};
+cv.onclick=null;cv.tabIndex=0;cv.style.touchAction='pan-y';
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0]))>=0)e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),j=pick(x,y);kb=false;if(e.button)return;if(j<0){TB[scene()]?.tap?.(S[scene()],x,y);sync();return}try{cv.setPointerCapture(e.pointerId)}catch{}const h=gr()[j];hold={j,dx:h.x-x,dy:h.y-y,X:x,Y:y,far:0};sel=j};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(!hold){cv.style.cursor=pick(x,y)>=0?'grab':'';return}cv.style.cursor='grabbing';if(Math.hypot(x-hold.X,y-hold.Y)>4)hold.far=1;const h=gr()[hold.j];if(hold.far&&h)moved(h,x+hold.dx,y+hold.dy)};
+cv.onpointerup=e=>{const o=hold;hold=null;cv.style.cursor='';if(!o)return;const h=gr()[o.j];if(!h)return;if(o.far)h.end?.(...xy(e));else if(h.fn){S[scene()].used=1;h.fn();sync()}};cv.onpointercancel=()=>{hold=null};
+cv.onkeydown=e=>{const g=gr();if(!g.length)return;sel%=g.length;const h=g[sel],d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d&&h.mv){e.preventDefault();kb=true;const n=h.st||4;moved(h,h.x+d[0]*n,h.y+d[1]*n);if(!e.repeat)h.key?.()}else if(e.key==='Enter'){e.preventDefault();if(kb||g.length<2){if(h.fn&&!h.mv){h.fn();sync()}else sel=(sel+1)%g.length}kb=true}else if(e.key===' '&&(h.fn||h.end)){e.preventDefault();h.fn?h.fn():h.end(h.x,h.y);sync()}};cv.onblur=()=>{kb=false};
+const btn=(id,f)=>{$(id).onclick=()=>{f();sync()}};
+// Practice questions are worked on a blackboard
+let BD=[];SC.brd={draw(){bg('#e9dcc0');box(6,34,388,330,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(16,44,368,310);c.fillStyle='#c78a52';c.fillRect(6,364,388,9);c.fillStyle='#fff';c.fillRect(150,360,34,5);c.fillStyle='#f3e27a';c.fillRect(196,360,20,5);BD.forEach((s,i)=>txt(s,30,70+i*31,-1,{bg:0,s:i?15:16,b:!i,c:i?'#f4f2e6':'#f3e27a'}))}};
+const BQ=(q,b,a,o)=>[q,'brd',()=>{BD=b},()=>{BD=b.concat(a)},o]; // question, board before, board after, options (the first is right)
+// ---- Shared by all business and money pages: people, places, objects, money, a sorting game, short cases
+const tz=v=>(v<0?'−':'')+'TZS '+tsh(Math.abs(v)),shuf=a=>{const o=[...a];for(let i=o.length-1;i>0;i--){const j=ri(0,i);[o[i],o[j]]=[o[j],o[i]]}return o};
+const FG=(d,f,s,w)=>{const p=new Path2D(d);if(f){c.fillStyle=f;c.fill(p)}if(s){c.strokeStyle=s;c.lineWidth=w||3;c.lineJoin=c.lineCap='round';c.stroke(p)}};
+// Objects on a 100 by 100 grid, [path, fill, line, width]
+const K='#2a2a33',IC={
+ flour:[['M22 18h56l5 72q-33 8-66 0z','#f4ecd8','#a08850'],['M22 18q28 10 56 0l-4-9q-24 7-48 0z','#e4d5ae','#a08850'],['M30 42h40v30h-40z','#c23b22'],['M50 46c9 6 9 16 0 22c-9-6-9-16 0-22','#ffd54a']],
+ water:[['M32 6h36v84q0 6-6 6h-24q-6 0-6-6z','#dff1fb','#5a8fb0'],['M34 36h32v53q0 5-5 5h-22q-5 0-5-5z','#5db4e6'],['M38 2h24v10h-24z','#2a6fb0']],
+ tap:[['M8 28h42q22 0 22 24v6h-16v-6q0-8-8-8h-40z','#9aa6b2','#4c5866'],['M28 28v-12M16 14h24','','#4c5866',7],['M64 66c9 12 9 22 0 24c-9-2-9-12 0-24','#46a7e0']],
+ house:[['M12 46h76v46h-76z','#e7b98a','#8a5a34'],['M4 48l46-38 46 38z','#a8432f','#6d2618'],['M42 60h18v32h-18z','#6b4226'],['M20 58h14v14h-14zM68 58h14v14h-14z','#bfe3f7','#6b4226',2]],
+ shoes:[['M10 62q18 2 26-18l14 6q10 16 34 18q8 2 6 14h-80z','#22252e','#000',2],['M10 76h80v8h-80z','#6b7280'],['M42 54l10 5M48 48l9 6','','#fff',2.5]],
+ radio:[['M10 32h80v52h-80z','#b3360b','#5e1c05'],['M26 32l42-24','','#4c5866',4],['M20 44a14 14 0 1 0 28 0a14 14 0 1 0 -28 0','#2a2a33'],['M56 42h26v12h-26z','#ffe9b0','#5e1c05',2],['M60 68h4M72 68h4','','#ffe9b0',7]],
+ ball:[['M50 8a42 42 0 1 0 .1 0','#fff',K],['M50 34l16 12-6 18h-20l-6-18z',K],['M50 34v-24M66 46l22-8M60 64l14 20M40 64l-14 20M34 46l-22-8','',K,3]],
+ soap:[['M10 44q0-8 8-8h64q8 0 8 8v26q0 8-8 8h-64q-8 0-8-8z','#7fd0a5','#2f7d52'],['M24 48h52v16h-52z','#b8ebcf'],['M70 24a7 7 0 1 0 .1 0M84 12a5 5 0 1 0 .1 0','#e8f7ff','#5da3c9',2]],
+ shirt:[['M34 12l-26 14 8 24 12-5v45h44v-45l12 5 8-24-26-14q-16 14-32 0z','#fff','#64748b'],['M34 12q16 16 32 0l-8 16h-16z','#1d4ed8']],
+ sweets:[['M30 34h40v32h-40z','#e5447f'],['M30 34l-22-10v52l22-10zM70 34l22-10v52l-22-10z','#f8a7c5','#e5447f',2],['M38 34l14 32M52 34l14 32','','#fff',4]],
+ tv:[['M8 16h84v54h-84z',K],['M13 21h74v44h-74z','#5db4e6'],['M13 65l22-22 16 14 12-9 24 17z','#4c9a4c'],['M34 82h32M50 70v12','',K,6]],
+ medicine:[['M28 26h44v64h-44z','#fff','#64748b'],['M32 10h36v16h-36z','#c2261a'],['M45 44h10v11h11v10h-11v11h-10v-11h-11v-10h11z','#c2261a']],
+ bike:[['M22 48a18 18 0 1 0 .1 0M78 48a18 18 0 1 0 .1 0','#e7ebf0',K,6],['M22 66l16-24h26l14 24M38 42l10 22h16M70 24l8 42M62 24h12','','#b3360b',6],['M28 36h26l-4 8h-20z',K]],
+ sun:[['M50 28a22 22 0 1 0 .1 0','#ffc93c','#e0a010'],['M50 6v12M50 82v12M6 50h12M82 50h12M19 19l8 8M73 73l8 8M81 19l-8 8M27 73l-8 8','','#e0a010',6]],
+ air:[['M8 36h50q14 0 14-12t-12-12q-10 0-11 9M8 54h70q14 0 14 13t-13 13q-10 0-11-9M8 72h34q11 0 11 10t-10 9','','#5da3c9',6]],
+ river:[['M4 20q30-10 46 6t46 4v60h-92z','#8fb564'],['M34 22q24 14 6 34t4 36h34q-14-20 6-38t-14-32z','#46a7e0'],['M48 44q8 4 14 0M50 72q8 4 14 0','','#dff1fb',3]],
+ bread:[['M10 46q0-20 40-20t40 20q0 8-6 10v30h-68v-30q-6-2-6-10z','#d99a4e','#8a5a20'],['M30 36l6 14M48 33l6 14M66 36l6 14','','#8a5a20',3]],
+ pen:[['M18 82l6-20 46-46 14 14-46 46z','#1d4ed8','#143a9c'],['M18 82l6-20 14 14z','#f0d3a8',K,2]],
+ hoe:[['M24 92l46-72','','#8a5a34',8],['M56 10l32 14-10 26-28-22z','#8b97a3','#4c5866']],
+ sewing:[['M8 74h84v14h-84z','#8a5a34'],['M18 72v-46q0-8 8-8h50q8 0 8 8v14h-12v-8h-38v40z','#2a3140'],['M78 40v28','','#9aa6b2',4],['M84 26a8 8 0 1 0 .1 0','#c9d2dc',K]],
+ car:[['M6 60q0-12 14-14l12-16q3-4 9-4h22q6 0 10 5l11 15q12 1 12 14v14h-90z','#e0a010','#8a5a00'],['M36 46l8-12h8v12zM57 46v-12h7l9 12z','#dff1fb'],['M24 66a10 10 0 1 0 .1 0M74 66a10 10 0 1 0 .1 0',K,'#c9d2dc']],
+ tomato:[['M50 26q40-8 40 28t-40 38q-40 0-40-38t40-28','#d9331f','#8c1a0c'],['M50 28l-20-8 16-2 4-12 5 12 17 2z','#2f7d43']],
+ fish:[['M6 52q30-32 62-6l24-18q-6 24 0 46l-24-18q-32 28-62-4','#7fa3b8','#3d5f73'],['M22 46a3 3 0 1 0 .1 0',K],['M34 38q8 14 0 28M48 42q6 10 0 20','','#3d5f73',2.5]],
+ milk:[['M34 6h32v14l10 14v52q0 6-6 6h-40q-6 0-6-6v-52l10-14z','#fff','#64748b'],['M24 48h52v26h-52z','#1d4ed8'],['M36 6h28v8h-28z','#c2261a']],
+ bricks:[['M6 24h88v64h-88z','#b5532e'],['M6 46h88M6 67h88M36 24v22M70 24v22M20 46v21M54 46v21M84 46v21M36 67v21M70 67v21','','#f3d9cc',3]],
+ bucket:[['M16 30h68l-9 58h-50z','#2a6fb0','#174a7c'],['M16 30q34-46 68 0','','#64748b',4]],
+ net:[['M50 6l38 46v40h-76v-40z','#dcecf8','#5a8fb0'],['M12 60h76M12 76h76M30 40v52M50 14v78M70 40v52','','#8fb6d0',2],['M44 6h12','','#4c5866',6]],
+ book:[['M8 20q22-8 42 4q20-12 42-4v60q-22-8-42 4q-20-12-42-4z','#fff','#1d4ed8'],['M50 24v60M18 36q12-3 22 2M18 50q12-3 22 2M60 38q12-5 22-2M60 52q12-5 22-2','','#1d4ed8',3]],
+ vaccine:[['M30 58l30-30 14 14-30 30z','#dff1fb','#5a8fb0'],['M36 60l16-16 8 8-16 16z','#46a7e0'],['M37 65l-22 22M67 35l14-14M72 12l18 18','','#4c5866',4]],
+ cigarette:[['M8 58h62v12h-62z','#fff','#64748b'],['M62 58h26v12h-26z','#d98a3a'],['M8 58h6v12h-6z','#d9331f'],['M12 48q-8-12 4-20t0-18','','#9aa6b2',4]],
+ bottle:[['M40 6h20v22q14 8 14 24v36q0 6-6 6h-36q-6 0-6-6v-36q0-16 14-24z','#5b7d3a','#33491f'],['M28 56h44v22h-44z','#f4ecd8'],['M40 6h20v8h-20z','#e0a010']],
+ scissors:[['M30 70a11 11 0 1 0 .1 0M70 70a11 11 0 1 0 .1 0','','#b3360b',6],['M36 72l28-64M64 72l-28-64','','#8b97a3',6]],
+ bus:[['M6 20h84q6 0 6 8v46h-90z','#f2f4f7','#1d4ed8'],['M6 52h90v10h-90z','#1d4ed8'],['M12 28h16v16h-16zM32 28h16v16h-16zM52 28h16v16h-16zM74 28h18v16h-18z','#8ecbea'],['M26 66a9 9 0 1 0 .1 0M74 66a9 9 0 1 0 .1 0',K,'#c9d2dc']],
+ board:[['M6 12h88v56h-88z','#1f3d33','#8a5a34',5],['M18 30h30M18 44h46','','#f4f2e6',4],['M30 72l-8 20M70 72l8 20','','#8a5a34',5]],
+ phone:[['M28 6h44q6 0 6 6v76q0 6-6 6h-44q-6 0-6-6v-76q0-6 6-6z',K],['M28 16h44v60h-44z','#8ecbea'],['M50 82a4 4 0 1 0 .1 0','#fff'],['M36 32h28M36 46h18','','#fff',5]],
+ pot:[['M14 38h72v30q0 20-20 20h-32q-20 0-20-20z','#6b7280','#374151'],['M10 34h80M42 24h16','','#374151',6]],
+ bank:[['M6 38l44-28 44 28z','#d9c79a','#7a6428'],['M14 38h72v8h-72zM10 82h80v10h-80z','#e9dcb8','#7a6428',2],['M20 46h10v36h-10zM45 46h10v36h-10zM70 46h10v36h-10z','#f4ecd8','#7a6428',2]],
+ sunflower:[['M50 4l9 16 16-9-1 18 18 1-9 16 13 12-17 6 5 17-18-3-4 18-12-13-13 13-4-18-17 3 4-17-16-6 12-12-9-16 18-1v-18l15 9z','#ffc93c','#e0a010',2],['M50 32a18 18 0 1 0 .1 0','#6b4226']],
+ oil:[['M38 4h24v14q12 6 12 20v48q0 8-8 8h-32q-8 0-8-8v-48q0-14 12-20z','#ffd54a','#b98900'],['M28 48h44v28h-44z','#2f7d43'],['M38 4h24v9h-24z','#c2261a']],
+ rice:[['M20 22h60l6 68q-36 8-72 0z','#fbfaf3','#8b97a3'],['M20 22q30 10 60 0l-5-10q-25 7-50 0z','#dfe3e8','#8b97a3'],['M36 46l8 12M52 42l-2 14M64 48l-8 12M40 68l10 6M62 68l-9 9','','#caa64b',4]],
+ paddy:[['M50 94q-4-46-20-70M50 94q0-50 4-84M50 94q6-42 24-62','','#6f9a3e',4],['M28 20q8 0 8 14M22 32q9 0 10 12M54 8q8 6 2 16M52 24q9 4 4 16M76 30q-4 8-12 8M74 44q-5 7-13 6','','#e0b03a',6]],
+ crate:[['M8 34h84v52h-84z','#c89a62','#7a5326'],['M8 50h84M8 68h84','','#7a5326',3],['M22 18a11 11 0 1 0 .1 0M46 14a11 11 0 1 0 .1 0M70 18a11 11 0 1 0 .1 0','#d9331f','#8c1a0c',2]],
+ seed:[['M18 28h64l8 60q-40 8-80 0z','#c9a15c','#7a5326'],['M22 28q28-22 56 0q-28 10-56 0','#4a4038','#2a2a33',2],['M34 24l6-5M48 22l6-6M60 24l5-5','','#d9d2c4',3]],
+ plate:[['M50 24q42 0 42 28t-42 28t-42-28t42-28','#fff','#8b97a3'],['M50 36q26 0 26 16t-26 16t-26-16t26-16','#f4e3b0'],['M36 44q8-8 14 0t14 0q4 10-6 14t-20 0q-6-6-2-14','#d9331f']],
+ uniform:[['M34 6l-24 12 7 22 11-4v26h44v-26l11 4 7-22-24-12q-16 14-32 0z','#fff','#64748b'],['M28 62h44l5 32h-22l-5-18-5 18h-22z','#22406e']],
+ egg:[['M34 30q24 0 24 34t-24 30t-24-30t24-34','#f7e3c8','#b98d5a'],['M66 24q24 0 24 36t-24 32t-24-32t24-36','#fff5e6','#b98d5a']],
+ banana:[['M16 20q4 50 66 58l8-10q-48-10-62-52z','#ffd54a','#a07a10'],['M16 20l12-4-4-10-10 4z','#6b4226']],
+ mandazi:[['M8 72l26-44 30 40zM40 80l22-46 32 40z','#c9853a','#7a4612'],['M26 60l8-14M64 66l4-14','','#e9b878',4]],
+ juice:[['M24 22h52l-7 70h-38z','#fff','#64748b'],['M27 40h46l-5 49h-36z','#f28c28'],['M52 40l12-36','','#c2261a',5]],
+ card:[['M8 22h84v56h-84z','#fff8e6','#b98900'],['M20 60l16-20 12 13 8-8 20 23h-56z','#4c9a4c'],['M68 32a6 6 0 1 0 .1 0','#ffc93c']],
+ bracelet:[['M50 14a36 34 0 1 0 .1 0','','#c2261a',9],['M50 14a36 34 0 1 0 .1 0','','#ffd54a',3]],
+ tool:[['M20 90l44-46','','#4c5866',11],['M58 48q-10-20 8-34l4 18 14 4 12-10q4 24-18 28z','#8b97a3','#4c5866']],
+ fire:[['M50 4q34 34 28 62q-6 28-28 28t-28-28q-2-16 14-30q0 14 8 16q12-22 6-48','#f2701b','#b3360b'],['M50 50q16 16 12 30q-4 12-12 12t-12-12q-2-14 12-30','#ffd54a']],
+ ask:[['M12 12h76q8 0 8 8v40q0 8-8 8h-40l-20 20v-20h-16q-8 0-8-8v-40q0-8 8-8z','#dff1fb','#2a6fb0'],['M38 32q0-12 12-12t12 11q0 8-12 13v4M50 58v1','','#2a6fb0',7]],
+ note:[['M18 8h64v84h-64z','#fffef0','#8a7a4a'],['M30 28h40M30 44h40M30 60h26','','#5a8fb0',4],['M26 8v84','','#e58a8a',2]],
+ thief:[['M20 48q0-34 30-34t30 34v14q0 30-30 30t-30-30z','#2a2a33'],['M26 46h48v14h-48z','#e7b98a'],['M38 50a4 4 0 1 0 .1 0M62 50a4 4 0 1 0 .1 0',K]],
+ cloud:[['M26 58q-18-2-18-17t18-16q6-17 24-17t23 15q19 0 19 18t-18 17z','#8b97a3'],['M28 68l-6 18M46 68l-6 20M64 68l-6 18M80 66l-6 18','','#46a7e0',5]],
+ chart:[['M12 8v80h80','','#374151',5],['M24 58h12v26h-12zM44 40h12v44h-12zM64 22h12v62h-12z','#17663a']],
+ people:[['M30 22a11 11 0 1 0 .1 0M70 22a11 11 0 1 0 .1 0M50 32a12 12 0 1 0 .1 0','#7a4a2a'],['M14 84v-20q0-16 16-16t10 20v16zM86 84v-20q0-16-16-16t-10 20v16z','#1d4ed8'],['M32 92v-18q0-16 18-16t18 16v18z','#e0a010']]
+};
+function ic(n,x,y,s=50){c.save();c.translate(x-s/2,y-s/2);c.scale(s/100,s/100);for(const p of IC[n])FG(...p);c.restore()}
+// A person. y is the ground, h the height. o: sh shirt, sk skin, hd hair|scarf|cap|long|bald, mo mood -1..1, dir, w walk, up arm 0..1, dress, ap apron
+function folk(x,y,h,o={}){const{sh='#1d4ed8',sk='#7a4a2a',pa='#2c3a4d',hd='hair',hc='#1c1410',mo=.6,dir=1,w=0,up=0,dress,ap,talk=0}=o,u=h/100,k=Math.sin(w)*7;c.save();c.translate(x,y);c.scale(u*dir,u);
+ oval(0,0,17,3,'rgba(30,20,10,.18)');if(dress){FG(`M-7 -6L${-8+k*.4} -1M7 -6L${8-k*.4} -1`,'',sk,6);FG('M-11 -46L-17 -7Q0 -2 17 -7L11 -46z',dress)}else{FG(`M-5 -42L${-6-k} -3`,'',pa,10);FG(`M5 -42L${6+k} -3`,'',pa,10);FG(`M${-6-k} -2h6M${6+k} -2h6`,'','#1b1b20',5)}
+ FG(`M-13 -68Q-20 -54 -16 -40`,'',sh,7);dot(-16,-38,3.6,sk);FG('M-14 -70Q0 -78 14 -70L12 -40H-12z',sh);if(ap)FG('M-8 -64H8L11 -30H-11z',ap);
+ const a=mix(1.25,-.75,up),X=13+17*Math.cos(a),Y=-66+17*Math.sin(a),X2=X+13*Math.cos(a-.5),Y2=Y+13*Math.sin(a-.5);FG(`M13 -67L${X} ${Y}`,'',sh,7);FG(`M${X} ${Y}L${X2} ${Y2}`,'',sk,5);dot(X2,Y2,3.4,sk);
+ FG('M0 -78V-70','',sk,8);oval(0,-88,10.5,12.5,sk);
+ if(hd==='hair')FG('M-11 -88Q-12 -103 0 -103Q12 -103 11 -88Q9 -96 0 -96.5Q-9 -96 -11 -88z',hc);if(hd==='long')FG('M-11 -76Q-15 -104 0 -104Q15 -104 11 -76L9 -92Q0 -98 -8 -92z',hc);if(hd==='cap'){FG('M-11 -91Q-10 -104 0 -104Q10 -104 11 -91z',o.cc||'#c2261a');FG('M8 -92h9','',o.cc||'#c2261a',3)}if(hd==='scarf')FG('M-12 -72Q-18 -105 0 -105Q18 -105 12 -72Q8 -76 8.5 -88Q7 -97 0 -97Q-7 -97 -8.5 -88Q-8 -76 -12 -72z',o.cc||'#7e22ce');
+ dot(-2,-89,1.4,'#fff');dot(5.5,-89,1.4,'#fff');dot(-1.6,-89,.9,'#111');dot(5.9,-89,.9,'#111');if(talk){oval(2,-81.5,2.6,1+1.6*Math.abs(Math.sin(talk*9)),'#4a1510')}else FG(`M-2.5 ${-81.5-mo*.6}Q2 ${-81.5+mo*2.6} 6.5 ${-81.5-mo*.6}`,'','#3a150c',1.4);c.restore()}
+// Six small places, 100 by 80, for a chain from the producer to the user
+const PL={
+ farm(g){FG('M0 0h100v44h-100z','#bfe3f7');FG('M0 44q25-12 52-4t48-4v44h-100z','#8fb564');for(let i=0;i<4;i++)FG(`M${-6+i*30} 82L${22+i*17} 46`,'','#6d4a26',4);folk(76,72,48,{sh:'#c2261a',hd:'cap',cc:'#e0b03a'});ic(g||'tomato',26,60,34)},
+ lorry(g){FG('M0 0h100v52h-100z','#cfe8f5');FG('M0 52h100v28h-100z','#7a7f88');FG('M4 70h14M34 70h14M64 70h14','','#fff',2);FG('M8 26h54v32h-54z','#c89a62','#7a5326',2);ic(g||'crate',34,22,30);FG('M64 32h18l10 14v12h-28z','#1d4ed8');FG('M69 36h11l6 9h-17z','#dff1fb');dot(24,60,7,K);dot(76,60,7,K);dot(24,60,3,'#c9d2dc');dot(76,60,3,'#c9d2dc')},
+ mill(g){FG('M0 0h100v58h-100z','#e6eef5');FG('M0 58h100v22h-100z','#b9ad98');FG('M8 58v-30l20-10v10l20-10v10l20-10v40z','#a9b4c0','#64748b',2);FG('M54 6h9v20h-9z','#8b97a3');FG('M16 38h12v10h-12zM36 38h12v10h-12z','#ffe58a');ic(g||'oil',82,52,40)},
+ store(g){FG('M0 0h100v80h-100z','#d9c9ac');FG('M0 58h100v22h-100z','#a08a64');for(const [x,y] of[[18,56],[40,56],[62,56],[29,38],[51,38],[40,20]])ic(g||'crate',x,y,24);folk(86,76,54,{sh:'#7e22ce',hd:'bald'})},
+ shop(g){FG('M0 0h100v80h-100z','#f2dfb8');FG('M6 28h88v44h-88z','#8a5a34');FG('M12 32h76v24h-76z','#4a2f1a');for(const x of[22,40,58])ic(g||'tomato',x,46,17);FG('M2 14h96l-6 16h-84z','#17663a');for(let i=0;i<4;i++)FG(`M${14+i*22} 14h11l-1 16h-10z`,'#fff');folk(78,58,40,{sh:'#e0a010',hd:'scarf'});FG('M6 56h88v6h-88z','#c89a62')},
+ home(g){FG('M0 0h100v80h-100z','#f7e6d3');FG('M0 62h100v18h-100z','#c79a6b');FG('M12 10h22v20h-22z','#bfe3f7','#8a5a34',2);folk(22,70,48,{sh:'#c2261a',hd:'scarf',cc:'#1d4ed8'});folk(80,70,40,{sh:'#15803d',dir:-1});FG('M32 50h40v5h-40zM37 55v20M67 55v20','#8a5a34','#8a5a34',3);ic(g||'plate',52,41,28)}
+};
+function place(n,x,y,w,g){c.save();c.beginPath();c.roundRect(x,y,w,w*.8,6*w/100);c.save();c.clip();c.translate(x,y);c.scale(w/100,w/100);PL[n](g);c.restore();c.restore()}
+// Notes and coins. Plain drawings with the number, not copies of real money. (x,y) is the centre.
+const NC={10000:['#c0463c','#f6d5cf'],5000:['#7a4a9a','#e6d6f0'],2000:['#9a6a2c','#f1e0c2'],1000:['#2f6fb0','#d2e5f6'],500:['#6f7a86'],200:['#b98900'],100:['#a8743a'],50:['#98a2ad']};
+function cash(v,x,y,s=1){const k=NC[v];if(v>=1000){const w=64*s,h=32*s;box(x-w/2,y-h/2,w,h,3*s);paint(k[1],k[0],1.6*s);box(x-w/2+4*s,y-h/2+4*s,w-8*s,h-8*s,2*s);paint(null,k[0],.7*s);T(tsh(v),x,y,13*s,0,k[0],1)}else{const r=(v===500?15:v===200?14:v===100?13:12)*s;dot(x,y,r,k[0]);dot(x,y,r-2.4*s,'#f2ead8');T(v,x,y,12*s,0,'#3b2d12',1)}}
+const market=(y=250)=>{sky(y,'#c9a878');c.fillStyle='rgba(120,80,40,.18)';for(let i=0;i<26;i++)oval(((i*97)%430)-15,y+14+((i*53)%(400-y)),16,2)};
+// A stall with a cloth roof. Goods stand on the table.
+function stall(x,y,w,col='#c2261a',goods=[]){const h=w*.9;FG(`M${x-w/2+6} ${y}V${y-h}M${x+w/2-6} ${y}V${y-h}`,'','#7a5326',5);FG(`M${x-w/2-6} ${y-h+20}L${x-w/2+10} ${y-h-8}H${x+w/2-10}L${x+w/2+6} ${y-h+20}z`,col);for(let i=0;i<4;i++){const a=x-w/2+w*(i+.5)/4.6;FG(`M${a} ${y-h-8}h${w/10}l${w/60} 28h${-w/8}z`,'rgba(255,255,255,.75)')}c.fillStyle='#a8743a';c.fillRect(x-w/2,y-w*.36,w,w*.36);c.fillStyle='#c89a62';c.fillRect(x-w/2-4,y-w*.4,w+8,w*.07);goods.forEach((g,i)=>ic(g,x-w/2+w*(i+.5)/goods.length,y-w*.4-w*.09,w*.24))}
+function bubble(s,x,y,w,to,f='#fff',z=13){c.font=`500 ${Math.max(13,z*sc)/sc}px ${FT}`;const ws=String(s).split(' '),l=[''];for(const q of ws){const t=l[l.length-1]+(l[l.length-1]?' ':'')+q;if(c.measureText(t).width>w-16&&l[l.length-1])l.push(q);else l[l.length-1]=t}const lh=Math.max(17,z*1.32),h=l.length*lh+12;if(to){c.beginPath();c.moveTo(cl(to[0],x+14,x+w-30),to[1]>y?y+h-2:y+2);c.lineTo(to[0],to[1]);c.lineTo(cl(to[0],x+14,x+w-30)+16,to[1]>y?y+h-2:y+2);paint(f,INK,1.4)}box(x,y,w,h,9);paint(f,INK,1.4);if(to){c.fillStyle=f;c.fillRect(cl(to[0],x+14,x+w-30)+1.5,to[1]>y?y+h-3:y-1,13,4)}l.forEach((t,i)=>T(t,x+8,y+6+lh*(i+.5),z,-1));return h}
+const wrap=(s,x,y,w,z=13,al=0,col,b)=>{c.font=`${b?700:500} ${Math.max(13,z*sc)/sc}px ${FT}`;const l=[''];for(const q of String(s).split(' ')){const t=l[l.length-1]+(l[l.length-1]?' ':'')+q;if(c.measureText(t).width>w&&l[l.length-1])l.push(q);else l[l.length-1]=t}l.forEach((t,i)=>T(t,x,y+(i-(l.length-1)/2)*z*1.25,z,al,col,b));return l.length};
+const glow=(x,y,w,h,r=8)=>{const a=S.run?3+Math.sin(clock*4)*2:3;box(x-a,y-a,w+2*a,h+2*a,r+a);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()};
+// ---- Sorting game. sorter(k,{bins(z):[[id,name,colour,note]],cards(z):[[object,name,bin,why,hint]],bg,n,title,end})
+// The hint is shown after a wrong choice. n is how many cards to deal.
+function sorter(k,d){const bins=()=>d.bins(S[k]),
+ deal=z=>{z.q=shuf(d.cards(z)).slice(0,d.n||99);z.j=0;z.in=[];z.first=0;z.miss=0;z.msg=0;z.x=200;z.y=118;z.fly=1;z.bad=0},
+ drop=(z,i)=>{const a=z.q[z.j],b=bins();if(!a||z.fly<1)return;z.used=1;if(b[i][0]===a[2]){if(!z.miss)z.first++;z.in.push({a,i,x:z.x,y:z.y});z.fly=0;z.msg=['✓ '+a[1]+': '+b[i][1].toLowerCase(),a[3]];z.j++;z.miss=0;z.bad=0}else{z.miss++;z.bad=1;z.msg=['Not there yet',(a[4]||d.hint||'Think again about the meaning of each basket.')+' Try another basket.'];z.x=200;z.y=118}};
+ const G=(n,i)=>{const w=388/n;return{x:6+i*w+3,w:w-6,y:232,h:148}},slot=(n,i,m)=>{const g=G(n,i),per=Math.max(2,Math.floor((g.w-8)/30));return[g.x+g.w/2+((m%per)-(per-1)/2)*30,g.y+62+Math.floor(m/per)*29]};
+ tab(k,{s:{},on(z){deal(z)},enter(z){if(!z.q)deal(z)},step(z,dt){if(z.fly<1){z.fly=Math.min(1,z.fly+dt*1.4);if(z.fly===1){z.x=200;z.y=118}}},
+ say(z){const b=bins(),e=$(k+'_K'),h=b.map((v,i)=>`<button data-i="${i}">${v[1]}</button>`).join('');put(k+'_K',h);e.querySelectorAll('button').forEach(x=>x.disabled=z.j>=z.q.length);put(k+'_P',z.j<z.q.length?`Card ${z.j+1} of ${z.q.length}`:'All cards sorted');put(k+'_W',z.j||z.miss?`${z.first} right first time`:'');$(k+'_Z').classList.toggle('go',z.j>=z.q.length);return z.msg||(d.start||['Where does it belong?','Drag the card into the right basket, or press a button below.'])},
+ tip:z=>z.j>=z.q.length?'Tap a picture to read the reason again':'Drag the card into a basket',
+ draw(z,q,t){(d.bg||wood)(z);const b=bins(),n=b.length,cnt=b.map(()=>0);b.forEach((v,i)=>{const g=G(n,i),hot=hold&&z.x>g.x&&z.x<g.x+g.w&&z.y>g.y-34;FG(`M${g.x} ${g.y}h${g.w}l${-g.w*.05} ${g.h}h${-g.w*.9}z`,'#e8c890','#7a5326',2);for(let r=1;r<6;r++)FG(`M${g.x+g.w*.05*r/6} ${g.y+r*24}H${g.x+g.w-g.w*.05*r/6}`,'','rgba(122,83,38,.28)',2);box(g.x-2,g.y-6,g.w+4,40,5);paint(v[2],hot?'#ffc93c':'#fff',hot?4:1.5);const two=g.w<125&&v[1].includes(' ')&&v[1].length>10;two?wrap(v[1],g.x+g.w/2,g.y+14,g.w-8,13,0,'#fff',1):T(v[1],g.x+g.w/2,g.y+14,n>3?13:15,0,'#fff',1)});
+  z.pos=[];z.in.forEach((o,m)=>{const p=slot(n,o.i,cnt[o.i]++),l=m===z.in.length-1,f=l?ss(0,1,z.fly):1,s=mix(86,27,f);ic(o.a[0],mix(o.x,p[0],f),mix(o.y-8,p[1],f),s);z.pos.push([...p,o])});
+  if(z.j<z.q.length&&z.fly===1){const a=z.q[z.j];if(!hold&&!z.used)d.wide?glow(z.x-145,z.y-54,290,120):glow(z.x-66,z.y-76,132,156);c.fillStyle='rgba(30,14,2,.3)';const w=d.wide?290:132,h=d.wide?120:156,o=d.wide?-54:-76;box(z.x-w/2+3,z.y+o+4,w,h,8);c.fill();box(z.x-w/2,z.y+o,w,h,8);paint('#fffef9',z.bad?RE:'#d8c9a8',z.bad?3:1.5);if(d.wide){ic(a[0],z.x-112,z.y+6,44);wrap(a[1],z.x+26,z.y+6,214,16,0,INK,1)}else{ic(a[0],z.x,z.y-26,82);wrap(a[1],z.x,z.y+46,120,14,0,INK,1)}}
+  else if(z.j>=z.q.length){box(90,70,220,100,10);paint('#fffef9','#d8c9a8');T('All sorted',200,104,20,0,INK,1);T(`${z.first} of ${z.q.length} right first time`,200,136,15,0)}},
+ grabs(z){return z.j<z.q.length&&z.fly===1?[{x:z.x,y:z.y,r:60,own:1,st:30,tip:'Let go over a basket',mv(x,y){z.x=cl(x,30,370);z.y=cl(y,60,350)},end(){const b=bins(),n=b.length,i=b.findIndex((v,i)=>{const g=G(n,i);return z.x>=g.x-3&&z.x<=g.x+g.w+3});if(z.y>190&&i>=0)drop(z,i);else{z.x=200;z.y=118}}}]:[]},
+ tap(z,x,y){const p=(z.pos||[]).find(p=>dist(p,[x,y])<17);if(p){z.msg=[p[2].a[1]+': '+bins()[p[2].i][1].toLowerCase(),p[2].a[3]]}}});
+ $(k+'_K').onclick=e=>{const i=e.target.dataset.i;if(i!=null){drop(S[k],+i);sync()}};$(k+'_Z').onclick=()=>{deal(S[k]);S[k].used=1;sync()};return{deal,drop}}
+// ---- Short cases. cases(k,{list:[{q,o:[[text,why,grade]],...}],draw(z,a,p,t),pick}). Grade 1 good, .5 partly, 0 poor. p is the chosen option or -1.
+function cases(k,d){const L=()=>d.list,ini=z=>{z.n=0;z.done={};z.or={}},A=z=>L()[z.n];
+ tab(k,{s:{pt:0},enter(z){if(!z.or)ini(z)},step(z,dt){z.pt=Math.min(1,z.pt+dt*.8)},
+ say(z){const a=A(z);z.or[z.n]??=shuf(a.o.map((v,i)=>i));const p=z.done[z.n];put(k+'_Q',a.q);put(k+'_O',z.or[z.n].map(i=>{const g=a.o[i][2],m=p==null?'':i===p?(g===1?'ok':g?'mid':'no'):g===1?'ok':'';return`<button data-i="${i}" class="${m}"${p!=null?' disabled style="opacity:1"':''}>${p!=null&&m?(g===1?'✓ ':g?'~ ':'✗ '):''}${a.o[i][0]}</button>`}).join(''));put(k+'_R',p==null?'':(a.o[p][2]===1?'':a.o[p][2]?'Partly. ':'')+a.o[p][1]+(a.o[p][2]===1?'':` ${a.best||''}`));const dn=Object.keys(z.done).length,ok=Object.entries(z.done).filter(([i,v])=>L()[i].o[v][2]===1).length;put(k+'_W',`Case ${z.n+1} of ${L().length}${dn?`, ${ok} right`:''}`);$(k+'_N').classList.toggle('go',p!=null);$(k+'_N').textContent=dn===L().length?'Start again':'Next case';return d.say?d.say(z,a,p??-1):[a.t||d.title,a.s||'']},
+ tip:z=>z.done&&z.done[z.n]==null?d.tip||'Choose an answer beside the picture':'',
+ draw(z,q,t){if(!z.or)ini(z);d.draw(z,A(z),z.done[z.n]??-1,t,ss(0,1,z.pt))}});
+ $(k+'_O').onclick=e=>{const i=e.target.closest('button')?.dataset.i,z=S[k];if(i==null||z.done[z.n]!=null)return;z.done[z.n]=+i;z.pt=S.rm?1:0;d.pick?.(z,A(z),+i);sync()};
+ $(k+'_N').onclick=()=>{const z=S[k];if(Object.keys(z.done).length===L().length)ini(z);else{do z.n=(z.n+1)%L().length;while(z.done[z.n]!=null&&Object.keys(z.done).length<L().length)}z.pt=0;sync()}}
+// Practice questions with a picture: PQ(question, draw before, draw after, options)
+let PD=null;SC.pic={draw(t){(PD||wood)(t)}};const PQ=(q,f,g,o)=>[q,'pic',()=>{PD=f},()=>{PD=g||f},o];
+const caption=(s,y=352)=>{box(20,y-24,360,48,8);c.fillStyle='rgba(255,255,255,.94)';c.fill();wrap(s,200,y,340,14,0,INK,1)};
+Object.assign(S,{tgK:'f',fsP:6000,fsL:'t'});
+sorter('nw',{n:12,start:['Need or want?','Ask one question for each card: can this person live without it? Then drag the card into a basket.'],hint:'Ask: could the person live, or do their work, without it?',bins:()=>[['n','Need','#15803d'],['w','Want','#c2410c']],cards:()=>[['flour','Maize flour for a family','n','Food keeps us alive.'],['water','Clean drinking water','n','Nobody can live long without water.'],['house','A room to live in','n','Shelter is a basic need.'],['medicine','Medicine for malaria','n','Health care protects life.'],['uniform','Clothes to wear','n','Clothing is a basic need.'],['radio','A new radio','w','It is pleasant to have, but people live without it. It does not matter how many people have one.'],['tv','A television','w','A television is for comfort and pleasure.'],['sweets','Sweets','w','Sweets give pleasure. They are not the food we need.'],['ball','A football','w','Playing is good for you, but you can live without your own ball.'],['bike','A motorcycle for fun rides','w','It is used for pleasure here.'],['phone','A phone for a boda boda rider','n','Customers call the rider, so the work depends on it.','Think about the rider’s work.'],['phone','A second phone for a pupil','w','The pupil can live and learn without a second phone.'],['bracelet','A gold bracelet','w','Jewellery is a want.'],['soap','Soap for washing','n','Washing keeps the family healthy.']]});
+sorter('gs',{n:12,start:['Goods or a service?','Can you touch it, store it and carry it home? Then it is goods. Is it work that someone does for you? Then it is a service.'],hint:'Ask: could you put it in a bag and use it next week?',bins:()=>[['g','Goods','#1d4ed8'],['s','Service','#b45309']],cards:()=>[['scissors','A haircut','s','It is made and used at the same time. You cannot store a haircut.'],['bricks','Bricks for a wall','g','You can touch, store and own them.'],['board','Teaching','s','You receive the work of the teacher, not an object.'],['uniform','A school uniform','g','You can touch it and keep it.'],['phone','Sending money by phone','s','Nothing you can hold is sold. The message only tells you that the work is done.','You can see the message, but can you own the sending?'],['bus','A daladala ride','s','When the ride ends, there is nothing to take home.'],['tomato','Tomatoes','g','You can carry them home.'],['tool','Repairing a car','s','The repair is work.'],['bucket','A bucket','g','You can touch it and store it.'],['bank','Keeping money in a bank','s','The bank does the work of keeping it safe.'],['sweets','One small sweet','g','Goods do not have to be expensive.'],['medicine','Advice from a pharmacist','s','The medicine is goods. The advice is a service.','Look again: is it the medicine or the advice?'],['pen','A pen','g','It is an object you own.']]});
+const TG={f:{b:[['f','Free goods','#0f766e'],['e','Economic goods','#9a3412']],s:['Free or economic?','Free goods come from nature in plenty and have no price. Economic goods are scarce, take work and have a price.'],h:'Ask: did anybody work for it or pay for it?',c:[['sun','Sunlight','f','Nature gives it in plenty. Nobody sells it.'],['air','The air we breathe','f','There is enough for everyone, so it has no price.'],['river','Water in a wide river','f','You can take it without paying.'],['tap','Water from a pipe in town','e','It was cleaned and pumped. That takes work and money.','The river is free. What about the pipe and the pump?'],['book','A free school book','e','You did not pay, but somebody did. It took paper and work.','Free of charge is not the same as a free good.'],['bread','Bread','e','It takes flour, fire and work, so it has a price.'],['pen','A pen','e','It is made in a factory and sold.'],['air','Wind that dries clothes','f','Nature gives it to everyone.'],['shoes','Shoes','e','They are made by people and have a price.'],['water','Water in a bottle','e','The bottle, the filter and the shop cost money.']]},
+ c:{b:[['c','Consumer goods','#1d4ed8'],['p','Producer goods','#7c2d12']],s:['Consumer or producer?','A consumer good is used directly to satisfy a want. A producer good is used to make other goods or to earn.'],h:'Ask: what does this person do with it?',c:[['bread','Bread for breakfast','c','It is eaten directly.'],['hoe','A farmer’s hoe','p','It is used to grow crops.','People buy it in shops, but what do they use it for?'],['sewing','A tailor’s sewing machine','p','It makes clothes for customers.'],['car','A family car','c','The family uses it directly.'],['car','A car used as a taxi','p','The same car now earns money.','Who earns with it?'],['uniform','Your uniform','c','You wear it yourself.'],['mill','A mill for maize','p','It changes maize into flour.'],['radio','A radio at home','c','The family listens to it.'],['pot','A pot in a mama lishe’s kitchen','p','She cooks food to sell in it.'],['juice','A glass of juice','c','You drink it.']]},
+ p:{b:[['p','Perishable','#b91c1c'],['d','Durable','#1e40af']],s:['Perishable or durable?','Perishable goods spoil in a few days. Durable goods last a long time and are used many times.'],h:'Ask: will it still be good after a month?',c:[['fish','Fresh fish','p','It spoils within a day without ice.'],['milk','Fresh milk','p','Warm milk turns sour in hours.'],['tomato','Tomatoes','p','They become soft in a few days.'],['bread','Bread','p','It grows mould in a few days.'],['banana','Ripe bananas','p','They turn black in a few days.'],['house','A building','d','It lasts for many years.'],['sewing','A sewing machine','d','It is used for years.'],['bucket','A plastic bucket','d','It is cheap, but it lasts.','Durable is about time, not price.'],['pot','A cooking pot','d','It is used again and again.'],['bike','A motorcycle','d','It lasts for years with care.']]},
+ m:{b:[['m','Merit goods','#15803d'],['d','Demerit goods','#991b1b']],s:['Merit or demerit?','Merit goods are good for the user and for society. Demerit goods harm the user or other people.'],h:'Ask: does it help or harm people?',c:[['book','Education','m','It helps the learner and the whole country.'],['vaccine','A vaccine','m','It protects you and the people near you. The needle hurts for a moment only.'],['net','A mosquito net','m','It protects against malaria.'],['medicine','Health care','m','Healthy people can work and learn.'],['cigarette','Cigarettes','d','They harm the smoker and the people nearby.'],['bottle','Alcohol','d','Too much of it harms health, families and road safety.'],['tap','Clean water for everyone','m','It prevents many illnesses.'],['bottle','Strong spirits before driving','d','It puts the driver and everyone on the road in danger.']]}};
+IC.mill=[['M20 30h60l-14 26h-32z','#a9b4c0','#4c5866'],['M34 56h32v26h-32z','#64748b','#374151'],['M50 6v24','','#c89a62',10],['M42 82l-8 12h32l-8-12z','#fff','#a08850',2]];
+const tgS=[];sorter('tg',{get start(){return TG[S.tgK].s},get hint(){return TG[S.tgK].h},bins:()=>TG[S.tgK].b,cards:()=>TG[S.tgK].c});
+// ---- Shopping
+const SH=[['flour','Maize flour, 5 kg',8000,1,'food for the week'],['oil','Cooking oil',6000,1,'to cook with'],['soap','Soap',2000,1,'to stay healthy'],['book','Exercise books',4000,1,'needed at school on Monday'],['shoes','School shoes',15000,.5,'the old ones still fit'],['ball','A football',12000,0],['radio','A new radio',18000,0],['sweets','Sweets',1000,0]];
+const shXY=i=>[54+(i%4)*97,92+Math.floor(i/4)*96],shSum=z=>z.in.reduce((s,i)=>s+SH[i][2],0),shPut=(z,i)=>{z.used=1;if(z.end)return;const k=z.in.indexOf(i);if(k>=0){z.in.splice(k,1);z.msg=['Back on the shelf',`You put back: ${SH[i][1].toLowerCase()}.`]}else if(shSum(z)+SH[i][2]>20000)z.msg=['Not enough money',`${SH[i][1]} costs ${tsh(SH[i][2])} and you have ${tsh(20000-shSum(z))} left. Money is limited, so you must choose.`];else{z.in.push(i);z.msg=[SH[i][1],`${tsh(20000-shSum(z))} shillings are left. Is this a need or a want for your family?`]}};
+tab('sh',{s:{in:[]},say(z){const s=shSum(z);put('sh1',tsh(s));put('sh2',tsh(20000-s));put('shB',SH.map((v,i)=>`<button data-i="${i}" aria-pressed="${z.in.includes(i)}"${z.end?' disabled':''}>${v[1]}, ${tsh(v[2])}</button>`).join(''));$('shC').disabled=!z.in.length||z.end;$('shC').classList.toggle('go',!z.end&&20000-s<4000&&z.in.length>1);$('shZ').classList.toggle('go',!!z.end);
+ if(z.end){const miss=SH.filter((v,i)=>v[3]===1&&!z.in.includes(i)),w=SH.filter((v,i)=>v[3]===0&&z.in.includes(i));return miss.length?['Something important is missing',`At home there is no ${miss.map(v=>v[1].toLowerCase().replace(', 5 kg','')).join(' and no ')}. ${w.length?`You bought ${w.map(v=>v[1].toLowerCase()).join(' and ')}, which the family can live without.`:'Some needs are more urgent than others.'} Meet the needs first, then the wants.`]:['All the needs of this week are met','Flour, oil, soap and exercise books cost exactly 20,000 shillings. The shoes are a need too, but the old ones still fit, so they can wait. The wants must wait as well.']}
+ return z.msg||['Your family has 20,000 shillings','Drag things from the shelves into the basket. What should you buy first? Tap something in the basket to put it back.']},tip:z=>z.end?'':'Drag things into the basket',
+draw(z){bg('#f2dfb8');for(let r=0;r<2;r++){c.fillStyle='#8a5a34';c.fillRect(2,128+r*96,396,9)}SH.forEach((v,i)=>{const[x,y]=shXY(i),on=z.in.includes(i);if(!on&&z.dg!==i)ic(v[0],x,y+8,58);T(tsh(v[2]),x,y+54,14,0,on?GY:RE,1)});
+ FG('M40 268H360L332 388H68z','#e8c890','#7a5326',3);for(let r=1;r<5;r++)FG(`M${40+r*6} ${268+r*24}H${360-r*6}`,'','rgba(122,83,38,.35)',2);z.in.forEach((v,j)=>{ic(SH[v][0],92+(j%5)*54,302+Math.floor(j/5)*46,48)});
+ let x=60;const left=20000-shSum(z);T('Money left: '+tsh(left),200,372,15,0,left<2000?RE:INK,1);if(z.dg!=null)ic(SH[z.dg][0],...z.at,66)},
+grabs(z){if(z.end)return[];return SH.map((v,i)=>{const k=z.in.indexOf(i),p=k>=0?[92+(k%5)*54,302+Math.floor(k/5)*46]:shXY(i);return{x:p[0],y:p[1]+(k<0?8:0),r:18,own:1,st:30,tip:k>=0?'Tap to put it back':'Let go over the basket',mv(x,y){z.dg=i;z.at=[x,y]},end(){const y=z.at?.[1];z.dg=null;if((y>262)!==(k>=0))shPut(z,i)},fn(){z.dg=null;shPut(z,i)}}})}});
+$('shB').onclick=e=>{const i=e.target.dataset.i;if(i!=null){shPut(S.sh,+i);sync()}};btn('shC',()=>S.sh.end=1);btn('shZ',()=>{S.sh.in=[];S.sh.end=0;S.sh.msg=0});
+// ---- Fish seller. Buyers in an hour fall when the price rises.
+OUT.fsP=tz;const fsD=p=>Math.max(1,Math.round(22*(1-(p-2500)/6500))),fsR=(p,l)=>{const sold=Math.min(50,3*fsD(p)),left=50-sold,a={t:0,i:left*.9*3500-(left?10000:0),s:left*.4*8000-(left?6000:0)}[l];return{sold,left,a:Math.round(a),inc:sold*p,res:Math.round(sold*p+a-200000)}};
+const fsN={t:'thrown away',i:'on ice',s:'smoked'};
+tab('fs',{s:{u:0,go:0,log:[]},on(z){z.u=0;z.go=0},step(z,dt){if(z.go){z.u=Math.min(1,z.u+dt/7);if(z.u===1){z.go=0;const r=fsR(S.fsP,S.fsL);z.log=[[S.fsP,r.sold,r.left,fsN[S.fsL],r.res],...z.log].slice(0,5)}}},
+say(z){const r=fsR(S.fsP,S.fsL);$('fsG').disabled=!!z.go;$('fsG').classList.toggle('go',!z.go&&z.u<1);put('fsT',z.log.map(l=>`<tr><td>${tsh(l[0])}</td><td>${l[1]} kg</td><td>${l[2]} kg</td><td>${l[2]?l[3]:'nothing'}</td><td><b style="color:var(${l[4]<0?'--no':'--ok'})">${l[4]<0?'loss ':'profit '}${tsh(Math.abs(l[4]))}</b></td></tr>`).join('')||'<tr><td colspan="5">No sale yet</td></tr>');
+ if(z.u===1)return[r.res<0?`A loss of ${tsh(-r.res)} shillings`:`A profit of ${tsh(r.res)} shillings`,`She sold ${r.sold} kg for ${tsh(r.inc)}. ${r.left?`${r.left} kg were left and ${fsN[S.fsL]}${S.fsL==='t'?', which brought nothing':`, which brought ${tsh(r.a)} after its costs`}.`:'Nothing was left.'} The fish cost her 200,000 this morning. Change the price or the rest and compare in the table.`];return z.go?['The market is open',`At ${tsh(S.fsP)} a kilogram, ${Math.round(r.sold*z.u)} kg are sold.`]:['50 kg of fish at 4 pm','She paid 200,000 shillings for this fish in the morning. The market closes at 7 pm and fish spoils. Set the price, decide what to do with the rest, then sell.']},
+draw(z,q,t){const r=fsR(S.fsP,S.fsL),n=Math.round(r.sold*z.u),k=z.u;const s=c.createLinearGradient(0,0,0,260);s.addColorStop(0,`rgb(${mix(150,70,k)},${mix(205,70,k)},${mix(240,120,k)})`);s.addColorStop(1,`rgb(${mix(255,240,k)},${mix(236,150,k)},${mix(200,90,k)})`);bg(s);dot(mix(330,372,k),mix(80,236,k),22,k>.6?'#ff8a3c':'#ffd54a');c.fillStyle='#4b8fb5';c.fillRect(-ox/sc,238,W/sc,30);c.fillStyle='#c9a878';c.fillRect(-ox/sc,262,W/sc,H);
+ box(12,38,116,34,8);paint('#fffef9',INK,1.4);const h=16+Math.floor(k*3),m=Math.floor(k*3%1*60);T(k===1?'7:00 pm':`${h-12}:${String(m).padStart(2,'0')} pm`,70,55,18,0,INK,1);stall(150,346,200,'#1d6fa5');folk(80,318,130,{sh:'#c2261a',hd:'scarf',cc:'#0f766e',mo:z.u===1?(r.res<0?-1:1):.4});c.fillStyle='#a8743a';c.fillRect(50,274,200,72);c.fillStyle='#c89a62';c.fillRect(46,266,208,14);
+ for(let i=0;i<Math.ceil((50-n)/5);i++)ic('fish',74+(i%5)*38,258-Math.floor(i/5)*20,40);T(`${50-n} kg left`,150,312,18,0,'#fff',1);box(262,284,126,30,5);paint('#ffe58a','#8a5a00',1.5);T(tsh(S.fsP)+' a kg',325,299,15,0,INK,1);
+ const b=fsD(S.fsP);if(z.go)for(let i=0;i<Math.max(1,Math.round(b/6));i++){const u=(k*9+i*.37)%1;folk(mix(420,276,ss(0,.5,u))+(u>.6?(u-.6)*360:0),380-i%2*8,104,{sh:['#15803d','#7e22ce','#1d4ed8'][i%3],dir:u>.6?1:-1,w:t*9+i,hd:i%2?'scarf':'hair'})}
+ if(z.u===1&&r.left&&S.fsL!=='t'){ic(S.fsL==='i'?'bucket':'fire',206,364,46)}},
+quiz:null});
+btn('fsG',()=>{const z=S.fs;z.used=1;z.u=0;z.go=1;S.run=true});
+Q=[['Your family has 20,000 shillings. Which of these do you buy first?','sh',()=>{S.sh.in=[];S.sh.end=0},()=>{S.sh.in=[0]},[['Maize flour','Food is a need. Needs come before wants.'],['A radio','A radio is a want.'],['A football','A football is a want.'],['Sweets','Sweets are cheap, but still a want.']]],
+ PQ('Why can’t a haircut be stored in a shop?',()=>{bg('#e6eef5');ic('scissors',200,180,170)},null,[['It is made and used at the same time','That is true of all services.'],['It is too expensive','Price does not decide it.'],['Hair spoils quickly','The service itself cannot be kept, spoiled or not.'],['Shops are too small','A service takes no space at all.']]),
+ PQ('A man uses his car as a taxi. What kind of good is the car now?',()=>{sky(260,'#9a9a9a');ic('car',200,240,230)},null,[['A producer good','He uses it to earn money.'],['A free good','A car has a price.'],['A perishable good','A car lasts for years.'],['A consumer good','It would be, if his family only used it for themselves.']]),
+ PQ('Which one is a free good?',()=>{bg('#e6f2ea');[['sun','A'],['tap','B'],['book','C'],['bread','D']].forEach(([i,l],k)=>{const x=110+(k%2)*180,y=120+(k>>1)*160;ic(i,x,y,110);T(l,x,y+72,18,0,INK,1)})},null,[['A, sunlight','Nature gives it in plenty and nobody sells it.'],['B, tap water','It was cleaned and pumped, so it has a price.'],['C, a school book','Somebody paid for the paper and the printing.'],['D, bread','It takes flour, fire and work.']]),
+ ['At 6 pm a trader still has much fresh fish. What is a wise step?','fs',()=>{S.fsP=7000;S.fs.u=.66;S.fs.go=0},()=>{S.fsP=4500;S.fsL='i';S.fs.u=1},[['Lower the price or put the fish on ice','Fish is perishable. A small price is better than none.'],['Raise the price','Even fewer people would buy.'],['Leave it in the sun','It spoils faster.'],['Wait until next week','It will be rotten.']]],
+ PQ('Why are vaccines merit goods?',()=>{bg('#e6eef5');ic('vaccine',200,190,190)},null,[['They protect the user and other people','That is what merit means.'],['They are always free','Merit goods may have a price.'],['They hurt a little','That does not decide it.'],['They last for many years','That would be durable.']]),
+ PQ('Which list has only perishable goods?',()=>{bg('#f2dfb8');['milk','fish','tomato','bread','bucket','pot'].forEach((i,k)=>ic(i,80+(k%3)*120,130+(k>>2>0?0:0)+Math.floor(k/3)*130,86))},null,[['Milk, fish, tomatoes','All three spoil in a few days.'],['Fish, bucket, bread','A bucket lasts for years.'],['Pot, bucket, milk','Only the milk spoils.'],['Tomatoes, pot, fish','A pot is durable.']]),
+ PQ('Is a phone a need or a want?',()=>{bg('#eee6f5');folk(120,350,190,{sh:'#e0a010',hd:'cap',cc:'#e0a010',up:.5});folk(290,350,160,{sh:'#fff',pa:'#22406e',dir:-1,up:.5});ic('phone',200,170,50)},null,[['It depends on who uses it and for what','The rider needs it for work. The pupil can live without it.'],['Always a need','People lived without phones for a long time.'],['Always a want','For some work it is necessary.'],['Neither','Everything we would like to have is one or the other.']])];
+begin('nw');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

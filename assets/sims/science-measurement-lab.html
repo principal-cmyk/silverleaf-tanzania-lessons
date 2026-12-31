@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Measurement laboratory</title>
+<meta name="claude:search" content="Measurement practice for biology, physics and chemistry. Students read a ruler, vernier calipers, a micrometer screw gauge, a measuring cylinder, a thermometer, a balance and a stopwatch, find zero error and avoid parallax error. Also called measuring instruments, scale reading or basic apparatus.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#122b2a;--soft:#4a6664;--line:#cfdfdd;--main:#0b5e5a;--stage:#e3eee9;--tint:#eef6f4;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{white-space:pre-line}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Measurement laboratory simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Measurement laboratory</h1>
+  <div class="row" id="tabs"><button data-m="rul">Ruler</button><button data-m="ver">Vernier caliper</button><button data-m="mic">Micrometer</button><button data-m="cyl">Measuring cylinder</button><button data-m="oth">Heat, mass and time</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-rul">
+   <p class="say" id="rulS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Slide the object until its left end is at 0.</li><li>Slide the eye until it is straight above the right end.</li><li>Read the scale to the nearest 0.1 cm and record it.</li><li>Now try it with the eye far to one side, and see what goes wrong.</li></ol></details>
+   <div class="row"><button id="rulA">Line up with 0</button><button id="rulE">Eye above the end</button><button id="rulF">Eye to one side</button><button id="rulN">Next object</button></div>
+   <div class="row"><b>Length, in cm</b><input type="text" inputmode="decimal" id="rulI" aria-label="Length, in cm" autocomplete="off"><button id="rulJ">Read it for me</button><button id="rulW">Record</button></div>
+   <table><thead><tr><th>Object</th><th>Reading, cm</th><th>True, cm</th><th>Error, cm</th></tr></thead><tbody id="rulB"></tbody></table>
+  </section>
+  <section class="m" id="s-ver">
+   <p class="say" id="verS" aria-live="polite"></p>
+   <details><summary>How to read it</summary><ol><li>Close the empty jaws. If the two zeros do not meet, there is a zero error. Record it.</li><li>Put an object in and close the jaws on it.</li><li>Main scale: take the last mark before the vernier zero.</li><li>Vernier scale: find the line that meets a main scale line exactly. Each one is worth 0.01 cm.</li><li>True reading = reading − zero error.</li></ol></details>
+   <div class="row"><button id="verC">Close the jaws</button><button id="verO">Put an object in</button><button id="verH">Show where the lines meet</button><button id="verZ">Another caliper</button></div>
+   <div class="row"><b>Reading, in cm</b><input type="text" inputmode="decimal" id="verI" aria-label="Reading, in cm" autocomplete="off"><button id="verJ">Read it for me</button><button id="verW">Record</button></div>
+   <div class="nums"><div><span>Zero error</span><strong id="verE"></strong></div></div>
+   <table><thead><tr><th>Object</th><th>Reading, cm</th><th>True size, cm</th></tr></thead><tbody id="verB"></tbody></table>
+   <div class="ask" id="vtA"><label for="vtX" id="vtQ">True size of the last object, in cm</label><div class="row"><input type="text" inputmode="decimal" id="vtX" autocomplete="off"><button id="vtC">Check</button></div><p id="vtR" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-mic">
+   <p class="say" id="micS" aria-live="polite"></p>
+   <details><summary>How to read it</summary><ol><li>Close the empty gauge with the ratchet and read the zero error.</li><li>Put an object in and turn the ratchet until it clicks.</li><li>Sleeve: read the last mark you can see. The marks are 0.5 mm apart.</li><li>Thimble: read the line that meets the long centre line. Each one is worth 0.01 mm.</li><li>Add them, then subtract the zero error.</li></ol></details>
+   <div class="row"><button id="micC">Turn the ratchet</button><button id="micO">Put an object in</button><button id="micZ">Another micrometer</button></div>
+   <div class="row"><b>Reading, in mm</b><input type="text" inputmode="decimal" id="micI" aria-label="Reading, in mm" autocomplete="off"><button id="micJ">Read it for me</button><button id="micW">Record</button></div>
+   <div class="nums"><div><span>Zero error</span><strong id="micE"></strong></div></div>
+   <table><thead><tr><th>Object</th><th>Reading, mm</th><th>True size, mm</th></tr></thead><tbody id="micB"></tbody></table>
+   <div class="ask" id="mtA"><label for="mtX" id="mtQ">True size of the last object, in mm</label><div class="row"><input type="text" inputmode="decimal" id="mtX" autocomplete="off"><button id="mtC">Check</button></div><p id="mtR" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-cyl">
+   <p class="say" id="cylS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Stand the cylinder on a flat bench.</li><li>Slide the eye until it is level with the bottom of the curve.</li><li>Read the volume and record it.</li></ol></details>
+   <div class="row" data-g="liq"><b>Liquid</b><button data-v="water">Water</button><button data-v="hg">Mercury</button></div>
+   <div class="row"><button id="cylE">Eye level with the liquid</button><button id="cylU">Look from above</button><button id="cylN">Another amount</button></div>
+   <div class="row"><b>Volume, in cm³</b><input type="text" inputmode="decimal" id="cylI" aria-label="Volume, in cm³" autocomplete="off"><button id="cylJ">Read it for me</button><button id="cylW">Record</button></div>
+   <table><thead><tr><th>Liquid</th><th>Reading, cm³</th><th>True, cm³</th><th>Error, cm³</th></tr></thead><tbody id="cylB"></tbody></table>
+  </section>
+  <section class="m" id="s-oth">
+   <p class="say" id="othS" aria-live="polite"></p>
+   <div class="row" data-g="ins"><b>Instrument</b><button data-v="th">Thermometer</button><button data-v="ba">Balance</button><button data-v="sw">Stopwatch</button></div>
+   <div class="row"><button id="othA"></button><button id="othB"></button><button id="othN">Another one</button></div>
+   <div class="row"><b>Reading</b><input type="text" inputmode="decimal" id="othI" aria-label="Reading" autocomplete="off"><button id="othJ">Read it for me</button><button id="othW">Record</button></div>
+   <table><thead><tr><th>Instrument</th><th>Reading</th><th>Was it careful?</th></tr></thead><tbody id="othT"></tbody></table>
+  </section>
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three"><div><h3>Follow the yellow</h3><p>The next step is marked in yellow. The dark line at the top of the picture tells you what to do.</p></div><div><h3>Drag it or press it</h3><p>Things in the picture move with the mouse or a finger. Every action also has a button beside the picture.</p></div><div><h3>Choose the speed</h3><p>Use Slow, Normal or Fast at the bottom of the controls. Pause stops everything, so that you can look closely.</p></div></div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Choose the right instrument</h2><div class="two"><div><h3>Ruler</h3><p>Lengths from about 1 cm to 1 m. It reads to 0.1 cm.</p></div><div><h3>Vernier caliper</h3><p>Width, depth and inside diameter of small objects. It reads to 0.01 cm.</p></div><div><h3>Micrometer</h3><p>Very thin things, such as a wire or a sheet of card. It reads to 0.01 mm, which is 0.001 cm.</p></div><div><h3>Measuring cylinder</h3><p>The volume of a liquid. This one reads to 1 cm³.</p></div></div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>You read a ruler with your eye too far to the left. Is the reading too big or too small?</summary><p>Too big. Your line of sight crosses the scale further to the right.</p></details>
+<details><summary>A caliper shows 0.03 cm when its jaws are closed. What do you do with every reading?</summary><p>Subtract 0.03 cm.</p></details>
+<details><summary>The thermometer is taken out of the hot water before you read it. What happens?</summary><p>It starts to cool at once, so the reading is too low.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>About this page</h2>
+<p>The sizes of the objects are examples. The vernier here has ten divisions that cover 9 mm, and the micrometer has a pitch of 0.5 mm with 50 divisions, the types used in most school books.</p>
+<p>The error caused by the eye position is worked out from the straight line of sight. The mercury is drawn only to show a curve that bulges upwards. Mercury is poisonous and should not be poured in a classroom.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#122b2a';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+const rr=i=>{const v=Math.sin(i*12.9898+1)*43758.5;return v-Math.floor(v)},r2=v=>Math.round(v*100)/100,f2=v=>v.toFixed(2),sig=v=>+v.toPrecision(3),near=(a,b,t)=>Math.abs(a-b)<=t*Math.abs(b);
+const vary=(v,p)=>v*(1+(rnd()*2-1)*p),num=id=>{const s=$(id).value.trim().replace(',','.');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const col=(a,b,t)=>a.map((v,i)=>mix(v,b[i],cl(t))),css=(a,o=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${o})`;
+const rows=a=>a.map(r=>'<tr>'+r.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('');
+let hint={},tries={}; // short messages, and wrong attempts at each calculation
+// Judge a calculation against the student's own readings. The first miss gives a hint, the second the working.
+function judge(id,out,own,tol,good,help,work){const v=num(id);let s;if(isNaN(v)){tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Type your answer first. If you are stuck, press Check again to see the working.':'Here is the working:\n'+work}else if(near(v,own,tol)){s='Correct. '+good;tries[id]=0}else{tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Not yet. '+help:'Here is the working:\n'+work}$(out).textContent=s}
+// ---- Things on the bench
+function bench(y=300){const L=-ox/sc,T=-oy/sc,w=W/sc,b=H/sc+T;c.fillStyle='#f4e4c1';c.fillRect(L,T,w,y-T);
+  c.fillStyle='#e6cf9d';c.fillRect(L,y-9,w,9);const g=c.createLinearGradient(0,y,0,b);g.addColorStop(0,'#a3683a');g.addColorStop(1,'#6e3f1e');c.fillStyle=g;c.fillRect(L,y,w,b-y);
+  c.strokeStyle='rgba(60,28,8,.28)';c.lineWidth=1;for(let i=0;i<9;i++){const k=y+8+i*i*2.2+i*7;if(k<b){c.beginPath();c.moveTo(L,k);c.bezierCurveTo(L+w*.3,k+4,L+w*.6,k-4,L+w,k+2);c.stroke()}}c.fillStyle='#c78a52';c.fillRect(L,y,w,3)}
+const shade=(x,y,w)=>oval(x,y,w,w*.1+2,'rgba(40,18,4,.35)');
+const shine=(x,y,h,w=3)=>{c.fillStyle='rgba(255,255,255,.65)';box(x,y,w,h,w/2);c.fill()};
+const GL='#6f8fa3';
+function balance(x,y,m){shade(x,y+2,84);c.fillStyle='#39424f';box(x-70,y-6,16,7,2);c.fill();box(x+54,y-6,16,7,2);c.fill();c.beginPath();c.moveTo(x-66,y-46);c.lineTo(x+66,y-46);c.lineTo(x+80,y-4);c.lineTo(x-80,y-4);c.closePath();const g=c.createLinearGradient(0,y-46,0,y);g.addColorStop(0,'#fbfcfd');g.addColorStop(1,'#c3cad3');paint(g,'#77828f');
+  c.fillStyle='#b9c0c9';c.fillRect(x-12,y-58,24,13);oval(x,y-59,66,7,'#8b95a1');oval(x,y-61,66,7,'#e8ecf0');box(x-50,y-37,100,26,4);paint('#cfe3b5','#53604a');txt(f2(m)+' g',x+44,y-24,1,{bg:0,s:19,b:1,c:'#17240c'})}
+function heap(x,y,v,f,d){const w=13*Math.cbrt(v);if(w<1)return;c.beginPath();c.moveTo(x-w,y);c.bezierCurveTo(x-w*.6,y-w*.15,x-w*.35,y-w*.72,x,y-w*.72);c.bezierCurveTo(x+w*.35,y-w*.72,x+w*.6,y-w*.15,x+w,y);c.closePath();paint(f,d,1);c.save();c.clip();c.fillStyle=d;for(let i=0;i<w*2.4;i++){c.fillRect(x-w+rr(i)*w*2,y-rr(i+500)*w*.75,1.3,1.3)}c.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<w*1.6;i++)c.fillRect(x-w+rr(i+900)*w*2,y-rr(i+1400)*w*.75,1.4,1.4);c.restore()}
+function burner(x,y,on,hi,t){shade(x,y+2,36);c.beginPath();c.moveTo(x-28,y);c.lineTo(x+28,y);c.lineTo(x+16,y-10);c.lineTo(x-16,y-10);c.closePath();paint('#4c5866','#28303a');c.strokeStyle='#d3622b';c.lineWidth=6;c.beginPath();c.moveTo(x+14,y-8);c.bezierCurveTo(x+60,y-10,x+70,y+16,x+230,y+12);c.stroke();const g=c.createLinearGradient(x-6,0,x+6,0);g.addColorStop(0,'#9b7a34');g.addColorStop(.4,'#f3d98c');g.addColorStop(1,'#8b6a28');c.fillStyle=g;c.fillRect(x-6,y-52,12,44);c.fillStyle='#8a939d';c.fillRect(x-8,y-26,16,10);c.fillStyle='#1b2129';oval(x,y-21,3,hi?3.4:1.8,'#1b2129');
+  if(!on)return;const h=(hi?50:30)+Math.sin(t*17)*1.6;const F=(a,b,f)=>{c.beginPath();c.moveTo(x-a,y-52);c.bezierCurveTo(x-a*1.5,y-52-b*.5,x-a*.3,y-52-b*.8,x,y-52-b);c.bezierCurveTo(x+a*.3,y-52-b*.8,x+a*1.5,y-52-b*.5,x+a,y-52);c.closePath();c.fillStyle=f;c.fill()};F(7,h,'rgba(70,120,235,.55)');F(4,h*.5,'rgba(150,225,255,.9)')}
+function beaker(x,y,w,h,liq,f){shade(x,y+1,w*.55);c.fillStyle='rgba(255,255,255,.35)';box(x-w/2,y-h,w,h,5);c.fill();if(liq>0){c.fillStyle=f;box(x-w/2+2,y-h*liq,w-4,h*liq-2,4);c.fill();oval(x,y-h*liq,w/2-2,3,'rgba(255,255,255,.4)')}c.strokeStyle=GL;c.lineWidth=2;c.beginPath();c.moveTo(x-w/2-5,y-h-3);c.lineTo(x-w/2,y-h+3);c.lineTo(x-w/2,y-4);c.quadraticCurveTo(x-w/2,y,x-w/2+4,y);c.lineTo(x+w/2-4,y);c.quadraticCurveTo(x+w/2,y,x+w/2,y-4);c.lineTo(x+w/2,y-h);c.stroke();c.lineWidth=1;for(let i=1;i<5;i++){c.beginPath();c.moveTo(x+w/2-12,y-h*i*.19);c.lineTo(x+w/2-4,y-h*i*.19);c.stroke()}shine(x-w/2+6,y-h+8,h-20)}
+// Conical flask, base at y, height h, liquid level 0 to 1
+function conical(x,y,w,h,q,f){shade(x,y+1,w*.6);const P=()=>{c.beginPath();c.moveTo(x-w*.16,y-h);c.lineTo(x-w*.16,y-h*.68);c.lineTo(x-w*.5,y-8);c.quadraticCurveTo(x-w*.53,y,x-w*.44,y);c.lineTo(x+w*.44,y);c.quadraticCurveTo(x+w*.53,y,x+w*.5,y-8);c.lineTo(x+w*.16,y-h*.68);c.lineTo(x+w*.16,y-h)};P();c.fillStyle='rgba(255,255,255,.38)';c.fill();if(q>0){c.save();c.clip();c.fillStyle=f;c.fillRect(x-w,y-h*q,w*2,h*q);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(x-w,y-h*q,w*2,2);c.restore()}P();c.strokeStyle=GL;c.lineWidth=2;c.stroke();c.beginPath();c.moveTo(x-w*.2,y-h);c.lineTo(x+w*.2,y-h);c.lineWidth=3.4;c.stroke();c.save();c.translate(x-w*.3,y-h*.36);c.rotate(.47);shine(0,-h*.2,h*.46);c.restore()}
+function lens(x,y,r,f){c.save();c.beginPath();c.arc(x,y,r,0,7);c.fillStyle='#fff';c.fill();c.clip();f();c.restore();c.beginPath();c.arc(x,y,r,0,7);c.strokeStyle='#14233a';c.lineWidth=3.5;c.stroke()}
+function men(x,y,w,d,f,h){c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.lineTo(x+w,y+h);c.lineTo(x-w,y+h);c.closePath();c.fillStyle=f;c.fill();c.strokeStyle='rgba(20,60,110,.7)';c.lineWidth=1.6;c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.stroke()}
+// Sort things into groups. sorter(k,{items:[{n,b,why,d(x,y,s)}],bins:[{n,r:[x,y,w,h],f}],home(i),z,back(t),done:[title,text],ask}).
+// Needs <p id=kS>, <div class=row id=kB> for the group buttons, <button id=kN>. Drag a thing to a group, or press it and then the group.
+const SORT={};
+function sorter(k,o){SORT[k]=o;S[k]={at:o.items.map(()=>-1),sel:-1,miss:0,last:null};const z=o.z||30,mm=o.mini||.5;
+ const put1=(i,j)=>{const s=S[k],it=o.items[i];if(it.b===j||it.also?.includes(j)){s.at[i]=j;s.sel=-1;s.last=[it.n,it.why,1]}else{s.miss++;s.last=[`Not ${o.bins[j].n.toLowerCase()}`,o.hint?.(it,j)||it.hint||'Think again, then try another group.',0];s.sel=i}noteT=0;sync();o.on?.()};
+ o.put=put1;$(k+'B').innerHTML=(o.ask?`<b>${o.ask}</b>`:'')+o.bins.map((b,j)=>`<button data-j="${j}">${b.n}</button>`).join('');
+ $(k+'B').onclick=e=>{const j=e.target.dataset.j;if(j==null)return;if(S[k].sel<0){S[k].last=['Choose a thing first','Press it in the picture, then press its group.',0];return}put1(S[k].sel,+j)};
+ $(k+'N').onclick=()=>{S[k]={at:o.items.map(()=>-1),sel:-1,miss:0,last:null};o.on?.()};
+ const inBin=(x,y)=>o.bins.findIndex(({r})=>x>r[0]&&x<r[0]+r[2]&&y>r[1]&&y<r[1]+r[3]);
+ const slot=(i,j)=>{const s=S[k],n=s.at.slice(0,i).filter(v=>v===j).length,[x,y,w]=o.bins[j].r,q=o.per||Math.max(1,Math.floor(w/(z*2*mm+4)));return[x+w/2+((n%q)-(Math.min(q,s.at.filter(v=>v===j).length)-1)/2)*(z*2*mm+4),y+(o.top||26)+z*mm+Math.floor(n/q)*(z*2*mm+3)]};
+ SC[k]={enter(){},draw(t){o.back(t);const s=S[k];o.bins.forEach((b,j)=>{const [x,y,w,h]=b.r;box(x,y,w,h,8);paint(b.f||'#fff',b.s||INK,1.6);txt(b.n,x+w/2,y+12,0,{b:1,bg:0,s:o.fs||8.6,c:b.c||INK})});
+  o.items.forEach((it,i)=>{if(hold?.i.it===i&&hold.far)return;const j=s.at[i];if(j>=0){const [x,y]=slot(i,j);it.d(x,y,mm)}else{const [x,y]=o.home(i);if(s.sel===i){box(x-z-3,y-z-3,z*2+6,z*2+6+(o.lab||0),8);paint('#fff3c4','#ffc93c',3)}it.d(x,y,1);if(S.lab)txt(it.n,x,y+z+8,0,{s:8.4,bg:0})}});o.over?.(t)},
+  text(){const s=S[k],n=s.at.filter(v=>v>=0).length;if(n===o.items.length)say(k+'S',o.done[0],o.done[1]+(s.miss?` Wrong tries: ${s.miss}.`:' No wrong tries.'));else if(s.sel>=0&&(!s.last||s.last[2]))say(k+'S',o.items[s.sel].n,o.pick||'Now press the group where it belongs.');else if(s.last)say(k+'S',s.last[0],s.last[1]);else say(k+'S',...o.start)}};
+ HANDS[k]=()=>{const s=S[k],a=[];o.items.forEach((it,i)=>{if(s.at[i]<0){const [x,y]=o.home(i);a.push({it:i,r:[x-z,y-z,z*2,z*2],fn:()=>{s.sel=s.sel===i?-1:i;s.last=null},drop:(x,y)=>{const j=inBin(x,y);j<0?tell('Drop it on a group'):put1(i,j)},g:(x,y)=>it.d(x,y,1)})}});if(s.sel>=0)o.bins.forEach((b,j)=>a.push({r:b.r,fn:()=>put1(s.sel,j)}));return a};
+ NEXT[k]=()=>'';WAIT[k]=()=>{const s=S[k],n=s.at.filter(v=>v<0).length;return!n?'All sorted. Well done':s.sel>=0?'Now press its group':`${o.verb||'Drag each thing to its group'}. ${n} left`}}
+const HANDS={},NEXT={},WAIT={},TIP={};
+const qz=(t,a,b,...o)=>[t,'brd',...B(a.split('|'),b.split('|')),o.map(s=>s.split(' :: '))];
+const wall=(a='#dcebf2',b='#b9cbd6',y=300)=>{const L=-ox/sc,T=-oy/sc;c.fillStyle=a;c.fillRect(L,T,W/sc,H/sc);c.fillStyle=b;c.fillRect(L,y,W/sc,H/sc-y-T+T*0+400)};
+const seg=(p,f,w=2)=>{c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.lineJoin='round';c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.stroke()};
+const poly=(p,f,s,w)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.closePath();paint(f,s,w)};
+const at0=(x,y,s,f)=>{c.save();c.translate(x,y);c.scale(s,s);f();c.restore()};
+// ---- People, drawn simply
+const skin='#8a5a3c';
+function pupil(x,y,o={}){const {coat='#fff',hair='#1d1512',long,goggles,s=1,arm=0,arm2=0}=o;at0(x,y,s,()=>{if(long){c.fillStyle=hair;c.beginPath();c.moveTo(-17,-62);c.quadraticCurveTo(-30,-22,-22,6);c.lineTo(22,6);c.quadraticCurveTo(30,-22,17,-62);c.fill()}
+  c.beginPath();c.moveTo(-24,70);c.lineTo(-24,0);c.quadraticCurveTo(-24,-16,-8,-18);c.lineTo(8,-18);c.quadraticCurveTo(24,-16,24,0);c.lineTo(24,70);c.closePath();paint(coat,'#8fa3b3',1.4);seg([[0,-14],[0,68]],'#b7c5d0',1.2);c.fillStyle=skin;c.fillRect(-6,-28,12,13);oval(0,-44,17,20,skin);c.beginPath();c.ellipse(0,-50,18,16,0,Math.PI,TAU);c.fillStyle=hair;c.fill();dot(-6,-43,2,'#111');dot(6,-43,2,'#111');seg([[-4,-33],[0,-31.5],[4,-33]],'#4a2416',1.4);
+  if(goggles){box(-14,-49,13,10,4);paint('rgba(160,215,240,.6)','#1d4ed8',1.8);box(1,-49,13,10,4);paint('rgba(160,215,240,.6)','#1d4ed8',1.8)}
+  for(const [q,a] of[[-1,arm],[1,arm2]]){seg([[q*20,0],[q*(26+a*8),24-a*8],[q*(24+a*20),44-a*26]],'#8fa3b3',13);seg([[q*20,0],[q*(26+a*8),24-a*8],[q*(24+a*20),44-a*26]],coat,10.5);dot(q*(24+a*20),46-a*26,6,skin)}})}
+const flame1=(x,y,h,t,k)=>{const w=h*.3,q=Math.sin(t*9)*1.5;for(const [a,f] of k||[[1,'rgba(70,120,235,.6)'],[.55,'rgba(160,230,255,.95)']]){c.beginPath();c.moveTo(x-w*a,y);c.quadraticCurveTo(x-w*a*1.4,y-h*a*.5,x+q*a,y-h*a);c.quadraticCurveTo(x+w*a*1.4,y-h*a*.5,x+w*a,y);c.fillStyle=f;c.fill()}},FIRE=[[1,'#f97316'],[.7,'#fbbf24'],[.4,'#fef3c7']];
+// Graph paper for the student's own readings, and the straight line of best fit.
+const fit=P=>{const n=P.length,x=P.reduce((s,p)=>s+p[0],0)/n,y=P.reduce((s,p)=>s+p[1],0)/n,m=P.reduce((s,p)=>s+(p[0]-x)*(p[1]-y),0)/P.reduce((s,p)=>s+(p[0]-x)**2,0);return[m,y-m*x]};
+const nice=r=>{const e=10**Math.floor(Math.log10(r/5)),f=r/5/e;return(f<1.5?1:f<3.5?2:f<7.5?5:10)*e},dec=s=>Math.max(0,-Math.floor(Math.log10(s)+1e-9));
+S.line={};
+// k names the parts kL (button), kG (drawing), kP (text). P is the points, o {x,y axis names, xd,yd decimals, need, use which points the line follows, y0 show the crossing}.
+const GR={};
+function graph(k,P,o){const need=o.need||5,ok=P.length>=need,on=ok&&S.line[k];$(k+'L').disabled=!ok;$(k+'L').textContent=on?'Best line drawn':'Draw the best line';
+ const U=o.use?P.filter(o.use):P,F=U.length>1?fit(U):null,b=on&&F?F[1]:0;let X=Math.max(...P.map(p=>p[0]),o.mx||0)*1.08||1,Y=Math.max(...P.map(p=>p[1]),o.my||0,on?b:0)*1.08||1,lo=on&&o.y0?Math.min(0,b*1.25):0;
+ const sx=nice(X),sy=nice(Y-lo),L=52,R=350,T=14,B=208;X=Math.ceil(X/sx-1e-9)*sx;Y=Math.ceil(Y/sy-1e-9)*sy;lo=Math.floor(lo/sy+1e-9)*sy;const px=v=>L+(R-L)*v/X,py=v=>B-(B-T)*(v-lo)/(Y-lo);
+ let h='';const tx=(s,x,y,a='middle',e='')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="12" fill="${INK}" ${e}>${s}</text>`;
+ for(let i=0;i<=Math.round(X/sx*5);i++){const x=px(i*sx/5);h+=`<path d="M${x} ${T}V${B}" stroke="#bcd8c4" stroke-width="${i%5?.5:1.1}"/>`}for(let i=0;i<=Math.round((Y-lo)/sy*5);i++){const y=py(lo+i*sy/5);h+=`<path d="M${L} ${y}H${R}" stroke="#bcd8c4" stroke-width="${i%5?.5:1.1}"/>`}
+ for(let v=0;v<=X+sx/9;v+=sx)h+=tx(v.toFixed(dec(sx)),px(v),B+15);for(let v=lo;v<=Y+sy/9;v+=sy)h+=tx((Math.abs(v)<1e-9?0:v).toFixed(dec(sy)).replace('-','−'),L-5,py(v)+4,'end');
+ h+=`<path d="M${L} ${T}V${B}M${L} ${py(0)}H${R}" stroke="${INK}" stroke-width="1.6"/>`+tx(o.x,(L+R)/2,B+34)+tx(o.y,13,(T+B)/2,'middle',`transform="rotate(-90 13 ${(T+B)/2})"`);
+ let s='';GR[k]=null;
+ if(on){const [m]=F,q=v=>m*v+b,xs=U.map(p=>p[0]),a0=Math.min(...xs),a1=Math.max(...xs),A=[+(a0+(a1-a0)*.08).toFixed(o.xd)],C=[+(a0+(a1-a0)*.92).toFixed(o.xd)];A[1]=+q(A[0]).toFixed(o.yd);C[1]=+q(C[0]).toFixed(o.yd);
+  let e0=0,e1=X;if(q(e0)<lo||q(e0)>Y)e0=((q(0)<lo?lo:Y)-b)/m;if(q(e1)>Y||q(e1)<lo)e1=((q(X)>Y?Y:lo)-b)/m;h+=`<path d="M${px(e0)} ${py(q(e0))}L${px(e1)} ${py(q(e1))}" stroke="#c2410c" stroke-width="2" fill="none"/><path d="M${px(A[0])} ${py(A[1])}H${px(C[0])}V${py(C[1])}" stroke="${INK}" stroke-dasharray="4 3" fill="none"/>`;
+  for(const [n,p] of[['A',A],['B',C]])h+=`<circle cx="${px(p[0])}" cy="${py(p[1])}" r="4.5" fill="#fff" stroke="#c2410c" stroke-width="2"/>`+tx(n,px(p[0])+(n==='A'?-9:9),py(p[1])-7,'middle','font-weight="700"');
+  const D=v=>v.toFixed(o.yd).replace('-','−'),i0=+b.toFixed(o.yd);GR[k]={A,B:C,m:(C[1]-A[1])/(C[0]-A[0]),b:i0};
+  s=`Two points on the line: A (${A[0].toFixed(o.xd)}, ${D(A[1])}) and B (${C[0].toFixed(o.xd)}, ${D(C[1])}).`+(o.y0?` The line meets the vertical axis at ${D(i0)}.`:'')+(o.after?' '+o.after:'')}
+ else s=ok?'Your points are plotted. Now draw the best line.':P.length?`${P.length} of ${need} points. Take more readings.`:'Your readings will be plotted here.';
+ P.forEach(p=>{const x=px(p[0]),y=py(p[1]);h+=`<path d="M${x-4} ${y-4}l8 8M${x-4} ${y+4}l8 -8" stroke="#1d4ed8" stroke-width="2"/>`});put(k+'G',h);put(k+'P',s)}
+const slopeWork=(k,u)=>{const g=GR[k],f=v=>String(+v.toPrecision(5)).replace('-','−');return`Slope = (change upwards) ÷ (change across)\n= (${f(g.B[1])} − ${f(g.A[1])}) ÷ (${f(g.B[0])} − ${f(g.A[0])})\n= ${sig(g.m)} ${u}`.replace('− −','+ ')};
+// A reading box: true when what is typed agrees with the instrument.
+function readOK(id,v,tol,help){const n=num(id);if(isNaN(n)){hint[scene()]=['Type the reading first','Or press “Read it for me”.'];return false}if(Math.abs(n-v)>tol){hint[scene()]=['Read it again',help];return false}delete hint[scene()];return true}
+const msg=(k,a,b)=>{const h=hint[k];say(k+'S',...(h||[a,b]))},EMPTY=n=>[['No readings yet',...Array(n-1).fill('')]];
+// Keep typed values when the page updates itself, and let Enter press the button beside a box.
+S.inp={};all('input[type=text]').forEach(e=>{e.oninput=()=>S.inp[e.id]=e.value;e.onkeydown=v=>{if(v.key==='Enter')$(e.id.slice(0,-1)+(/X$/.test(e.id)?'C':'W'))?.click()}});
+const fill=(id,v)=>{$(id).value=v;S.inp[id]=v};
+let back=0;const restore=()=>{if(!back++)for(const i in S.inp)$(i).value=S.inp[i]};
+// Reading instruments. reader(k,{val() what the scale shows, tol, ok() stop message or '', help() advice, rec(v)}) runs {read k|...}.
+function reader(k,o){$(k+'J').onclick=()=>{o.show?.();fill(k+'I',o.val());delete hint[scene()];sync()};$(k+'W').onclick=()=>{const s=o.ok?.();if(s){hint[scene()]=s;return}if(readOK(k+'I',+o.val(),o.tol,o.help())){o.rec(num(k+'I'));fill(k+'I','')}sync()}}
+const clr=k=>{fill(k+'I','');delete hint[scene()]};
+function eye(x,y,a=0){c.save();c.translate(x,y);c.rotate(a);c.beginPath();c.moveTo(-17,0);c.quadraticCurveTo(0,-15,17,0);c.quadraticCurveTo(0,15,-17,0);paint('#fff','#4a2416',2.2);dot(0,0,7.4,'#5b3a22');dot(0,0,3.6,'#111');dot(-2.4,-2.6,1.8,'#fff');c.restore()}
+const dash=(p,f='#c2410c',w=1.8)=>{c.setLineDash([6,5]);c.strokeStyle=f;c.lineWidth=w;c.beginPath();p.forEach(q=>c.lineTo(...q));c.stroke();c.setLineDash([])};
+Object.assign(S,{rul:{i:0,x:1.2,e:60,r:[]},ver:{g:14,z:.3,i:-1,ze:null,r:[],show:0},mic:{g:3.5,z:.03,i:-1,ze:null,r:[],a:0},cyl:{v:37,e:120,r:[]},liq:'water',ins:'th',oth:{t:24,T:63,inn:0,tm:0,z:.35,on:0,w:0,run:0,s:0,end:83.4,r:[],n:0}});
+const d1=v=>v.toFixed(1),neg=v=>String(v).replace('-','−'),err=v=>Math.abs(v)<.0001?'0':(v>0?'+':'−')+Math.abs(v).toFixed(1);
+// ---- 1. Ruler
+const RO=[['Pencil',8.3],['Nail',5.6],['Chalk',7.2],['Key',4.7]],PX=34,RX=34,RY=254;
+const rTip=()=>S.rul.x+RO[S.rul.i][1],rSee=()=>{const t=RX+rTip()*PX;return rTip()+(t-S.rul.e)*.118/PX},rOff=()=>Math.abs(rSee()-rTip())>.045;
+$('rulA').onclick=()=>{S.rul.x=0};$('rulE').onclick=()=>{S.rul.e=RX+rTip()*PX};$('rulF').onclick=()=>{S.rul.e=S.rul.e>200?60:360};const rNew=()=>{S.rul.i=(S.rul.i+1)%4;S.rul.x=.8+rnd()*1.2;S.rul.e=60;clr('rul')};$('rulN').onclick=rNew;
+reader('rul',{val:()=>d1(rSee()),tol:.06,help:()=>'Look where the dotted line of sight meets the scale. Each small division is 0.1 cm.',rec:v=>{const L=RO[S.rul.i][1];S.rul.r.push([RO[S.rul.i][0],d1(v),d1(L),err(v-L)]);const e=v-L;hint.rul=Math.abs(e)<.06?['A careful reading',`The ${RO[S.rul.i][0].toLowerCase()} is ${d1(L)} cm long. Press “Next object”.`]:['A careless reading',(S.rul.x>.03?`The object did not start at 0, so the reading is ${d1(S.rul.x)} cm too big. `:'')+(rOff()?'Your eye was not straight above the end. This is called parallax error.':'')]}});
+SC.rul={draw(){bench(300);const r=S.rul,X=RX+r.x*PX,L=RO[r.i][1]*PX,T=X+L;box(RX-14,RY,370,46,3);paint('#f2d58a','#a9812f',1.6);for(let i=0;i<=100;i++){const x=RX+i*PX/10,h=i%10?i%5?8:12:17;c.strokeStyle='#4a3610';c.lineWidth=i%10?.8:1.3;c.beginPath();c.moveTo(x,RY);c.lineTo(x,RY+h);c.stroke()}for(let i=0;i<=10;i++)txt(String(i),RX+i*PX,RY+27,0,{bg:0,b:1,s:11,c:'#3b2a08'});txt('cm',RX+6,RY+39,0,{bg:0,s:8,c:'#3b2a08'});
+  const y=RY-16;if(r.i===0){box(X,y,L-26,16,2);paint('#f59e0b','#92400e',1.4);poly([[T-26,y],[T,y+8],[T-26,y+16]],'#f3d3a4','#92400e',1.4);poly([[T-8,y+5.5],[T,y+8],[T-8,y+10.5]],'#1f2937');box(X,y,9,16,2);paint('#f472b6','#9d174d',1.2)}else if(r.i===1){box(X,y,6,16,1);paint('#9aa7b3','#475569',1.4);poly([[X+6,y+5],[T-14,y+5],[T,y+8],[T-14,y+11],[X+6,y+11]],'#b8c2cc','#475569',1.2)}else if(r.i===2){box(X,y,L,16,4);paint('#fff','#94a3b8',1.6)}else{oval(X+14,y+6,14,11,'#d9a520');oval(X+12,y+6,6,5,'#f4e4c1');box(X+26,y+3,L-26,7,1);paint('#d9a520','#8a6412',1.2);box(T-12,y+9,5,7,0);paint('#d9a520','#8a6412',1);box(T-5,y+9,5,5,0);paint('#d9a520','#8a6412',1)}
+  const e=r.e,sx=RX+rSee()*PX;dash([[e,112],[sx,RY+4]],rOff()?'#c81e1e':'#15803d');dot(sx,RY+3,3.4,rOff()?'#c81e1e':'#15803d');eye(e,96,0);
+  // enlarged scale round the reading
+  const lx=e>210?78:322,z=3;lens(lx,176,46,()=>{c.fillStyle='#f4e4c1';c.fillRect(lx-50,120,100,60);c.fillStyle='#f2d58a';c.fillRect(lx-50,178,100,60);const w=v=>lx+(v-rSee())*PX*z;for(let i=0;i<=110;i++){const x=w(i/10);if(Math.abs(x-lx)<50){seg([[x,178],[x,178+(i%10?i%5?14:19:25)]],'#4a3610',1.2);if(!(i%10))txt(String(i/10),x+7,205,0,{bg:0,b:1,s:9})}}c.fillStyle='rgba(120,120,130,.55)';c.fillRect(lx-50,150,w(rTip())-lx+50,28);seg([[lx,132],[lx,186]],rOff()?'#c81e1e':'#15803d',2)})},
+ text(){const r=S.rul;msg('rul','Measure the '+RO[r.i][0].toLowerCase(),r.x>.03?'First line up its left end with 0.':rOff()?'Move the eye straight above the right end.':'Now read the scale at the green line.');put('rulB',rows(r.r.length?r.r.slice(-6):EMPTY(4)))}};
+HANDS.rul=()=>{const r=S.rul,X=RX+r.x*PX,L=RO[r.i][1]*PX;return[{b:'rulE',r:[r.e-20,78,40,36],mv:dx=>{r.e=cl(r.e+dx,24,376)}},{b:'rulA',r:[X,RY-22,L,26],mv:dx=>{r.x=cl(r.x+dx/PX,0,10-RO[r.i][1])},end:()=>{if(r.x<.12)r.x=0}}]};
+NEXT.rul=()=>S.rul.x>.03?'rulA':rOff()?'rulE':hint.rul&&!/again|first/.test(hint.rul[0])?'rulN':isNaN(num('rulI'))?'rulJ':'rulW';TIP.rulA='Slide the object to 0';TIP.rulE='Slide the eye above the right end';TIP.rulJ='Type the reading';TIP.rulW='Record it';TIP.rulN='Try the next object';
+
+// ---- 2. Vernier caliper. Gap g and zero error z in mm; the scale shows g+z
+const VO=[['Coin',24.3],['Marble',16.2],['Marker pen',11.7],['Bottle top',28.4]],VX=66,VK=7,vS=()=>S.ver.g+S.ver.z,vMin=()=>S.ver.i<0?0:VO[S.ver.i][1],vR=()=>+(vS()/10).toFixed(2),closed=()=>S.ver.g-vMin()<.02;
+$('verC').onclick=()=>{S.ver.g=vMin();S.ver.show=0};$('verH').onclick=()=>{S.ver.show=!S.ver.show};$('verO').onclick=()=>{const v=S.ver;v.i=(v.i+1)%4;v.g=vMin()+4;v.show=0;clr('ver');tries.vtX=0;$('vtR').textContent=''};$('verZ').onclick=()=>{const v=S.ver;let z;do z=[-.2,.2,.3,.4,0][Math.floor(rnd()*5)];while(z===v.z);Object.assign(v,{z,i:-1,g:12,ze:null,r:[],show:0});clr('ver')};
+reader('ver',{val:()=>vR().toFixed(2),tol:.0051,show:()=>S.ver.show=1,ok:()=>closed()?'':['Close the jaws first','They must just touch, without squeezing.'],help:()=>`Main scale: the last mark before the vernier zero. Then add the vernier line that meets a mark, times 0.01 cm.`,rec:v=>{const s=S.ver;if(s.i<0){s.ze=v;hint.ver=[v?`Zero error is ${neg(v.toFixed(2))} cm`:'No zero error',v?'Subtract it from every reading. Now put an object in.':'Now put an object in.']}else if(s.ze==null)hint.ver=['Find the zero error first','Take the object out by choosing another caliper, and close the empty jaws.'];else{s.r.push([VO[s.i][0],v.toFixed(2),0]);hint.ver=['Reading recorded','Now work out the true size below.']}}});
+$('vtC').onclick=()=>{const s=S.ver,l=s.r[s.r.length-1];if(!l){$('vtR').textContent='Record a reading first.';return}const t=+(l[1]-s.ze).toFixed(2);judge('vtX','vtR',t,.0002,`True size = ${l[1]} − (${neg(s.ze.toFixed(2))}) = ${t.toFixed(2)} cm.`,'True size = reading − zero error.',`${l[1]} − (${neg(s.ze.toFixed(2))}) = ${t.toFixed(2)} cm`);if(!isNaN(num('vtX'))&&near(num('vtX'),t,.0002)){l[2]=t.toFixed(2)}delete hint.ver};
+SC.ver={draw(){bench(214);const v=S.ver,X=VX+v.g*VK,st='#c4cdd6',ln='#55626f';
+  // beam and fixed jaw
+  box(VX-30,82,346,34,3);paint(st,ln,1.6);for(let i=0;i<=40;i++){const x=VX+i*VK;seg([[x,116],[x,116-(i%10?i%5?6:9:13)]],'#1f2937',.8);if(!(i%10))txt(String(i/10),x,96,0,{bg:0,s:8.5,b:1})}
+  poly([[VX-30,82],[VX,82],[VX,196],[VX-14,196],[VX-30,150]],st,ln,1.6);
+  if(v.i>=0){const D=VO[v.i][1]*VK,x=VX+D/2,y=172;if(v.i===0){oval(x,y,D/2,D/2>40?40:D/2,'#d6a739');oval(x,y,D/2-9,31,'#e9c469')}else if(v.i===1){const g=c.createRadialGradient(x-14,y-14,4,x,y,D/2);g.addColorStop(0,'#d7f5ff');g.addColorStop(1,'#1c7fb0');dot(x,y,D/2,g)}else if(v.i===2){dot(x,y,D/2,'#1f2937');dot(x,y,D/2-8,'#ef4444')}else{box(VX,y-22,D,44,6);paint('#2563eb','#1e3a8a',2);for(let i=1;i<14;i++)seg([[VX+i*D/14,y-18],[VX+i*D/14,y+18]],'#93b4f8',1.4)}}
+  // sliding jaw with vernier
+  poly([[X,116],[X+96,116],[X+96,136],[X+30,136],[X+30,150],[X+14,196],[X,196]],'#dfe5ea',ln,1.6);box(X-4+4,76,96,8,2);paint('#dfe5ea',ln,1.2);dot(X+70,140,8,'#8996a3');for(let i=0;i<=10;i++){const x=X+(v.z+i*.9)*VK;seg([[x,116],[x,116+(i%5?6:9)]],'#1f2937',.8)}
+  // enlarged scales
+  box(12,232,376,152,10);paint('#fff','#14233a',3);c.save();c.clip();const K=25,r=vS(),x0=70,w=q=>x0+(q-r)*K,yl=304;c.fillStyle='#d5dce3';c.fillRect(12,250,376,yl-250);c.fillStyle='#eef2f5';c.fillRect(x0-14,yl,900,48);
+  for(let i=-4;i<=45;i++){const x=w(i);if(x>0&&x<400&&i>=0){seg([[x,yl],[x,yl-(i%10?i%5?17:23:31)]],'#1f2937',1.3);if(!(i%10))txt(i/10+' cm',x,yl-41,0,{bg:0,b:1,s:11})}}
+  const m=((Math.round(r*10)%10)+10)%10;for(let i=0;i<=10;i++){const x=w(r+i*.9),on=v.show&&(i===m)&&closed();if(on){c.fillStyle='#ffe08a';c.fillRect(x-5,yl-30,10,62)}seg([[x,yl],[x,yl+(i%5?15:21)]],on?'#c2410c':'#0b5e5a',on?2.6:1.4);if(!(i%5)||on)txt(String(i),x,yl+31,0,{bg:0,b:1,s:10,c:on?'#c2410c':'#0b5e5a'})}if(v.show&&closed()){const a=Math.floor(r+1e-6);if(a>=0){dot(w(a),yl-36,3.5,'#c2410c')}}c.restore();txt('Main scale',330,242,0,{s:9,b:1,bg:'#fff'});txt('Vernier scale',330,372,0,{s:9,b:1,bg:'#fff',c:'#0b5e5a'})},
+ text(){const v=S.ver;msg('ver',v.i<0?v.ze==null?'First find the zero error':'Now measure something':'Measure the '+VO[v.i][0].toLowerCase(),!closed()?'Close the jaws. Drag the sliding jaw to the left.':v.i<0&&v.ze!=null?'Put an object between the jaws.':v.show?`Main scale ${(Math.floor(vS()+1e-6)/10).toFixed(1).replace('-','−')} cm, and vernier line ${((Math.round(vS()*10)%10)+10)%10} meets a mark.`+(vS()<0?' The vernier zero is to the left, so the zero error is negative.':''):'Read the enlarged scales in the box.');put('verE',v.ze==null?'not found yet':neg(v.ze.toFixed(2))+' cm');put('verB',rows(v.r.length?v.r.map(q=>[q[0],q[1],q[2]||'work it out']):EMPTY(3)));$('verO').disabled=v.ze==null}};
+HANDS.ver=()=>[{b:'verC',r:[VX+S.ver.g*VK,112,96,86],mv:dx=>{S.ver.g=cl(S.ver.g+dx/VK,vMin(),38);S.ver.show=0},end:()=>{if(S.ver.g-vMin()<.8)S.ver.g=vMin()}}];
+NEXT.ver=()=>{const v=S.ver,l=v.r[v.r.length-1];return l&&!l[2]?isNaN(num('vtX'))?'':'vtC':v.ze!=null&&(v.i<0||hint.ver===undefined&&l&&l[2]&&v.r.some(q=>q[0]===VO[v.i][0]))?'verO':!closed()?'verC':isNaN(num('verI'))?'verJ':'verW'};WAIT.ver=n=>n?'':'Work out the true size';TIP.verC='Slide the jaw until it touches';TIP.verO='Put an object in';TIP.verJ='Read the enlarged scale';TIP.verW='Record it';TIP.vtC='Check your answer';
+
+// ---- 3. Micrometer, sizes in mm
+const MO=[['Wire',1.86],['Ball bearing',5.23],['Sheet of card',.42],['Glass slide',1.14]],MK=18,MX=44,MZ=196,mMin=()=>S.mic.i<0?0:MO[S.mic.i][1],mS=()=>S.mic.g+S.mic.z,mR=()=>Math.round(mS()*100)/100,mCl=()=>S.mic.g-mMin()<.004;
+$('micC').onclick=()=>{S.mic.go=1;S.run=true};$('micO').onclick=()=>{const v=S.mic;v.i=(v.i+1)%4;v.g=mMin()+.8;v.go=0;clr('mic');tries.mtX=0;$('mtR').textContent=''};$('micZ').onclick=()=>{let z;do z=[-.02,.02,.03,.05,0][Math.floor(rnd()*5)];while(z===S.mic.z);Object.assign(S.mic,{z,i:-1,g:2.6,ze:null,r:[],go:0});clr('mic')};
+reader('mic',{val:()=>mR().toFixed(2),tol:.0051,ok:()=>mCl()?'':['Turn the ratchet first','It clicks when the object is held.'],help:()=>{const r=mR(),a=Math.max(0,Math.floor(r*2+1e-6)/2);return`The sleeve shows ${a.toFixed(1)} mm. Add the thimble line that meets the centre line, times 0.01 mm.`},rec:v=>{const s=S.mic;if(s.i<0){s.ze=v;hint.mic=[v?`Zero error is ${neg(v.toFixed(2))} mm`:'No zero error',v?'Subtract it from every reading. Now put an object in.':'Now put an object in.']}else{s.r.push([MO[s.i][0],v.toFixed(2),0]);hint.mic=['Reading recorded','Now work out the true size below.']}}});
+$('mtC').onclick=()=>{const s=S.mic,l=s.r[s.r.length-1];if(!l){$('mtR').textContent='Record a reading first.';return}const t=+(l[1]-s.ze).toFixed(2);judge('mtX','mtR',t,.0002,`True size = ${l[1]} − (${neg(s.ze.toFixed(2))}) = ${t.toFixed(2)} mm.`,'True size = reading − zero error.',`${l[1]} − (${neg(s.ze.toFixed(2))}) = ${t.toFixed(2)} mm`);if(near(num('mtX'),t,.0002))l[2]=t.toFixed(2);delete hint.mic};
+SC.mic={step(dt){const m=S.mic;if(m.go){m.g=Math.max(mMin(),m.g-dt*1.6);if(mCl()){m.g=mMin();m.go=0}}},draw(){bench(330);const m=S.mic,X=MX+m.g*MK,E=MZ+mS()*MK,y=170,ln='#55626f';
+  c.beginPath();c.moveTo(MX-24,y-26);c.lineTo(MX-24,y+20);c.bezierCurveTo(MX-20,y+124,176,y+124,180,y+26);c.lineTo(180,y-26);c.lineTo(160,y-26);c.lineTo(160,y+14);c.bezierCurveTo(156,y+76,MX+2,y+76,MX-4,y+14);c.lineTo(MX-4,y-26);c.closePath();paint('#7c8a98','#3f4b57',2);box(MX-6,y-15,6,30,1);paint('#dfe5ea',ln,1.4);
+  if(m.i>=0){const D=MO[m.i][1]*MK;if(m.i===1){const g=c.createRadialGradient(MX+D/2-14,y-14,3,MX+D/2,y,D/2);g.addColorStop(0,'#fff');g.addColorStop(1,'#6b7885');dot(MX+D/2,y,D/2,g)}else if(m.i===0){dot(MX+D/2,y,D/2,'#b45309');dot(MX+D/2-4,y-5,4,'#f0a35c')}else{box(MX,y-46,D,92,1);paint(m.i===2?'#f4d58d':'rgba(160,220,240,.8)',m.i===2?'#a9812f':'#2b7a99',1.4)}txt(MO[m.i][0],100,y-68,0)}
+  box(X,y-14,190-X,28,1);paint('#cbd3db',ln,1.4);box(176,y-26,E-176+10,52,2);paint('#eef1f4',ln,1.5);seg([[MZ-6,y],[E,y]],'#1f2937',1.6);
+  for(let i=0;i<=14;i++){const x=MZ+i*MK/2;if(x<=E+.4){seg([[x,y],[x,i%2?y+11:y-12]],'#1f2937',1.3);if(!(i%2)&&(i%4===0||mS()<3))txt(String(i/2),x,y-20,0,{bg:0,s:8.5,b:1})}}
+  // thimble
+  const tx=E,tw=70;poly([[tx,y-30],[tx+16,y-44],[tx+tw,y-44],[tx+tw,y+44],[tx+16,y+44],[tx,y+30]],'#b9c4ce',ln,1.6);box(tx+tw,y-22,24,44,3);paint('#8996a3',ln,1.6);for(let i=0;i<5;i++)seg([[tx+tw+3,y-16+i*8],[tx+tw+21,y-16+i*8]],'#55626f',1.2);
+  const q=((mS()/.5%1)+1)%1*50;c.save();c.beginPath();c.moveTo(tx,y-30);c.lineTo(tx+16,y-44);c.lineTo(tx+tw,y-44);c.lineTo(tx+tw,y+44);c.lineTo(tx+16,y+44);c.lineTo(tx,y+30);c.clip();for(let i=-6;i<=6;i++){const n=Math.floor(q)+i,yy=y-(n-q)*7;const v=((n%50)+50)%50;seg([[tx,yy],[tx+(v%5?9:15),yy]],'#1f2937',v%5?1:1.5);if(v%5===0)txt(String(v),tx+30,yy,0,{bg:0,b:1,s:9.5})}c.restore();
+  // enlarged
+  lens(250,292,74,()=>{const yy=292,k=3,w=v=>250+(v-mS())*MK*k;c.fillStyle='#eef1f4';c.fillRect(170,210,80,170);c.fillStyle='#b9c4ce';c.fillRect(250,210,90,170);for(let i=0;i<=14;i++){const x=w(i/2);if(x>172&&x<=250.5){seg([[x,yy],[x,i%2?yy+20:yy-22]],'#1f2937',2);if(!(i%2))txt(String(i/2),x,yy-33,0,{bg:0,b:1,s:12})}}seg([[170,yy],[250,yy]],'#1f2937',2.4);seg([[250,210],[250,370]],ln,1.6);for(let i=-5;i<=5;i++){const n=Math.floor(q+.001)+i,Y=yy-(n-q)*14,v=((n%50)+50)%50;seg([[250,Y],[250+(v%5?16:25),Y]],'#1f2937',v%5?1.4:2.2);if(v%5===0)txt(String(v),292,Y,0,{bg:0,b:1,s:12})}});txt(mCl()?'Click! The ratchet slips':'The ratchet is at the right end',100,y+118,0,{s:9})},
+ text(){const m=S.mic,r=mR(),a=Math.floor(r*2+1e-6)/2;msg('mic',m.i<0?m.ze==null?'First find the zero error':'Now measure something':'Measure the '+MO[m.i][0].toLowerCase(),!mCl()?'Turn the ratchet until it clicks.':m.i<0&&m.ze!=null?'Put an object in the gap.':r<0?`The thimble has gone past 0. It shows ${Math.round(50+r*100)}, so the zero error is ${neg(r.toFixed(2))} mm.`:'Read the sleeve, then the thimble.');put('micE',m.ze==null?'not found yet':neg(m.ze.toFixed(2))+' mm');put('micB',rows(m.r.length?m.r.map(q=>[q[0],q[1],q[2]||'work it out']):EMPTY(3)));$('micO').disabled=m.ze==null}};
+HANDS.mic=()=>{const E=MZ+mS()*MK;return[{b:'micC',r:[E,122,96,96],mv:(dx,dy)=>{S.mic.go=0;S.mic.g=cl(S.mic.g+(dx/MK)*.5+dy*.004,mMin(),6.4)},end:()=>{if(S.mic.g-mMin()<.06)S.mic.g=mMin()}}]};
+NEXT.mic=()=>{const v=S.mic,l=v.r[v.r.length-1];return l&&!l[2]?isNaN(num('mtX'))?'':'mtC':v.ze!=null&&(v.i<0||l&&l[2]&&v.r.some(q=>q[0]===MO[v.i][0])&&mCl())?'micO':!mCl()?v.go?'':'micC':isNaN(num('micI'))?'micJ':'micW'};WAIT.mic=n=>n?'':S.mic.go?'Wait for the click':'Work out the true size';TIP.micC='Turn the ratchet';TIP.micO='Put an object in';TIP.micJ='Read the enlarged scale';TIP.micW='Record it';TIP.mtC='Check your answer';
+
+// ---- 4. Measuring cylinder, 50 cm³, 5 units each cm³
+const CB=344,CK=5,cy0=()=>CB-S.cyl.v*CK,cSee=()=>S.cyl.v+(cy0()-S.cyl.e)*.09/CK,cOff=()=>Math.abs(cSee()-S.cyl.v)>.4,CN=()=>{let v;do v=12+Math.floor(rnd()*34);while(v===S.cyl.v);S.cyl.v=v;S.cyl.e=90;clr('cyl')};
+$('cylE').onclick=()=>S.cyl.e=cy0();$('cylU').onclick=()=>S.cyl.e=Math.max(60,cy0()-130);$('cylN').onclick=CN;ON.liq=()=>clr('cyl');
+reader('cyl',{val:()=>String(Math.round(cSee())),tol:.6,help:()=>'Each small division is 1 cm³. Read where the dotted line meets the scale.',rec:v=>{const e=v-S.cyl.v;S.cyl.r.push([S.liq==='hg'?'Mercury':'Water',v,S.cyl.v,e?neg(e>0?'+'+e:e):'0']);hint.cyl=Math.abs(e)<.6?['A careful reading',S.liq==='hg'?'Mercury bulges upwards, so read the top of its curve.':'You read the bottom of the curve at eye level.']:['A careless reading',`Your eye was too ${S.cyl.e<cy0()?'high, so the reading is too big':'low, so the reading is too small'}. This is parallax error.`]}});
+SC.cyl={draw(){bench(346);const y=cy0(),hg=S.liq==='hg',x=120,w=34,f=hg?'#a9b3bd':'rgba(56,150,235,.5)';shade(x,CB+4,60);box(x-52,CB,104,10,3);paint('#cfdbe2','#6f8fa3',1.6);box(x-w,CB-50*CK-26,w*2,50*CK+26,3);paint('rgba(255,255,255,.55)',GL,2);
+  const m=hg?-4:4;c.beginPath();c.moveTo(x-w+1.5,y-m);c.quadraticCurveTo(x,y+m,x+w-1.5,y-m);c.lineTo(x+w-1.5,CB-1);c.lineTo(x-w+1.5,CB-1);c.closePath();paint(f,hg?'#5c6772':'#1d6fc0',1.6);
+  for(let i=0;i<=50;i++){const Y=CB-i*CK;seg([[x-w,Y],[x-w+(i%10?i%5?9:14:20),Y]],'#24424f',i%10?.9:1.4);if(!(i%10)&&i)txt(String(i),x-4,Y,0,{bg:0,b:1,s:9.5})}txt('cm³',x+18,CB-50*CK-14,0,{bg:0,s:8.5});
+  const e=S.cyl.e,b=cOff(),sy=CB-cSee()*CK;dash([[330,e],[x,y],[x-w,sy]],b?'#c81e1e':'#15803d');dot(x-w,sy,3.4,b?'#c81e1e':'#15803d');eye(346,e,0);
+  const ly=e>200?120:300;lens(262,ly,62,()=>{const k=3.2,Y=v=>ly-(v-cSee())*CK*k;c.fillStyle='#fff';c.fillRect(190,ly-70,140,140);const yy=Y(S.cyl.v);c.beginPath();c.moveTo(236,yy-m*2.6);c.quadraticCurveTo(275,yy+m*2.6,330,yy-m*2.6);c.lineTo(330,ly+80);c.lineTo(236,ly+80);c.closePath();paint(f,hg?'#5c6772':'#1d6fc0',1.8);for(let i=0;i<=50;i++){const q=Y(i);if(Math.abs(q-ly)<70){seg([[236,q],[236+(i%10?i%5?18:26:34),q]],'#24424f',1.8);if(!(i%5))txt(String(i),222,q,0,{bg:0,b:1,s:10})}}seg([[200,ly],[324,ly]],b?'#c81e1e':'#15803d',1.6)})},
+ text(){const b=cOff();msg('cyl','Read the volume',b?'Slide the eye until the line is level.':S.liq==='hg'?'Read the top of the curve.':'Read the bottom of the curve.');put('cylB',rows(S.cyl.r.length?S.cyl.r.slice(-6):EMPTY(4)))}};
+HANDS.cyl=()=>[{b:'cylE',r:[324,S.cyl.e-20,44,40],mv:(dx,dy)=>{S.cyl.e=cl(S.cyl.e+dy,56,360)},end:()=>{if(Math.abs(S.cyl.e-cy0())<7)S.cyl.e=cy0()}}];
+NEXT.cyl=()=>hint.cyl&&/careful|careless/.test(hint.cyl[0])?'cylN':cOff()?'cylE':isNaN(num('cylI'))?'cylJ':'cylW';TIP.cylE='Slide the eye level with the liquid';TIP.cylJ='Type the reading';TIP.cylW='Record it';TIP.cylN='Try another amount';
+
+// ---- 5. Thermometer, balance, stopwatch
+const OT=()=>S.oth,OW=[['Stone',86.4],['Apple',152.7],['Exercise book',118.2],['Spoon',34.9]],swt=s=>`${String(Math.floor(s/60)).padStart(2,'0')}:${(s%60).toFixed(1).padStart(4,'0')}`;
+const oShow=()=>S.ins==='th'?Math.round(OT().t):S.ins==='ba'?+(OT().z+(OT().on?OW[OT().w][1]:0)).toFixed(1):+OT().s.toFixed(1),oU=()=>({th:'°C',ba:'g',sw:'s'})[S.ins];
+const oReady=()=>{const o=OT();return S.ins==='th'?o.inn&&Math.abs(o.t-o.T)<.4:S.ins==='ba'?o.on:!o.run&&o.s>0};
+$('othA').onclick=()=>{const o=OT();S.run=true;if(S.ins==='th')o.inn=!o.inn;else if(S.ins==='ba'){o.z=o.on?o.z:0}else if(o.run){o.run=0}else{o.s=0;o.run=1}};
+$('othB').onclick=()=>{const o=OT();if(S.ins==='ba')o.on=!o.on;else if(S.ins==='sw'){o.run=0;o.s=0}else o.inn=0};
+const oNew=()=>{const o=OT();o.n++;o.inn=0;o.t=24;o.T=[63,41,88,12,75][o.n%5];o.z=[.35,1.2,.8][o.n%3];o.on=0;o.w=o.n%4;o.run=0;o.s=0;clr('oth')};$('othN').onclick=oNew;ON.ins=()=>{clr('oth')};
+reader('oth',{val:()=>String(oShow()),tol:.06,ok:()=>S.ins==='sw'&&(OT().run||!OT().s)?['Time something first','Start the watch, then stop it when the runner crosses the line.']:'',help:()=>S.ins==='sw'?'Change minutes to seconds: 1 minute is 60 s. Then add the seconds.':S.ins==='th'?'Read the top of the red thread. Each small division is 1 °C.':'Copy every figure on the display.',rec:v=>{const o=OT();let n;if(S.ins==='th'){const q=Math.abs(v-o.T)<1;n=q?'Yes':!o.inn?'No, the bulb was out of the water':'No, the thread was still moving'}else if(S.ins==='ba')n=!o.on?'No, the pan is empty':o.z?`No, it did not start at zero. Error +${(+o.z.toFixed(1))} g`:'Yes';else{const d=v-o.end;n=Math.abs(d)<2?'Yes':d<0?'No, stopped too early':'No, stopped too late'}o.r.push([{th:'Thermometer',ba:'Balance',sw:'Stopwatch'}[S.ins],v+' '+oU(),n]);hint.oth=[n==='Yes'?'A careful reading':'A careless reading',n==='Yes'?'Try another one.':n.replace('No, ','').replace(/^./,q=>q.toUpperCase())+'.']}});
+SC.oth={step(dt){const o=OT();if(S.ins==='th')o.t+=((o.inn?o.T:24)-o.t)*Math.min(1,dt*1.1);if(o.run){o.s+=dt*12;if(o.s>o.end+20){o.run=0}}},draw(t){const o=OT();if(S.ins==='th'){bench(336);beaker(140,336,130,130,.8,o.T<20?'rgba(150,210,240,.6)':'rgba(80,170,240,.5)');if(o.T>60)for(let i=0;i<5;i++){const u=(t*.4+i/5)%1;c.globalAlpha=(1-u)*.6;dot(100+i*20,196-u*60,5+u*6,'#fff');c.globalAlpha=1}if(o.T<20)for(let i=0;i<3;i++){box(92+i*30,232+Math.sin(t*2+i)*2,22,18,3);paint('rgba(255,255,255,.75)','#7cc4e4',1.2)}
+   const y=o.inn?0:-92,B=318+y,x=150,q=2.1;box(x-6,B-262,12,262,6);paint('rgba(255,255,255,.9)','#64748b',1.6);dot(x,B,8,'#dc2626');c.fillStyle='#dc2626';c.fillRect(x-1.6,B-24-o.t*q,3.2,24+o.t*q);for(let i=0;i<=110;i+=2)seg([[x+6,B-24-i*q],[x+(i%10?9:13),B-24-i*q]],'#334155',.9);
+   lens(300,200,72,()=>{const k=9,Y=v=>200-(v-o.t)*k;c.fillStyle='#fff';c.fillRect(220,120,160,160);c.fillStyle='#e2e8f0';c.fillRect(262,120,26,160);c.fillStyle='#dc2626';c.fillRect(270,200,10,90);for(let i=-10;i<=120;i++){const y2=Y(i);if(Math.abs(y2-200)<76){seg([[290,y2],[290+(i%10?i%5?14:20:28),y2]],'#334155',1.6);if(!(i%5))txt(String(i),332,y2,0,{bg:0,b:1,s:11})}}});txt('°C',300,118,0,{b:1})}
+  else if(S.ins==='ba'){bench(310);balance(200,306,oShow());const x=200,y=246-1;if(o.on){if(o.w===0)oval(x,y-18,38,22,'#8b8f94');else if(o.w===1){dot(x,y-26,27,'#dc2626');seg([[x,y-50],[x+5,y-62]],'#7c4a1e',4);oval(x+13,y-60,9,4,'#3f9142',-.4)}else if(o.w===2){box(x-56,y-14,112,14,2);paint('#1d4ed8','#1e3a8a',2);c.fillStyle='#fff';c.fillRect(x-52,y-10,104,6)}else{oval(x-34,y-8,18,7,'#c0c9d2');seg([[x-16,y-8],[x+50,y-6]],'#c0c9d2',6)}}else{txt(OW[o.w][0],60,330,0);const X=60,Y=370;if(o.w===0)oval(X,Y-8,30,17,'#8b8f94');else if(o.w===1)dot(X,Y-12,20,'#dc2626');else if(o.w===2){box(X-40,Y-14,80,12,2);paint('#1d4ed8')}else seg([[X-26,Y-8],[X+34,Y-8]],'#c0c9d2',7)}}
+  else{const L=-ox/sc;c.fillStyle='#cfeaf7';c.fillRect(L,-oy/sc,W/sc,H/sc);c.fillStyle='#8cc27a';c.fillRect(L,190,W/sc,H/sc);c.fillStyle='#c65d3b';c.fillRect(L,214,W/sc,44);seg([[L,236],[L+W/sc,236]],'#fff',1.6);for(let i=0;i<5;i++){c.fillStyle=i%2?'#fff':'#111';c.fillRect(356,214+i*9,9,9)}txt('Finish',360,204,0,{b:1});const u=cl(o.s/o.end),x=30+u*326,a=o.run?Math.sin(t*16):0;dot(x,192,8,skin);seg([[x,200],[x-2,224]],'#dc2626',9);seg([[x-2,224],[x+a*10,238],[x+a*13-3,250]],skin,5);seg([[x-2,224],[x-a*10,238],[x-a*13-3,250]],skin,5);seg([[x,204],[x-a*9,214],[x-a*9+7,212]],skin,4);
+   dot(200,322,52,'#1f2937');box(190,258,20,14,3);paint('#94a3b8','#475569',1.4);box(156,304,88,36,5);paint('#cfe3b5','#53604a');txt(swt(o.s),200,323,0,{bg:0,b:1,s:19,c:'#17240c'});txt('min : s',200,352,0,{bg:0,s:9,c:'#fff'})}},
+ text(){const o=OT(),i=S.ins,a=$('othA'),b=$('othB');b.hidden=i==='th';a.textContent=i==='th'?o.inn?'Take it out':'Put it in the water':i==='ba'?'Set to zero':o.run?'Stop':'Start';b.textContent=i==='ba'?o.on?'Take it off':'Put it on the pan':'Reset';a.disabled=i==='ba'&&!!o.on;
+  i==='th'?msg('oth','How hot is the water?',!o.inn?'Put the bulb in the water.':oReady()?'The thread is steady. Read it now, with the bulb still in the water.':'Wait. The thread is still moving.'):i==='ba'?msg('oth','What is the mass?',!o.on&&o.z?`The empty pan shows ${o.z.toFixed(1)} g. Set it to zero first.`:!o.on?'Put the object on the pan.':'Read the display.'):msg('oth','How long does the run take?',o.run?'Stop the watch when the runner crosses the line.':o.s?'Write the time in seconds only.':`Press Start. This clock runs ${(12*S.sp).toFixed(1)} times faster than a real one.`);put('othT',rows(o.r.length?o.r.slice(-6):EMPTY(3)))}};
+HANDS.oth=()=>{const o=OT();return S.ins==='th'?[{b:'othA',r:[136,o.inn?56:20,28,150],...(o.inn?{}:{to:[140,270,80,'the water'],g:(x,y)=>{seg([[x,y-60],[x,y+50]],'#94a3b8',9);dot(x,y+56,8,'#dc2626')}})}]:S.ins==='ba'?[o.on?{b:'othB',r:[140,190,120,52]}:{b:'othB',r:[20,340,84,40],to:[200,236,80,'the pan'],g:(x,y)=>oval(x,y,24,15,['#8b8f94','#dc2626','#1d4ed8','#c0c9d2'][o.w])},{b:'othA',r:[130,264,140,40]}]:[{b:'othA',r:[148,256,104,120]}]};
+NEXT.oth=()=>{const o=OT();if(hint.oth&&/careful|careless/.test(hint.oth[0]))return'othN';const rd=isNaN(num('othI'))?'othJ':'othW';return S.ins==='th'?!o.inn?'othA':oReady()?rd:'':S.ins==='ba'?!o.on?o.z?'othA':'othB':rd:o.run?o.s>o.end-1?'othA':'':o.s?rd:'othA'};WAIT.oth=n=>n?{othN:'Try another one',othJ:'Type the reading',othW:'Record it',othA:S.ins==='th'?'Drag the thermometer into the water':S.ins==='ba'?'Press the display to set it to zero':OT().run?'Stop now!':'Press the watch to start',othB:'Drag the object onto the pan'}[n]:S.ins==='th'?'Wait until the thread stops':'Watch the runner';
+// Moving things on the bench. HANDS[scene]() lists them: b button it stands for, r area [x,y,w,h], tip advice,
+// to [x,y,radius,name] where to drop it, g picture that follows the pointer, mv(dx,dy,x,y) for things that slide with the pointer.
+// NEXT[scene]() names the next button, TIP its advice, WAIT[scene]() what to say while nothing needs doing.
+let hold=null,over=null,note='',noteT=0;
+{const T0=$('tabs').onclick;$('tabs').onclick=e=>{noteT=0;hint={};T0(e)}}
+const things=()=>(HANDS[scene()]?.()||[]).filter(i=>!i.b||!$(i.b).disabled),xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]};
+const pick=(x,y)=>things().find(({r})=>x>r[0]-6&&x<r[0]+r[2]+6&&y>r[1]-6&&y<r[1]+r[3]+6);
+const act=(i,x,y)=>{noteT=0;i.fn?i.fn(x,y):i.b&&$(i.b).click()},tell=s=>{note=s;noteT=performance.now()+3800};
+cv.onclick=null;
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0])))e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),i=pick(x,y);if(!i||e.button)return;try{cv.setPointerCapture(e.pointerId)}catch{}hold={i,x,y,X:x,Y:y,far:false}};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(hold){const h=hold,dx=x-h.x,dy=y-h.y;h.x=x;h.y=y;if(Math.hypot(x-h.X,y-h.Y)>6)h.far=true;if(h.i.mv){h.i.mv(dx,dy,x,y);sync()}}else over=pick(x,y);cv.style.cursor=hold?'grabbing':over?over.to||over.mv||over.drop?'grab':'pointer':''};
+cv.onpointerup=()=>{const h=hold;hold=null;cv.style.cursor='';if(!h)return;const i=h.i;if(i.mv){h.far?i.end?.():tell(i.tip);return}if(h.far&&i.drop){noteT=0;i.drop(h.x,h.y);sync();return}if(!h.far||!i.to){act(i,h.x,h.y);sync();return}
+ i.bad&&Math.hypot(h.x-i.bad[0],h.y-i.bad[1])<i.bad[2]?tell(i.bad[3]):Math.hypot(h.x-i.to[0],h.y-i.to[1])<i.to[2]?act(i):tell(`Drop it on ${i.to[3]}`)};
+cv.onpointercancel=()=>{hold=null};
+for(const k in HANDS){const D=SC[k].draw,X=SC[k].text;
+ SC[k].draw=t=>{D(t);const l=things(),n=NEXT[k]?.()||'',i=l.find(v=>(v.n||v.b)===n);if(i&&!hold){const [x,y,w,h]=i.r,q=S.run?1.5+Math.sin(t*2.4)*1.5:0;c.strokeStyle='#ffc93c';c.lineWidth=3;box(x-4-q,y-4-q,w+8+q*2,h+8+q*2,10);c.stroke()}
+  if(hold?.i.to){const [x,y,r]=hold.i.to;c.setLineDash([7,6]);c.strokeStyle='#ffc93c';c.lineWidth=3.5;c.beginPath();c.arc(x,y,r*.62,0,7);c.stroke();c.setLineDash([]);if(hold.far)hold.i.g(hold.x,hold.y)}
+  else if(hold?.i.drop&&hold.far)hold.i.g(hold.x,hold.y);
+  const w=WAIT[k]?.(n),m=performance.now()<noteT?note:hold?.i.to?`Drop it on ${hold.i.to[3]}`:!S.run?'Paused. Press Play':w||i?.tip||TIP[n];if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:11})};
+ SC[k].text=()=>{X();const n=NEXT[k]?.()||'';all(`#s-${k} button,#s-${k} input[type=text]`).forEach(b=>b.classList.toggle('go',!!n&&(b.id===n||b.parentNode.dataset.g+':'+b.dataset.v===n||/I$/.test(n)&&b.id===n.slice(0,-1)+'J')))}}
+let BD=[];SC.brd={draw(){bench(330);const y=26,h=276;box(8,y,384,h,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(18,y+10,364,h-20);c.fillStyle='#d8d2c0';c.fillRect(150,y+h-4,34,5);c.fillStyle='#f3e27a';c.fillRect(196,y+h-4,20,5);BD.forEach((s,i)=>txt(s,30,y+40+i*32,-1,{bg:0,s:i?13.5:15,b:!i,c:i?'#f4f2e6':'#f3e27a'}));conical(70,384,62,52,.35,'rgba(34,115,216,.6)');beaker(330,384,50,44,.5,'rgba(242,190,43,.65)')}};
+const B=(q,a)=>[()=>{BD=q},()=>{BD=q.concat(a)}];
+Q=[
+qz('Which instrument would you use for the thickness of a wire?','A wire is about|1 or 2 mm thick','Micrometer screw gauge|reads to 0.01 mm','Micrometer screw gauge :: It reads to 0.01 mm.','Metre rule :: It reads only to 1 mm, about the thickness of the wire.','Measuring tape :: It is for long distances.','Measuring cylinder :: It measures volume.'),
+qz('Main scale: 2.4 cm. Vernier line 7 meets a mark. What is the reading?','Main scale = 2.4 cm|Vernier = 7 × 0.01 cm','2.4 + 0.07 = 2.47 cm','2.47 cm :: 2.4 + 7 × 0.01 = 2.47 cm.','2.7 cm :: Each vernier division is worth 0.01 cm, not 0.1 cm.','3.1 cm :: Do not add 0.7 cm.','2.407 cm :: One division is 0.01 cm.'),
+qz('A micrometer sleeve shows 3.5 mm and the thimble shows 22. What is the reading?','Sleeve = 3.5 mm|Thimble = 22 × 0.01 mm','3.5 + 0.22 = 3.72 mm','3.72 mm :: 3.5 + 0.22 = 3.72 mm.','3.522 mm :: The thimble gives 0.22 mm, not 0.022 mm.','25.5 mm :: One thimble division is only 0.01 mm.','5.7 mm :: 22 divisions are 0.22 mm.'),
+qz('Closed jaws read 0.03 cm. A coin reads 2.46 cm. What is its true diameter?','Reading = 2.46 cm|Zero error = +0.03 cm','2.46 − 0.03 = 2.43 cm','2.43 cm :: True size = reading − zero error.','2.49 cm :: This adds the error. Subtract it.','2.46 cm :: The zero error has been forgotten.','2.16 cm :: The zero error is 0.03 cm, not 0.3 cm.'),
+qz('Where do you read the level of water in a measuring cylinder?','Water curves up|at the glass','Read the bottom of the curve|with the eye level','At the bottom of the curve :: Your eye must be level with it.','At the top of the curve :: That is right for mercury, not for water.','Halfway up the curve :: Read the bottom.','At the rim of the cylinder :: The liquid does not reach the rim.'),
+qz('What is parallax error?','The eye is|to one side of the mark','The scale seems to move|when the eye moves','An error from looking at a scale from the wrong angle :: Look straight at the mark.','An error from a scale that does not start at zero :: That is zero error.','An error in the calculation :: That is an arithmetic mistake.','An error from a broken instrument :: Even a good ruler gives parallax error.'),
+qz('A stopwatch shows 02:15.0. What is the time in seconds?','2 minutes 15 seconds|1 minute = 60 s','2 × 60 + 15 = 135 s','135 s :: 120 + 15 = 135.','215 s :: One minute is 60 s, not 100 s.','17 s :: Change the minutes to seconds first.','75 s :: That is 1 minute 15 seconds.'),
+qz('Five sheets of card are 2.10 mm thick together. How thick is one sheet?','5 sheets = 2.10 mm','2.10 ÷ 5 = 0.42 mm','0.42 mm :: Measuring several sheets together makes the error in each one smaller.','10.5 mm :: Divide by 5. Do not multiply.','2.10 mm :: This is for all five sheets.','0.21 mm :: This divides by 10.')];
+begin('rul');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

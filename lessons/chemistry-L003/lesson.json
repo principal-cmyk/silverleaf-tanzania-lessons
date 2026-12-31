@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Chemistry Student’s Book. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation: you press things in a kitchen and choose the branch of chemistry that studies each one. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1346,6 +1347,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "chemistry-first-lessons",
+       "tab": "hom",
+       "at": 6,
+       "title": "Find organic and inorganic things in a kitchen",
+       "intro": "Look for chemistry in a kitchen like yours. Press a thing, then choose the branch of chemistry that studies it.",
+       "tasks": [
+        "Under **Place**, check that **Kitchen** is chosen. Press **Cooking oil**. Choose the branch that you think studies it. If you are not right, read why and try again.",
+        "Do the same for **Table salt** and **Bar of soap**. Look at the table by the picture. Which of the three are organic? Which one is inorganic?",
+        "Press **Gas flame** and choose its branch. Read the reason that the simulation gives.",
+        "Press **Ugali** too. In the simulation it is about what the body does with ugali. It is not about cooking ugali.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Round one: three questions"
@@ -1985,5 +2001,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: you press things in a kitchen and choose the branch of chemistry that studies each one. It is extra practice. It does not replace your exercise book."
+ }
 }

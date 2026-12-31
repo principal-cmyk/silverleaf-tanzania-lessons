@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One English Student’s Book. You need the internet for a short video of less than a minute.",
+   "On one screen you can also try a simulation: you sort search needs under four types of search engine. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -305,6 +306,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "english-search-lab",
+       "tab": "eng",
+       "at": 3,
+       "title": "Sort the needs: which search engine?",
+       "intro": "Try it first with new needs. The simulation tells you why each card goes in its box.",
+       "tasks": [
+        "Read the first card. Ask yourself: is the information words, a picture, a video or a research article?",
+        "Drag the card into **General**, **Academic**, **Images** or **Video**. You can also tap the card, then tap the box.",
+        "Read the message that appears. If the card does not go in that box, read the hint and try another box.",
+        "Sort every card. Then read how many were right the first time.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Sort the needs"
@@ -1634,5 +1650,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: you sort search needs under four types of search engine. It is extra practice. It does not replace your exercise book."
+ }
 }

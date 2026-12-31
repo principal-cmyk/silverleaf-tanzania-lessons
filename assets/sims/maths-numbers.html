@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Numbers and calculation</title>
+<meta name="claude:search" content="Mathematics simulations for secondary school on numbers. Students add and subtract with place value blocks, multiply on a planted field, share mangoes, walk along a number line, cut fraction bars, round numbers on a hill, compare prices and find the LCM. Steps, dragging, practice questions. Also called an arithmetic lab or number lab.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1b2340;--soft:#535d80;--line:#d3d8ea;--main:#24418f;--stage:#fffdf5;--tint:#eef1fb;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{min-height:3em}.ask input{flex:1 1 8em}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Numbers and calculation simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Numbers and calculation</h1>
+  <div class="row" id="tabs"><button data-m="ad">Add and subtract</button><button data-m="mu">Multiply</button><button data-m="di">Divide</button><button data-m="in">Negative numbers</button><button data-m="fa">Fractions</button><button data-m="mo">Percentage and profit</button><button data-m="ro">Rounding</button><button data-m="lc">LCM and GCF</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-ad">
+   <p class="say" id="ad_S" aria-live="polite"></p>
+<div class="row" data-g="adO"><button data-v="+">Add</button><button data-v="−">Subtract</button></div>
+<div><label class="top" for="adA"><b>First number</b><output id="adA-o"></output></label><input type="range" id="adA" min="0" max="499" step="1"></div>
+<div><label class="top" for="adB"><b>Second number</b><output id="adB-o"></output></label><input type="range" id="adB" min="0" max="499" step="1"></div>
+<div class="row"><button id="ad_N">Next step</button><button id="ad_B">Back</button><button id="ad_Z">Start again</button></div>
+<div class="ask"><label for="ad_X" id="ad_Q"></label><div class="row"><input type="text" id="ad_X" autocomplete="off"><button id="ad_C">Check</button><button id="ad_Y">New question</button></div><p id="ad_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-mu">
+   <p class="say" id="mu_S" aria-live="polite"></p>
+<div><label class="top" for="muA"><b>Rows of maize</b><output id="muA-o"></output></label><input type="range" id="muA" min="1" max="25" step="1"></div>
+<div><label class="top" for="muB"><b>Plants in each row</b><output id="muB-o"></output></label><input type="range" id="muB" min="1" max="25" step="1"></div>
+<div class="row"><button id="mu_N">Next step</button><button id="mu_B">Back</button><button id="mu_Z">Start again</button></div>
+<div class="ask"><label for="mu_X" id="mu_Q"></label><div class="row"><input type="text" id="mu_X" autocomplete="off"><button id="mu_C">Check</button><button id="mu_Y">New question</button></div><p id="mu_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-di">
+   <p class="say" id="di_S" aria-live="polite"></p>
+<div><label class="top" for="diN"><b>Mangoes</b><output id="diN-o"></output></label><input type="range" id="diN" min="4" max="40" step="1"></div>
+<div><label class="top" for="diK"><b>Baskets</b><output id="diK-o"></output></label><input type="range" id="diK" min="2" max="6" step="1"></div>
+<div class="row"><button id="di_N">Next step</button><button id="di_B">Back</button><button id="di_Z">Start again</button></div>
+<div class="ask"><label for="di_X" id="di_Q"></label><div class="row"><input type="text" id="di_X" autocomplete="off"><button id="di_C">Check</button><button id="di_Y">New question</button></div><p id="di_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-in">
+   <p class="say" id="in_S" aria-live="polite"></p>
+<div class="row" data-g="inO"><button data-v="+">Add</button><button data-v="−">Subtract</button><button data-v="×">Multiply</button></div>
+<div><label class="top" for="inA"><b>First number</b><output id="inA-o"></output></label><input type="range" id="inA" min="-8" max="8" step="1"></div>
+<div><label class="top" for="inB"><b>Second number</b><output id="inB-o"></output></label><input type="range" id="inB" min="-6" max="6" step="1"></div>
+<div class="row"><button id="in_N">Next step</button><button id="in_B">Back</button><button id="in_Z">Start again</button></div>
+<div class="ask"><label for="in_X" id="in_Q"></label><div class="row"><input type="text" id="in_X" autocomplete="off"><button id="in_C">Check</button><button id="in_Y">New question</button></div><p id="in_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-fa">
+   <p class="say" id="fa_S" aria-live="polite"></p>
+<div class="row" data-g="faO"><button data-v="+">Add</button><button data-v="−">Subtract</button><button data-v="×">Multiply</button><button data-v="÷">Divide</button></div>
+<div class="pair"><div><label class="top" for="faA"><b>First numerator</b><output id="faA-o"></output></label><input type="range" id="faA" min="1" max="5" step="1"></div><div><label class="top" for="faB"><b>First denominator</b><output id="faB-o"></output></label><input type="range" id="faB" min="2" max="6" step="1"></div><div><label class="top" for="faC"><b>Second numerator</b><output id="faC-o"></output></label><input type="range" id="faC" min="1" max="5" step="1"></div><div><label class="top" for="faD"><b>Second denominator</b><output id="faD-o"></output></label><input type="range" id="faD" min="2" max="6" step="1"></div></div>
+<div class="row"><button id="fa_N">Next step</button><button id="fa_B">Back</button><button id="fa_Z">Start again</button></div>
+<div class="ask"><label for="fa_X" id="fa_Q"></label><div class="row"><input type="text" id="fa_X" autocomplete="off"><button id="fa_C">Check</button><button id="fa_Y">New question</button></div><p id="fa_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-mo">
+   <p class="say" id="mo_S" aria-live="polite"></p>
+<div><label class="top" for="moB"><b>Buying price</b><output id="moB-o"></output></label><input type="range" id="moB" min="2000" max="20000" step="500"></div>
+<div><label class="top" for="moP"><b>Selling price</b><output id="moP-o"></output></label><input type="range" id="moP" min="1000" max="30000" step="500"></div>
+<div class="row"><button id="mo_N">Next step</button><button id="mo_B">Back</button><button id="mo_Z">Start again</button></div>
+<div class="ask"><label for="mo_X" id="mo_Q"></label><div class="row"><input type="text" id="mo_X" autocomplete="off"><button id="mo_C">Check</button><button id="mo_Y">New question</button></div><p id="mo_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-ro">
+   <p class="say" id="ro_S" aria-live="polite"></p>
+<div><label class="top" for="roN"><b>Number</b><output id="roN-o"></output></label><input type="range" id="roN" min="1" max="9999" step="1"></div>
+<div class="row" data-g="roT"><b>Round to</b><button data-v="10">nearest 10</button><button data-v="100">nearest 100</button><button data-v="1000">nearest 1000</button><button data-v="s1">1 significant figure</button><button data-v="s2">2 significant figures</button><button data-v="d1">1 decimal place</button><button data-v="d2">2 decimal places</button></div>
+<div class="row"><button id="ro_N">Next step</button><button id="ro_B">Back</button><button id="ro_Z">Start again</button></div>
+<div class="ask"><label for="ro_X" id="ro_Q"></label><div class="row"><input type="text" id="ro_X" autocomplete="off"><button id="ro_C">Check</button><button id="ro_Y">New question</button></div><p id="ro_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-lc">
+   <p class="say" id="lc_S" aria-live="polite"></p>
+<div><label class="top" for="lcA"><b>Bus A leaves every</b><output id="lcA-o"></output></label><input type="range" id="lcA" min="2" max="12" step="1"></div>
+<div><label class="top" for="lcB"><b>Bus B leaves every</b><output id="lcB-o"></output></label><input type="range" id="lcB" min="2" max="12" step="1"></div>
+<div class="row"><button id="lc_N">Next step</button><button id="lc_B">Back</button><button id="lc_Z">Start again</button></div>
+<div class="ask"><label for="lc_X" id="lc_Q"></label><div class="row"><input type="text" id="lc_X" autocomplete="off"><button id="lc_C">Check</button><button id="lc_Y">New question</button></div><p id="lc_R" aria-live="polite"></p></div>
+  </section>
+
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three">
+ <div><h3>Drag it</h3><p>Move the orange circles in the picture with a finger or the mouse. With a keyboard, press Tab until the picture is selected, then use the arrow keys. Enter picks the next circle.</p></div>
+ <div><h3>Go one step at a time</h3><p>The next button is yellow. Nothing moves on until you press “Next step”. “Back” shows a step again, and Slow makes every movement slower.</p></div>
+ <div><h3>Then try one yourself</h3><p>Answer the question under the controls. The first wrong answer gives a hint and the second shows the working. “New question” gives different numbers.</p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Mistakes to catch in class</h2><div class="three">
+ <div><h3>Fractions ordered by denominator</h3><p>In CSEE 2022 some candidates ordered fractions by looking only at the denominators. Change them to the same denominator first, with the LCM.</p></div>
+ <div><h3>The wrong base for a percentage</h3><p>Loss and profit percentages are taken from the buying price. Dividing by the selling price is a common error.</p></div>
+ <div><h3>Rounding too early</h3><p>In FTNA 2025 some students rounded before subtracting, or rounded 198.6 to 100. Calculate first, then ask which hundred is nearer.</p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>You subtract 47 from 302. How many tens must you open?</summary><p>First open a hundred, because there are no tens. That gives ten tens. Then open one ten to get twelve ones. Set 302 − 47 in “Add and subtract” and watch.</p></details>
+<details><summary>What is −3 − (−5)?</summary><p>2. Face left because you subtract, then walk backwards five steps because the number is negative. You end up moving right.</p></details>
+<details><summary>Is one half divided by one quarter bigger or smaller than one half?</summary><p>Bigger. It asks how many quarters fit into one half, and two of them do.</p></details>
+<details><summary>A price goes up by 50% and then the new price goes down by 50%. Is it back where it began?</summary><p>No. The second 50% is taken from a larger price. 10,000 becomes 15,000 and then 7,500.</p></details>
+<details><summary>Which whole number does 2.5 round to?</summary><p>3. The ball stands exactly on top of the hill, and the school rule sends it up.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>This page covers Numbers, Fractions, Decimals and percentages, Approximations and Ratios, profit and loss in Form I of the <a href="https://maktaba.tetea.org/study-aids/o-level/syllabi/Syllabus%20-%20Basic%20Math%20-%20F1-F4%20-%202017.pdf">Basic Mathematics syllabus</a>. The mistakes come from the NECTA reports for <a href="https://onlinesys.necta.go.tz/cira/csee/2022/041_BASIC_MATHEMATICS.pdf">CSEE 2022</a> and <a href="https://www.necta.go.tz/publications/Performance%20Analysis%20Books/Students%27%20Item%20Response%20Analysis%20%28SIRA%29%20Reports%20/FTNA/2025/MATHEMATICS.pdf">FTNA 2025</a>.</p>
+<p>Prices, mangoes and bus times are made-up examples.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#1b2340';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+// ---- Shared by all mathematics pages: numbers, drawing, instruments, steps, dragging, questions
+const r2=v=>Math.round(v*100)/100,near=(a,b,t)=>Math.abs(a-b)<=t,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)];
+const nf=(v,d=2)=>{const s=(+v).toFixed(d);return(d?s.replace(/\.?0+$/,''):s).replace(/^-0$/,'0').replace('-','−')},tsh=v=>Math.round(v).toLocaleString('en-US');
+const sup=n=>String(n).replace(/[-−]/,'⁻').replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]),sub=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a*b/gcd(a,b),fr=(a,b)=>{const g=gcd(a,b)||1;if(b<0){a=-a;b=-b}return b/g===1?nf(a/g):nf(a/g)+'/'+b/g};
+const sgn=v=>v<0?'− '+nf(-v):'+ '+nf(v),par=v=>v<0?`(${nf(v)})`:nf(v),RAD=Math.PI/180;
+// a number as typed: 1,200 or 3/4 or −5 or 12 cm
+const num=id=>{let s=$(id).value.trim().replace(/[−–]/g,'-').replace(/\s/g,'').replace(/(\d),(?=\d{3}(\D|$))/g,'$1').replace(',','.').replace(/^[a-z]=/i,'');const m=/^(-?\d*\.?\d+)(?:\/(-?\d*\.?\d+))?(?:°|%|[a-z]+[²³]?)?$/i.exec(s);return m?m[2]?m[1]/m[2]:+m[1]:NaN};
+const BL='#1d4ed8',RE='#c2261a',GN='#15803d',OR='#d9660a',PU='#7e22ce',GY='#64748b';
+const T=(s,x,y,z=13,al=0,col,b)=>txt(String(s),x,y,al,{bg:0,s:z,c:col,b}),V=(s,x,y,z=13,al=0,col,b)=>{if(S.lab)txt(String(s),x,y,al,{s:z,c:col,b})};
+const L=(x,y,X,Y,f=INK,w=1.6,d)=>{c.save();if(d)c.setLineDash(d===1?[6,4]:d);c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke();c.restore()};
+const G=(p,f,s,w=1.6,open)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));if(!open)c.closePath();paint(f,s,w)};
+const fade=(a,f)=>{if(a<=0)return;c.save();c.globalAlpha*=cl(a);f();c.restore()};
+const bg=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+function paper(u=20,f='#fffdf5',g='#cfe0ee'){bg(f);const l=-ox/sc,t=-oy/sc,r=l+W/sc,b=t+H/sc;c.strokeStyle=g;c.lineWidth=.7;c.beginPath();for(let x=Math.ceil(l/u)*u;x<r;x+=u){c.moveTo(x,t);c.lineTo(x,b)}for(let y=Math.ceil(t/u)*u;y<b;y+=u){c.moveTo(l,y);c.lineTo(r,y)}c.stroke()}
+function wood(){bg('#b27a47');c.strokeStyle='rgba(70,34,8,.22)';c.lineWidth=1;const l=-ox/sc,w=W/sc;for(let y=-oy/sc+6,i=0;y<H/sc;y+=13+i%3*6,i++){c.beginPath();c.moveTo(l,y);c.bezierCurveTo(l+w*.3,y+5,l+w*.6,y-5,l+w,y+2);c.stroke()}}
+const sheet=(x=12,y=34,w=376,h=356)=>{c.fillStyle='rgba(40,18,4,.3)';box(x+3,y+4,w,h,3);c.fill();box(x,y,w,h,3);c.fillStyle='#fffef9';c.fill()};
+const sky=(y=300,g='#8fb564')=>{const s=c.createLinearGradient(0,-oy/sc,0,y);s.addColorStop(0,'#a9d6f2');s.addColorStop(1,'#eaf6fb');bg(s);c.fillStyle=g;c.fillRect(-ox/sc,y,W/sc,H/sc)};
+// Angle mark at (x,y) from a to b degrees, anticlockwise from the right
+const arcA=(x,y,r,a,b,s=OR,f,w=2)=>{if(f){c.beginPath();c.moveTo(x,y);c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.closePath();c.fillStyle=f;c.fill()}c.beginPath();c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.strokeStyle=s;c.lineWidth=w;c.stroke()};
+const pol=(x,y,r,a)=>[x+r*Math.cos(a*RAD),y-r*Math.sin(a*RAD)],bear=(x,y,X,Y)=>(Math.atan2(y-Y,X-x)/RAD+360)%360;
+const sq90=(x,y,a,s=11,f=INK)=>{const p=pol(x,y,s,a),q=pol(x,y,s,a+90);G([p,[p[0]+q[0]-x,p[1]+q[1]-y],q],null,f,1.4,1)};
+const at2=(p,q,t)=>[mix(p[0],q[0],t),mix(p[1],q[1],t)],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+// Graph axes. x,y are ranges, sx,sy the grid step, lx,ly the step of the numbers. Returns px,py and the way back ix,iy.
+function axes(o){const{l=42,r=386,t=44,b=366,x,y,sx=1,sy=1,lx=sx,ly=sy,nx='x',ny='y',fx=nf,fy=nf}=o,px=v=>l+(r-l)*(v-x[0])/(x[1]-x[0]),py=v=>b-(b-t)*(v-y[0])/(y[1]-y[0]);
+ c.fillStyle='#fff';c.fillRect(l,t,r-l,b-t);c.strokeStyle='#bcd8c4';c.lineWidth=.8;c.beginPath();for(let v=x[0];v<=x[1]+1e-6;v+=sx){c.moveTo(px(v),t);c.lineTo(px(v),b)}for(let v=y[0];v<=y[1]+1e-6;v+=sy){c.moveTo(l,py(v));c.lineTo(r,py(v))}c.stroke();
+ const X=cl(px(0),l,r),Y=cl(py(0),t,b);L(l,Y,r,Y,INK,1.8);L(X,t,X,b,INK,1.8);for(let v=Math.ceil(x[0]/lx)*lx;v<=x[1]+1e-6;v+=lx)if(Math.abs(v)>1e-9||x[0]===0)T(fx(v),px(v),Y+10,11);for(let v=Math.ceil(y[0]/ly)*ly;v<=y[1]+1e-6;v+=ly)if(Math.abs(v)>1e-9)T(fy(v),X-4,py(v),11,1);T(nx,r,Y-10,13,1,INK,1);T(ny,X+7,t+5,13,-1,INK,1);
+ return{px,py,ix:v=>x[0]+(v-l)/(r-l)*(x[1]-x[0]),iy:v=>y[0]+(b-v)/(b-t)*(y[1]-y[0]),l,r,t,b,x,y}}
+const inA=(A,f)=>{c.save();c.beginPath();c.rect(A.l,A.t,A.r-A.l,A.b-A.t);c.clip();f();c.restore()};
+const plot=(f,A,s=BL,w=2.6,a=A.x[0],b=A.x[1])=>inA(A,()=>{c.beginPath();let on=0;for(let i=0;i<=160;i++){const v=mix(a,b,i/160),y=f(v);if(!isFinite(y)||Math.abs(y)>1e4){on=0;continue}on?c.lineTo(A.px(v),A.py(y)):c.moveTo(A.px(v),A.py(y));on=1}c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()});
+// Instruments
+function pencil(x,y,a=-50){c.save();c.translate(x,y);c.rotate(a*RAD);c.fillStyle='#2b2b2b';G([[0,0],[5,-2],[5,2]],'#2b2b2b');G([[4,-2],[15,-5],[15,5],[4,2]],'#eac58f');c.fillStyle='#e0a010';c.fillRect(15,-5,62,10);c.fillStyle='#f6c945';c.fillRect(15,-2,62,4);c.fillStyle='#b9c0c9';c.fillRect(77,-5,7,10);box(84,-5,10,10,3);c.fillStyle='#e58a8a';c.fill();c.restore()}
+function ruler(x,y,a,n,u){c.save();c.translate(x,y);c.rotate(-a*RAD);c.fillStyle='rgba(247,214,120,.86)';c.fillRect(-8,0,n*u+16,30);c.strokeStyle='#9a6b12';c.lineWidth=1;c.strokeRect(-8,0,n*u+16,30);c.beginPath();for(let i=0;i<=n*10;i++){const k=i*u/10;if(u<20&&i%5)continue;c.moveTo(k,0);c.lineTo(k,i%10?i%5?4:7:11)}c.strokeStyle='#3b2606';c.stroke();for(let i=0;i<=n;i++)if(u>=15||i%2===0){c.font=`600 11px ${FT}`;c.fillStyle='#3b2606';c.textAlign='center';c.textBaseline='middle';c.fillText(i,i*u,20)}c.restore();c.textAlign='left'}
+function protractor(x,y,r,a=0){c.save();c.translate(x,y);c.rotate(-a*RAD);c.beginPath();c.arc(0,0,r,Math.PI,0);c.lineTo(r,12);c.lineTo(-r,12);c.closePath();paint('rgba(170,215,240,.42)','#2b6c93',1.4);c.strokeStyle='#123';for(let i=0;i<=180;i++){const m=i%10===0?13:i%5===0?9:5,k=-i*RAD;c.lineWidth=i%10?.6:1.2;c.beginPath();c.moveTo(r*Math.cos(k),r*Math.sin(k));c.lineTo((r-m)*Math.cos(k),(r-m)*Math.sin(k));c.stroke()}
+ c.textAlign='center';c.textBaseline='middle';for(let i=0;i<=180;i+=10){const k=-i*RAD;for(const [q,v,f] of[[r-20,180-i,'#123'],[r-37,i,RE]]){if(r<120&&i%20&&f===RE)continue;c.save();c.translate(q*Math.cos(k),q*Math.sin(k));c.rotate(k+Math.PI/2);c.font=`600 ${r>120?11:9}px ${FT}`;c.fillStyle=f;c.fillText(v,0,0);c.restore()}}
+ c.strokeStyle='#2b6c93';c.lineWidth=1.2;c.beginPath();c.moveTo(-r,0);c.lineTo(r,0);c.moveTo(0,-10);c.lineTo(0,8);c.stroke();c.restore();dot(x,y,2.4,RE);c.textAlign='left'}
+function compass(x,y,X,Y){const d=Math.hypot(X-x,Y-y),h=Math.sqrt(Math.max(400,150*150-d*d/4)),mx=(x+X)/2+h*.12,my=(y+Y)/2-h;c.lineCap='round';L(mx,my,x,y,'#8a96a3',6);L(mx,my,x,y,'#d7dee5',2.4);L(mx,my,X,Y,'#8a96a3',6);L(mx,my,X,Y,'#d7dee5',2.4);const e=at2([X,Y],[mx,my],.42);L(X,Y,e[0],e[1],'#e0a010',7);dot(X,Y,2.2,'#222');dot(x,y,2,'#222');L(mx,my,mx+2,my-18,'#4c5866',8);dot(mx,my,7,'#4c5866')}
+function person(x,y,h,f='#1d4ed8',dir=1,w=0){const u=h/10,k=Math.sin(w)*u*1.1;L(x,y-u*4.4,x-k-u*.3,y,'#26303d',u*1.1);L(x,y-u*4.4,x+k+u*.3,y,'#26303d',u*1.1);box(x-u*1.05,y-u*7.6,u*2.1,u*3.8,u*.6);c.fillStyle=f;c.fill();L(x,y-u*7,x+dir*u*1.3,y-u*5-k*.3,'#6b4226',u*.7);dot(x,y-u*8.8,u*1.15,'#6b4226');c.fillStyle='#1c1410';c.beginPath();c.arc(x,y-u*9.05,u*1.15,Math.PI,0);c.fill();dot(x+dir*u*.9,y-u*8.7,u*.22,'#6b4226')}
+// A page of working: lines appear one by one. a = [text, step it belongs to, colour]
+const work=(a,x,y,q,h=22,z=14)=>a.forEach(([s,n,f],i)=>fade(n?q(n)*3-1.6:1,()=>T(s,x,y+i*h,z,-1,f)));
+// ---- Tabs. tab(k,d): d.s start state, steps(z) list of [title,text,seconds], say(z), draw(z,q,t), grabs(z), quiz(z), tip(z), step(z,dt), on(z,id).
+// q(n) runs from 0 to 1 while step n happens and stays 1 afterwards.
+const TB={};let hold=null,over=null,sel=0,kb=false;
+S.inp={};S.rm=!S.run;S.run=true;
+const go=(k,i)=>{const z=S[k];z.i=i;z.p=S.rm?1:0;S.run=true;sync()},reset=k=>{const z=S[k];z.i=0;z.p=1};
+function newQ(k){const z=S[k],r=TB[k].quiz(z);z.Q={q:r[0],a:r[1],h:r[2],w:r[3],t:r[4]??Math.max(.006,Math.abs(r[1])*.006),alt:r[5]||[],n:0,ok:0};$(k+'_X').value='';S.inp[k+'_X']='';$(k+'_R').textContent=''}
+function check(k){const z=S[k],Q=z.Q,v=num(k+'_X');if(isNaN(v)&&!Q.n){Q.n=1;Q.r='Type a number first. If you are stuck, press Check again to see the working.'}else if(near(v,Q.a,Q.t)){Q.ok=1;Q.r='✓ Correct. '+Q.w}else{Q.n++;const m=Q.alt.find(a=>near(v,a[0],Q.t));Q.r=m&&Q.n<3?'Not yet. '+m[1]:Q.n<2?'Not yet. '+Q.h:'Here is the working: '+Q.w}$(k+'_R').textContent=Q.r}
+function tab(k,d){TB[k]=d;S[k]=Object.assign({i:0,p:1},d.s);const B=x=>$(k+'_'+x);
+ if(B('N')){B('N').onclick=()=>{const z=S[k],n=d.steps(z).length;if(z.p<1)z.p=1;else if(z.i<n-1)go(k,z.i+1)};B('B').onclick=()=>{const z=S[k];if(z.i)go(k,z.i-1);if(!z.i)z.p=1};B('Z').onclick=()=>{d.again?.(S[k]);reset(k);sync()}}
+ if(B('X')){B('C').onclick=()=>check(k);B('Y').onclick=()=>newQ(k);B('X').oninput=()=>S.inp[k+'_X']=B('X').value;B('X').onkeydown=e=>{if(e.key==='Enter')check(k)}}
+ all(`#s-${k} input[type=range],#s-${k} [data-g]`).forEach(e=>{const id=e.id||e.dataset.g;ON[id]=()=>{const z=S[k];if(d.steps)reset(k);d.on?.(z,id)};if(e.id&&!OUT[id])OUT[id]=v=>nf(v)});
+ SC[k]={enter(){const z=S[k];sel=0;d.enter?.(z);if(B('X')){if(!z.Q)newQ(k);else{B('X').value=S.inp[k+'_X']||'';B('R').textContent=z.Q.r||''}put(k+'_Q',z.Q.q)}},
+  step(dt){const z=S[k],s=d.steps?.(z)[z.i];if(z.p<1)z.p=Math.min(1,z.p+dt/(s?.[2]||1.5));d.step?.(z,dt)},
+  draw(t){const z=S[k],q=n=>z.i>n?1:z.i===n?ss(0,1,z.p):0;c.lineCap='butt';d.draw(z,q,t);const g=d.grabs?.(z)||[],G0=hold&&g[hold.j]||null;
+   g.forEach((h,j)=>{if(h.own)return;const r=h.r||9,a=S.run&&!z.used?3+Math.sin(t*3)*3:0,on=hold?.j===j||kb&&sel===j;if(a||on){c.beginPath();c.arc(h.x,h.y,r+3+a,0,7);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()}dot(h.x,h.y,r,h.f||OR);c.lineWidth=2.5;c.strokeStyle='#fff';c.stroke()});
+   const s=d.steps?.(z),m=!S.run?'Paused. Press Play':G0?G0.tip:d.tip?.(z)||(s&&z.i<s.length-1&&z.p>=1?'Press “Next step”':g.length&&!z.used?g[0].tip:'');if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:12})},
+  text(){const z=S[k],s=d.steps?.(z),a=d.say?.(z)||s?.[z.i];if(a)say(k+'_S',a[0],a[1]);if(B('N')){const e=z.i>=s.length-1;B('N').disabled=e&&z.p>=1;B('N').textContent=e?'All steps shown':z.i?'Next step':'Show me, step by step';B('N').classList.toggle('go',!e);B('B').disabled=!z.i}
+   if(B('X')){put(k+'_Q',z.Q.q);const e=!B('N')||z.i>=s.length-1;B('C').classList.toggle('go',e&&!z.Q.ok&&!!B('X').value);B('Y').classList.toggle('go',e&&!!z.Q.ok)}}}}
+const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]},gr=()=>TB[scene()]?.grabs?.(S[scene()])||[];
+const pick=(x,y)=>{let b=-1,m=1e9;gr().forEach((h,j)=>{const d=Math.hypot(x-h.x,y-h.y);if(d<(h.r||9)+15&&d<m){m=d;b=j}});return b};
+const moved=(h,x,y)=>{S[scene()].used=1;h.mv?.(x,y);sync()};
+cv.onclick=null;cv.tabIndex=0;cv.style.touchAction='pan-y';
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0]))>=0)e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),j=pick(x,y);kb=false;if(e.button)return;if(j<0){TB[scene()]?.tap?.(S[scene()],x,y);sync();return}try{cv.setPointerCapture(e.pointerId)}catch{}const h=gr()[j];hold={j,dx:h.x-x,dy:h.y-y,X:x,Y:y,far:0};sel=j};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(!hold){cv.style.cursor=pick(x,y)>=0?'grab':'';return}cv.style.cursor='grabbing';if(Math.hypot(x-hold.X,y-hold.Y)>4)hold.far=1;const h=gr()[hold.j];if(hold.far&&h)moved(h,x+hold.dx,y+hold.dy)};
+cv.onpointerup=e=>{const o=hold;hold=null;cv.style.cursor='';if(!o)return;const h=gr()[o.j];if(!h)return;if(o.far)h.end?.(...xy(e));else if(h.fn){S[scene()].used=1;h.fn();sync()}};cv.onpointercancel=()=>{hold=null};
+cv.onkeydown=e=>{const g=gr();if(!g.length)return;sel%=g.length;const h=g[sel],d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d&&h.mv){e.preventDefault();kb=true;const n=h.st||4;moved(h,h.x+d[0]*n,h.y+d[1]*n);if(!e.repeat)h.key?.()}else if(e.key==='Enter'){e.preventDefault();if(kb||g.length<2){if(h.fn&&!h.mv){h.fn();sync()}else sel=(sel+1)%g.length}kb=true}else if(e.key===' '&&(h.fn||h.end)){e.preventDefault();h.fn?h.fn():h.end(h.x,h.y);sync()}};cv.onblur=()=>{kb=false};
+const btn=(id,f)=>{$(id).onclick=()=>{f();sync()}};
+// Practice questions are worked on a blackboard
+let BD=[];SC.brd={draw(){bg('#e9dcc0');box(6,34,388,330,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(16,44,368,310);c.fillStyle='#c78a52';c.fillRect(6,364,388,9);c.fillStyle='#fff';c.fillRect(150,360,34,5);c.fillStyle='#f3e27a';c.fillRect(196,360,20,5);BD.forEach((s,i)=>txt(s,30,70+i*31,-1,{bg:0,s:i?15:16,b:!i,c:i?'#f4f2e6':'#f3e27a'}))}};
+const BQ=(q,b,a,o)=>[q,'brd',()=>{BD=b},()=>{BD=b.concat(a)},o]; // question, board before, board after, options (the first is right)
+Object.assign(S,{adO:'+',adA:278,adB:145,muA:13,muB:14,diN:23,diK:4,inO:'+',inA:-3,inB:5,faO:'+',faA:1,faB:2,faC:1,faD:3,moB:8000,moP:10000,roN:3472,roT:'100',lcA:6,lcB:8});
+// ---- Add and subtract with blocks
+const CX=[12,138,270],o1=i=>[272+i%5*22,64+Math.floor(i/5)*22,18],o10=i=>[142+i%10*12,64+Math.floor(i/10)*90],o100=i=>[16+i%3*40,64+Math.floor(i/3)*40];
+const cube=(x,y,s,f)=>{c.fillStyle=f;c.fillRect(x,y,s,s);c.strokeStyle='rgba(10,20,60,.55)';c.lineWidth=.8;c.strokeRect(x,y,s,s)},CA='#5b8def',CB='#f2a13b',CN='#f4d03f';
+const rod=(x,y,f,w=9,h=80)=>{for(let j=0;j<10;j++)w>h?0:(c.fillStyle=f,c.fillRect(x,y+j*h/10,w,h/10),c.strokeStyle='rgba(10,20,60,.45)',c.lineWidth=.6,c.strokeRect(x,y+j*h/10,w,h/10))},flat=(x,y,f)=>{for(let j=0;j<10;j++)rod(x+j*3.6,y,f,3.6,36)};
+const D3=v=>[Math.floor(v/100),Math.floor(v/10)%10,v%10];
+const adR=()=>{const a=D3(S.adA),b=D3(S.adB),add=S.adO==='+';if(add){const c1=+(a[2]+b[2]>9),c2=+(a[1]+b[1]+c1>9);return{a,b,add,c1,c2,r:S.adA+S.adB}}const b0=+(a[2]<b[2]),cas=+(b0&&!a[1]),t=a[1]-b0+(cas?10:0),b1=+(t<b[1]);return{a,b,add,b0,cas,t,b1,r:S.adA-S.adB}};
+tab('ad',{on(z,id){if(S.adO==='−'&&S.adB>S.adA)id==='adB'?S.adA=S.adB:S.adB=S.adA},
+steps(){const R=adR(),{a,b}=R,r=D3(R.r);if(R.add)return[['Two numbers in blocks',`${S.adA} is blue and ${S.adB} is orange. Each small cube is 1, each rod is 10 and each square is 100.`],
+ ['Add the ones',`${a[2]} + ${b[2]} = ${a[2]+b[2]}. `+(R.c1?`Ten ones join to make one ten. It moves to the tens column. Write ${r[2]} and carry 1.`:`Write ${r[2]}. There are fewer than ten ones, so nothing is carried.`),2.2],
+ ['Add the tens',`${a[1]} + ${b[1]}${R.c1?' + 1':''} = ${a[1]+b[1]+R.c1}. `+(R.c2?`Ten tens join to make one hundred. Write ${r[1]} and carry 1.`:`Write ${r[1]}.`),2.2],['Add the hundreds',`${a[0]} + ${b[0]}${R.c2?' + 1':''} = ${r[0]}. The answer is ${S.adA} + ${S.adB} = ${R.r}.`]];
+ return[['The first number in blocks',`These blocks show ${S.adA}. We will take ${S.adB} away.`],
+ ['Take away the ones',(R.cas?'There are not enough ones and no tens, so first open a hundred into ten tens. Then open one ten into ten ones. ':R.b0?`You cannot take ${b[2]} from ${a[2]}. Open one ten into ten ones, which gives ${a[2]+10}. `:'')+`${a[2]+10*R.b0} − ${b[2]} = ${r[2]}.`,3],
+ ['Take away the tens',(R.b1?`You cannot take ${b[1]} from ${R.t}. Open one hundred into ten tens. `:'')+`${R.t+10*R.b1} − ${b[1]} = ${r[1]}.`,2.6],['Take away the hundreds',`${a[0]-R.cas-R.b1} − ${b[0]} = ${r[0]}. The answer is ${S.adA} − ${S.adB} = ${R.r}.`]]},
+draw(z,q){paper();const R=adR(),{a,b}=R,h=(i,t,x)=>{T(t,x,46,14,0,INK,1)};h(0,'Hundreds',74);h(1,'Tens',200);h(2,'Ones',326);L(134,38,134,392,'#9fb0d8',1.4);L(265,38,265,392,'#9fb0d8',1.4);
+ if(R.add){const u=q(1),v=q(2),n1=a[1]+b[1],n=a[2]+b[2];for(let i=0;i<n;i++){const f=i<a[2]?CA:CB;let [x,y,s]=o1(i);if(R.c1){if(i<10){const [X,Y]=o10(n1);x=mix(x,X,u);y=mix(y,Y+i*8,u);s=mix(s,8,u)}else{const p=o1(i-10);x=mix(x,p[0],u);y=mix(y,p[1],u)}}if(!(R.c1&&i<10&&v>0))cube(x,y,s,f)}
+  const m=n1+(R.c1&&v>0?1:0);for(let i=0;i<m;i++){const f=i<a[1]?CA:i<n1?CB:CN;let [x,y]=o10(i),w=9,k=80;if(R.c2){if(i<10){const [X,Y]=o100(a[0]+b[0]);x=mix(x,X+i*3.6,v);y=mix(y,Y,v);w=mix(9,3.6,v);k=mix(80,36,v)}else{const p=o10(i-10);x=mix(x,p[0],v);y=mix(y,p[1],v)}}rod(x,y,f,w,k)}
+  for(let i=0;i<a[0]+b[0];i++){const [x,y]=o100(i);flat(x,y,i<a[0]?CA:CB)}}
+ else{const u=q(1),v=q(2),u1=R.cas?ss(0,.35,u):0,u2=R.b0?ss(R.cas?.35:0,.65,u):0,u3=ss(.65,1,u),hb=R.cas?u1:R.b1?ss(0,.6,v):0,v3=ss(.6,1,v),w3=q(3),H=a[0];
+  for(let i=0;i<H-(R.cas||R.b1?1:0);i++){const [x,y]=o100(i),k=H-R.cas-R.b1;fade(i>=k-b[0]?1-w3:1,()=>flat(x,y,CA))}
+  if(R.cas||R.b1){const [x,y]=o100(H-1),s0=R.cas?0:R.t;for(let j=0;j<10;j++){if(R.cas&&j===9&&u2>0)continue;const p=o10(s0+j),gone=hb>=1&&s0+j>=R.t+10*R.b1-b[1];fade(gone?1-v3:1,()=>rod(mix(x+j*3.6,p[0],hb),mix(y,p[1],hb),CA,mix(3.6,9,hb),mix(36,80,hb)))}}
+  if(!R.cas)for(let i=0;i<a[1]-R.b0;i++){const [x,y]=o10(i);fade(i>=R.t+10*R.b1-b[1]?1-v3:1,()=>rod(x,y,CA))}
+  const n=a[2]+10*R.b0;for(let i=0;i<n;i++){let [x,y,s]=o1(i);if(i>=a[2]){const [X,Y]=o10(R.cas?9:a[1]-1);if(R.cas&&u1<1)continue;x=mix(X,x,u2);y=mix(Y+(i-a[2])*8,y,u2);s=mix(8,s,u2)}fade(i>=n-b[2]?1-u3:1,()=>cube(x,y,s,CA))}}
+ const X=[74,200,326],Y=[286,316,356],put3=(d,y,f,k)=>{let on=0;d.forEach((g,i)=>{if(g||i===2)on=1;if(on||k)k?0:T(g,X[i],y,24,0,f,1)})};c.fillStyle='rgba(255,253,245,.9)';c.fillRect(20,266,360,112);put3(a,Y[0],BL);put3(b,Y[1],R.add?'#b45309':RE);T(S.adO,34,Y[1],24,0,INK,1);L(24,334,376,334,INK,2);const r=D3(R.r);fade(q(1)*3-2,()=>T(r[2],X[2],Y[2],24,0,INK,1));fade(q(2)*3-2,()=>{if(R.r>9)T(r[1],X[1],Y[2],24,0,INK,1)});fade(q(3)*3-2,()=>{if(R.r>99)T(r[0],X[0],Y[2],24,0,INK,1)});
+ if(R.add){if(R.c1)fade(q(1)*3-2,()=>T('+1',X[1]+26,Y[0]-8,13,0,RE,1));if(R.c2)fade(q(2)*3-2,()=>T('+1',X[0]+26,Y[0]-8,13,0,RE,1))}else{const sm=(i,s,k)=>fade(k*3-1,()=>{L(X[i]-10,Y[0]+9,X[i]+10,Y[0]-9,RE,2);T(s,X[i]+26,Y[0]-6,15,0,RE,1)});if(R.b0){sm(2,a[2]+10,q(1));sm(1,R.t,q(1));if(R.cas)sm(0,a[0]-1,q(1))}if(R.b1){sm(0,a[0]-1,q(2));fade(q(2)*3-1,()=>T(R.t+10,X[1]+(R.b0?52:26),Y[0]-6,15,0,RE,1))}}},
+quiz(){const s=rnd()<.5,a=ri(210,980),b=ri(105,a-20);return s?[`${a} + ${b} = ?`,a+b,'Start with the ones. Carry when a column makes ten or more.',`${a} + ${b} = ${a+b}.`]:[`${a} − ${b} = ?`,a-b,'Start with the ones. Open a ten when there are not enough ones.',`${a} − ${b} = ${a-b}. Check: ${a-b} + ${b} = ${a}.`]}});
+// ---- Multiply on a field
+tab('mu',{steps(){const a=S.muA,b=S.muB,A=a>9?Math.floor(a/10)*10:0,a0=a-A,B=b>9?Math.floor(b/10)*10:0,b0=b-B,P=[[A,B],[A,b0],[a0,B],[a0,b0]].filter(p=>p[0]*p[1]);return[['A field of maize',`There are ${a} rows with ${b} plants in each row. How many plants is that? Drag the corner to change the field.`],['Split the field into tens and ones',(A&&a0?`${a} = ${A} + ${a0}. `:'')+(B&&b0?`${b} = ${B} + ${b0}. `:'')+`This makes ${P.length} easy part${P.length>1?'s':''}.`],['Multiply each part',P.map(p=>`${p[0]} × ${p[1]} = ${p[0]*p[1]}`).join(', ')+'.',2],['Add the parts',`${P.map(p=>p[0]*p[1]).join(' + ')}${P.length>1?' = '+a*b:''}. So ${a} × ${b} = ${a*b} plants.`]]},
+draw(z,q){bg('#e8f0d4');const u=12,x=52,y=52,a=S.muA,b=S.muB,g=8*q(1),A=a>9?Math.floor(a/10)*10:0,B=b>9?Math.floor(b/10)*10:0,gx=j=>x+j*u+(B&&j>=B?g:0),gy=i=>y+i*u+(A&&i>=A?g:0);const Z=[[0,A,0,B],[0,A,B,b],[A,a,0,B],[A,a,B,b]].filter(k=>k[1]>k[0]&&k[3]>k[2]);
+ Z.forEach(([i,I,j,J])=>{c.fillStyle='#8a5a34';c.fillRect(gx(j)-1,gy(i)-1,(J-j)*u+2,(I-i)*u+2);c.strokeStyle='#6f4526';c.lineWidth=1;for(let k=i;k<=I;k++){c.beginPath();c.moveTo(gx(j),y+k*u+(i>=A&&A?g:0));c.lineTo(gx(j)+(J-j)*u,y+k*u+(i>=A&&A?g:0));c.stroke()}});
+ for(let i=0;i<a;i++)for(let j=0;j<b;j++){const X=gx(j)+6,Y=gy(i)+7;c.strokeStyle=(i<A)===(j<B)?'#7ed957':'#c4e86b';c.lineWidth=1.7;c.beginPath();c.moveTo(X,Y+4);c.lineTo(X,Y-3);c.moveTo(X-4,Y-3);c.quadraticCurveTo(X-1,Y-3,X,Y+1);c.quadraticCurveTo(X+1,Y-3,X+4,Y-3);c.stroke()}
+ T(b+' plants in a row',gx(0)+b*u/2+g/2,40,14,0,INK,1);T(a,30,gy(0)+a*u/2+g/2,18,0,INK,1);if(q(1)>.5&&B&&b>B){}fade(q(2)*2-1,()=>Z.forEach(([i,I,j,J])=>txt(String((I-i)*(J-j)),gx(j)+(J-j)*u/2,gy(i)+(I-i)*u/2,0,{s:15,b:1})));fade(q(3)*2-1,()=>txt(`${a} × ${b} = ${a*b}`,200,382,0,{bg:'#24418f',c:'#fff',s:18,b:1}))},
+grabs(z){if(z.i)return[];return[{x:52+S.muB*12,y:52+S.muA*12,tip:'Drag the corner of the field',st:12,mv(x,y){S.muB=cl(Math.round((x-52)/12),1,25);S.muA=cl(Math.round((y-52)/12),1,25);reset('mu')}}]},
+quiz(){const a=ri(12,48),b=ri(11,39),A=a-a%10,B=b-b%10;return[`${a} × ${b} = ?`,a*b,`Split them: ${a} = ${A}${a%10?' + '+a%10:''} and ${b} = ${B}${b%10?' + '+b%10:''}. Multiply every part, then add.`,`${a} × ${B} = ${a*B} and ${a} × ${b%10} = ${a*(b%10)}. Together ${a*b}.`]}});
+// ---- Share mangoes
+const mango=(x,y,s=1)=>{c.save();c.translate(x,y);c.scale(s,s);c.rotate(-.5);oval(0,0,9,7,'#f0a01c');oval(-2,2,5,3.6,'rgba(214,74,30,.55)');oval(3,-3,2.5,1.6,'rgba(255,255,255,.6)');L(-7,-4,-10,-7,'#5a3a14',1.6);c.restore()};
+tab('di',{steps(){const n=S.diN,k=S.diK,d=Math.floor(n/k),r=n%k;return[['Share the mangoes equally',`There are ${n} mangoes and ${k} baskets. Every basket must get the same number.`],['Give one to each basket, again and again',`Each round uses ${k} mangoes. Stop when there are not enough for a full round.`,6],['Count one basket',`Each basket has ${d} mango${d===1?'':'es'}`+(r?`, and ${r} ${r===1?'is':'are'} left over. ${n} ÷ ${k} = ${d} remainder ${r}.`:`. Nothing is left. ${n} ÷ ${k} = ${d}.`)],['Check by multiplying',`${k} × ${d}${r?' + '+r:''} = ${n}. `+(r?`As a mixed number, ${n} ÷ ${k} = ${d} ${fr(r,k)}, or ${nf(n/k,3)}${(n/k*1000)%1?' to 3 decimal places':''}.`:'Division undoes multiplication.')]]},
+draw(z,q,t){bg('#dff0f7');c.fillStyle='#d9b27c';c.fillRect(-ox/sc,180,W/sc,H/sc);c.fillStyle='#b98b52';c.fillRect(-ox/sc,180,W/sc,5);const n=S.diN,k=S.diK,d=Math.floor(n/k),w=376/k,m=d*k,u=(z.i>1?1:z.i===1?z.p:0)*(m+6);
+ const B=j=>12+w*(j+.5),Y=350;for(let j=0;j<k;j++){const x=B(j),h=w*.42;oval(x,Y,Math.min(w*.46,46),9,'rgba(60,30,5,.3)');oval(x,Y-52,Math.min(w*.46,46),11,'#7a4e22')}
+ const last=[];for(let i=0;i<n;i++){const s=[34+i%14*26,60+Math.floor(i/14)*30];if(i<m){const v=ss(i,i+6,u),j=i%k,l=Math.floor(i/k),W2=Math.min(w*.46,46),per=Math.max(2,Math.floor(W2*2/17)),X=B(j)-W2+10+(l%per)*((W2*2-20)/(per-1)),y=Y-50-Math.floor(l/per)*11;mango(mix(s[0],X,v),mix(s[1],y,v)-Math.sin(v*3.14)*26,mix(1,.82,v))}else mango(...s)}
+ for(let j=0;j<k;j++){const x=B(j),W2=Math.min(w*.46,46);c.beginPath();c.moveTo(x-W2,Y-52);c.bezierCurveTo(x-W2,Y-34,x+W2,Y-34,x+W2,Y-52);c.lineTo(x+W2*.72,Y);c.quadraticCurveTo(x,Y+9,x-W2*.72,Y);c.closePath();paint('#c58a3f','#7a4e22',1.6);c.strokeStyle='rgba(110,65,20,.5)';c.lineWidth=1.2;for(let r=1;r<4;r++){c.beginPath();c.moveTo(x-W2*(1-r*.07),Y-52+r*12);c.quadraticCurveTo(x,Y-39+r*12,x+W2*(1-r*.07),Y-52+r*12);c.stroke()}fade(q(2),()=>txt(String(d),x,Y-18,0,{s:16,b:1}))}
+ if(q(2)>0&&n%k)fade(q(2),()=>txt(`${n%k} left over`,200,130,0,{s:15,b:1}));fade(q(3),()=>txt(`${n} = ${k} × ${d}${n%k?' + '+n%k:''}`,200,384,0,{bg:'#24418f',c:'#fff',s:17,b:1}))},
+quiz(){const k=ri(3,24),d=ri(12,64);return[`${k*d} ÷ ${k} = ?`,d,`Ask how many times ${k} goes into ${k*d}. Start with ${k} × 10 = ${k*10}.`,`${k} × ${d} = ${k*d}, so the answer is ${d}.`]}});
+// ---- Walk along the number line
+const inR=()=>{const a=S.inA,b=S.inB,o=S.inO,r=o==='+'?a+b:o==='−'?a-b:a*b;return{a,b,o,r,R:Math.max(10,Math.abs(r)+1,Math.abs(a)+1),s:o==='×'?0:a,f:o==='×'?(a<0?-1:1):o==='−'?-1:1}};
+tab('in',{steps(){const {a,b,o,r}=inR(),st=Math.abs(b),w=b<0?'backwards':'forwards';if(o==='×')return[['Multiplying means equal walks',`${nf(a)} × ${par(b)} means ${Math.abs(a)} walk${Math.abs(a)===1?'':'s'} of ${st} step${st===1?'':'s'}. The student starts at 0.`],['Which way to face?',a<0?'The first number is negative, so face left.':'The first number is positive, so face right.'],['Now walk',`The second number is ${b<0?'negative, so walk backwards':'positive, so walk forwards'}. Make ${Math.abs(a)} walk${Math.abs(a)===1?'':'s'} of ${st}.`,4],['The answer',`${nf(a)} × ${par(b)} = ${nf(r)}. `+(r===0?'Anything times 0 is 0.':(a<0)===(b<0)?'The signs are the same, so the answer is positive.':'The signs are different, so the answer is negative.')]];
+ return[['Start at the first number',`The student stands at ${nf(a)}.`],['Which way to face?',o==='+'?'For adding, face right, towards the larger numbers.':'For subtracting, face left, towards the smaller numbers.'],['Now walk',`The second number is ${nf(b)}, so walk ${st} step${st===1?'':'s'} ${b?w:''}.`,3],['The answer',`${nf(a)} ${o} ${par(b)} = ${nf(r)}. `+(o==='−'&&b<0?'Subtracting a negative number is the same as adding.':o==='+'&&b<0?'Adding a negative number is the same as subtracting.':'')]]},
+draw(z,q,t){sky(250,'#d8c08c');const {a,b,o,r,R,s,f}=inR(),X=v=>200+v*184/R,y=250,k=R>30?10:R>14?5:2;c.fillStyle='#c4a66c';c.fillRect(-ox/sc,y,W/sc,34);L(8,y+17,392,y+17,INK,2.4);for(let v=-Math.floor(R);v<=R;v++){const m=v%k===0;L(X(v),y+(m?9:12),X(v),y+(m?25:22),INK,m?2:1);if(m)T(nf(v),X(v),y+46,14,0,v<0?RE:v?BL:INK,1)}
+ const w=z.i>2?1:z.i===2?z.p:0,p=mix(s,r,w),turn=q(1),h=74,face=turn>.5?f:(o==='×'?1:1);if(w>0){const n=o==='×'?Math.abs(a):1,d=o==='×'?b*Math.sign(a||1):r-s;for(let i=0;i<n;i++){const v=cl(w*n-i);if(v>0&&d)arrow(X(s+d*i),y-108-i%2*6,X(s+d*(i+v)),y-108-i%2*6,5,d>0?BL:RE)}}
+ person(X(p),y+14,h,'#1d6fb8',face,w>0&&w<1?t*14:0);V(nf(Math.round(p)),X(p),y-80,16,0,INK,1);if(turn>0)arrow(X(p)+face*14,y-34,X(p)+face*44,y-34,6,'#f0a01c');T(o==='×'?`${nf(a)} × ${par(b)}`:`${nf(a)} ${o} ${par(b)}`,200,60,26,0,INK,1);fade(q(3),()=>T('= '+nf(r),200,94,26,0,GN,1));T('smaller',30,340,13,-1,GY);arrow(90,340,26+60,340,.1,GY);T('larger',370,340,13,1,GY)},
+grabs(z){const {o,s,R}=inR();return o==='×'||z.i?[]:[{x:200+s*184/R,y:267,tip:'Drag the student to the first number',st:20,mv(x){S.inA=cl(Math.round((x-200)*10/184),-8,8);reset('in')}}]},
+quiz(){const a=ri(-12,12),b=ri(-12,-2),o=any(['+','−','×']);const r=o==='+'?a+b:o==='−'?a-b:a*b;return[`${nf(a)} ${o} (${nf(b)}) = ?`,r,o==='×'?'Multiply the sizes, then decide the sign. Same signs give positive.':o==='−'?'Subtracting a negative number is the same as adding.':'Adding a negative number is the same as subtracting.',`${nf(a)} ${o} (${nf(b)}) = ${nf(r)}.`]}});
+// ---- Fractions
+const faR=()=>{const a=S.faA,b=S.faB,d=S.faC,e=S.faD,m=lcm(b,e),p=a*m/b,q=d*m/e,o=S.faO,n=o==='+'?p+q:o==='−'?p-q:o==='×'?a*d:p,D=o==='×'?b*e:o==='÷'?q:m;return{a,b,d,e,m,p,q,o,n,D}};
+const bar=(x,y,u,n,d,f,all1)=>{const w=u*n/d,C=Math.ceil(n/d-1e-9)||1;c.fillStyle='#f4ead2';c.fillRect(x,y,u*C,34);c.fillStyle=f;c.fillRect(x,y,w,34);c.strokeStyle='rgba(40,20,5,.7)';if(u/d>2.4){c.lineWidth=.8;for(let i=1;i<C*d;i++){c.beginPath();c.moveTo(x+u*i/d,y);c.lineTo(x+u*i/d,y+34);c.stroke()}}c.lineWidth=2.2;for(let i=0;i<C;i++)c.strokeRect(x+i*u,y,u,34)};
+const stack=(n,d,x,y,z=20,f=INK)=>{T(nf(n),x,y-z*.62,z,0,f,1);L(x-z*.7,y,x+z*.7,y,f,2);T(nf(d),x,y+z*.68,z,0,f,1)};
+tab('fa',{steps(){const {a,b,d,e,m,p,q,o,n,D}=faR(),F=(x,y)=>x+'/'+y,k=gcd(n,D),end=`The answer is ${F(nf(n),D)}`+(k>1||D===1?` = ${fr(n,D)}`:', which is already in its lowest terms')+(Math.abs(n)>D&&n%D?`. As a mixed number it is ${n<0?'−':''}${Math.floor(Math.abs(n)/D)} ${fr(Math.abs(n)%D,D)}`:'')+'.';
+ if(o==='×')return[['Part of a part',`We want ${F(a,b)} of ${F(d,e)}. The thick square is one whole.`],[`Take ${F(d,e)} across`,`Cut the whole into ${e} columns and colour ${d}.`],[`Take ${F(a,b)} of that`,`Cut it into ${b} rows and take ${a}. The dark part has both colours.`],['Count the small pieces',`The dark part has ${a} × ${d} = ${a*d} pieces. One whole has ${b} × ${e} = ${b*e} pieces. ${end}`]];
+ const A=[['Two fractions',`The pieces have different sizes: ${b===e?'here they are the same already':`one is cut into ${b}, the other into ${e}`}.`],['Cut both into equal pieces',`The LCM of ${b} and ${e} is ${m}, so cut each whole into ${m}. ${F(a,b)} = ${F(p,m)} and ${F(d,e)} = ${F(q,m)}.`]];
+ return A.concat(o==='÷'?[['How many times does the second fit?',`Lay ${F(d,e)} along ${F(a,b)}. ${q} piece${q===1?'':'s'} go${q===1?'es':''} into ${p} piece${p===1?'':'s'} ${fr(p,q)} time${p===q?'':'s'}.`,2.5],['The short way',`Turn the second fraction upside down and multiply: ${F(a,b)} × ${F(e,d)} = ${F(a*e,b*d)}. ${end}`]]:[[o==='+'?'Put the pieces together':'Take the second away',o==='+'?`${p} + ${q} = ${n} pieces.`:n<0?`The second fraction is larger, so the answer is negative: ${p} − ${q} = ${nf(n)}.`:`${p} − ${q} = ${n} piece${n===1?'':'s'}.`,2],['Write the answer',end+' The denominators are never added.']])},
+draw(z,q){paper();const {a,b,d,e,m,p,q:Q,o,n,D}=faR();stack(a,b,140,70);T(o,170,70,24,0,INK,1);stack(d,e,200,70);fade(q(3),()=>{T('=',230,70,24,0,INK,1);stack(n,D,264,70,20,GN);if(gcd(n,D)>1||D===1){T('=',294,70,24,0,GN,1);const s=fr(n,D);s.includes('/')?stack(+s.split('/')[0].replace('−','-'),s.split('/')[1],326,70,20,GN):T(s,322,70,24,0,GN,1)}});
+ if(o==='×'){const N=Math.max(Math.ceil(a/b),Math.ceil(d/e)),u=250/N,x=75,y=124;c.fillStyle='#f4ead2';c.fillRect(x,y,u*Math.ceil(d/e),u*Math.ceil(a/b));fade(q(1),()=>{c.fillStyle='rgba(91,141,239,.55)';c.fillRect(x,y,u*d/e*q(1),u*Math.ceil(a/b))});fade(q(2),()=>{c.fillStyle='rgba(20,60,160,.55)';c.fillRect(x,y,u*d/e,u*a/b*q(2))});c.strokeStyle='rgba(40,20,5,.7)';c.lineWidth=.9;const cx=Math.ceil(d/e),cy=Math.ceil(a/b);if(q(1)>0)for(let i=0;i<=cx*e;i++)L(x+u*i/e,y,x+u*i/e,y+u*cy,'rgba(40,20,5,.7)',1);if(q(2)>0)for(let i=0;i<=cy*b;i++)L(x,y+u*i/b,x+u*cx,y+u*i/b,'rgba(40,20,5,.7)',1);c.lineWidth=2.6;c.strokeStyle='#3b1d05';for(let i=0;i<cx;i++)for(let j=0;j<cy;j++)c.strokeRect(x+i*u,y+j*u,u,u);return}
+ const top=Math.max(a/b,d/e,o==='+'?n/m:0),u=300/Math.ceil(top),x=50,s=q(1)>.5;bar(x,124,u,s?p:a,s?m:b,CA);bar(x,196,u,s?Q:d,s?m:e,CB);V(s?`${p} pieces out of ${m} make ${fr(a,b)}`:`${a}/${b}`,x,112,13,-1);V(s?`${Q} pieces out of ${m} make ${fr(d,e)}`:`${d}/${e}`,x,184,13,-1);const v=q(2);if(v<=0)return;
+ if(o==='+'){bar(x,300,u,n,m,'#f4ead2');c.fillStyle=CA;c.fillRect(x,mix(124,300,v),u*p/m,34);c.fillStyle=CB;c.fillRect(mix(x,x+u*p/m,v),mix(196,300,v),u*Q/m,34);if(u/m>2.4)for(let i=0;i<=n;i++)L(x+u*i/m,300,x+u*i/m,334,'rgba(40,20,5,.7)',.8);for(let i=0;i<Math.ceil(n/m);i++){c.strokeStyle='#3b1d05';c.lineWidth=2.2;c.strokeRect(x+i*u,300,u,34)}if(v===1)V(`${n} pieces of 1/${m}`,x,352,14,-1)}
+ else if(o==='−'){bar(x,300,u,p,m,CA);c.fillStyle='rgba(194,38,26,.75)';const w=u*Q/m;c.fillRect(mix(x,x+u*p/m-w,v),mix(196,300,v),w,34);if(v===1)V(n<0?`${-n} piece${n===-1?'':'s'} short`:`${n} piece${n===1?'':'s'} left`,x,352,14,-1)}
+ else{bar(x,300,u,p,m,CA);const w=u*Q/m,N=p/Q;for(let i=0;i<Math.ceil(N-1e-9);i++){const k=cl(v*Math.ceil(N)-i);if(k>0){const W2=Math.min(w,u*p/m-i*w);c.fillStyle=i%2?'rgba(242,161,59,.85)':'rgba(242,120,30,.85)';c.fillRect(x+i*w,mix(196,300,k),W2,34);c.strokeStyle=INK;c.lineWidth=2;c.strokeRect(x+i*w,mix(196,300,k),W2,34)}}if(v===1)V(`It fits ${fr(p,Q)} time${p===Q?'':'s'}`,x,352,14,-1)}},
+quiz(){const o=any(['+','−','×','÷']);let b=ri(2,9),e=ri(2,9),a=ri(1,b-1),d=ri(1,e-1);if(o==='−'&&a/b<d/e)[a,b,d,e]=[d,e,a,b];const n=o==='+'?a*e+d*b:o==='−'?a*e-d*b:o==='×'?a*d:a*e,D=o==='÷'?b*d:b*e;return[`${a}/${b} ${o} ${d}/${e} = ? Type it like 3/4.`,n/D,o==='×'?'Multiply the numerators, then multiply the denominators.':o==='÷'?'Turn the second fraction upside down, then multiply.':`Use the denominator ${lcm(b,e)} for both.`,`${a}/${b} ${o} ${d}/${e} = ${fr(n,D)}.`]}});
+// ---- Percentage, profit and loss
+const shirt=(x,y,s,f)=>{c.save();c.translate(x,y);c.scale(s,s);G([[-12,-24],[-34,-14],[-28,4],[-19,0],[-19,34],[19,34],[19,0],[28,4],[34,-14],[12,-24]],f,'rgba(0,0,0,.45)',1.4);c.beginPath();c.arc(0,-25,11,.1,3.04);c.fillStyle='#fff';c.fill();c.stroke();c.restore()};
+tab('mo',{steps(){const b=S.moB,s=S.moP,d=s-b,w=d<0?'loss':'profit',p=d/b*100;return[['Two prices for one shirt',`The trader buys it for ${tsh(b)} shillings and sells it for ${tsh(s)} shillings. Drag the top of the selling price.`],['Find the difference',d?`${tsh(Math.max(b,s))} − ${tsh(Math.min(b,s))} = ${tsh(Math.abs(d))} shillings ${w}.`:'The prices are equal, so there is no profit and no loss.'],['Compare it with the buying price',`The buying price is always 100%. ${tsh(Math.abs(d))} ÷ ${tsh(b)} = ${nf(Math.abs(d)/b,4)}.`],['Change it to a percentage',`${nf(Math.abs(d)/b,4)} × 100 = ${nf(Math.abs(p),1)}% ${d?w:''}. The selling price is ${nf(s/b*100,1)}% of the buying price.`]]},
+draw(z,q){bg('#fdf3e3');c.fillStyle='#e7c48f';c.fillRect(-ox/sc,356,W/sc,H/sc);const b=S.moB,s=S.moP,m=30000,Y=v=>350-v/m*270,top=Math.max(b,s);const col=(x,v,f)=>{c.fillStyle=f;c.fillRect(x,Y(v),70,350-Y(v));c.strokeStyle='rgba(0,0,0,.35)';c.lineWidth=1.4;c.strokeRect(x,Y(v),70,350-Y(v))};col(90,b,'#5b8def');col(220,s,s<b?'#e4a39b':'#8fd19e');shirt(125,Y(b)+Math.min(28,(350-Y(b))/2+3),Math.min(.7,(350-Y(b))/75),'#fff');shirt(255,Y(s)+Math.min(28,(350-Y(s))/2+3),Math.min(.7,(350-Y(s))/75),'#fff');
+ T('Buying price',125,368,13,0,INK,1);T('Selling price',255,368,13,0,INK,1);T(tsh(b),125,385,14);T(tsh(s),255,385,14);const u=q(1);if(u>0&&b!==s){L(90,Y(b),340,Y(b),INK,1.4,1);const a=Y(b),e=mix(a,Y(s),u);c.fillStyle=s<b?'rgba(194,38,26,.35)':'rgba(21,128,61,.45)';c.fillRect(220,Math.min(a,e),70,Math.abs(a-e));if(Math.abs(a-e)>10)arrow(306,a,306,e,5,s<b?RE:GN);txt(`${s<b?'Loss':'Profit'} ${tsh(Math.abs(s-b))}`,392,(a+e)/2,1,{s:13,b:1})}
+ fade(q(2),()=>{for(let i=0;i<=Math.floor(top/b*4+1e-9);i++){const y=Y(b*i/4);if(y<40)break;L(76,y,88,y,INK,1.4);if(b>6000||i%2===0)T(i*25+'%',72,y,13,1)}L(82,350,82,Math.max(40,Y(top)),INK,1.4)});fade(q(3),()=>txt(`${nf(Math.abs(s-b)/b*100,1)}% ${s<b?'loss':'profit'}`,200,44,0,{bg:s<b?RE:GN,c:'#fff',s:19,b:1}))},
+grabs(z){return z.i?[]:[{x:255,y:350-S.moP/30000*270,tip:'Drag the selling price up or down',st:4.5,mv(x,y){S.moP=cl(Math.round((350-y)/270*60)*500,1000,30000);reset('mo')}}]},
+quiz(){const b=ri(4,40)*1000,p=any([5,10,15,20,25,30,40]),up=rnd()<.5,k=ri(0,2),s=b*(1+(up?p:-p)/100);return k===0?[`Bought for ${tsh(b)} and sold for ${tsh(s)} shillings. What is the percentage ${up?'profit':'loss'}?`,p,'Find the difference, divide by the buying price, then multiply by 100.',`${tsh(Math.abs(s-b))} ÷ ${tsh(b)} × 100 = ${p}%.`]:k===1?[`A bag costs ${tsh(b)} shillings. It is sold at a ${up?'profit':'loss'} of ${p}%. What is the selling price?`,s,`The selling price is ${up?100+p:100-p}% of the buying price.`,`${tsh(b)} × ${up?100+p:100-p} ÷ 100 = ${tsh(s)} shillings.`]:[`What is ${p}% of ${tsh(b)}?`,b*p/100,'Divide by 100, then multiply by the percentage.',`${tsh(b)} ÷ 100 × ${p} = ${tsh(b*p/100)}.`]}});
+// ---- Rounding on a hill
+const roR=()=>{const t=S.roT,dp=t[0]==='d',v=dp?S.roN/1000:S.roN,U=dp?10**-t[1]:t[0]==='s'?10**Math.max(0,String(S.roN).length-t[1]):+t,k=Math.floor(S.roN/(dp?U*1000:U)+1e-9),f=x=>nf(x,dp?3:0),lo=k*U,p=(v-lo)/U,w={1:'whole number',10:'ten',100:'hundred',1000:'thousand',.1:'tenth',.01:'hundredth'}[+U.toFixed(2)];return{v,U,lo,hi:lo+U,p,f,w,up:p>=.5-1e-9,D:dp?+t[1]:0}};
+tab('ro',{steps(){const R=roR(),g=x=>R.D?x.toFixed(R.D):R.f(x);return[['Find the two neighbours',`${R.f(R.v)} is between ${g(R.lo)} and ${g(R.hi)}. We round to the nearest ${R.w}.`],['Find the middle',`Halfway is ${nf(R.lo+R.U/2,4)}. The top of the hill stands there.`],['Which side of the hill?',R.p===.5?'The number is exactly in the middle. The rule sends it up.':`${R.f(R.v)} is ${R.up?'past':'before'} the middle.`],['Let it roll to the nearer one',`${R.f(R.v)} rounds to ${g(R.up?R.hi:R.lo)}. `+(S.roT[0]==='s'?`That is ${S.roT[1]} significant figure${S.roT[1]==='1'?'':'s'}. The zeros only hold the places.`:R.D?`Keep ${R.D} figure${R.D>1?'s':''} after the point.`:''),2.5]]},
+draw(z,q){sky(330);const R=roR(),g=x=>R.D?x.toFixed(R.D):R.f(x),X=p=>50+p*300,Y=p=>310-130*Math.sin(cl(p)*Math.PI)**2;c.beginPath();c.moveTo(-ox/sc,400);c.lineTo(-ox/sc,310);for(let i=0;i<=60;i++)c.lineTo(X(i/60),Y(i/60));c.lineTo(400+ox/sc,310);c.strokeStyle='#4d7a2d';c.lineWidth=3;c.stroke();c.lineTo(400+ox/sc,H/sc);c.lineTo(-ox/sc,H/sc);c.fillStyle='#7cab53';c.fill();
+ for(let i=0;i<=10;i++){L(X(i/10),340,X(i/10),i%5?348:354,'#fff',i%5?1.2:2.4)}L(X(0),340,X(1),340,'#fff',2);T(g(R.lo),X(0),372,18,0,'#fff',1);T(g(R.hi),X(1),372,18,0,'#fff',1);fade(q(1),()=>{L(200,Y(.5)-34,200,340,'#fff',1.6,1);txt(nf(R.lo+R.U/2,4),200,372,0,{s:15,b:1})});const u=q(3),p=mix(R.p,R.up?1:0,u),r=15,y=Y(p)-r;L(X(p),y,X(p),340,'rgba(20,30,60,.5)',1.2,1);c.save();c.translate(X(p),y);c.rotate((p-R.p)*18);dot(0,0,r,'#e4572e');c.strokeStyle='#fff';c.lineWidth=2;c.beginPath();c.moveTo(-r,0);c.quadraticCurveTo(0,6,r,0);c.moveTo(0,-r);c.quadraticCurveTo(6,0,0,r);c.stroke();c.restore();
+ u<1?txt(R.f(R.v),X(p),y-32,0,{s:18,b:1}):txt(`${R.f(R.v)} ≈ ${g(R.up?R.hi:R.lo)}`,200,60,0,{bg:'#24418f',c:'#fff',s:20,b:1})},
+grabs(z){const R=roR();return z.i?[]:[{x:50+R.p*300,y:295-130*Math.sin(R.p*Math.PI)**2,own:1,r:16,tip:'Drag the ball along the hill',st:300/(R.D?R.U*1000:R.U),mv(x){const k=R.D?1000:1;S.roN=cl(Math.round((R.lo+cl((x-50)/300,0,.9999)*R.U)*k),1,9999);if(roR().lo!==R.lo)S.roN=Math.round(R.hi*k)-1;reset('ro')}}]},
+quiz(){const n=ri(1100,98000),t=ri(0,3);if(t===0)return[`Round ${n} to the nearest hundred.`,Math.round(n/100)*100,'Look at the tens digit. 5 or more goes up.',`${n} is nearest to ${Math.round(n/100)*100}.`,.1];if(t===1){const s=ri(1,3),U=10**(String(n).length-s),r=Math.round(n/U)*U;return[`Write ${n} correct to ${s} significant figure${s>1?'s':''}.`,r,`Keep the first ${s} figure${s>1?'s':''}, look at the next one, and fill the other places with zeros.`,`The answer is ${r}.`,.1]}const v=n/1000,d=ri(1,2),r=Math.round(+(v*10**d).toFixed(4))/10**d;return[`Write ${v} correct to ${d} decimal place${d>1?'s':''}.`,r,`Look at figure number ${d+1} after the point.`,`The answer is ${r.toFixed(d)}.`,.0005]}});
+// ---- LCM and GCF
+tab('lc',{steps(){const a=S.lcA,b=S.lcB,m=lcm(a,b),g=gcd(a,b),M=(x)=>{const o=[];for(let i=1;i*x<=m&&o.length<9;i++)o.push(i*x);return o.join(', ')+(m/x>9?' …':'')};return[['Two buses leave together',`At 0 minutes both buses leave the stand. Bus A then leaves every ${a} minutes and bus B every ${b} minutes.`],['The multiples of '+a,M(a),2.5],['The multiples of '+b,M(b),2.5],['When do they leave together again?',`At ${m} minutes. ${m} is the first number in both lists, so the LCM of ${a} and ${b} is ${m}.`],['The GCF uses the same two numbers',`A floor is ${a} by ${b} metres. The largest square tile that fits exactly has sides of ${g} m, so the GCF is ${g}. Check: ${g} × ${m} = ${a} × ${b}.`,2]]},
+draw(z,q,t){sky(170,'#d9d2c3');const a=S.lcA,b=S.lcB,m=lcm(a,b),g=gcd(a,b),X=v=>24+v/(m*1.04)*352;const bus=(x,y,f,s)=>{box(x-22,y-24,44,20,4);c.fillStyle=f;c.fill();c.fillStyle='#dff1fb';for(let i=0;i<4;i++)c.fillRect(x-19+i*9.6,y-21,7.6,7);T(s,x,y-9,11,0,'#fff',1);dot(x-12,y-3,4.4,'#222');dot(x+12,y-3,4.4,'#222')};
+ [[a,95,'#c2410c','A',1],[b,165,'#1d6fb8','B',2]].forEach(([k,y,f,s,n])=>{L(X(0),y,X(m*1.03),y,'#5b6172',3);const u=(z.i>n?1:z.i===n?z.p:0)*m;for(let v=0;v<=u+1e-6;v+=k){L(X(v),y-5,X(v),y+5,f,2.4);if(X(k)-X(0)>17||v%(k*Math.ceil(17/(X(k)-X(0))))===0||v===m)T(v,X(v),y+14,12,0,f,1);if(v+k<=u+1e-6||v<u){const w=Math.min(k,u-v);c.beginPath();const r=(X(k)-X(0))/2;c.ellipse(X(v)+r,y-4,r,Math.min(26,r),0,Math.PI,Math.PI*(1+w/k));c.strokeStyle=f;c.lineWidth=1.8;c.stroke()}}bus(X(u),y,f,s)});
+ fade(q(3),()=>{L(X(m),60,X(m),190,GN,3,1);txt(`LCM = ${m}`,X(m),46,1,{bg:GN,c:'#fff',s:16,b:1})});const w=q(4);if(w>0){const u=Math.min(170/a,300/b),x=200-b*u/2,y=206;c.fillStyle='#efe4cf';c.fillRect(x,y,b*u,a*u);let i=0,N=a*b/g/g;for(let r=0;r<a/g;r++)for(let k=0;k<b/g;k++,i++)if(i<w*N){c.fillStyle=(r+k)%2?'#7fb7a6':'#c9e2da';c.fillRect(x+k*g*u,y+r*g*u,g*u,g*u);c.strokeStyle='#2c5c4e';c.lineWidth=1.2;c.strokeRect(x+k*g*u,y+r*g*u,g*u,g*u)}c.strokeStyle=INK;c.lineWidth=2.4;c.strokeRect(x,y,b*u,a*u);T(a+' m',x-8,y+a*u/2,14,1,INK,1);T(b+' m',200,y+a*u+12,14,0,INK,1);if(w===1)txt(`GCF = ${g}`,200,y+a*u/2,0,{s:16,b:1})}},
+quiz(){const g=ri(2,8),a=g*any([2,3,5]),b=g*any([4,7,9]),L1=rnd()<.5;return L1?[`Find the LCM of ${a} and ${b}.`,lcm(a,b),`List the multiples of ${b} until one is also a multiple of ${a}.`,`The LCM is ${lcm(a,b)}.`]:[`Find the GCF of ${a} and ${b}.`,gcd(a,b),'Find the largest number that divides both.',`The GCF is ${gcd(a,b)}.`]}});
+Q=[
+BQ('What is 2/3 + 1/4?',['2/3 + 1/4','LCM of 3 and 4 is 12'],['= 8/12 + 3/12','= 11/12'],[['11/12','Both are changed to twelfths first.'],['3/7','You added the denominators. The pieces are not the same size.'],['3/12','You changed the denominator but not the numerators.'],['2/12','You multiplied the fractions.']]),
+BQ('A radio bought for 40,000 shillings is sold for 34,000. What is the percentage loss?',['Buying price 40,000','Selling price 34,000'],['Loss = 6,000','6,000 ÷ 40,000 × 100','= 15%'],[['15%','The loss is compared with the buying price.'],['17.6%','You divided by the selling price.'],['6%','6,000 is the loss in shillings, not a percentage.'],['85%','That is the selling price as a percentage of the buying price.']]),
+BQ('234 − 35.4, to the nearest hundred, is',['234 − 35.4','From FTNA 2025'],['= 198.6','Halfway is 150','198.6 is past 150: 200'],[['200','198.6 is nearer to 200 than to 100.'],['100','You looked only at the first digit.'],['198.6','That is exact. It is not rounded yet.'],['190','That is rounded down to a ten.']]),
+BQ('What is −7 − (−3)?',['−7 − (−3)','Subtracting a negative'],['= −7 + 3','= −4'],[['−4','Subtracting −3 is the same as adding 3.'],['−10','You subtracted 3. The number is negative three.'],['4','The size is right, but the start is far on the left.'],['10','Check the direction of both moves.']]),
+BQ('Put in order, smallest first: 3/4, 2/3, 5/8',['3/4, 2/3, 5/8','LCM of 4, 3, 8 is 24'],['18/24, 16/24, 15/24','5/8, 2/3, 3/4'],[['5/8, 2/3, 3/4','As twenty-fourths they are 15, 16 and 18.'],['2/3, 3/4, 5/8','You ordered by the denominators only.'],['3/4, 2/3, 5/8','This is the order from largest to smallest.'],['2/3, 5/8, 3/4','You ordered by the numerators or guessed. Use the LCM.']]),
+BQ('In a village of 150 people, 80 are women. What is the ratio of men to all the people?',['150 people, 80 women','From FTNA 2025'],['Men = 150 − 80 = 70','70 : 150 = 7 : 15'],[['7 : 15','70 men out of 150 people.'],['7 : 8','That is men to women.'],['8 : 15','That is women to all the people.'],['15 : 7','The order is reversed.']]),
+BQ('Two bells ring together at 8:00. One rings every 12 minutes, the other every 18. When do they next ring together?',['Every 12 min and 18 min'],['LCM of 12 and 18 = 36','8:00 + 36 min = 8:36'],[['8:36','36 is the smallest common multiple.'],['8:06','6 is the GCF.'],['8:30','You added 12 and 18.'],['11:36','You multiplied. 216 is a common multiple, but not the first.']]),
+BQ('How many significant figures has 0.00450?',['0.00450'],['Zeros in front do not count','4, 5 and the last 0 count'],[['3','The last zero shows accuracy, so it counts.'],['2','The zero at the end counts too.'],['5','That is the number of decimal places.'],['6','Zeros in front only hold the places.']]),
+BQ('A phone costs 200,000 shillings after a 20% discount. What was the price before?',['After discount: 80%','80% is 200,000'],['1% is 2,500','100% is 250,000'],[['250,000','200,000 is 80% of the first price.'],['240,000','You added 20% of the lower price.'],['220,000','You added 20,000. Work from 80%.'],['160,000','You took off 20% again.']])];
+begin('ad');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

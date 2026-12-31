@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Utasoma ukurasa wa saba hadi wa kumi wa Sura ya Pili.",
+   "Kwenye skrini mbili unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -529,6 +530,25 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "historia-jamii-yetu",
+       "tab": "gr",
+       "at": 3,
+       "title": "Peleka kila kabila kwenye kundi lake",
+       "intro": "Jamii za Tanzania zina asili nne. Hapa unapeleka majina ya makabila kwenye makundi yake manne.",
+       "tasks": [
+        "Soma jina la kabila linaloonekana. Wajaluo ni jina jingine la Waluo.",
+        "Lipeleke kwenye kundi lake: buruta jina hadi kwenye kundi, au bonyeza **Wabantu**, **Wakichembe**, **Wakushito** au **Wanilo**.",
+        "Ukikosea, soma kidokezo kinachotokea na ujaribu tena. Ukikwama, bonyeza **Nionyeshe hii**.",
+        "Soma maelezo baada ya kila jibu sahihi, kisha endelea hadi mwisho. Ukitaka kuanza tena, bonyeza **Anza upya**.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Makabila na makundi yao"
@@ -1583,6 +1603,25 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "historia-uhamaji-wa-jamii",
+       "tab": "ra",
+       "at": 6,
+       "title": "Fuata safari za makundi matatu hadi Tanzania",
+       "intro": "Kila kundi liliingia Tanzania kutoka upande wake. Hapa unapeleka kila kundi kwenye makazi yake mapya.",
+       "tasks": [
+        "Soma swali lililo karibu na picha: linataja kundi na safari yake.",
+        "Peleka kundi mahali pake: buruta msafiri hadi mahali hapo, au bonyeza jina la mahali kwenye orodha.",
+        "Ukikosea, soma kidokezo cha upande wa kutafuta. Ukikwama, bonyeza **Nipeleke**.",
+        "Fuata safari zote. Angalia mistari ya nukta kwenye ramani: inaonyesha kila kundi lilikuja kutoka upande gani.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Mishale ya makundi kwenye ramani"
@@ -2154,5 +2193,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "Kwenye skrini mbili unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+ }
 }

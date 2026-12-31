@@ -165,6 +165,24 @@
     if (item.facts && item.facts.length) wrap.append(details(item.factsLabel || 'Page not showing? Use the key facts', item.facts, false));
     return wrap;
   }
+  function simBody(item) {                                      // a simulation of our own: the tasks beside or above it (they can be folded away), the simulation itself in a frame
+    const wrap = el('div', 'r-framed r-sim');
+    if (item.tasks && item.tasks.length) {
+      const d = el('details', 'r-tasks'); d.open = true;
+      d.append(el('summary', '', item.tasksLabel || 'What to do'));
+      const ol = el('ol'); item.tasks.forEach(t => { const li = el('li'); li.append(K.rich ? K.rich(t) : document.createTextNode(t)); ol.append(li); }); d.append(ol);
+      wrap.append(d);
+    }
+    const box = el('div', 'r-frame'); const st = el('p', 'r-state', 'Opening the simulation ...'); st.setAttribute('role', 'status');
+    const f = document.createElement('iframe');
+    f.title = item.title || 'Simulation'; f.src = item.url; f.referrerPolicy = 'no-referrer';
+    f.setAttribute('sandbox', 'allow-scripts allow-popups allow-popups-to-escape-sandbox');   // it runs by itself: no storage, no cookies, no way to reach the lesson; a link inside it opens in a new tab
+    let done = false;
+    f.addEventListener('load', () => { done = true; st.hidden = true; });
+    setTimeout(() => { if (!done && opened && st.isConnected) st.textContent = 'The simulation is slow to open. Wait a little, or press "Back to the lesson" and open it again.'; }, 9000);
+    box.append(f, st); wrap.append(box);
+    return wrap;
+  }
   function pictureBody(item) {
     const fig = el('figure', 'r-pic');
     const img = el('img'); img.src = item.src; img.alt = item.alt || '';
@@ -193,14 +211,15 @@
     await loadHosts();
     if (opened) return;
     trigger = from || document.activeElement;
-    const framed = item.type !== 'picture' && R.canFrame(item.url);
+    const isSim = item.type === 'sim';                          // a simulation of our own (assets/sims/): always framed, with its tasks beside or above it
+    const framed = isSim || (item.type !== 'picture' && R.canFrame(item.url));
     kindEl.textContent = item.kindLabel || (item.type === 'picture' ? 'Picture' : item.type === 'book' ? 'Book' : 'Article');
     const shortCap = c => { const t = String(c || '').replace(/\*\*/g, '').trim(); return t.length > 80 ? t.slice(0, 80).replace(/\s+\S*$/, '') + ' ...' : t; };
     titleEl.textContent = item.type === 'picture' ? (item.title || shortCap(item.caption) || 'Picture') : (item.title || 'Source');
     srcEl.textContent = item.type === 'picture' ? (item.credit || '') : item.type === 'book' ? (item.where || '') : [item.outlet, item.date].filter(Boolean).join(' · ');
-    body.replaceChildren(item.type === 'picture' ? pictureBody(item) : framed ? frameBody(item) : cardBody(item));
+    body.replaceChildren(item.type === 'picture' ? pictureBody(item) : isSim ? simBody(item) : framed ? frameBody(item) : cardBody(item));
     body.classList.toggle('is-frame', framed);
-    newTab.hidden = !(framed && item.url);
+    newTab.hidden = !(framed && item.url) || isSim;
     if (framed) { newTab.href = item.url; newTab.replaceChildren(); newTab.append(el('span', '', 'Open in a new tab')); newTab.insertAdjacentHTML('beforeend', ICON.out); newTab.title = 'Open this page in a new tab'; newTab.setAttribute('aria-label', 'Open in a new tab'); }
     syncVoice();
     root.hidden = false; opened = true; lockPage(true);

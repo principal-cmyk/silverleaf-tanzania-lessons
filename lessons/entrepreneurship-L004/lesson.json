@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book and a pencil. The links under the video (two photo pages and a reading) need the internet.",
+   "On one screen you can also try a simulation: score your own problems and put them in order. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1090,6 +1091,21 @@
         }
        ],
        "of": 20
+      },
+      {
+       "kind": "sim",
+       "sim": "money-idea-scorecard",
+       "tab": "my",
+       "at": 7,
+       "title": "Score your own problems and put them in order",
+       "intro": "Score your own problems on the four questions. The simulation puts them in order, with the best one first.",
+       "tasks": [
+        "Type one problem from your list in the box under **Idea 1**.",
+        "Give each of the four questions a score: press 1, 2 or 3. Use what you counted or heard, not what you hope.",
+        "Do the same for **Idea 2**, **Idea 3** and **Idea 4**. The simulation has room for four problems. Score your fifth one in your exercise book.",
+        "Look at the picture. It shows your problems with the best one first. Read the words about the idea in front.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Your top problem"
@@ -1605,5 +1621,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: score your own problems and put them in order. It is extra practice. It does not replace your exercise book."
+ }
 }

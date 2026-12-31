@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cartesian plane</title>
+<meta name="claude:search" content="Interactive Cartesian plane simulation for secondary school mathematics. Walk a student across a school compound to any coordinates, ride a bicycle along a line to see its gradient, build y = mx + c, find where two roads cross to solve simultaneous equations, and practise with marked questions. Drawn scenes with a grid on top. Also called a coordinate plane, coordinate geometry or graphing simulator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#14261a;--soft:#4a5c50;--line:#c4d2c7;--field:#2f6b35;--deep:#1d4a26;--x:#b04a00;--y:#0a56b8;--tint:#edf4ee}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:900px;min-height:460px;background:var(--field)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none;cursor:crosshair}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,900px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button,select{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+select{padding:8px 6px;font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+button:hover,select:hover{border-color:var(--field)}
+button[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+button.go{background:#ffcf33;border-color:#ffcf33;font-weight:700}
+button.go:hover{background:#ffc208}
+button:disabled{opacity:.45;cursor:default}
+:is(button,select,summary,input,a,canvas):focus-visible{outline:3px solid var(--y);outline-offset:2px}
+#cv:focus-visible{outline-offset:-4px;outline-color:#ffcf33}
+.big{font-size:clamp(30px,3.4vw,42px);font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.x{color:var(--x)}.y{color:var(--y)}
+.say{min-height:3em}
+.pair{font-size:22px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:center}
+.pair button{font-size:16px}
+.work{background:var(--tint);border-radius:10px;padding:14px 16px;font-size:18px;font-variant-numeric:tabular-nums}
+.work p+p{margin-top:6px}
+.fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.25;margin:0 3px}
+.fr>span:first-child{border-bottom:2px solid currentColor;padding:0 4px}
+label b{font-weight:700}.top{display:flex;justify-content:space-between;gap:10px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--field);cursor:pointer;display:block}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;font-size:17px}
+th,td{padding:8px 4px;text-align:center;border-bottom:1px solid var(--line)}th:first-child{text-align:left}
+.note{font-size:14px;color:var(--soft)}
+#fb{font-weight:500;min-height:4.5em}
+#fb.ok{color:#14692a}#fb.no{color:#a32108}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#mis{background:var(--deep);color:#fff}
+#mis .g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,5vw,64px)}
+#mis p{margin-bottom:12px}#mis button{border-color:#fff;background:transparent;color:#fff}#mis button:hover{background:#fff;color:var(--deep)}
+#mis :focus-visible{outline-color:#ffcf33}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}#notes a{color:var(--y)}
+@media(max-width:700px){#lab{grid-template-columns:minmax(0,1fr)}#stage{height:min(100vw,56vh);height:min(100vw,56svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}#mis .g{grid-template-columns:minmax(0,1fr)}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" tabindex="0" role="img" aria-label="Cartesian plane. Tap to place a point, or use the arrow keys."></canvas></div>
+ <div id="side">
+  <h1>Cartesian plane</h1>
+  <div class="row" id="tabs">
+   <button data-m="pt">Points</button><button data-m="gr">Gradient</button><button data-m="ln">Line</button><button data-m="si">Two lines</button><button data-m="pr">Practice</button>
+  </div>
+
+  <section class="m" id="s-pt">
+   <div class="big" id="ptB"></div>
+   <p class="say" id="ptS" aria-live="polite"></p>
+   <div class="pair">( <select id="px" class="x" aria-label="x-coordinate"></select> , <select id="py" class="y" aria-label="y-coordinate"></select> )
+    <button class="go" id="walk">Walk again</button><button id="swap">Swap x and y</button></div>
+   <div><h3>Send the student to</h3><div class="row" id="places"></div></div>
+   <p class="note">The flagpole stands at the origin (0, 0). Tap anywhere on the field to choose a point.</p>
+  </section>
+
+  <section class="m" id="s-gr">
+   <div class="big" id="grB"></div>
+   <p class="say" id="grS" aria-live="polite"></p>
+   <div class="row pair"><span>A (</span><select id="ax" class="x" aria-label="x of A"></select>,<select id="ay" class="y" aria-label="y of A"></select><span>)</span></div>
+   <div class="row pair"><span>B (</span><select id="bx" class="x" aria-label="x of B"></select>,<select id="by" class="y" aria-label="y of B"></select><span>)</span></div>
+   <div class="work" id="grW"></div>
+   <div class="row"><button class="go" id="ride">Ride from A to B</button><button id="flip">Swap A and B</button><button id="dist" aria-pressed="false">Distance and midpoint</button></div>
+   <p class="note">Drag A or B on the hill.</p>
+  </section>
+
+  <section class="m" id="s-ln">
+   <div class="big" id="lnB"></div>
+   <p class="say" id="lnS" aria-live="polite"></p>
+   <div><label class="top" for="m"><b>Gradient, m</b><output id="mv"></output></label><input type="range" id="m" min="-3" max="3" step="0.5"></div>
+   <div><label class="top" for="c"><b>y-intercept, c</b><output id="cv2"></output></label><input type="range" id="c" min="-6" max="6" step="1"></div>
+   <div><label class="top" for="t"><b>Choose x and find y</b><output id="tv"></output></label><input type="range" id="t" min="-8" max="8" step="1"></div>
+   <div class="work" id="lnW"></div>
+   <table id="lnT"></table>
+  </section>
+
+  <section class="m" id="s-si">
+   <p>Each equation is a road. The solution is the junction, the one point that lies on both roads.</p>
+   <div class="pair" id="e1"></div><div class="pair" id="e2"></div>
+   <div class="work" id="siP"></div>
+   <div><h3>Where do the roads meet?</h3><div class="pair">( <select id="gx" class="x" aria-label="Your x"></select> , <select id="gy" class="y" aria-label="Your y"></select> ) <button class="go" id="siC">Check</button><button id="siR" aria-pressed="false">Show answer</button></div></div>
+   <p id="siS" class="say" aria-live="polite"></p>
+   <div><h3>Try these pairs</h3><div class="row" id="pre"></div></div>
+  </section>
+
+  <section class="m" id="s-pr">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <div class="big" style="font-size:26px" id="prQ" aria-live="polite"></div>
+   <div id="prA" class="pair"></div>
+   <div class="row"><button class="go" id="chk">Check</button><button id="nxt">Next question</button></div>
+   <p id="fb" aria-live="polite"></p>
+  </section>
+
+  <div class="row foot"><div class="row" id="sp"><b style="flex-basis:100%">Speed</b><button data-w="0.2">Slow</button><button data-w="0.4">Normal</button><button data-w="0.8">Fast</button></div><button id="bg" aria-pressed="false">Plain graph paper</button><button id="rst">Reset</button></div>
+ </div>
+</div>
+
+<div class="band" id="mis"><div class="in"><h2>Four mistakes to catch in class</h2><div class="g" id="misG"></div></div></div>
+
+<div class="band"><div class="in"><h2>Predict, then test</h2>
+<details><summary>A point has x = 0. Where must it be?</summary><p>On the y-axis. The student takes no steps left or right. The gate at (0, −7) is an example, and it belongs to no quadrant.</p></details>
+<details><summary>In which quadrant are both coordinates negative?</summary><p>The third quadrant: left of the y-axis and below the x-axis. Send the student to the kitchen at (−6, −3) to test it.</p></details>
+<details><summary>If you swap A and B, does the gradient change?</summary><p>No. Both the rise and the run change sign, so their quotient stays the same. Press Swap A and B in Gradient to test it.</p></details>
+<details><summary>What does the hill look like when A and B have the same x-coordinate?</summary><p>It becomes a cliff. The run is 0 and division by 0 is not possible, so the gradient is undefined.</p></details>
+<details><summary>Two lines have the same gradient but different y-intercepts. How many solutions?</summary><p>None. The roads are parallel and never meet. Choose the parallel pair in Two lines to test it.</p></details>
+</div></div>
+
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>Points, Gradient, Line and Two lines follow the order of coordinate geometry in Form One notes found online. Distance and midpoint is usually taught in Form Four, so it stays hidden until you press its button. Please check the order against your own syllabus.</p>
+<p>The school compound, hill and roads are invented for this lesson. Each square is one unit, and no real distance is meant.</p>
+<p>The mistakes above and the 2025 question come from the <a href="https://www.necta.go.tz/publications/Performance%20Analysis%20Books/Students%27%20Item%20Response%20Analysis%20%28SIRA%29%20Reports%20/FTNA/2025/MATHEMATICS.pdf">NECTA report on the 2025 Form Two National Assessment in Mathematics</a>, question 9. The mistake of swapping the two coordinates when plotting is a common one that was added for this page. It is not from the report.</p>
+</div></div>
+</main>
+<script>{
+const $=i=>document.getElementById(i),cv=$('cv'),g=cv.getContext('2d'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const N=8,cl=(v,a,b)=>Math.max(a,Math.min(b,v)),n=v=>String(v).replace('-','−'),br=v=>v<0?`(${n(v)})`:n(v);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a);
+const red=(a,b)=>{const k=gcd(a,b)||1,s=b<0?-1:1;return[s*a/k||0,s*b/k]};
+const fr=(a,b)=>{const[p,q]=red(a,b);return q===1?n(p):`${p<0?'−':''}<span class="fr"><span>${Math.abs(p)}</span><span>${q}</span></span>`};
+const ft=(a,b)=>{const[p,q]=red(a,b);return q===1?n(p):`${n(p)}/${q}`};
+const P=(x,y)=>`(${n(x)}, ${n(y)})`;
+const PL=[['Classroom',5,4],['Library',-5,5],['Mango tree',4,-5],['Kitchen',-6,-3],['Water tap',-3,0],['Gate',0,-7]];
+const PRE=[['2025 exam question',[2,1,-5,-1,1,-2]],['One solution',[1,1,5,1,-1,1]],['Fraction answer',[2,1,4,-2,1,1]],['Parallel roads',[1,-1,2,1,-1,-3]],['Same road twice',[1,1,3,2,2,6]]];
+const fresh=()=>({m:'pt',bg:false,p:[5,4],A:[1,3],B:[4,5],act:'B',dist:false,gm:2,gc:1,t:2,e:[...PRE[0][1]],show:false,g:[0,0],q:null,ask:0,right:0});
+let sp=.4,clock=0,S=fresh(),W=0,R=1,dirty=true,u=30,ox=0,oy=0,w=0,h=0,last=0;
+const quad=([x,y])=>x&&y?(x>0?(y>0?1:4):(y>0?2:3)):0,QN=['','first','second','third','fourth'];
+
+// ---------- Text beside the plane ----------
+const opt=(id,a=N)=>{$(id).innerHTML=Array.from({length:2*a+1},(_,i)=>`<option value="${i-a}">${n(i-a)}</option>`).join('')};
+['px','py','ax','ay','bx','by','gx','gy'].forEach(i=>opt(i));
+const steps=(v,a,b)=>v?`${Math.abs(v)} ${v>0?a:b}`:'';
+function route([x,y]){const a=steps(x,'right','left'),b=steps(y,'up','down');return a&&b?`From the origin, walk ${a}, then ${b}.`:a||b?`From the origin, walk ${a||b}.`:'This is the origin, where the two axes cross.'}
+function where(p){const k=quad(p);if(k)return`The point is in the ${QN[k]} quadrant, where x is ${p[0]>0?'positive':'negative'} and y is ${p[1]>0?'positive':'negative'}.`;return p[0]||p[1]?`It lies on the ${p[0]?'x':'y'}-axis, so it is in no quadrant.`:''}
+const term=(k,v,first)=>!k?'':`${k<0?(first?'−':' − '):(first?'':' + ')}${Math.abs(k)===1?'':Math.abs(k)}${v}`;
+const eq=(a,b,c)=>`${(term(a,'x',true)+term(b,'y',!a))||'0'} = ${n(c)}`;
+const lineEq=(m2,c)=>{const a=term(1,'x',true),mm=m2===0?'':`${m2<0?'−':''}${Math.abs(m2)===2?'':m2%2?fr(Math.abs(m2),2):Math.abs(m2/2)}${a}`;return'y = '+(mm?mm+(c?(c<0?' − ':' + ')+Math.abs(c):''):n(c))};
+const half=v=>ft(Math.round(v*2),2);
+function solve(e){const[a,b,c,d,f,k]=e,D=a*f-b*d;return{D,xn:c*f-b*k,yn:a*k-c*d,bad:(!a&&!b)||(!d&&!f)}}
+function whole(a,b,c){const r=[];if(!a&&!b)return r;for(let x=-N;x<=N;x++)for(let y=-N;y<=N;y++)if(a*x+b*y===c)r.push([x,y]);return r.length>3?[r[0],r[r.length>>1],r[r.length-1]]:r}
+
+function text(){
+  document.querySelectorAll('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);
+  document.querySelectorAll('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));
+  $('bg').setAttribute('aria-pressed',S.bg);
+  if(S.m==='pt'){
+    const[x,y]=S.p,pl=PL.find(q=>q[1]===x&&q[2]===y);
+    $('ptB').innerHTML=`(<span class="x">${n(x)}</span>, <span class="y">${n(y)}</span>)`;
+    $('ptS').textContent=`${pl?pl[0]+'. ':''}${route(S.p)} ${where(S.p)}`;$('px').value=x;$('py').value=y;
+    $('swap').disabled=x===y;
+    document.querySelectorAll('#places button').forEach((b,i)=>b.setAttribute('aria-pressed',PL[i]===pl));
+  }
+  if(S.m==='gr'){
+    const[a,b]=S.A,[c,d]=S.B,dy=d-b,dx=c-a,same=!dx&&!dy;
+    [['ax',a],['ay',b],['bx',c],['by',d]].forEach(([i,v])=>$(i).value=v);
+    $('grB').innerHTML=same?'Move A or B':dx?`Gradient ${fr(dy,dx)}`:'Gradient undefined';
+    $('grS').textContent=same?'A line needs two different points.':!dx?'A cliff. The run is 0, and we cannot divide by 0.':!dy?'Flat road. The line does not rise, so the gradient is 0.':(dy/dx>0?'Uphill from left to right, so the gradient is positive.':'Downhill from left to right, so the gradient is negative.')+(Math.abs(dy/dx)>2?' This is too steep to cycle.':'');
+    const run=`<span class="x">${n(c)} − ${br(a)}</span>`,rise=`<span class="y">${n(d)} − ${br(b)}</span>`;
+    let t=`<p>m = <span class="fr"><span class="y">change in y</span><span class="x">change in x</span></span> = <span class="fr"><span>${rise}</span><span>${run}</span></span> = <span class="fr"><span class="y">${n(dy)}</span><span class="x">${n(dx)}</span></span>${dx&&!same&&(red(dy,dx)[1]!==dx)?' = '+fr(dy,dx):''}</p>`;
+    if(S.dist){const q=dx*dx+dy*dy,s=Math.sqrt(q);t+=`<p>Distance AB = √(${br(dx)}² + ${br(dy)}²) = √${q}${Number.isInteger(s)?' = '+s:' ≈ '+s.toFixed(2)}</p><p>Midpoint = (${half((a+c)/2)}, ${half((b+d)/2)})</p>`}
+    $('grW').innerHTML=t;$('dist').setAttribute('aria-pressed',S.dist);$('ride').disabled=!canRide();
+  }
+  if(S.m==='ln'){
+    const m=S.gm,c=S.gc,x=S.t,y=m*x+c,m2=m*2;$('m').value=m;$('c').value=c;$('t').value=x;
+    $('mv').textContent=half(m);$('cv2').textContent=n(c);$('tv').textContent='x = '+n(x);
+    $('lnB').innerHTML=lineEq(m2,c);
+    const xi=m?`It crosses the x-axis at (${ft(-c*2,m2)}, 0).`:c?'It never meets the x-axis.':'It lies along the x-axis.';
+    $('lnS').textContent=`The line crosses the y-axis at (0, ${n(c)}). ${xi}`;
+    $('lnW').innerHTML=`<p>y = ${m<0||m2%2?'(':''}${half(m)}${m<0||m2%2?')':''} × <span class="x">${br(x)}</span> ${c<0?'−':'+'} ${Math.abs(c)} = <span class="y">${half(y)}</span></p><p>Point <b>(${n(x)}, ${half(y)})</b>${Math.abs(y)>N?', beyond this plane':''}</p>`;
+    const X=[-2,-1,0,1,2];$('lnT').innerHTML=`<tr><th class="x">x</th>${X.map(v=>`<td>${n(v)}</td>`).join('')}</tr><tr><th class="y">y</th>${X.map(v=>`<td>${half(m*v+c)}</td>`).join('')}</tr>`;
+  }
+  if(S.m==='si'){
+    S.e.forEach((v,i)=>$('k'+i).value=v);$('gx').value=S.g[0];$('gy').value=S.g[1];
+    const L=[S.e.slice(0,3),S.e.slice(3)];
+    $('siP').innerHTML=L.map((l,i)=>{const q=whole(...l);return`<p><b style="color:${i?'#7a1fa2':'#a32108'}">${eq(...l)}</b><br>${!l[0]&&!l[1]?'This is not a line.':q.length>1?'passes through '+q.map(z=>P(...z)).join(', '):q.length?`passes through ${P(...q[0])}. Find a second point to draw it.`:'has no whole-number points on this plane.'}</p>`}).join('');
+    $('siR').setAttribute('aria-pressed',S.show);$('siR').textContent=S.show?'Hide answer':'Show answer';
+    document.querySelectorAll('#pre button').forEach((b,i)=>b.setAttribute('aria-pressed',PRE[i][1].join()===S.e.join()));
+  }
+  if(S.m==='pr'){$('prK').textContent=`${S.right} right out of ${S.ask}`;drawQ()}
+  dirty=true;
+}
+function answer(){
+  const r=solve(S.e);if(r.bad)return'Give each equation an x or a y.';
+  if(!r.D)return r.xn||r.yn?'These roads are parallel. They never meet, so there is no solution.':'Both equations give the same road, so every point on it is a solution.';
+  const xs=ft(r.xn,r.D),ys=ft(r.yn,r.D),far=Math.max(Math.abs(r.xn/r.D),Math.abs(r.yn/r.D))>N;
+  return`x = ${xs} and y = ${ys}. The roads meet at (${xs}, ${ys})${far?', beyond this plane':''}.`;
+}
+function checkMeet(){
+  const r=solve(S.e),[x,y]=S.g,[a,b,c,d,f,k]=S.e,s=$('siS');
+  if(r.bad||!r.D){s.textContent=answer();return}
+  const o1=a*x+b*y===c,o2=d*x+f*y===k,X=r.xn/r.D,Y=r.yn/r.D;
+  s.textContent=o1&&o2?`Correct. ${P(x,y)} makes both equations true.`:X===y&&Y===x?'You have the right numbers in the wrong order. Write x first, then y.':o1||o2?`${P(x,y)} is on the ${o1?'first':'second'} road only. Find the point on both.`:x===X||y===Y?`Your ${x===X?'x':'y'} is right. Read the other coordinate again.`:`${P(x,y)} is on neither road. Look for the junction.`;
+}
+
+// ---------- Practice ----------
+const ri=(a,b)=>a+Math.floor(Math.random()*(b-a+1)),nz=k=>ri(1,k)*(Math.random()<.5?-1:1);
+function newQ(){
+  const k=['plot','read','grad','quad'][S.ask%4];let q={k,done:false,pick:null,a:[0,0]};
+  if(k==='grad'){q.A=[nz(6),nz(6)];do q.B=[nz(6),nz(6)];while(q.B[0]===q.A[0]||q.B[1]===q.A[1]||Math.abs(q.B[1]-q.A[1])===Math.abs(q.B[0]-q.A[0]));q.a=[0,1]}
+  else{do q.p=[nz(7),nz(7)];while(Math.abs(q.p[0])===Math.abs(q.p[1]));if(k==='quad'&&Math.random()<.3)q.p[ri(0,1)]=0;if(k==='quad')q.a=null}
+  S.q=q;$('fb').textContent='';$('fb').className='';$('prA').dataset.k='';W=1e9;
+}
+function drawQ(){
+  const q=S.q;$('prN').textContent=`Question ${S.ask+(q.done?0:1)}`;$('chk').disabled=q.done;$('nxt').disabled=!q.done;
+  $('prQ').textContent={plot:q.p&&`Tap the point ${P(...q.p)}`,read:'What are the coordinates of the point?',grad:q.A&&`Find the gradient of the line through ${P(...q.A)} and ${P(...q.B)}`,quad:q.p&&`Where is the point ${P(...q.p)}?`}[q.k];
+  const id=q.k+(q.p||q.A).join();
+  if($('prA').dataset.k!==id){$('prA').dataset.k=id;
+    if(q.k==='read')$('prA').innerHTML='( <select id="qa" class="x" aria-label="x"></select> , <select id="qb" class="y" aria-label="y"></select> )';
+    if(q.k==='grad')$('prA').innerHTML='m = <span class="fr"><span style="padding-bottom:6px"><select id="qa" aria-label="Top of the fraction"></select></span><span style="padding-top:6px"><select id="qb" aria-label="Bottom of the fraction"></select></span></span>';
+    if(q.k==='quad')$('prA').innerHTML=['First','Second','Third','Fourth','On an axis'].map((t,i)=>`<button data-q="${(i+1)%5}" style="font-size:16px">${t}${i<4?' quadrant':''}</button>`).join('');
+    if(q.k==='plot')$('prA').innerHTML='<span id="qp" style="font-size:17px;font-weight:500"></span>';
+    if($('qa')){opt('qa',12);opt('qb',12)}
+  }
+  if($('qa')){$('qa').value=q.a[0];$('qb').value=q.a[1];$('qa').disabled=$('qb').disabled=q.done}
+  if($('qp'))$('qp').textContent=q.pick?'Point placed. Tap again to move it, or press Check.':'Tap the plane on the left or above.';
+  document.querySelectorAll('#prA [data-q]').forEach(b=>{b.setAttribute('aria-pressed',+b.dataset.q===q.a);b.disabled=q.done});
+}
+function mark(){
+  const q=S.q;let ok,msg;
+  const comp=(a,p)=>a[0]===p[0]&&a[1]===p[1]?'':a[0]===p[1]&&a[1]===p[0]?'You swapped the coordinates. The first number is x, which goes across.':Math.abs(a[0])===Math.abs(p[0])&&Math.abs(a[1])===Math.abs(p[1])?'The size is right but a sign is wrong. Left and down are negative.':a[0]===p[0]?'The x-coordinate is right. Count up or down again.':a[1]===p[1]?'The y-coordinate is right. Count left or right again.':'Start at the origin and count again.';
+  if(q.k==='plot'){if(!q.pick){$('fb').textContent='Tap the plane to place your point first.';return}msg=comp(q.pick,q.p);ok=!msg;msg=ok?`Correct. ${route(q.p)}`:`${msg} ${route(q.p)}`}
+  if(q.k==='read'){msg=comp(q.a,q.p);ok=!msg;msg=ok?`Correct. ${route(q.p)}`:`${msg} The point is ${P(...q.p)}.`}
+  if(q.k==='quad'){if(q.a===null){$('fb').textContent='Choose one answer first.';return}ok=q.a===quad(q.p);msg=(ok?'Correct. ':'Not quite. ')+where(q.p)}
+  if(q.k==='grad'){const dy=q.B[1]-q.A[1],dx=q.B[0]-q.A[0],[t,b]=q.a;
+    if(!b){$('fb').textContent='The bottom of a fraction cannot be 0.';return}
+    ok=t*dx===b*dy;const f=ft(dy,dx),w=`Change in y is ${n(dy)}, change in x is ${n(dx)}, so m = ${f}.`;
+    msg=ok?`Correct. ${w}`:t*dy===b*dx?`Your fraction is upside down. Change in y goes on top. ${w}`:t*dx===-b*dy?`The sign is wrong. Subtract in the same order, top and bottom. ${w}`:`Not quite. ${w}`}
+  q.done=true;S.ask++;if(ok)S.right++;$('fb').textContent=msg;$('fb').className=ok?'ok':'no';if(q.p)W=calm?1e9:0;text();
+}
+
+// ---------- Drawing ----------
+const X=x=>ox+x*u,Y=y=>oy-y*u;
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);w=r.width;h=r.height;cv.width=w*d;cv.height=h*d;g.setTransform(d,0,0,d,0,0);u=Math.min(w,h)/(2*N+1.3);ox=w/2;oy=h/2;dirty=true}
+const scene=()=>S.bg?'paper':S.m==='gr'||S.m==='ln'?'hill':S.m==='pr'&&S.q.k==='grad'?'paper':'map';
+const rect=(x,y,a,b,c)=>{g.fillStyle=c;g.fillRect(x,y,a,b)};
+const disc=(x,y,r,c)=>{g.fillStyle=c;g.beginPath();g.arc(x,y,r,0,7);g.fill()};
+const seg=(x1,y1,x2,y2,c,k,dash=[])=>{g.strokeStyle=c;g.lineWidth=k;g.setLineDash(dash);g.beginPath();g.moveTo(x1,y1);g.lineTo(x2,y2);g.stroke();g.setLineDash([])};
+let C;
+function label(t,x,y,c=C.ink,s=14,b=700,al='center'){g.font=`${b} ${s}px Figtree,"Segoe UI",system-ui,sans-serif`;g.textAlign=al;g.textBaseline='middle';g.lineJoin='round';g.lineWidth=4;g.strokeStyle=C.halo;const m=g.measureText(t).width/2;if(al==='center')x=cl(x,m+4,w-m-4);y=cl(y,s*.7,h-s*.7);g.strokeText(t,x,y);g.fillStyle=c;g.fillText(t,x,y)}
+const noise=i=>{const v=Math.sin(i*127.1)*43758.5;return v-Math.floor(v)};
+function hut(x,y,a,b,c1,c2){const L=X(x)-a*u/2,T=Y(y)-b*u/2;rect(L+u*.14,T+u*.16,a*u,b*u,'#0f2e1666');rect(L,T,a*u,b*u/2,c1);rect(L,T+b*u/2,a*u,b*u/2,c2);for(let i=1;i<a*6;i++)seg(L+i*u/6,T,L+i*u/6,T+b*u,'#00000018',1);seg(L,T+b*u/2,L+a*u,T+b*u/2,'#ffffff99',1.5)}
+function map(){
+  rect(0,0,w,h,'#3f8041');
+  for(let i=Math.floor(-ox/u/2)-1;X(i*2)<w;i++)if(i%2)rect(X(i*2),0,2*u,h,'#397838');
+  for(let i=0;i<170;i++){const x=noise(i)*w,y=noise(i+500)*h;seg(x,y,x+2,y-5,'#6aa85a88',1.5)}
+  if(S.m==='pt'){
+    g.lineCap='round';seg(X(0),h+20,X(0),Y(0),'#c07a4c',u*.7);seg(X(0),Y(0),X(5),Y(4),'#c07a4c',u*.55);seg(X(0),Y(0),X(-5),Y(5),'#c07a4c',u*.55);seg(X(0),Y(0),X(-6),Y(-3),'#c07a4c',u*.45);g.lineCap='butt';disc(X(0),Y(0),u*.95,'#c98658');
+  }
+}
+function places(){
+  hut(5,4,2.6,1.3,'#c65a3a','#a4452a');hut(-5,5,1.9,1.4,'#5b8fc0','#44739f');hut(-6,-3,1.5,1.2,'#b9bfc2','#969ea2');
+  const tx=X(4),ty=Y(-5);disc(tx+u*.16,ty+u*.2,u*.95,'#0f2e1666');[[0,0,.8],[-.4,-.3,.5],[.45,-.2,.5],[.2,.45,.5],[-.35,.35,.48]].forEach(([a,b,r],i)=>disc(tx+a*u,ty+b*u,r*u,['#1f5a2a','#2a6d33','#2f7a39','#24632d','#2a6d33'][i]));for(let i=0;i<9;i++)disc(tx+(noise(i+9)-.5)*u*1.3,ty+(noise(i+40)-.5)*u*1.3,u*.08,'#ffb52e');
+  disc(X(-3),Y(0),u*.42,'#d6d9d6');disc(X(-3),Y(0),u*.32,'#59b3dd');
+  rect(X(0)-u*.85,Y(-7)-u*.16,u*.32,u*.32,'#f3efe6');rect(X(0)+u*.53,Y(-7)-u*.16,u*.32,u*.32,'#f3efe6');
+}
+function flag(t){const x=X(0),y=Y(0);seg(x+2,y+2,x+u*.5,y+u*.5,'#0f2e1666',3);disc(x,y,u*.17,'#fff');
+  const F=u*.62,wv=calm?0:Math.sin(t*3)*u*.03;seg(x,y,x-u*.05,y-u*1.05,'#fff',Math.max(2,u*.07));
+  const L=x-u*.03,T=y-u*1.05,H=u*.42;g.save();g.beginPath();g.moveTo(L,T);g.quadraticCurveTo(L+F/2,T+wv*2,L+F,T-wv);g.lineTo(L+F,T+H-wv);g.quadraticCurveTo(L+F/2,T+H+wv*2,L,T+H);g.closePath();g.clip();rect(L-2,T-5,F+5,H+10,'#1eb53a');g.fillStyle='#00a3dd';g.beginPath();g.moveTo(L+F,T-5);g.lineTo(L+F,T+H+5);g.lineTo(L,T+H+5);g.lineTo(L,T+H);g.fill();seg(L-3,T+H+2,L+F+3,T-2,'#fcd116',H*.44);seg(L-3,T+H+2,L+F+3,T-2,'#111',H*.27);g.restore()}
+function hill(f,vert){
+  const s=g.createLinearGradient(0,0,0,h);s.addColorStop(0,'#8ecbea');s.addColorStop(1,'#e8f5f6');rect(0,0,w,h,s);disc(w*.13,h*.13,u*.8,'#fff3b8');
+  const b=h*.62,pk=w*.68;g.fillStyle='#a9c6d6';g.beginPath();g.moveTo(pk-w*.62,b);g.quadraticCurveTo(pk-w*.2,b-h*.1,pk-w*.09,b-h*.33);g.quadraticCurveTo(pk,b-h*.37,pk+w*.09,b-h*.33);g.quadraticCurveTo(pk+w*.2,b-h*.1,pk+w*.62,b);g.fill();
+  g.fillStyle='#fff';g.beginPath();g.moveTo(pk-w*.09,b-h*.33);g.quadraticCurveTo(pk,b-h*.37,pk+w*.09,b-h*.33);[[.115,.27],[.07,.29],[.035,.255],[0,.29],[-.04,.25],[-.075,.285],[-.115,.27]].forEach(([a,c])=>g.lineTo(pk+a*w,b-c*h));g.fill();
+  rect(0,b,w,h-b,'#bcd9b4');
+  if(!f&&vert===undefined)return;
+  const e=g.createLinearGradient(0,h*.2,0,h);e.addColorStop(0,'#c98350');e.addColorStop(1,'#a65f36');g.fillStyle=e;g.beginPath();
+  if(f){const l=-ox/u,r=(w-ox)/u;g.moveTo(0,Y(f(l)));g.lineTo(w,Y(f(r)));g.lineTo(w,h+9e3);g.lineTo(0,h+9e3)}else g.rect(X(vert),0,w,h);
+  g.fill();g.save();g.clip();for(let i=0;i<90;i++)disc(noise(i+3)*w,noise(i+77)*h,1.5+noise(i)*2.5,'#8d4d2a55');g.restore();
+}
+function grid(){
+  const a=Math.ceil(-ox/u),b=Math.floor((w-ox)/u),c=Math.ceil((oy-h)/u),d=Math.floor(oy/u);
+  for(let i=a;i<=b;i++)seg(X(i),0,X(i),h,C.grid,1);for(let i=c;i<=d;i++)seg(0,Y(i),w,Y(i),C.grid,1);
+  seg(0,oy,w,oy,C.xa,3);seg(ox,0,ox,h,C.ya,3);
+  g.fillStyle=C.xa;g.beginPath();g.moveTo(w,oy);g.lineTo(w-12,oy-7);g.lineTo(w-12,oy+7);g.fill();g.fillStyle=C.ya;g.beginPath();g.moveTo(ox,0);g.lineTo(ox-7,12);g.lineTo(ox+7,12);g.fill();
+}
+function numbers(){
+  const st=u<25?2:1,fs=u<25?12:13;
+  for(let i=-N;i<=N;i+=st)if(i){label(n(i),X(i),oy+fs,C.xt,fs);label(n(i),ox-fs-1,Y(i),C.yt,fs)}
+  label('0',ox-fs+1,oy+fs,C.ink,fs);label('x',w-12,oy-18,C.xt,18,800);label('y',ox+18,14,C.yt,18,800);
+}
+function student(x,y,dx,dy,ph){
+  g.save();g.translate(x,y);g.rotate(Math.atan2(dy,dx));const s=u*.42;disc(2,3,s*.8,'#0f2e1655');const f=Math.sin(ph)*s*.5;
+  g.fillStyle='#20242c';g.beginPath();g.ellipse(f,-s*.35,s*.35,s*.18,0,0,7);g.ellipse(-f,s*.35,s*.35,s*.18,0,0,7);g.fill();
+  g.fillStyle='#fff';g.beginPath();g.ellipse(0,0,s*.45,s*.85,0,0,7);g.fill();g.strokeStyle='#1b2b55';g.lineWidth=1.5;g.stroke();
+  g.fillStyle='#d42f2f';g.fillRect(-s*.75,-s*.4,s*.45,s*.8);disc(s*.08,0,s*.42,'#2a1a12');g.restore();
+}
+function dot(x,y,c,r=7){disc(X(x),Y(y),r+2.5,'#fff');disc(X(x),Y(y),r,c)}
+function journey(p,t){ // x first, then y
+  const[x,y]=p,ax=Math.abs(x),d=Math.min(W,ax+Math.abs(y)),a=Math.min(d,ax)*Math.sign(x),b=Math.max(0,d-ax)*Math.sign(y);
+  if(a){seg(X(0),Y(0),X(a),Y(0),'#fff',8);seg(X(0),Y(0),X(a),Y(0),C.xa,5)}
+  if(b){seg(X(x),Y(0),X(x),Y(b),'#fff',8);seg(X(x),Y(0),X(x),Y(b),C.ya,5)}
+  if(d>=ax&&x)label(steps(x,'right','left'),X(x/2),oy+(y>0?1:-1)*(y>0?32:18),C.xt,15,800);
+  const end=d>=ax+Math.abs(y);
+  if(end&&y)label(steps(y,'up','down'),X(x)+(x>0?1:-1)*u*(x?1.4:1.5),Y(y/2),C.yt,15,800);
+  if(end)dot(x,y,'#d42f2f',5);
+  if(scene()==='map'){const yy=d>ax||(!x&&y);student(X(a),Y(b),yy?0:Math.sign(x)||1,yy?-Math.sign(y):0,end?0:t*14)}else if(!end)dot(a,b,'#d42f2f',5);
+  if(end)label(P(x,y),X(x),Y(y)+(y>=0?-1:1)*Math.max(26,u*.95),C.ink,19,800);
+  return end;
+}
+const canRide=()=>S.B[0]!==S.A[0]&&Math.abs((S.B[1]-S.A[1])/(S.B[0]-S.A[0]))<=2;
+function bike(x,y,ang,face,ph){
+  g.save();g.translate(X(x),Y(y));g.rotate(-ang);g.scale(face*u*.95,u*.95);const st=(k,c,...p)=>{g.strokeStyle=c;g.lineWidth=k;g.lineCap=g.lineJoin='round';g.beginPath();p.forEach(([a,b],i)=>i?g.lineTo(a,b):g.moveTo(a,b));g.stroke()};
+  const r=.33;for(const q of[-.52,.52]){g.strokeStyle='#1d1d1d';g.lineWidth=.07;g.beginPath();g.arc(q,-r,r,0,7);g.stroke();for(let i=0;i<4;i++){const a=ph+i*Math.PI/4;st(.02,'#666',[q-Math.cos(a)*r,-r-Math.sin(a)*r],[q+Math.cos(a)*r,-r+Math.sin(a)*r])}}
+  const k=[-.02+Math.cos(ph)*.14,-.3+Math.sin(ph)*.14],k2=[-.02-Math.cos(ph)*.14,-.3-Math.sin(ph)*.14];
+  const leg=(f,c)=>st(.13,c,[-.2,-1],[(f[0]-.2)/2+.22,(f[1]-1)/2-.06],f);
+  leg(k2,'#141f40');st(.07,'#c22727',[-.52,-r],[-.02,-.3],[.4,-.85],[-.2,-.85],[-.52,-r]);st(.07,'#c22727',[-.02,-.3],[-.22,-.95]);st(.07,'#c22727',[.52,-r],[.38,-1.02],[.5,-1.05]);
+  leg(k,'#1e2d5a');st(.26,'#fff',[-.2,-1.1],[.06,-1.55]);st(.09,'#5a3420',[.06,-1.5],[.3,-1.25],[.46,-1.06]);g.fillStyle='#5a3420';g.beginPath();g.arc(.18,-1.86,.19,0,7);g.fill();g.fillStyle='#1c110b';g.beginPath();g.arc(.16,-1.9,.2,Math.PI*.95,Math.PI*1.95);g.fill();g.restore();
+}
+function through(A,B,c,k){const dx=B[0]-A[0],dy=B[1]-A[1],L=Math.hypot(dx,dy);if(!L)return;const t=60/L;seg(X(A[0]-dx*t),Y(A[1]-dy*t),X(B[0]+dx*t),Y(B[1]+dy*t),c,k)}
+function tri(A,B){const[a,b]=A,[c,d]=B,dx=c-a,dy=d-b;if(dx){seg(X(a),Y(b),X(c),Y(b),'#fff',7);seg(X(a),Y(b),X(c),Y(b),C.xl,4)}if(dy){seg(X(c),Y(b),X(c),Y(d),'#fff',7);seg(X(c),Y(b),X(c),Y(d),C.yl,4)}
+  if(dx)label(n(dx),X((a+c)/2),Y(b)+(dy>=0?16:-16),C.xl,18,800);if(dy)label(n(dy),X(c)+(dx>=0?18:-18),Y((b+d)/2),C.yl,18,800)}
+function two(a,b,c,col){if(!a&&!b)return;const q=a*a+b*b,x=a*c/q,y=b*c/q,A=[x-b,y+a],B=[x+b,y-a];if(scene()==='map'){through(A,B,'#7d4526',u*.62);through(A,B,'#c98658',u*.52);through(A,B,'#fff',6)}through(A,B,col,3.5)}
+function tag(A,t,o){const s=17,l=t+' '+P(...A);label(l,X(A[0]),Y(A[1])+o,C.ink,s,800)}
+function draw(t){
+  const s=scene();
+  C=s==='map'?{ink:'#fff',halo:'#173d1ecc',grid:'#ffffff4d',xa:'#ffb84a',ya:'#8fd3ff',xt:'#ffd08a',yt:'#bfe5ff',xl:'#b04a00',yl:'#0a56b8'}
+   :{ink:'#14261a',halo:'#ffffffe0',grid:s==='paper'?'#a9d3e6':'#ffffff80',xa:'#b04a00',ya:'#0a56b8',xt:'#8f3c00',yt:'#0a4690',xl:'#b04a00',yl:'#0a56b8'};
+  let f=null,v;
+  if(S.m==='gr'){const[a,b]=S.A,[c,d]=S.B;if(a!==c)f=x=>b+(d-b)/(c-a)*(x-a);else if(b!==d)v=a}
+  if(S.m==='ln')f=x=>S.gm*x+S.gc;
+  if(s==='map')map();else if(s==='hill')hill(f,v);else{rect(0,0,w,h,'#fff');for(let i=Math.floor(-ox/u*5);X(i/5)<w;i++)seg(X(i/5),0,X(i/5),h,'#e3f1f7',1);for(let i=Math.floor((oy-h)/u*5);Y(i/5)>0;i++)seg(0,Y(i/5),w,Y(i/5),'#e3f1f7',1)}
+  const home=s==='map'&&S.m!=='si';if(home&&S.m==='pt')places();
+  if(S.m==='si'&&s==='map'){two(...S.e.slice(0,3),'#a32108');two(...S.e.slice(3),'#7a1fa2')}
+  grid();if(home)flag(t);numbers();
+  if(S.m==='pt'){const q=(a,i,b)=>label(i,X(a),Y(b),C.ink,u<25?12:14,500);if(s==='map')PL.forEach(([k,x,y])=>{if(S.p[0]!==x||S.p[1]!==y)label(k,X(x)+(k==='Gate'?u*1.9:0),Y(y)+(k==='Gate'?0:k==='Mango tree'?u*1.3:k==='Water tap'?-u*.85:u*1.02),'#fff',u<25?12:14,700)});
+    [[1,1],[-1,1],[-1,-1],[1,-1]].forEach(([a,b],i)=>q(a*(N-1.6),`${['1st','2nd','3rd','4th'][i]} quadrant`,b*(N-.5)));journey(S.p,t)}
+  if(S.m==='gr'){const{A,B}=S;if(f||v!==undefined)through(A,B,'#14261a',4);tri(A,B);
+    if(S.dist){const M=[(A[0]+B[0])/2,(A[1]+B[1])/2];seg(X(A[0]),Y(A[1]),X(B[0]),Y(B[1]),'#d42f2f',6);dot(...M,'#ffcf33',6);label(`M (${half(M[0])}, ${half(M[1])})`,X(M[0])-(A[0]===B[0]?62:0),Y(M[1])-(A[0]===B[0]?0:24),C.ink,15,800)}
+    if(canRide()){const k=R*R*(3-2*R),x=A[0]+(B[0]-A[0])*k,m=(B[1]-A[1])/(B[0]-A[0]);bike(x,f(x),Math.atan(m),Math.sign(B[0]-A[0]),(x-A[0])*3)}
+    dot(...A,'#14261a',8);dot(...B,'#d42f2f',8);const up=B[1]>=A[1];tag(A,'A',up?28:28);tag(B,'B',canRide()&&R>.6?(28):-26)}
+  if(S.m==='ln'){const m=S.gm,c=S.gc;through([0,c],[1,m+c],'#14261a',4);for(let x=-2;x<=2;x++)dot(x,m*x+c,'#14261a',4);
+    const y=m*S.t+c;seg(X(S.t),oy,X(S.t),Y(y),C.yl,3,[7,5]);seg(ox,Y(y),X(S.t),Y(y),C.xl,3,[7,5]);dot(0,c,'#ffcf33',8);dot(S.t,y,'#d42f2f',8);if(Math.abs(y)<=N+.6)label(`(${n(S.t)}, ${half(y)})`,X(S.t)+(m>=0?-1:1)*u*1.3,Y(y)-22,C.ink,18,800);if(S.t)label(`c = ${n(c)}`,ox+(m>0?-1:1)*Math.max(34,u*1.4),Y(c)-20,C.ink,15,800)}
+  if(S.m==='si'){if(s!=='map'){two(...S.e.slice(0,3),'#a32108');two(...S.e.slice(3),'#7a1fa2')}
+    [S.e.slice(0,3),S.e.slice(3)].forEach((l,i)=>whole(...l).forEach(q=>dot(...q,i?'#7a1fa2':'#a32108',5)));
+    const r=solve(S.e);if(S.show&&r.D&&!r.bad){const x=r.xn/r.D,y=r.yn/r.D;g.strokeStyle='#ffcf33';g.lineWidth=5;g.beginPath();g.arc(X(x),Y(y),u*.6,0,7);g.stroke();label(`(${ft(r.xn,r.D)}, ${ft(r.yn,r.D)})`,X(x)+u*1.9,Y(y)+4,C.ink,20,800)}
+    const[a,b]=S.g;seg(X(a)-9,Y(b),X(a)+9,Y(b),C.ink,3);seg(X(a),Y(b)-9,X(a),Y(b)+9,C.ink,3);label('you',X(a)-22,Y(b)-14,C.ink,14,700)}
+  if(S.m==='pr'){const q=S.q;
+    if(q.k==='grad'){through(q.A,q.B,'#14261a',4);if(q.done)tri(q.A,q.B);dot(...q.A,'#14261a',7);dot(...q.B,'#d42f2f',7);tag(q.A,'',26);tag(q.B,'',-24)}
+    else if(q.done){journey(q.p,t);if(q.k==='plot'&&(q.pick[0]!==q.p[0]||q.pick[1]!==q.p[1])){dot(...q.pick,'#777',7);label('your point',X(q.pick[0]),Y(q.pick[1])+22,C.ink,14)}}
+    else if(q.k==='read')dot(...q.p,'#d42f2f',8);else if(q.pick)dot(...q.pick,'#ffcf33',8)}
+}
+function frame(ms){
+  const dt=Math.min(.05,ms/1000-last||0)*sp,t=clock+=dt;last=ms/1000;let mv=false;
+  const p=S.m==='pt'?S.p:S.m==='pr'&&S.q.done&&S.q.p;
+  if(p&&W<Math.abs(p[0])+Math.abs(p[1])){W+=dt*3.2;mv=true}
+  if(S.m==='gr'&&R<1){const sp=canRide()?cl(.42-.13*(S.B[1]-S.A[1])/Math.abs(S.B[0]-S.A[0]),.2,.7):1;R=Math.min(1,R+dt*sp);mv=true}
+  const wave=!calm&&scene()==='map'&&S.m!=='si';
+  if(dirty||mv||wave){dirty=false;if(w)draw(t);if(mv)dirty=true}
+  requestAnimationFrame(frame);
+}
+
+// ---------- Controls ----------
+const go=p=>{S.p=p;W=calm?1e9:0;text()},ride=()=>{R=calm?1:0;text()};
+const mode=m=>{S.m=m;if(m==='pr'&&!S.q)newQ();if(m==='pt')W=calm?1e9:0;if(m==='gr')R=calm?1:0;if(m==='si')$('siS').textContent=S.show?answer():'';text()};
+$('tabs').onclick=e=>e.target.dataset.m&&mode(e.target.dataset.m);
+$('places').innerHTML=PL.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join('');
+$('places').onclick=e=>{const p=PL[e.target.dataset.i];p&&go([p[1],p[2]])};
+$('px').onchange=$('py').onchange=()=>go([+$('px').value,+$('py').value]);
+$('walk').onclick=()=>go(S.p);$('swap').onclick=()=>go([S.p[1],S.p[0]]);
+['ax','ay','bx','by'].forEach(i=>$(i).onchange=()=>{S.A=[+$('ax').value,+$('ay').value];S.B=[+$('bx').value,+$('by').value];ride()});
+$('ride').onclick=ride;$('flip').onclick=()=>{[S.A,S.B]=[S.B,S.A];ride()};$('dist').onclick=()=>{S.dist=!S.dist;text()};
+$('m').oninput=e=>{S.gm=+e.target.value;text()};$('c').oninput=e=>{S.gc=+e.target.value;text()};$('t').oninput=e=>{S.t=+e.target.value;text()};
+const newE=e=>{S.e=e;S.show=false;$('siS').textContent='';text()};
+[0,1].forEach(i=>{const k=i*3;$('e'+(i+1)).innerHTML=`<select id="k${k}" aria-label="Equation ${i+1}, number before x"></select>x + <select id="k${k+1}" aria-label="Equation ${i+1}, number before y"></select>y = <select id="k${k+2}" aria-label="Equation ${i+1}, right side"></select>`;[0,1,2].forEach(j=>{opt('k'+(k+j),j<2?9:12);$('k'+(k+j)).onchange=e=>{const q=[...S.e];q[k+j]=+e.target.value;newE(q)}})});
+$('pre').innerHTML=PRE.map((p,i)=>`<button data-i="${i}">${p[0]}</button>`).join('');$('pre').onclick=e=>{const p=PRE[e.target.dataset.i];p&&newE([...p[1]])};
+$('gx').onchange=$('gy').onchange=()=>{S.g=[+$('gx').value,+$('gy').value];$('siS').textContent='';text()};
+$('siC').onclick=checkMeet;$('siR').onclick=()=>{S.show=!S.show;$('siS').textContent=S.show?answer():'';text()};
+$('prA').onchange=()=>{if($('qa'))S.q.a=[+$('qa').value,+$('qb').value]};$('prA').onclick=e=>{if(e.target.dataset.q){S.q.a=+e.target.dataset.q;text()}};
+$('chk').onclick=mark;$('nxt').onclick=()=>{newQ();text()};
+const pace=()=>$('sp').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===sp));pace();$('sp').onclick=e=>{const w=e.target.dataset.w;if(w){sp=+w;pace()}};$('bg').onclick=()=>{S.bg=!S.bg;text()};
+$('rst').onclick=()=>{const m=S.m,b=S.bg;S=fresh();S.bg=b;mode(m)};
+const MIS=[['Swapping x and y','(5, 4) and (4, 5) are different places. Walk across first, then up or down.','Walk to (4, 5)',()=>{S.p=[4,5];mode('pt')}],
+ ['Turning the gradient upside down','For (1, 3) and (4, 5), some wrote 3/2. Change in y goes on top, so the gradient is 2/3.','Ride this hill',()=>{S.A=[1,3];S.B=[4,5];mode('gr')}],
+ ['Drawing a line from one point','Many lines pass through one point. Find at least two points, and a third to check.','See three points on each road',()=>{S.e=[...PRE[0][1]];S.show=false;mode('si')}],
+ ['Giving only half the answer','The solution is a pair. At the junction, read both x and y, then test them in both equations.','See the junction',()=>{S.e=[...PRE[0][1]];S.show=true;S.g=[-1,-3];mode('si')}]];
+$('misG').innerHTML=MIS.map((m,i)=>`<div><h3>${m[0]}</h3><p>${m[1]}</p><button data-i="${i}">${m[2]}</button></div>`).join('');
+$('misG').onclick=e=>{const m=MIS[e.target.dataset.i];if(m){m[3]();$('lab').scrollIntoView({behavior:calm?'auto':'smooth'})}};
+const at=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/u,(oy-e.clientY+r.top)/u]},snap=p=>p.map(v=>cl(Math.round(v),-N,N)||0);
+let drag=null;
+function put(p,first){
+  const q=snap(p);
+  if(S.m==='pt'){S.p=q;W=1e9;if(!first)text()}
+  if(S.m==='gr'){S[drag]=q;S.act=drag;R=1;text()}
+  if(S.m==='ln'){if(drag==='c')S.gc=cl(q[1],-6,6);else S.t=q[0];text()}
+  if(S.m==='si'){S.g=q;$('siS').textContent='';text()}
+  if(S.m==='pr'&&S.q.k==='plot'&&!S.q.done){S.q.pick=q;text()}
+}
+cv.onpointerdown=e=>{const p=at(e),d=q=>Math.hypot(q[0]-p[0],q[1]-p[1]);drag=S.m==='gr'?(d(S.A)<d(S.B)?'A':'B'):S.m==='ln'&&d([0,S.gc])<.8&&S.t!==0?'c':'p';cv.setPointerCapture(e.pointerId);put(p,true)};
+cv.onpointermove=e=>{if(drag)put(at(e))};
+cv.onpointerup=()=>{if(!drag)return;drag=null;if(S.m==='pt')go(S.p);if(S.m==='gr')ride()};cv.onpointercancel=()=>drag=null;
+cv.onkeydown=e=>{const k={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,1],ArrowDown:[0,-1]}[e.key];if(!k)return;e.preventDefault();const mv=q=>snap([q[0]+k[0],q[1]+k[1]]);
+  if(S.m==='pt')go(mv(S.p));if(S.m==='gr'){S[S.act]=mv(S[S.act]);ride()}if(S.m==='ln'){S.t=mv([S.t,0])[0];if(k[1])S.gc=cl(S.gc+k[1],-6,6);text()}if(S.m==='si'){S.g=mv(S.g);text()}if(S.m==='pr'&&S.q.k==='plot'&&!S.q.done){S.q.pick=mv(S.q.pick||[0,0]);text()}};
+const ro=new ResizeObserver(size);ro.observe(cv);document.fonts?.ready.then(()=>dirty=true);
+const start=d=>{if(d&&d.S)S=Object.assign(fresh(),d.S);size();mode(S.m);requestAnimationFrame(frame)};
+const hot=null;hot?.snapshot?.(()=>({S}));hot?.ready?hot.ready(start):start(hot?.data);
+}</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

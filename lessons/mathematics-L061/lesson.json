@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and a ruler. Graph paper helps.",
+   "On three screens you can also try a simulation: a student walks across a school compound to the point you choose. It is extra practice. It does not replace drawing the grid in your book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -392,6 +393,21 @@
         }
        ],
        "of": 26
+      },
+      {
+       "kind": "sim",
+       "sim": "cartesian-plane",
+       "tab": "pt",
+       "at": 15,
+       "title": "Send a student to a point",
+       "intro": "In class you would stand on the points. Here a student walks across a school compound for you. The flagpole is the origin, (0, 0).",
+       "tasks": [
+        "First make your **prediction**. Which quadrant is (−1, −3) in? Which quadrant is (4, −2) in?",
+        "In the brackets ( , ), choose **x = −1** in the first box and **y = −3** in the second box. The student walks **across first, then down**.",
+        "Read the words by the picture. Which quadrant does it say? Was your prediction right?",
+        "Now choose **x = 4** and **y = −2**. Which quadrant is this point in?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Find each point. Which quadrant is it in?"
@@ -1128,6 +1144,21 @@
         }
        ],
        "of": 26
+      },
+      {
+       "kind": "sim",
+       "sim": "cartesian-plane",
+       "tab": "pt",
+       "at": 8,
+       "title": "Test (2, 0) in the simulation",
+       "intro": "Decide first. Then let a student walk to the point and see which line they stay on.",
+       "tasks": [
+        "Decide first: is (2, 0) on the **x-axis** or the **y-axis**?",
+        "In the brackets ( , ), choose **x = 2** and **y = 0**. Watch the student walk.",
+        "Read the words by the picture. Which axis does it say? Does it name a quadrant?",
+        "Now choose **x = 0** and **y = 2**. Which axis is this point on? What changed?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Is (2, 0) on the x-axis or the y-axis?"
@@ -1695,6 +1726,20 @@
         }
        ],
        "of": 26
+      },
+      {
+       "kind": "sim",
+       "sim": "cartesian-plane",
+       "tab": "pt",
+       "at": 4,
+       "title": "The Switcher: swap the numbers",
+       "intro": "Send a student to (1, 4). Then swap the two numbers and watch where the student goes.",
+       "tasks": [
+        "Choose **x = 1** and **y = 4**. The student walks 1 right, then 4 up. Look where they stop.",
+        "Press **Swap x and y**. The two numbers change places and the student walks to the new point.",
+        "Look at the picture and at the words under it. Are (1, 4) and (4, 1) the same place?",
+        "Press **Back to the lesson**, answer the question and say why."
+       ]
       }
      ],
      "title": "Are (1, 4) and (4, 1) the same place?"
@@ -2364,5 +2409,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 3,
+  "note": "On three screens you can also try a simulation: a student walks across a school compound to the point you choose. It is extra practice. It does not replace drawing the grid in your book."
+ }
 }

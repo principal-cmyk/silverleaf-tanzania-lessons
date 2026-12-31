@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari lako la Kiswahili na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza (ukurasa wa 3). Viungo vilivyo chini ya video vinahitaji intaneti.",
+   "Kwenye skrini tatu unaweza pia kujaribu uigaji wa mawasiliano. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -791,6 +792,25 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "kiswahili-mawasiliano-salamu",
+       "tab": "mny",
+       "at": 10,
+       "title": "Tuma ujumbe na uone mrejesho ukirudi",
+       "intro": "Hapa mtumaji ni Mama, na mpokeaji ni mwanafunzi. Vipengele ni vitano, kama kwenye kisa cha somo.",
+       "tasks": [
+        "Chini ya **Njia**, bonyeza **Simu**. Chini ya **Kikwazo**, acha **Hakuna**.",
+        "Bonyeza **Tuma ujumbe**. Fuata ujumbe unavyosafiri kutoka kwa mtumaji hadi kwa mpokeaji.",
+        "Ujumbe ukifika, subiri kabla ya kubonyeza kitu. Soma maneno karibu na picha, kisha tazama kisanduku cha **Mrejesho**.",
+        "Kisha bonyeza **Ona mrejesho**. Tazama kinachorudi kwa mtumaji, na jinsi kisanduku cha **Mrejesho** kinavyobadilika.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Mama hakujibu ujumbe wa Baraka"
@@ -952,6 +972,25 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "kiswahili-mawasiliano-salamu",
+       "tab": "mny",
+       "at": 10,
+       "title": "Jaribu vikwazo vitatu vya mawasiliano",
+       "intro": "Chagua njia na kikwazo, kisha uone kama ujumbe unafika kamili. Mtumaji ni Mama, na mpokeaji ni mwanafunzi.",
+       "tasks": [
+        "Chagua **Simu** na **Kelele nyingi**. Bonyeza **Tuma ujumbe**, kisha **Ona mrejesho**, na usome sababu ya tatizo.",
+        "Sasa chagua **Mtandao dhaifu**. Tuma ujumbe kwa **Simu**, kisha kwa **Barua**. Ni njia ipi iliathiriwa na kikwazo hiki?",
+        "Chagua **Lugha isiyoeleweka**. Bonyeza **Tuma ujumbe**. Ujumbe ukifika, soma jibu la mwanafunzi, kisha bonyeza **Ona mrejesho** na usome maneno ya Mama.",
+        "Katika kila jaribio lililoshindwa, angalia: Mama alijuaje kwamba kuna tatizo?",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Kwa nini mawasiliano yameshindwa?"
@@ -1391,6 +1430,25 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "kiswahili-mawasiliano-salamu",
+       "tab": "vip",
+       "at": 11,
+       "title": "Taja vipengele vitano kwenye visa vingine",
+       "intro": "Soma kisa kifupi, kisha weka kila kadi kwenye kipengele chake. Ukikosea, utaambiwa kipengele hicho ni nini.",
+       "tasks": [
+        "Soma kisa kilicho juu ya visanduku vitano.",
+        "Buruta kila kadi hadi kwenye kisanduku chake: **Mtumaji**, **Ujumbe**, **Njia**, **Mpokeaji** au **Mrejesho**. Unaweza pia kugusa kadi, kisha kisanduku.",
+        "Ukikosea, soma maneno yanayotokea kuhusu kisanduku ulichochagua, kisha jaribu tena.",
+        "Ukimaliza, bonyeza **Kisa kingine** ili ujaribu kisa cha pili.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Matukio manne mapya"
@@ -2035,5 +2093,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 3,
+  "note": "Kwenye skrini tatu unaweza pia kujaribu uigaji wa mawasiliano. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+ }
 }

@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Computer Science Student’s Book: you read page 2. The links under the video need the internet, but you can finish the lesson without them.",
+   "On three screens you can also try a simulation about algorithms: a machine follows your steps. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -379,6 +380,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "computer-everyday-algorithms",
+       "tab": "or",
+       "at": 4,
+       "title": "Cook ugali: put the cards in order",
+       "intro": "A machine in a kitchen does exactly what the cards say, from the top. Its seven cards are not the same as the six in the lesson, but the idea is the same.",
+       "tasks": [
+        "Under **Task**, press **Cook ugali**. The cards are mixed up.",
+        "Drag the cards into the order you think will work. You can also tap a card, then tap the place where it belongs.",
+        "Press **Run the steps**. The machine does each card from the top to the bottom. If it stops, read why. Move a card and press **Run the steps** again. If you are stuck, press **Show me one move**.",
+        "When the ugali is ready, swap the last two cards. Press **Run the steps**. What does the machine say about the ugali?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Put the six cards in order"
@@ -735,6 +751,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "computer-everyday-algorithms",
+       "tab": "cl",
+       "at": 14,
+       "title": "Clear step or vague step? Sort them",
+       "intro": "Some instructions are exact and some are not. Sort them to see which ones a machine could follow.",
+       "tasks": [
+        "Read the first card. Ask yourself: could a machine do exactly this, or would it have to guess?",
+        "Drag the card into **A machine can do it** or into **Too vague**. You can also tap the card, then tap the group.",
+        "Read what the simulation says. If you chose the wrong group, read the hint and try the other one.",
+        "Sort all the cards. Then look at the vague ones. What does each one not say exactly?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "A clear step"
@@ -1400,6 +1431,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "computer-everyday-algorithms",
+       "tab": "or",
+       "at": 13,
+       "title": "Swap two steps and see what goes wrong",
+       "intro": "First make the seven steps for charging a phone work. Then swap two cards on purpose and let the machine try them.",
+       "tasks": [
+        "Under **Task**, press **Charge a phone**. Drag the cards into an order that works. Press **Run the steps**. If you are stuck, press **Show me one move**.",
+        "When the machine says the phone is charged, swap two cards that are next to each other. Drag one of them onto the place of the other.",
+        "Press **Run the steps** again. Read where the machine stops and why. If it still works, swap a different pair.",
+        "Remember which two cards you swapped and what the machine said.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Swap two steps"
@@ -1805,5 +1851,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 3,
+  "note": "On three screens you can also try a simulation about algorithms: a machine follows your steps. It is extra practice. It does not replace your exercise book."
+ }
 }

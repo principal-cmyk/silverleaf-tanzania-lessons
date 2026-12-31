@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Maths book (or its online copy). Keep notes from another subject nearby. You need the internet for a 4-minute video.",
+   "On one screen you can also try a simulation: a trader buys and sells a shirt, and you find the profit and the percentage profit. It is extra practice. It does not replace your working in the exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1576,6 +1577,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-numbers",
+       "tab": "mo",
+       "at": 5,
+       "title": "Find a profit and its percentage",
+       "intro": "Question 4 asks for a profit and for the profit as a percentage of the cost. Try the method first on the trader's example from the lesson.",
+       "tasks": [
+        "Slide **Buying price** to **10000** and **Selling price** to **12000**. The trader buys a shirt for 10,000 shillings and sells it for 12,000.",
+        "Press **Show me, step by step**. Read how the profit in shillings is found.",
+        "Press **Next step** until the end. Read how the simulation changes the profit into a percentage of the buying price.",
+        "Now find the profit and the percentage for question 4 in your book. Use the same steps.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Practice 4 and 5: profit and maize"
@@ -1845,5 +1861,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: a trader buys and sells a shirt, and you find the profit and the percentage profit. It is extra practice. It does not replace your working in the exercise book."
+ }
 }

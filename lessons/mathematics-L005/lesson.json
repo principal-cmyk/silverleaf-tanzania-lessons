@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Maths book (or its online copy). You need the internet for a 5-minute video.",
+   "On two screens you can also try a simulation: you drag number cards into boxes that sit one inside another. It is extra practice. It does not replace drawing the circles in your book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -286,6 +287,21 @@
         }
        ],
        "of": 23
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-number-system",
+       "tab": "nm",
+       "at": 4,
+       "title": "Put numbers into boxes, one inside another",
+       "intro": "In your book you draw circles, one inside another. In the simulation they are boxes, and you drag a number card into the smallest box where it fits.",
+       "tasks": [
+        "Look at the boxes. They sit one inside another, like your circles. Your three circles are **Natural**, **Whole** and **Integers**.",
+        "Drag the card **0** into the smallest box where it fits. If the box is wrong, the simulation tells you why.",
+        "Drag a card with a minus sign but no decimal point into the smallest box where it fits.",
+        "Drag a card with a decimal point. Does it fit in **Natural**, **Whole** or **Integers**? Which box does it need?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Where do 0, −8 and 2.5 go in the circles?"
@@ -764,6 +780,20 @@
         }
        ],
        "of": 23
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-number-system",
+       "tab": "nm",
+       "at": 21,
+       "title": "See every set that a number belongs to",
+       "intro": "When a card is in its box, the simulation shows a table. It says yes or no for each set of numbers.",
+       "tasks": [
+        "Drag the card **0** into its smallest box. Read the table by the picture. Which of **Natural**, **Whole** and **Integers** say yes for 0?",
+        "Now drag a card with a minus sign into **Integers**. If it does not fit, read why and try another card with a minus sign.",
+        "Read the table again. Which of **Natural**, **Whole** and **Integers** say yes for this card?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Which sets does −2 belong to?"
@@ -1968,5 +1998,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation: you drag number cards into boxes that sit one inside another. It is extra practice. It does not replace drawing the circles in your book."
+ }
 }

@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book and a pencil. You need the internet for a 3-minute video.",
+   "On one screen you can also try a simulation: you cut two fractions into equal pieces and add them. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -732,6 +733,21 @@
         }
        ],
        "of": 16
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-numbers",
+       "tab": "fa",
+       "at": 6,
+       "title": "Add one half and one fifth with pieces",
+       "intro": "The simulation cuts both fractions into equal pieces. Then you can count the pieces and add them.",
+       "tasks": [
+        "First make your **prediction**. How many tenths is one half? How many tenths is one fifth?",
+        "Make the picture show 1/2 + 1/5. Press **Add**. Slide **First numerator** to 1, **First denominator** to 2, **Second numerator** to 1 and **Second denominator** to 5.",
+        "Press **Show me, step by step**. The simulation cuts both wholes into equal pieces. How many pieces make 1/2 now? How many make 1/5?",
+        "Press **Next step** until the answer appears. Was your prediction right? What is 1/2 + 1/5?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Add one half and one fifth"
@@ -1524,5 +1540,9 @@
   }
  ],
  "links": [],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: you cut two fractions into equal pieces and add them. It is extra practice. It does not replace your exercise book."
+ }
 }

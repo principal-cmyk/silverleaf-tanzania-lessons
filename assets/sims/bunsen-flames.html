@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bunsen burner flames</title>
+<meta name="claude:search" content="Interactive Bunsen burner simulation for school chemistry. Turn the air hole and gas tap and watch the flame change live between luminous (yellow, sooty) and non-luminous (blue, hot). Hold a temperature probe, a wire or a test tube of water in each zone, and compare boiling times. Dark laboratory scene with a drawn burner. Also called a virtual lab or flame zones simulator.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--bg:#10272b;--deep:#0a1b1e;--panel:#193a3f;--line:#3a6167;--ink:#f1f6f3;--soft:#b9cfcd;--yel:#ffc83d;--blu:#6fc3ff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);color-scheme:dark;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(26px,3.6vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 18px}
+h3{font-size:18px;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(300px,1fr);min-height:min(100vh,820px)}
+#stage{position:sticky;top:0;background:var(--deep);height:min(100vh,820px);min-height:480px}
+#cv{position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block}
+#cv:focus-visible{outline:3px solid var(--blu);outline-offset:-3px}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px}
+#say{min-height:4.5em;color:var(--soft)}
+#type{display:block;color:var(--ink);font-weight:800;font-size:22px;line-height:1.2}
+label b,.row b{font-weight:700}
+.top{display:flex;justify-content:space-between;gap:12px}
+output{font-variant-numeric:tabular-nums;color:var(--soft)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;cursor:pointer;display:block}
+input[type=range]::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:var(--trk)}
+input[type=range]::-moz-range-track{height:8px;border-radius:4px;background:var(--trk)}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-10px;border-radius:50%;background:#fff;border:0}
+input[type=range]::-moz-range-thumb{width:28px;height:28px;border-radius:50%;background:#fff;border:0}
+#air{--trk:linear-gradient(90deg,var(--yel),#c9b98f 28%,var(--blu) 60%)}#gas{--trk:var(--line)}
+.ends{display:flex;justify-content:space-between;font-size:14px;color:var(--soft);margin-top:-6px}
+button{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button:hover{border-color:var(--soft)}
+button[aria-pressed=true]{background:var(--ink);color:var(--deep);border-color:var(--ink)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--blu);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row>b{flex-basis:100%}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:20px;white-space:nowrap;line-height:1.2;font-variant-numeric:tabular-nums}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+#cmp{background:var(--deep)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}
+.two>div>h3{font-size:22px}
+.y h3{color:var(--yel)}.b h3{color:var(--blu)}
+.two ul{padding-left:20px;margin:10px 0}.eq{font-weight:700;font-size:18px;margin:10px 0 4px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--line)}th{color:var(--soft);font-weight:500}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px;color:var(--soft)}
+.note{font-size:14px;color:var(--soft)}a{color:var(--blu)}
+@media(max-width:660px){#lab{grid-template-columns:minmax(0,1fr)}#stage{min-height:0;height:52vh;height:52svh;z-index:2}#side{padding-top:16px}.two{grid-template-columns:minmax(0,1fr)}#say{min-height:7em}}
+</style></head><body>
+<main>
+<section id="lab">
+ <div id="stage"><canvas id="cv" tabindex="0" role="img" aria-label="Bunsen burner with a live flame. Drag the object in the flame, or move it with the arrow keys."></canvas></div>
+ <div id="side">
+  <h1>Bunsen burner flames</h1>
+  <p id="say" aria-live="polite"><span id="type"></span><span id="why"></span></p>
+  <div><label class="top" for="air"><b>Air hole</b><output id="airv"></output></label><input id="air" type="range" min="0" max="100" value="0"><div class="ends"><span>Closed</span><span>Fully open</span></div></div>
+  <div><label class="top" for="gas"><b>Gas tap</b><output id="gasv"></output></label><input id="gas" type="range" min="15" max="100" value="85"><div class="ends"><span>Low</span><span>High</span></div></div>
+  <div class="row"><button id="light">Turn gas off</button></div>
+  <div class="row" id="tools"><b>Hold in the flame</b><button data-t="probe">Temperature probe</button><button data-t="wire">Platinum wire</button><button data-t="tube">Test tube of water</button><button data-t="none">Nothing</button></div>
+  <div class="row" id="sp"><b>Speed</b><button data-w="0.2">Slow</button><button data-w="0.4">Normal</button><button data-w="0.8">Fast</button></div>
+  <div class="row" id="views"><b>View</b><button data-v="zones">Name the zones</button><button data-v="mol">Gas and air particles</button><button data-v="lamp">Lab lights</button><button data-v="snd">Sound</button></div>
+  <div class="nums"><div><strong id="n1"></strong><span>about, in the hottest part</span></div><div><strong id="n2"></strong><span>of the air needed is mixed in first</span></div><div><strong id="n3"></strong><span>soot</span></div></div>
+ </div>
+</section>
+<section class="band"><div class="in">
+ <h2>Which flame boils water faster?</h2>
+ <p>Choose the test tube, and heat it once with the air hole closed. Press Fresh test tube, open the air hole and heat again. Each boiling time is written here. The heating clock runs <span id="fastN">3</span> times faster than real life.</p>
+ <div class="row" style="margin:16px 0"><button id="fresh">Fresh test tube</button><button id="clear">Clear results</button></div>
+ <table><thead><tr><th>Flame used</th><th>Time to boil</th><th>Outside of tube</th></tr></thead><tbody id="log"></tbody></table>
+</div></section>
+<section class="band" id="cmp"><div class="in">
+ <h2>One air hole makes two flames</h2>
+ <div class="two">
+  <div class="y"><h3>Luminous flame</h3><p>With the air hole closed, the gas meets air only at the edge of the flame. There is too little oxygen inside, so burning is incomplete.</p><p class="eq">CH₄ + O₂ → C + 2H₂O</p><p class="note">Some gas also burns to carbon monoxide, CO.</p><ul><li>Tiny pieces of hot carbon glow yellow.</li><li>It is tall, wavering and quiet.</li><li>It is cooler and leaves soot on glass.</li><li>It is easy to see, so it is the safety flame.</li></ul></div>
+  <div class="b"><h3>Non-luminous flame</h3><p>With the air hole open, air is drawn into the barrel and mixes with the gas before it burns. Burning is nearly complete.</p><p class="eq">CH₄ + 2O₂ → CO₂ + 2H₂O</p><p class="note">Methane is shown. Cooking gas (propane and butane) behaves the same way.</p><ul><li>Almost no carbon is left to glow, so it is blue.</li><li>It is shorter, steady and can roar.</li><li>It is hotter and leaves glass clean.</li><li>It is hard to see in a bright room.</li></ul></div>
+ </div></div></section>
+<section class="band"><div class="in">
+ <h2>Predict, then test it above</h2>
+ <details><summary>Where is the hottest part of the non-luminous flame?</summary><p>Just above the tip of the inner blue cone. Move the probe up the middle of the flame to find it. The space inside the cone is much cooler, because the gas there has not burned yet.</p></details>
+ <details><summary>Why does a wire held low across the blue flame glow at two points but not in the middle?</summary><p>The two glowing points are in the burning zone. The middle of the wire is in unburnt gas, which is only about 300 °C. Raise the wire above the cone and the middle glows too.</p></details>
+ <details><summary>What happens if the air hole is fully open and you turn the gas very low?</summary><p>The gas moves up the barrel more slowly than the flame burns down through the mixture, so the flame strikes back and burns at the jet inside the barrel. The barrel gets very hot. Turn off the gas, let the burner cool, close the air hole, then light it again.</p></details>
+ <details><summary>Why do we close the air hole when we are not heating anything?</summary><p>The yellow flame is easy to see and is less hot, so people are less likely to burn themselves. Turn on the lab lights and compare how well you can see each flame.</p></details>
+ <p class="note" style="margin-top:28px">About the numbers: a real flame changes with the gas, the burner and draughts. The unburnt zone (about 300 °C) and the tip of the blue cone (about 1500 °C) follow <a href="https://www.flinnsci.com/api/library/Download/8da5921ef5fd46c890be345ff2c06292">Flinn Scientific</a> and <a href="https://xaktly.com/LabBurner.html">xaktly</a>. The luminous flame's 1000 °C, the temperatures between zones, the air percentage and the boiling times are estimates from this simulation, not measurements. The particles show the idea, not the true numbers: burning methane completely takes about ten times its volume of air.</p>
+</div></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d');
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+// World units: x from the barrel's axis, y upward from the barrel's mouth.
+const R=17,JET=-138,HOLE=-108,FAST=7.5;
+const S={air:0,gas:85,lit:true,back:false,tool:'probe',zones:true,mol:false,lamp:false,snd:false,sp:.4,px:0,py:90,log:[]};
+let tube,F={},heat=0,parts=[],wire=new Float32Array(81).fill(20),reading=20;
+const fresh=()=>{tube={T:25,t:0,soot:0,sumL:0,min:1,max:0,done:false}};fresh();
+
+// The flame's state from the two controls.
+function model(a,g){
+  const P=.72*Math.pow(a,.8)*Math.pow(g,-.3);            // share of needed air mixed in the barrel
+  const L=1-ss(.12,.45,P);                               // how luminous (sooty)
+  const Ho=mix(150,238,L)*(.3+.7*g), hi=Ho*mix(.62,.38,cl(P));
+  const flow=g*(1+9.5*P)/7.8, burn=.42*Math.exp(-(((P-1.05)/.35)**2));
+  return{P,L,Ho,hi,g,strike:burn>flow,Tp:1000+500*ss(.1,.65,P)};
+}
+const radius=u=>u>=1?0:R*1.06*(1+mix(.9,1.6,F.L)*u)*Math.pow(1-u,.6);
+// Yellow starts at the flame's top and fills it as the air is cut.
+const coneR=y=>y<F.hi?R*(1-Math.pow(y/F.hi,1.4)):0; // blue cone's radius
+const yellow=u=>F.L*ss(1-F.L*1.3-.05,1.3-F.L*1.3,u);
+// Average temperature (deg C) at a point.
+function temp(x,y){
+  if(!S.lit||S.back||y<0)return 20;
+  const u=y/F.Ho,ax=Math.abs(x);
+  const inside=(xx,yy)=>{
+    const uu=yy/F.Ho,q=yy<F.hi?1-Math.abs(xx)/coneR(yy):-1;
+    const far=Math.hypot(xx/R*.5,(yy-F.hi*1.1)/F.Ho*1.5);
+    const b=mix(F.Tp*(1-.17*Math.min(1,far)),300,ss(-.08,.16,q));
+    const d=Math.abs(xx)/Math.max(4,radius(uu)),yl=mix(320,F.Tp*(1-.12*ss(.6,1,uu)),ss(.12,.5,uu+.35*d));
+    return mix(b,yl,F.L);
+  };
+  if(u<1){const r=Math.max(5,radius(u));return ax<=r?mix(inside(x,y),inside(x,y)*.8,ss(.8,1,ax/r)):20+(inside(r,y)*.8-20)*Math.exp(-(((ax-r)/7)**2))}
+  return 20+(inside(0,F.Ho*.99)*.8-20)*Math.exp(-(y-F.Ho)/75)*Math.exp(-((x/(R*1.3))**2));
+}
+function zone(x,y){
+  if(!S.lit)return'Room air';if(S.back)return'Flame is in the barrel';if(y<0)return'Beside the barrel';
+  const u=y/F.Ho,r=radius(u),ax=Math.abs(x);
+  if(u>=1)return ax<R*2?'Hot gases above':'Room air';if(ax>r+4)return'Beside the flame';
+  if(F.L>.5){if(u<.3&&ax<r*.55)return'Dark zone, unburnt gas';if(ax>r*.88)return'Thin outer zone';if(u<.14)return'Blue zone';return'Yellow zone, glowing soot'}
+  if(y<F.hi&&ax<coneR(y)*.9)return'Inner zone, unburnt gas';
+  if(ax<9&&y<F.hi*1.45)return'Hottest part';return'Outer zone';
+}
+// Flame picture: small pixel buffer scaled up.
+const BW=136,BH=224,ST=1.25,buf=document.createElement('canvas');buf.width=BW;buf.height=BH;
+const bc=buf.getContext('2d'),im=bc.createImageData(BW,BH);
+const wob=(y,t)=>calm?0:Math.sin(y*.035-t*9)*.6+Math.sin(y*.061-t*14.3+1)*.3+Math.sin(y*.017-t*4.1+2)*.5;
+function flame(t){
+  const D=im.data,{L,hi}=F,puff=calm?1:1+L*(.045*Math.sin(t*11)+.03*Math.sin(t*17.3)),Ho=F.Ho*puff,lampB=S.lamp?.42:1;
+  for(let j=0;j<BH;j++){
+    const y=(BH-j)*ST,u=y/Ho,r=radius(u),yy=yellow(u),off=wob(y,t)*(L*13+.7)*u*u+wob(y*2.3,t*1.3)*L*2*u;
+    const cr=coneR(y),dark=1-ss(.16,.36,u),cone=1-ss(.55,.95,L);
+    for(let i=0;i<BW;i++){
+      const k=(j*BW+i)*4,x=(i-BW/2+.5)*ST-off,ax=Math.abs(x);
+      if(r<=0||ax>r+3){D[k+3]=0;continue}
+      const d=ax/r,e=1-ss(.72,1.02,d),top=1-ss(.8,1,u);
+      // blue parts
+      const mant=(.3+.34*d*d*d)*(1-ss(.9,1.08,d))*(1-ss(.55,1,u));
+      let sh=0,ins=0;if(cr>0){const q=(cr-ax)*(hi/Math.hypot(hi,R));sh=Math.exp(-((q/1.7)**2));ins=q>0?.16+.25*Math.exp(-q/5):0}
+      const bl=1-yy*e;
+      let rr=(70*mant+110*sh*cone+25*ins*cone)*bl,gg=(88*mant+225*sh*cone+95*ins*cone)*bl,bb=(255*mant+255*sh*cone+190*ins*cone)*bl;
+      if(L>.5){const base=(1-ss(.02,.2,u))*ss(.45,.95,d)*(1-ss(.95,1.08,d))*(L-.5)*2;rr+=40*base;gg+=95*base;bb+=250*base}
+      rr*=lampB;gg*=lampB;bb*=lampB;
+      // glowing soot
+      const hole=dark*(1-ss(.35,.8,d)),Y=yy*e*(1-hole*.86)*ss(.03,.16,u)*(.35+.65*top),h=cl(1.25*(1-d*d)*(1-u*.55));
+      rr+=255*Y;gg+=mix(120,226,h)*Y;bb+=mix(14,128,h*h)*Y;
+      const m=Math.max(rr,gg,bb,1),A=Math.min(1,m/255);
+      D[k]=rr*255/m;D[k+1]=gg*255/m;D[k+2]=bb*255/m;D[k+3]=A*255;
+    }
+  }
+  bc.putImageData(im,0,0);
+}
+let W=0,H=0,sc=1,ox=0,oy=0;
+function size(){const r=cv.getBoundingClientRect(),dp=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*dp;cv.height=H*dp;c.setTransform(dp,0,0,dp,0,0);sc=Math.min(H/500,W/330);ox=W/2;oy=H/2+75*sc}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const rr=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)};
+const metal=(x,w,a,b,d)=>{const g=c.createLinearGradient(x,0,x+w,0);g.addColorStop(0,a);g.addColorStop(.3,b);g.addColorStop(.5,d);g.addColorStop(1,a);return g};
+function glowCol(T){ // colour of a hot wire
+  if(T<480)return null;const k=(T-480)/900;return[mix(110,255,cl(k*2.2)),mix(10,235,cl(k*1.15-.12)),mix(5,190,cl(k*1.5-.75)),cl((T-480)/250)];
+}
+function room(t){
+  const lit=S.lamp,bench=oy+186*sc;
+  const g=c.createLinearGradient(0,0,0,bench);g.addColorStop(0,lit?'#a9bfba':'#0b1c20');g.addColorStop(1,lit?'#8fa9a4':'#12292d');c.fillStyle=g;c.fillRect(0,0,W,bench);
+  // tiled wall
+  c.strokeStyle=lit?'rgba(255,255,255,.28)':'rgba(255,255,255,.035)';c.lineWidth=1;c.beginPath();
+  const q=62*sc;for(let y=bench-q,n=0;y>-q;y-=q,n++){c.moveTo(0,y);c.lineTo(W,y);for(let x=ox%(q*2)-(n%2?q:0)-q*2;x<W+q;x+=q*2){c.moveTo(x,y);c.lineTo(x,y+q)}}c.stroke();
+  c.fillStyle=lit?'#80593c':'#2b1e18';c.fillRect(0,bench,W,H-bench);c.fillStyle=lit?'#9a6e4c':'#3a2920';c.fillRect(0,bench,W,Math.max(3,7*sc));
+  if(S.lit&&!S.back){const s=(F.L*.5+.1)*(lit?.25:1)*(calm?1:1+F.L*.06*Math.sin(t*11)),cy=oy-F.Ho*.5*sc,rad=(200+130*F.L)*sc,w=cl(F.L*1.6),col=[mix(70,255,w),mix(130,170,w),mix(255,60,w)].map(Math.round).join();
+    const a=c.createRadialGradient(ox,cy,0,ox,cy,rad);a.addColorStop(0,`rgba(${col},${s})`);a.addColorStop(1,`rgba(${col},0)`);c.globalCompositeOperation='lighter';c.fillStyle=a;c.fillRect(0,0,W,H);c.globalCompositeOperation='source-over'}
+}
+function burner(t){
+  const a=S.air/100;
+  c.fillStyle='rgba(0,0,0,.35)';c.beginPath();c.ellipse(6,190,88,9,0,0,7);c.fill();
+  // hose
+  c.lineCap='round';c.strokeStyle='#8c3b2e';c.lineWidth=13;c.beginPath();c.moveTo(44,160);c.bezierCurveTo(120,156,130,188,420,184);c.stroke();c.strokeStyle='#b3574a';c.lineWidth=3;c.beginPath();c.moveTo(50,156);c.bezierCurveTo(120,152,130,184,420,180);c.stroke();
+  c.fillStyle=metal(26,26,'#6b5526','#d9b765','#b18d3f');rr(16,153,32,13,3);c.fill();
+  // base
+  c.fillStyle=metal(-78,156,'#23292c','#667276','#414b4f');c.beginPath();c.moveTo(-24,150);c.lineTo(24,150);c.quadraticCurveTo(34,174,78,180);c.lineTo(78,190);c.lineTo(-78,190);c.lineTo(-78,180);c.quadraticCurveTo(-34,174,-24,150);c.fill();
+  // barrel
+  const hot=S.back?cl(heat):0;
+  c.fillStyle=metal(-R-4,2*R+8,'#5d676a','#e6ecec','#a5b0b1');c.fillRect(-R-4,0,2*R+8,150);c.fillRect(-R-6,0,2*R+12,9);
+  if(hot){c.fillStyle=`rgba(255,70,20,${.5*hot})`;c.fillRect(-R-4,60,2*R+8,86)}
+  const cut=S.mol||S.back;
+  if(cut){c.fillStyle='#0d1c20';c.fillRect(-R,0,2*R,146);c.fillStyle='#c19a4b';c.beginPath();c.moveTo(-9,148);c.lineTo(-3,136);c.lineTo(3,136);c.lineTo(9,148);c.fill()}
+  // flame struck back to the jet
+  if(S.back&&S.lit){const h=40+(calm?0:4*Math.sin(t*23)),g=c.createLinearGradient(0,138,0,138-h);g.addColorStop(0,'rgba(90,170,255,.95)');g.addColorStop(.5,'rgba(90,220,190,.7)');g.addColorStop(1,'rgba(90,150,255,0)');c.fillStyle=g;c.beginPath();c.moveTo(-5,138);c.quadraticCurveTo(-13,120,0,138-h);c.quadraticCurveTo(13,120,5,138);c.fill()}
+  // collar with its hole
+  const cy=-HOLE;c.fillStyle=metal(-R-9,2*R+18,'#77602a','#f0d48b','#c39c4a');if(!cut)c.fillRect(-R-9,cy-17,2*R+18,34);else{c.fillRect(-R-9,cy-17,9,34);c.fillRect(R,cy-17,9,34);c.globalAlpha=.28;c.fillRect(-R,cy-17,2*R,34);c.globalAlpha=1}
+  c.strokeStyle='rgba(60,42,8,.6)';c.lineWidth=1;for(let i=0;i<9;i++){const x=(-R-6)+i*(2*R+12)/8;c.beginPath();c.moveTo(x,cy+11);c.lineTo(x,cy+16);c.moveTo(x,cy-16);c.lineTo(x,cy-11);c.stroke()}
+  c.fillStyle='#0b1416';c.beginPath();c.ellipse(0,cy,9,8,0,0,7);c.fill();
+  c.save();c.beginPath();c.ellipse(0,cy,9,8,0,0,7);c.clip();c.fillStyle='#d8b665';c.fillRect(-9+18*a,cy-9,20,18);c.restore();
+  if(cut&&a>.03){c.fillStyle='#0b1416';for(const s of[-1,1])c.fillRect(s<0?-R-9:R,cy-8*a,9,16*a)}
+}
+function particles(dt){
+  if(S.lit&&S.mol){
+    const n=dt*26*F.g,go=(k,n)=>{let q=n;while(q>0){if(Math.random()<q)parts.push(k==='g'?{k,x:(Math.random()-.5)*4,y:JET,tx:(Math.random()-.5)*26}:{k,x:(Math.random()<.5?-1:1)*(R+34),y:HOLE+(Math.random()-.5)*10,tx:(Math.random()-.5)*26});q--}};
+    go('g',n);go('a',n*F.P*3);
+    if(!S.back&&Math.random()<dt*22)parts.push({k:'o',x:(Math.random()<.5?-1:1)*(70+Math.random()*20),y:Math.random()*F.Ho*.8,tx:0});
+  }
+  const v=95+75*F.P;
+  for(const p of parts){
+    if(p.k==='p'||p.k==='s'){p.y+=dt*110;p.life-=dt*(p.k==='s'?.75:1.1);p.x+=(Math.random()-.5)*1.2;continue}
+    if(p.k==='o'){const r=Math.max(6,radius(p.y/F.Ho));p.x-=Math.sign(p.x)*dt*48;p.y+=dt*28;if(Math.abs(p.x)<r+2){p.k='p';p.life=.6}if(p.y>F.Ho)p.dead=1;continue}
+    if(p.k==='a'&&Math.abs(p.x)>R-3){p.x-=Math.sign(p.x)*dt*110;continue}
+    p.y+=dt*v;p.x+=(p.tx-p.x)*dt*1.6;
+    const front=S.back?JET+26:F.L>.5?F.Ho*(.2+.004*Math.abs(p.tx)):F.hi*(1-Math.abs(p.tx)/R);
+    if(p.y>front){p.life=1;p.k=!S.back&&p.k==='g'&&Math.random()<F.L?'s':'p'}
+  }
+  parts=parts.filter(p=>!p.dead&&!(p.life<=0));if(parts.length>420)parts.splice(0,parts.length-420);
+  if(!S.mol){parts.length=0;return}
+  for(const p of parts){c.globalAlpha=p.life==null?1:cl(p.life);c.fillStyle={g:'#ff8f5a',a:'#a9dcff',o:'#a9dcff',p:'#ffffff',s:'#1b1510'}[p.k];c.beginPath();c.arc(p.x,-p.y,p.k==='s'?2.6:2.1,0,7);c.fill()}
+  c.globalAlpha=1;
+}
+function tool(t){
+  const x=S.px,y=-S.py;
+  if(S.tool==='probe'){
+    c.strokeStyle='#cfd8d8';c.lineWidth=3.2;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(x+95,y-16);c.stroke();
+    c.strokeStyle='#d6453b';c.lineWidth=11;c.beginPath();c.moveTo(x+95,y-16);c.lineTo(x+165,y-28);c.stroke();
+    const g=glowCol(reading*.85);if(g){c.strokeStyle=`rgba(${g[0]},${g[1]},${g[2]},${g[3]})`;c.lineWidth=3.6;c.beginPath();c.moveTo(x,y);c.lineTo(x+9,y-1.5);c.stroke()}
+    c.fillStyle='#fff';c.beginPath();c.arc(x,y,3.4,0,7);c.fill();
+  }
+  if(S.tool==='wire'){
+    c.lineCap='round';c.strokeStyle='#7b5a39';c.lineWidth=11;c.beginPath();c.moveTo(x+88,y);c.lineTo(x+170,y);c.stroke();c.strokeStyle='#c3cccd';c.lineWidth=2.6;c.beginPath();c.moveTo(x-60,y);c.lineTo(x+88,y);c.stroke();
+    for(let i=0;i<81;i++){const g=glowCol(wire[i]);if(g){const X=x-60+i*1.5;c.fillStyle=`rgba(${g[0]},${g[1]},${g[2]},${g[3]*.22})`;c.fillRect(X,y-4.5,1.9,9);c.fillStyle=`rgba(${g[0]},${g[1]},${g[2]},${g[3]})`;c.fillRect(X,y-1.7,1.9,3.4)}}
+  }
+  if(S.tool==='tube'){
+    c.save();c.translate(x,y);c.rotate(.36);
+    const path=()=>{c.beginPath();c.moveTo(-13,-150);c.lineTo(-13,-13);c.arc(0,-13,13,Math.PI,0,true);c.lineTo(13,-150)};
+    path();c.fillStyle='rgba(215,238,240,.13)';c.fill();
+    c.save();path();c.clip();c.rotate(-.36);c.fillStyle='rgba(120,190,215,.5)';c.fillRect(-60,-72,140,100);c.rotate(.36);
+    const f=ss(60,100,tube.T),n=Math.round(f*22);c.fillStyle='rgba(255,255,255,.75)';for(let i=0;i<n;i++){const ph=((i*.618+t*(calm?.1:.35+f*.9))%1);c.beginPath();c.arc(Math.sin(i*7.3)*9+Math.sin(t*8+i)*1.3,-3-ph*66,1+f*2.2*(.4+ph),0,7);c.fill()}
+    c.restore();
+    if(tube.soot>.01){const g=c.createLinearGradient(0,2,0,-62);g.addColorStop(0,`rgba(10,8,7,${.97*tube.soot})`);g.addColorStop(.5,`rgba(10,8,7,${.8*tube.soot})`);g.addColorStop(1,'rgba(10,8,7,0)');path();c.fillStyle=g;c.fill()}
+    path();c.strokeStyle='rgba(235,248,248,.75)';c.lineWidth=1.6;c.stroke();c.beginPath();c.ellipse(0,-150,15,3.5,0,0,7);c.stroke();
+    c.strokeStyle='rgba(255,255,255,.4)';c.lineWidth=2.5;c.beginPath();c.moveTo(-8,-140);c.lineTo(-8,-22);c.stroke();
+    c.fillStyle='#a87848';rr(-19,-126,150,14,3);c.fill();c.fillStyle='#8a5f37';c.fillRect(-19,-120,150,2);
+    if(tube.T>=99.5){c.fillStyle='rgba(255,255,255,.12)';for(let i=0;i<6;i++){const ph=(i/6+t*.35)%1;c.globalAlpha=1-ph;c.beginPath();c.arc(Math.sin(i*4+t)*8-ph*18,-158-ph*46,7+ph*13,0,7);c.fill()}c.globalAlpha=1}
+    c.restore();
+  }
+}
+const FT='Figtree,"Segoe UI",system-ui,sans-serif';
+// A text tag in screen pixels; the first line is bold.
+function tag(lines,x,y,al){
+  c.font='700 15px '+FT;let w=c.measureText(lines[0]).width;c.font='500 13px '+FT;for(const l of lines.slice(1))w=Math.max(w,c.measureText(l).width);
+  const h=8+lines.length*17;let X=al==='r'?x-w-14:x;X=cl(X,4,W-w-18);y=cl(y,4,H-h-4);
+  c.fillStyle='rgba(6,18,21,.8)';rr(X,y,w+14,h,6);c.fill();c.fillStyle='#fff';c.textBaseline='top';c.textAlign='left';
+  lines.forEach((l,i)=>{c.font=(i?'500 13px ':'700 15px ')+FT;c.fillStyle=i?'#d3e2e0':'#fff';c.fillText(l,X+7,y+5+i*17)});
+}
+function labels(){
+  const X=x=>ox+x*sc,Y=y=>oy-y*sc;
+  if(S.zones&&S.lit&&!S.back){
+    const r=u=>radius(u),H0=F.Ho;
+    const z=F.L>.5?[[.86,-r(.86)*.95,'Thin outer zone','complete burning'],[.56,-r(.56)*.4,'Yellow zone','glowing soot'],[.2,-2,'Dark zone','unburnt gas'],[.05,-r(.05)*.85,'Blue zone','enough air here']]
+      :[[.8,-r(.8)*.6,'Outer zone','complete burning'],[F.hi/H0*1.12,0,'Hottest part','just above cone'],[F.hi/H0*.62,-R*.5,'Blue-green cone','partly burnt'],[.08,-3,'Inner zone','unburnt gas']];
+    let last=-99;const right=Math.min(X(-52),W*.36);
+    z.forEach(([u,x,a,b])=>{const py=Y(u*H0);let ty=Math.max(py-21,last+46);last=ty;c.strokeStyle='rgba(255,255,255,.75)';c.lineWidth=1.2;c.beginPath();c.moveTo(right,ty+20);c.lineTo(X(x),py);c.stroke();c.fillStyle='#fff';c.beginPath();c.arc(X(x),py,2.4,0,7);c.fill();tag([a,b],right,ty,'r')});
+  }
+  if(S.mol){const dot=(col,s,y)=>{tag([s],X(48),y,'l');c.fillStyle=col;c.beginPath();c.arc(X(48)-9,y+12,5,0,7);c.fill()};dot('#a9dcff','Air',Y(-76));dot('#ff8f5a','Gas',Y(-76)+30)}
+  if(S.tool==='probe')tag([Math.round(reading/10)*10+' °C',...wrapz(zone(S.px,S.py))],X(S.px+34),Y(S.py)+10,'l');
+  if(S.tool==='tube')tag([Math.round(tube.T)+' °C',(tube.done?'boiled in ':'heated ')+Math.round(tube.t)+' s'],X(S.px+30),Y(S.py)+4,'l');
+}
+const wrapz=s=>s.split(', ');
+function says(){
+  const a=S.air,l=F.L;
+  if(!S.lit)return['Gas is off',a>25?'Close the air hole before you light the burner, so it starts with the safe yellow flame.':'The air hole is closed, so it is safe to light the burner.'];
+  if(S.back)return['The flame has struck back','There was too much air for so little gas, and the flame is burning at the jet inside the barrel. Turn off the gas and close the air hole, then light it again.'];
+  if(l>.75)return['Luminous flame','Little air mixes with the gas before it burns. Unburnt carbon glows yellow and leaves soot.'];
+  if(l>.12)return['Between the two flames','Some air now mixes in the barrel. Blue grows from the bottom, and only the top still has glowing soot.'];
+  return['Non-luminous flame','Air mixes with the gas in the barrel, so it burns almost completely. The flame is blue, hotter and clean.'];
+}
+let said='';
+function text(){
+  const s=says();if(s[0]+s[1]!==said){said=s[0]+s[1];$('type').textContent=s[0];$('why').textContent=s[1]}
+  $('airv').textContent=S.air?S.air+'% open':'closed';$('gasv').textContent=S.lit?S.gas+'%':'off';
+  $('light').textContent=S.lit?'Turn gas off':'Light the burner';
+  const on=S.lit&&!S.back;$('n1').textContent=on?Math.round(F.Tp/50)*50+' °C':'–';$('n2').textContent=S.lit?Math.round(Math.min(1,F.P)*100)+'%':'–';$('n3').textContent=!on?'–':F.L>.6?'A lot':F.L>.12?'Some':'Almost none';
+  document.querySelectorAll('[data-w]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.w===S.sp));$('fastN').textContent=FAST*S.sp;
+  document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===S.tool));
+  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',S[b.dataset.v]));
+}
+function logs(){$('log').innerHTML=S.log.length?S.log.map(r=>`<tr><td>${['Luminous','Mixed or changed','Non-luminous'][r[0]|0]}</td><td>${+r[1]|0} s</td><td>${['Clean','Some soot','Black with soot'][r[2]|0]}</td></tr>`).join(''):'<tr><td colspan="3">No results yet. Hold the test tube in the flame until the water boils.</td></tr>'}
+function calc(){
+  F=model(S.air/100,S.gas/100);
+  if(S.lit&&!S.back&&F.strike){S.back=true;heat=0}
+  text();sound();
+}
+function step(dt){
+  if(S.back)heat=Math.min(1,heat+dt/12);
+  const T=temp(S.px,S.py);reading+=(T-reading)*Math.min(1,dt*5);
+  if(S.tool==='wire')for(let i=0;i<81;i++)wire[i]+=(temp(S.px-60+i*1.5,S.py)*.93-wire[i])*Math.min(1,dt*4);
+  if(S.tool==='tube'){
+    let q=0;for(let i=-2;i<=2;i++)q+=temp(S.px+i*6,S.py-2)/5;
+    const d=dt*FAST,hot=q>150;
+    if(!tube.done){
+      if(hot){tube.t+=d;tube.sumL+=F.L*d;tube.min=Math.min(tube.min,F.L);tube.max=Math.max(tube.max,F.L)}
+      tube.T+=((q-tube.T)*.045*(1-.25*tube.soot)-(tube.T-25)*.03)*d/42; // 10 g of water: 42 J per degree
+      tube.T=Math.max(20,tube.T);
+      if(tube.T>=100){tube.T=100;tube.done=true;const m=tube.sumL/tube.t,k=tube.min>.6?0:tube.max<.2?2:1;S.log=[...S.log,[k,Math.round(tube.t),tube.soot>.6?2:tube.soot>.08?1:0]].slice(-6);logs()}
+    }else if(!hot)tube.T=Math.max(25,tube.T-d*.12);
+    const u=S.py/F.Ho;if(S.lit&&!S.back&&S.py>0&&u<1.25&&Math.abs(S.px)<R*2)tube.soot=Math.min(1,tube.soot+d*yellow(Math.min(1,u))*.02);
+  }
+}
+let was=0,clock=0; // S.sp is the pace the student chose
+function draw(ms){
+  const dt=Math.min(.05,Math.max(0,ms/1000-was))*S.sp,t=clock+=dt;was=ms/1000;step(dt);
+  room(t);c.save();c.translate(ox,oy);c.scale(sc,sc);
+  burner(t);const over=S.tool==='tube';if(over)tool(t);
+  if(S.lit&&!S.back){flame(t);c.imageSmoothingEnabled=true;c.imageSmoothingQuality='high';if(over)c.globalAlpha=.8;c.drawImage(buf,-BW*ST/2,-BH*ST,BW*ST,BH*ST);c.globalAlpha=1}
+  if(!over)tool(t);particles(dt);c.restore();labels();requestAnimationFrame(draw);
+}
+// Sound: filtered noise that grows with the mixed air.
+let ac,gn,lp;
+function sound(){
+  if(S.snd&&!ac)try{ac=new(window.AudioContext||webkitAudioContext)();const b=ac.createBuffer(1,ac.sampleRate*2,ac.sampleRate),d=b.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;const s=ac.createBufferSource();s.buffer=b;s.loop=true;lp=ac.createBiquadFilter();lp.type='bandpass';lp.Q.value=.5;gn=ac.createGain();gn.gain.value=0;s.connect(lp).connect(gn).connect(ac.destination);s.start()}catch(e){ac=null;S.snd=false}
+  if(ac){gn.gain.setTargetAtTime(S.snd&&S.lit?(S.back?.16:.012+.2*F.P*F.P*F.g):0,ac.currentTime,.1);lp.frequency.setTargetAtTime(S.back?900:260+420*F.P,ac.currentTime,.1)}
+}
+// Controls
+$('air').oninput=e=>{S.air=+e.target.value;calc()};$('gas').oninput=e=>{S.gas=+e.target.value;calc()};
+$('light').onclick=()=>{S.lit=!S.lit;S.back=false;heat=0;calc()};
+const START={probe:[0,90],wire:[0,22],tube:[0,95]};
+$('tools').onclick=e=>{const k=e.target.dataset.t;if(!k)return;S.tool=k;if(START[k])[S.px,S.py]=START[k];wire.fill(20);reading=20;if(k==='tube')fresh();text()};
+$('sp').onclick=e=>{const w=e.target.dataset.w;if(w){S.sp=+w;text()}};$('views').onclick=e=>{const k=e.target.dataset.v;if(!k)return;S[k]=!S[k];if(ac&&S.snd)ac.resume();calc()};
+$('fresh').onclick=()=>{fresh();S.tool='tube';[S.px,S.py]=START.tube;text();$('stage').scrollIntoView({block:'start',behavior:calm?'auto':'smooth'})};
+$('clear').onclick=()=>{S.log=[];logs()};
+const place=(x,y)=>{S.px=cl(x,-70,75);S.py=cl(y,3,265)};
+let drag=null;
+cv.onpointerdown=e=>{const r=cv.getBoundingClientRect(),x=(e.clientX-r.left-ox)/sc,y=-(e.clientY-r.top-oy)/sc;
+  if(y<HOLE+26&&y>HOLE-26&&Math.abs(x)<50)drag={air:S.air,x};
+  else if(S.tool!=='none'&&y>-20){const near=x>S.px-(S.tool==='wire'?70:35)&&x<S.px+180&&Math.abs(y-S.py)<(S.tool==='tube'?160:45);if(!near)place(x,y);drag={dx:S.px-x,dy:S.py-y}}
+  if(drag)cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;const r=cv.getBoundingClientRect(),x=(e.clientX-r.left-ox)/sc,y=-(e.clientY-r.top-oy)/sc;
+  if('air'in drag){S.air=Math.round(cl(drag.air+(x-drag.x)*1.6,0,100));$('air').value=S.air;calc()}else place(x+drag.dx,y+drag.dy)};
+cv.onpointerup=cv.onpointercancel=()=>drag=null;
+cv.onkeydown=e=>{const k={ArrowLeft:[-4,0],ArrowRight:[4,0],ArrowUp:[0,4],ArrowDown:[0,-4]}[e.key];if(k&&S.tool!=='none'){e.preventDefault();place(S.px+k[0],S.py+k[1])}};
+const start=d=>{if(d&&d.S)Object.assign(S,d.S,{snd:false});$('air').value=S.air;$('gas').value=S.gas;logs();calc();requestAnimationFrame(draw)};
+const hot=null;hot?.snapshot?.(()=>({S}));
+hot?.ready?hot.ready(start):start(hot?.data);
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Search lab</title>
+<meta name="claude:search" content="English simulation for Form One on using ICT tools to search for information. Students choose a type of search engine, read a results page, pick keywords, and narrow a search with quotation marks, the minus sign and site: on a made-up practice web. Also called internet search, Google search, keywords, search operators, research skills.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#17261c;--soft:#4d5f52;--line:#cfdacf;--main:#23633a;--stage:#f6f4e8;--tint:#edf4ec;--go:#ffc93c;--ok:#1d6b2c;--no:#a32108;color-scheme:light}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(26px,3vw,36px);line-height:1.08;margin:0;font-weight:800}h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}h3{font-size:19px;line-height:1.25;margin:0 0 6px}p{margin:0;max-width:68ch}
+button,input,select,textarea{font:inherit;color:inherit}
+button{font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:#d79a00;color:#241a00;font-weight:700}button:disabled{opacity:.45;cursor:default}
+:is(button,summary,input,a,select,textarea,[tabindex]):focus-visible{outline:3px solid #0b5f9c;outline-offset:2px}
+#lab{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(300px,1fr);grid-template-rows:auto 1fr;grid-template-areas:"s h" "s d"}
+#stage{grid-area:s;position:relative;display:flex;flex-direction:column;min-height:min(100vh,820px);background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#b{position:relative;flex:1;display:flex;flex-direction:column;justify-content:center;gap:16px;padding:clamp(14px,2.4vw,30px)}
+#bar{position:sticky;bottom:0;z-index:3;display:flex;gap:12px;align-items:center;justify-content:space-between;min-height:84px;padding:12px clamp(14px,2.4vw,30px);background:var(--ink);color:#fff}
+#msg{flex:1;max-width:72ch}#msg b{font-weight:800}#msg.ok::before{content:"✓ ";font-weight:800;color:#8fe39c}#msg.no::before{content:"✗ ";font-weight:800;color:#ffb3a1}
+#act{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}#act button{color:var(--ink)}
+#head{grid-area:h;padding:22px clamp(16px,2.2vw,32px) 0;display:flex;flex-direction:column;gap:14px}
+#side{grid-area:d;padding:16px clamp(16px,2.2vw,32px) 22px;display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+#say b{display:block;font-weight:800;font-size:21px;line-height:1.2;margin-bottom:4px}#say p+p{margin-top:8px}
+#ctl{display:flex;flex-direction:column;gap:14px}#ctl:empty{display:none}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+output{color:var(--soft);font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+.band{padding:clamp(32px,5vw,56px) max(5vw,16px)}.in{max-width:1180px;margin:auto}#cmp{background:var(--main);color:#fff}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:12px 0;font-weight:700}details p{padding:0 0 14px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:#0b5f9c}
+/* objects on the stage */
+.card{display:inline-block;background:#fff;border:1px solid rgba(20,30,40,.28);border-radius:7px;box-shadow:0 2px 0 rgba(20,30,40,.25);padding:8px 14px;font-weight:700;font-size:17px;line-height:1.3;min-height:44px;color:var(--ink)}
+[data-drag]{touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
+.card.sel{outline:4px solid var(--go);outline-offset:1px}.card.drag{position:relative;z-index:9;cursor:grabbing;box-shadow:0 8px 16px rgba(20,30,40,.35);pointer-events:none}
+.card.hint{animation:hint calc(.7s/var(--sp,.4)) ease-in-out infinite alternate}@keyframes hint{to{box-shadow:0 0 0 5px var(--go)}}
+.card.ok,.ok>.card{background:#e2f3e4;border-color:var(--ok)}.card.no{background:#fbe6e1;border-color:var(--no)}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;align-items:center;min-height:60px}
+.bins{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,var(--bw,150px)),1fr));gap:12px}
+.bin{background:rgba(255,255,255,.78);border:2px dashed var(--main);border-radius:10px;padding:10px;min-height:120px;display:flex;flex-direction:column;gap:8px;align-items:stretch;cursor:pointer}
+.bin>b{font-weight:800;font-size:17px;line-height:1.2}.bin small{display:block;font-weight:500;font-size:14px;color:var(--soft)}
+.bin .card{font-size:15px;min-height:0;padding:4px 9px;align-self:flex-start;box-shadow:none}
+.over{background:#fff3cd!important;border-color:#d79a00!important}
+.can{border-color:#d79a00!important;border-style:solid!important}
+.slot{display:inline-flex;align-items:center;justify-content:center;min-width:76px;min-height:52px;border:2px dashed var(--main);border-radius:8px;background:rgba(255,255,255,.7);padding:4px 8px;color:var(--soft);font-size:14px;vertical-align:middle;cursor:pointer}
+.slot .card{margin:-2px}
+.paper{background:#fffef9;border:1px solid rgba(20,30,40,.2);border-radius:3px;box-shadow:0 3px 10px rgba(20,30,40,.18);padding:clamp(14px,2vw,24px);color:var(--ink)}
+.big{font-size:clamp(20px,2.6vw,30px);font-weight:800;line-height:1.3}
+.list{display:flex;flex-direction:column;gap:8px;margin:0;padding:0;list-style:none}.list li{display:grid;grid-template-columns:34px 1fr;gap:8px;align-items:center;border-radius:8px}.list li>i{font-style:normal;font-weight:800;font-size:20px;text-align:center}
+.list .card{width:100%;font-weight:500;text-align:left}
+.opts{display:grid;gap:8px}.opts button{background:#fff;font-weight:500}.opts .ok{background:#e2f3e4;border-color:var(--ok)}.opts .no{background:#fbe6e1;border-color:var(--no)}
+.rowy{flex-direction:row;flex-wrap:wrap;justify-content:center;gap:10px}.rowy li{grid-template-columns:1fr}.rowy li>i{font-size:13px;line-height:1;color:var(--soft)}.rowy .card{width:auto;font-weight:700;font-size:19px}
+.cuts{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;row-gap:14px;font-size:clamp(30px,5vw,58px);font-weight:800;line-height:1.15}.cuts.wide{font-size:clamp(20px,2.6vw,30px)}.cutl{background:#fff;padding:6px 3px;border-block:1px solid rgba(20,30,40,.25)}.wide .cutl{padding:8px 8px}.gap{width:26px;min-height:74px;padding:0;border:0;background:#fff;border-block:1px solid rgba(20,30,40,.25);border-radius:0;position:relative}.wide .gap{min-height:54px;width:30px}.gap::before{content:"";position:absolute;inset:14% 48%;border-left:3px dotted #b8c3cb}.gap:hover{background:#fff3cd}.gap.on{background:var(--go)}.gap.on::before{border-left:4px solid var(--ink);inset:0 44%}.cutp{display:inline-flex;flex-direction:column;align-items:center;gap:6px}.cutp .card{font-size:inherit;padding:4px 12px}.cutp small{font-size:15px;font-weight:600;color:var(--soft);min-height:22px}.cuts i{font-style:normal;padding:0 4px;align-self:flex-start}
+svg.art{display:block;width:100%;height:auto;max-height:46vh;margin:auto;overflow:visible}.cap{display:none}svg text{font-family:Figtree,"Segoe UI",system-ui,sans-serif}
+.n4{grid-template-columns:repeat(2,minmax(0,1fr))}.n5,.n6{grid-template-columns:repeat(3,minmax(0,1fr))}.n7,.n8{grid-template-columns:repeat(4,minmax(0,1fr))}.n7 .bin,.n8 .bin{min-height:96px}.paper .resu{max-height:none}
+@media(max-width:820px){#lab{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"h" "s" "d"}#head{padding-block:14px 12px;gap:10px}#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#stage{min-height:62vh}#b{justify-content:flex-start;padding-inline:12px}.three{grid-template-columns:minmax(0,1fr)}#bar{padding-inline:12px;min-height:72px}.card{font-size:16px;padding:8px 11px}.n3,.n5,.n6,.n7,.n8{grid-template-columns:repeat(2,minmax(0,1fr))}.bin{min-height:84px}svg.art{max-height:38vh}.cap{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cap span{background:#fff;border:1px solid var(--ink);border-radius:9px;padding:4px 10px;font-weight:600}#hsay{order:-1}}
+@media(prefers-reduced-motion:reduce){.card.hint{animation:none;box-shadow:0 0 0 4px var(--go)}}
+.sheets{display:grid;grid-template-columns:repeat(23,1fr);gap:4px;max-width:720px}.sheets i{aspect-ratio:3/4;background:#fff;border:1px solid #8fa396;border-radius:2px;transition:opacity calc(.35s/var(--sp)),transform calc(.35s/var(--sp))}.sheets i.off{opacity:.16;transform:scale(.6)}.sheets i.hit{background:var(--go);border-color:#a97800}
+.sbox{display:flex;gap:8px}.sbox input{flex:1;min-height:50px;font-size:18px;padding:8px 16px;border:2px solid var(--ink);border-radius:25px;background:#fff}
+.resu{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 14px;max-height:44vh;overflow:auto}.resu>button{display:block;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:10px 0;font-weight:400}.resu>button:last-child{border:0}.resu b{display:block;color:#1a3fa8;font-size:18px;line-height:1.3}.resu u{text-decoration:none;color:#1d6b2c;font-size:14px;display:block;overflow-wrap:anywhere}.resu mark{background:#ffe9a8;color:inherit}
+.need{font-weight:800;font-size:clamp(18px,2vw,23px);line-height:1.3}
+.part{border:2px dashed transparent;border-radius:6px;padding:4px 8px;cursor:pointer;display:block;width:100%;background:none;min-height:0;font-weight:400}.part:hover{border-color:var(--main)}.part.ok{border:2px solid var(--ok);background:#e2f3e4}.part.no{border:2px solid var(--no);background:#fbe6e1}
+.tok{font-size:clamp(20px,2.4vw,28px);font-weight:700;padding:6px 12px}.tok.on{background:var(--main);color:#fff}
+@media(max-width:700px){.sheets{grid-template-columns:repeat(16,1fr)}}
+.put{display:inline-block;background:#e6f2df;border-radius:6px;padding:3px 9px;font-weight:600;border-bottom:3px solid var(--ok)}.pp{gap:7px;min-height:0;position:sticky;bottom:-8px;z-index:3;max-height:min(40vh,250px);overflow:auto;padding:6px;border-radius:8px;background:rgba(236,232,216,.94)}.pp .card{font-size:15px;padding:6px 10px;min-height:36px}.pp:has(.drag){overflow:visible}</style></head><body><main>
+<div id="lab">
+ <div id="head"><h1>Search lab</h1><div class="row" id="tabs"><button data-m="eng">Choose the engine</button><button data-m="res">Read the results</button><button data-m="key">Pick keywords</button><button data-m="lab">Narrow the search</button><button data-m="prac">Practice</button></div></div>
+ <div id="stage"><canvas id="cv" aria-hidden="true"></canvas><div id="b"></div><div id="bar"><div id="msg" role="status"></div><div id="act"></div></div></div>
+ <div id="side"><div id="say" aria-live="polite"></div><div id="ctl"></div>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div></div></div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2>
+<div class="three">
+<div><h3>Start with the need</h3><p>Every task begins with what a person wants to know. Read that first, then decide what to do.</p></div>
+<div><h3>Watch the number of pages</h3><p>Each small sheet is one page of the practice web. Sheets that do not match fade away as the search gets narrower.</p></div>
+<div><h3>Try, change, try again</h3><p>A search that finds too much is a normal first step. Change one thing and search again.</p></div>
+</div>
+</div></div>
+<div class="band" id="cmp"><div class="in"><h2>Mistakes to catch in class</h2>
+<div class="three">
+<div><h3>A space after the minus sign</h3><p>“jaguar - car” searches for the word car. The minus sign must touch the word: “jaguar -car”.</p></div>
+<div><h3>A space after site:</h3><p>Write “site:go.tz” with no space. With a space, the engine looks for a page that contains the word “site”.</p></div>
+<div><h3>Typing the whole question</h3><p>Words such as “what”, “is” and “the” are on almost every page. Two or three strong keywords work better.</p></div>
+</div>
+</div></div>
+<div class="band" id="pre"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>How many pages will “jaguar” find in the practice web? Will they all be about the same thing?</summary><p>Eight pages, in two groups: the animal and the car. One keyword with two meanings brings both.</p></details>
+<details><summary>Does adding a word give more pages or fewer pages?</summary><p>Fewer. Every page must contain all the words, so each new word removes some pages.</p></details>
+<details><summary>Will “planting dates” with quotation marks find a page that says “dates for planting”?</summary><p>No. Quotation marks ask for those exact words in that exact order.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>This page fits Form One English, Term I, weeks 2 and 3 (L004 to L011): web browsers and search engines, parts of a results page, keywords, and refining a search.</p>
+<p>The practice web has 46 invented pages on invented addresses that contain the word “mfano”. No internet is needed, and students cannot reach the real web from here. The practice engine shows only pages with every word. A real engine also shows near matches, so its numbers are far larger, but the operators work the same way.</p>
+<p>Without computers for everyone, project this page and let groups write their search on paper before you type it.</p>
+</div></div>
+
+</main>
+<script>
+{
+const KIS=false,VOICE={};
+// ==== Shared tools for the language simulations. A tab is tab(key,{say:[title,text],enter()}) or one of the ready activities: sorter, orderer, chooser.
+const $=i=>document.getElementById(i),all=(q,r=document)=>[...r.querySelectorAll(q)],B=$('b');
+const E=(t,s)=>KIS?s:t; // interface words: English, Kiswahili
+const esc=s=>String(s).replace(/[&<>"]/g,m=>'&#'+m.charCodeAt()+';'),rnd=Math.random,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)],cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t;
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+// a shuffle that is never already in order
+const mess=a=>{if(a.length<2)return[...a];let r;do r=shuf(a);while(r.every((x,i)=>x===a[i]));return r};
+const S={m:'',sp:'0.4'},T={},still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const say=(t,...p)=>{const h=`<b>${t}</b>${p.map(x=>`<p>${x}</p>`).join('')}`;if($('say').innerHTML!==h)$('say').innerHTML=h};
+const msg=(t,k='')=>{$('msg').className=k;$('msg').innerHTML=t};
+// act([['Next',fn,'go'],...]) puts buttons in the bar. ctl(html) fills the side panel.
+const act=(l=[])=>{$('act').replaceChildren(...l.filter(Boolean).map(([t,f,c,d])=>{const b=document.createElement('button');b.innerHTML=t;b.className=c||'';b.disabled=!!d;b.onclick=f;return b}))};
+const ctl=(h='')=>{$('ctl').innerHTML=h};
+// group('id',label,[[value,text]],now) : a row of choices; ON[id](v) runs when one is pressed
+const ON={},group=(id,l,o,v)=>`<div class="row" data-g="${id}">${l?`<b>${l}</b>`:''}${o.map(([k,t])=>`<button data-v="${k}" aria-pressed="${String(k)===String(v)}">${t}</button>`).join('')}</div>`;
+addEventListener('click',e=>{const b=e.target.closest('[data-g] [data-v]');if(!b)return;const g=b.closest('[data-g]');all('[data-v]',g).forEach(x=>x.setAttribute('aria-pressed',x===b));if(g.dataset.g==='sp')setSp(b.dataset.v);else ON[g.dataset.g]?.(b.dataset.v)});
+const setSp=v=>{S.sp=v;document.documentElement.style.setProperty('--sp',v);all('[data-g=sp] [data-v]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===v))};
+// anim(seconds at full speed, f(0..1), done): one movement at the pace the student chose. A new page or a new call with the same name stops the old one.
+const AN={};let epoch=0;
+function anim(sec,f,done,name='a'){const me=AN[name]={},ep=epoch;if(still){f(1);done?.();return}let u=0,l=performance.now();const go=n=>{if(AN[name]!==me||ep!==epoch)return;u+=cl((n-l)/1000,0,.05)*S.sp/sec;l=n;f(Math.min(1,u));u<1?requestAnimationFrame(go):done?.()};f(0);requestAnimationFrame(go)}
+const ease=t=>t*t*(3-2*t);
+// ---- Drag a [data-drag] onto a [data-drop], or tap one and then the other. The tab gets drop(card,target) and may have tap(card).
+let sel=null,hold=null,skip=0;
+const pick=c=>{sel?.classList.remove('sel');sel=c;c?.classList.add('sel');all('[data-drop]',B).forEach(d=>d.classList.toggle('can',!!c))};
+const put=(c,d)=>{pick(null);T[S.m].drop?.(c,d)};
+B.onpointerdown=e=>{const c=e.target.closest('[data-drag]');if(!c||e.button||c.disabled)return;hold={c,x:e.clientX,y:e.clientY,on:0,o:null}};
+addEventListener('pointermove',e=>{if(!hold)return;const h=hold,dx=e.clientX-h.x,dy=e.clientY-h.y;if(!h.on){if(Math.hypot(dx,dy)<6)return;h.on=1;h.c.classList.add('drag');h.c.classList.remove('hint');pick(null);all('[data-drop]',B).forEach(d=>d.classList.add('can'))}
+ h.c.style.transform=`translate(${dx}px,${dy}px) rotate(-2deg)`;const o=document.elementFromPoint(e.clientX,e.clientY)?.closest('[data-drop]')||null;if(o!==h.o){h.o?.classList.remove('over');o?.classList.add('over');h.o=o}});
+const let_go=ok=>{const h=hold;hold=null;if(!h||!h.on)return;skip=1;setTimeout(()=>skip=0,60);h.c.classList.remove('drag');h.c.style.transform='';h.o?.classList.remove('over');all('.can',B).forEach(d=>d.classList.remove('can'));if(ok&&h.o)put(h.c,h.o)};
+addEventListener('pointerup',()=>let_go(1));addEventListener('pointercancel',()=>let_go(0));
+B.onclick=e=>{if(skip)return;const c=e.target.closest('[data-drag]'),d=e.target.closest('[data-drop]'),t=T[S.m];if(sel&&d&&c!==sel)return put(sel,d);if(c){if(t.tap)return t.tap(c);return pick(sel===c?null:c)}t.click?.(e)};
+B.onkeydown=e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('[data-drop]:not(button)')){e.preventDefault();if(sel)put(sel,e.target)}};
+const card=(t,i,x='')=>`<button class="card ${x}" data-drag="${i}">${t}</button>`;
+// ---- Tabs
+const tab=(k,d)=>{T[k]=d;return d};
+function open(k){epoch++;pick(null);hold=null;hush();S.m=k;all('#tabs button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===k));B.innerHTML='';B.className='';act();ctl();msg('');const t=T[k];if(t.say)say(...t.say);t.enter();paint()}
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(m&&m!==S.m)open(m)};
+// The surface behind the objects: ruled exercise paper for English, a kanga border for Kiswahili.
+const cv=$('cv'),c2=cv.getContext('2d');
+function paint(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1),W=r.width,H=r.height;if(!W)return;cv.width=W*d;cv.height=H*d;c2.setTransform(d,0,0,d,0,0);if(T[S.m]?.bg)return T[S.m].bg(c2,W,H);
+ if(!KIS){c2.strokeStyle='rgba(40,90,160,.13)';c2.lineWidth=1;c2.beginPath();for(let y=46;y<H;y+=30){c2.moveTo(0,y+.5);c2.lineTo(W,y+.5)}c2.stroke();c2.strokeStyle='rgba(200,40,40,.28)';c2.beginPath();c2.moveTo(W>700?22.5:7.5,0);c2.lineTo(W>700?22.5:7.5,H);c2.stroke()}
+ else{const s=W>700?22:12,m=getComputedStyle(document.documentElement).getPropertyValue('--main');c2.fillStyle=m;c2.fillRect(0,0,W,s);const p=s*1.6;for(let x=0;x<W;x+=p){c2.fillStyle='#fff';c2.beginPath();c2.moveTo(x+p/2,3);c2.lineTo(x+p-3,s/2);c2.lineTo(x+p/2,s-3);c2.lineTo(x+3,s/2);c2.fill();c2.fillStyle='#e2574c';c2.beginPath();c2.arc(x+p/2,s/2,s*.16,0,7);c2.fill()}}}
+new ResizeObserver(paint).observe($('stage'));
+const NX=()=>E('Next','Endelea'),AG=()=>E('Start again','Anza upya');
+// ---- Sorter: items [word, bin, why]; bins [name, small text, hint when wrong]; n cards in a round
+function sorter(k,o){let z;const t=tab(k,{say:o.say,z:()=>z,
+ enter(){if(!z)t.round();t.draw()},
+ round(){const left=z?.left?.length?z.left:shuf(o.items);const n=Math.ceil(left.length/Math.max(1,Math.round(left.length/(o.n||8))));z={r:(z?.r||0)+1,cards:left.slice(0,n).map(x=>({x,at:-1,miss:0})),left:left.slice(n)}},
+ draw(){const u=z.cards.filter(q=>q.at<0),first=u.length===z.cards.length;B.innerHTML=(o.top?`<div>${o.top()}</div>`:'')+`<div class="pool">${u.map((q,i)=>card(q.x[0],z.cards.indexOf(q),first&&!i?'hint':'')).join('')}</div><div class="bins n${o.bins.length}" style="--bw:${o.bw||150}px">${o.bins.map((b,i)=>`<div class="bin" data-drop="${i}" tabindex="0" role="button"><b>${b[0]}${b[1]?`<small>${b[1]}</small>`:''}</b>${z.cards.filter(q=>q.at===i).map(q=>`<span class="card ok">${q.x[0]}</span>`).join('')}</div>`).join('')}</div>`;
+  if(first)msg(o.start||E('Drag the glowing card into a box. You can also tap a card, then tap a box.','Buruta kadi inayong’aa hadi kwenye kisanduku. Unaweza pia kugusa kadi, kisha kugusa kisanduku.'));
+  if(!u.length){const g=z.cards.filter(q=>!q.miss).length;act([[z.left.length?E('More cards','Kadi zaidi'):E('Play again','Cheza tena'),()=>{t.round();act();t.draw()},'go']]);$('msg').innerHTML+=' '+E(`<b>${g} of ${z.cards.length} right the first time.</b>`,`<b>Umepatia ${g} kati ya ${z.cards.length} kwa mara ya kwanza.</b>`)}else act()},
+ tap:o.speak?c=>{speak(o.speak(z.cards[c.dataset.drag].x));pick(sel===c?null:c)}:undefined,
+ drop(c,d){const q=z.cards[c.dataset.drag],b=+d.dataset.drop,x=q.x,ok=x[1]===b||Array.isArray(x[1])&&x[1].includes(b);if(ok){q.at=b;msg(`<b>${x[0]}</b>: ${x[2]||o.bins[b][0]+'.'}`,'ok');t.draw()}else{q.miss++;msg(o.wrong?.(x,b)||`<b>${x[0]}</b> ${E('does not go there.','haiingii hapo.')} ${q.miss>1&&x[2]?x[2]:o.bins[b][2]||''}`,'no');c.classList.add('no');setTimeout(()=>c.classList.remove('no'),900)}}});return t}
+// ---- Orderer: sets {name, items:[text in the right order], end}. Cards move by dragging onto a place.
+function orderer(k,o){let i=0,z;const i0=()=>i,t=tab(k,{say:o.say,z:()=>z,set:n=>{i=n;z=null;t.enter()},
+ enter(){const s=o.sets[i];if(!z)z={a:mess(s.items.map((_,j)=>j)),ck:0,done:0,n:0};if(o.sets.length>1){ctl(group(k+'S',o.pick||E('Choose one','Chagua moja'),o.sets.map((q,j)=>[j,q.name]),i));ON[k+'S']=v=>{i=+v;z=null;t.enter()}}t.draw()},
+ draw(){const s=o.sets[i],n=s.items.length;B.innerHTML=(s.top||o.top?`<div>${s.top||o.top}</div>`:'')+`<ol class="list ${o.row?'rowy':''}">${z.a.map((q,j)=>`<li data-drop="${j}" class="${z.done||z.ck&&q===j?'ok':''}"><i>${j+1}</i><button class="card ${z.ck?z.done||q===j?'ok':'no':!z.n&&!j?'hint':''}" data-drag="${j}">${s.items[q]}</button></li>`).join('')}</ol>`;
+  if(z.done){msg(s.end||E('Every card is in its place.','Kila kadi iko mahali pake.'),'ok');act([[E('Mix them again','Changanya tena'),()=>{z=null;act();t.enter()}],o.sets.length>1&&[NX(),()=>{i=(i+1)%o.sets.length;z=null;act();t.enter()},'go']]);s.after?.()}
+  else if(z.ck){const g=z.a.filter((q,j)=>q===j).length;msg(E(`${g} of ${n} are in the right place. Move the red ones and check again.`,`Kadi ${g} kati ya ${n} ziko mahali sahihi. Sogeza zenye rangi nyekundu, kisha hakiki tena.`)+(s.hint&&z.c>1?' '+s.hint:''),'no');act([[E('Check','Hakiki'),t.check,'go']])}
+  else{msg(z.n?E('Press Check when you are ready.','Bonyeza Hakiki ukiwa tayari.'):o.row?E('Drag a word to its new place. You can also tap a word, then tap the place.','Buruta neno hadi mahali pake. Unaweza pia kugusa neno, kisha kugusa mahali hapo.'):E('Drag a card up or down. You can also tap a card, then tap its new place.','Buruta kadi juu au chini. Unaweza pia kugusa kadi, kisha kugusa mahali papya.'));act([[E('Check','Hakiki'),t.check,z.n?'go':'']])}},
+ check(){z.ck=1;z.c=(z.c||0)+1;const w=q=>q.map(i=>o.sets[i0()].items[i]).join('|');z.done=z.a.every((q,j)=>q===j)||(o.sets[i0()].alt||[]).some(q=>w(q)===w(z.a))||w(z.a)===o.sets[i0()].items.join('|');t.draw()},
+ drop(c,d){if(z.done)return;const f=+c.dataset.drag,g=+d.dataset.drop;if(f===g)return;const[x]=z.a.splice(f,1);z.a.splice(g,0,x);z.n++;z.ck=0;t.draw()}});return t}
+// ---- Chooser: scenes {art(picked) -> html, q, opts:[[text, what happens, right?]]}. Every answer can be tried.
+function chooser(k,o){let i=0,p=-1,ord,seen={},good={};const t=tab(k,{say:o.say,at:n=>{i=n;p=-1;ord=null;t.enter()},
+ enter(){ord=ord||shuf(o.scenes[i].opts.map((_,j)=>j));t.draw()},
+ draw(){const s=o.scenes[i],r=p>=0&&s.opts[p];B.innerHTML=`<div>${s.art?s.art(p):''}</div><p class="big" style="max-width:none">${s.q}</p><div class="opts">${ord.map(j=>`<button data-o="${j}" class="${j===p?(r[2]?'ok':'no'):''}">${j===p?(r[2]?'✓ ':'✗ '):''}${s.opts[j][0]}</button>`).join('')}</div>`;
+  if(!r)msg(o.start||E('Choose one and see what happens.','Chagua moja, kisha uone kinachotokea.'));else msg(r[1]+(r[2]?'':' '+E('Try another one.','Jaribu nyingine.')),r[2]?'ok':'no');
+  const n=o.scenes.length,g=Object.values(good).filter(Boolean).length;act([r&&r[2]&&[i===n-1?AG():NX(),()=>{i=(i+1)%n;if(!i){seen={};good={}}p=-1;ord=null;act();t.enter()},'go']]);
+  ctl(`<output>${E(`Scene ${i+1} of ${n}. Right the first time: ${g}`,`Tukio la ${i+1} kati ya ${n}. Umepatia mara ya kwanza: ${g}`)}</output>`)},
+ click(e){const b=e.target.closest('[data-o]');if(!b)return;p=+b.dataset.o;if(!seen[i]){seen[i]=1;good[i]=o.scenes[i].opts[p][2]}t.draw();o.scenes[i].after?.(p)}});return t}
+// ---- Cutter: sets {u:[pieces that cannot be cut], c:[cut after piece number...], under:[text under each part], end}. The student taps between the pieces.
+function cutter(k,o){let i=0,z;const parts=(u,c)=>{const r=[[]];u.forEach((x,j)=>{r[r.length-1].push(x);if(c.includes(j)&&j<u.length-1)r.push([])});return r},t=tab(k,{say:o.say,cut:()=>({z,s:o.sets[i],n:o.sets.length}),
+ enter(){z={c:[],ck:0,done:0};t.draw()},
+ draw(){const s=o.sets[i],sp=o.space?' ':'';B.innerHTML=`<div>${s.top||''}</div><div class="cuts ${o.space?'wide':''}">${z.done?parts(s.u,s.c).map((p,j)=>`<span class="cutp"><b class="card ok">${p.join(sp)}</b><small>${s.under?.[j]||''}</small></span>`).join(`<i>${o.glue??'-'}</i>`):s.u.map((x,j)=>`<span class="cutl">${x}</span>${j<s.u.length-1?`<button class="gap ${z.c.includes(j)?'on':''}" data-cut="${j}" aria-label="${E('Cut here','Kata hapa')}" aria-pressed="${z.c.includes(j)}"></button>`:''}`).join('')}</div>`;
+  ctl(`<output>${i+1} ${E('of','kati ya')} ${o.sets.length}</output>`);
+  if(z.done){msg(s.end||'','ok');act([o.speak&&[spk+' '+E('Listen','Sikiliza'),()=>speak(o.speak(s))],[i===o.sets.length-1?AG():NX(),()=>{i=(i+1)%o.sets.length;act();t.enter()},'go']])}else{if(!z.ck)msg(z.c.length?E('Tap a cut again to remove it. Press Check when you are ready.','Gusa mkato tena kuuondoa. Bonyeza Hakiki ukiwa tayari.'):o.start);act([o.speak&&[spk+' '+E('Listen','Sikiliza'),()=>speak(o.speak(s))],[E('Check','Hakiki'),t.check,z.c.length?'go':'',!z.c.length&&!!s.c.length]])}},
+ check(){const s=o.sets[i],bad=z.c.filter(x=>!s.c.includes(x)).length,mis=s.c.filter(x=>!z.c.includes(x)).length;z.ck=1;if(!bad&&!mis){z.done=1;return t.draw()}t.draw();msg((bad?E(`${bad} cut${bad>1?'s are':' is'} in the wrong place. `,`Mikato isiyo sahihi: ${bad}. `):'')+(mis?E(`${mis} cut${mis>1?'s are':' is'} missing. `,`Mikato iliyokosekana: ${mis}. `):'')+(s.hint||o.hint||''),'no');z.ck=0},
+ click(e){const b=e.target.closest('[data-cut]');if(!b)return;const j=+b.dataset.cut;z.c=z.c.includes(j)?z.c.filter(x=>x!==j):o.one?[j]:[...z.c,j];t.draw()}});return t}
+// ---- Placer: sets {name, html with {0} {1}.. for the places, a:[right text for each place], l:[label of each place], x:[[extra card, why it does not belong]], hint:[one per place], end}. Cards with the same text may go to any of their places.
+function placer(k,o){let i=0,z;const t=tab(k,{say:o.say,pz:()=>({s:o.sets[i],z,n:o.sets.length}),
+ enter(){const s=o.sets[i];if(!z)z={at:s.a.map(()=>-1),m:0,o:mess([...s.a.keys(),...(s.x||[]).map((_,j)=>j+s.a.length)])};t.side();t.draw();msg(o.start||E('Drag each card to its place. You can also tap a card, then tap a place.','Buruta kila kadi hadi mahali pake. Unaweza pia kugusa kadi, kisha kugusa mahali.'))},
+ side(){if(o.sets.length<2)return;ctl(group(k+'P',o.pick||E('Choose one','Chagua moja'),o.sets.map((q,j)=>[j,q.name]),i));ON[k+'P']=v=>{i=+v;z=null;act();t.enter()}},
+ draw(){const s=o.sets[i],T=j=>j<s.a.length?s.a[j]:s.x[j-s.a.length][0],used=z.at.filter(j=>j>=0),left=z.o.filter(j=>!used.includes(j)),d=used.length===s.a.length;
+  B.innerHTML=`<div>${s.html.replace(/\{(\d+)\}/g,(_,j)=>z.at[j]>=0?`<span class="put">${T(z.at[j])}</span>`:`<span class="slot" data-drop="${j}" tabindex="0" role="button">${s.l?.[j]??'&nbsp;'}</span>`)}</div>${d?'':`<div class="pool pp">${left.map((j,q)=>card(T(j),j,!used.length&&!q?'hint':'')).join('')}</div>`}`;
+  if(d){msg((s.end||E('Everything is in its place.','Kila kitu kiko mahali pake.'))+(z.m?'':E(' You made no mistakes.',' Hukukosea hata mara moja.')),'ok');act([o.sets.length>1?[NX(),()=>{i=(i+1)%o.sets.length;z=null;act();t.enter()},'go']:[AG(),()=>{z=null;act();t.enter()},'go']]);s.after?.()}},
+ drop(c,d){const s=o.sets[i],a=+c.dataset.drag,b=+d.dataset.drop,n=s.a.length;if(a<n&&s.a[a]===s.a[b]){z.at[b]=a;msg(o.good?.(s,b)||s.ok?.[b]||E('Yes, it fits.','Ndiyo, inafaa.'),'ok');return t.draw()}z.m++;msg(a>=n?s.x[a-n][1]:s.hint?.[b]||E('This card belongs in another place.','Kadi hii ina mahali pake pengine.'),'no')},
+ async test(x){for(let q=0;q<o.sets.length;q++){const s=o.sets[i];if(new Set([...s.a,...(s.x||[]).map(r=>r[0])]).size<s.a.length&&!o.dup)return'same cards '+q;for(let j=0;j<s.a.length;j++){if(!x.$(`[data-drop="${j}"]`))return'no place '+j;const c=z.o.find(v=>v<s.a.length&&!z.at.includes(v)&&s.a[v]===s.a[j]);x.drop(c,j)}if(x.$('#act .go')===null||x.$('#msg').className!=='ok')return'bad '+q;x.$('#act .go').click()}return o.sets.length+' sets'}});return t}
+// ---- Practice: questions [question, [options, the first is right], why]
+function practice(Q){let i=0,ans=null,ok=0,done=0,ord;tab('prac',{say:[E('Practice','Mazoezi'),E('Answer from memory. The reason appears after each answer.','Jibu kwa kukumbuka. Sababu huonekana baada ya kila jibu.')],enter(){ord=ord||shuf(Q[i][1].map((_,j)=>j));this.draw()},
+ draw(){const q=Q[i];B.innerHTML=`<div class="paper"><p class="note">${E('Question','Swali la')} ${i+1} ${E('of','kati ya')} ${Q.length}</p><p class="big" style="margin:6px 0 16px;max-width:none">${q[0]}</p><div class="opts">${ord.map(j=>`<button data-o="${j}" class="${ans==null?'':!j?'ok':j===ans?'no':''}">${ans==null?'':!j?'✓ ':j===ans?'✗ ':''}${q[1][j]}</button>`).join('')}</div></div>`;
+  ctl(`<output>${done?E(`${ok} right of ${done}`,`Umepatia ${ok} kati ya ${done}`):''}</output>`);if(ans==null){msg(E('Choose an answer.','Chagua jibu.'));act()}else{msg(q[2],ans?'no':'ok');act([[i===Q.length-1?AG():NX(),()=>{i=(i+1)%Q.length;if(!i)ok=done=0;ans=null;ord=null;this.enter()},'go']])}},
+ click(e){const b=e.target.closest('[data-o]');if(!b||ans!=null)return;ans=+b.dataset.o;done++;if(!ans)ok++;this.draw()}})}
+// ---- Sound. A recorded voice is used first: VOICE (put into the page when it is built) or files the teacher adds here. Otherwise the browser's own voice speaks.
+const REC={...VOICE},LG=KIS?'sw':'en';let au=null,vs=[];
+const vkey=s=>s.toLowerCase().replace(/<[^>]+>/g,'').replace(/[^\p{L}\p{N}]+/gu,'-').replace(/^-|-$/g,'');
+const voices=()=>{try{vs=speechSynthesis.getVoices()}catch(e){}};voices();try{speechSynthesis.onvoiceschanged=()=>{voices();vtell()}}catch(e){}
+const voice=()=>vs.filter(v=>v.lang.toLowerCase().startsWith(LG)).sort((a,b)=>(/en[-_]GB|sw[-_]TZ/i.test(b.lang)-/en[-_]GB|sw[-_]TZ/i.test(a.lang))||b.localService-a.localService)[0];
+const hush=()=>{try{speechSynthesis.cancel()}catch(e){}au?.pause();au=null};
+// speak(text, done): text may be 'word' or ['file name','words to say']
+function speak(x,done){hush();const[k,s]=Array.isArray(x)?x:[x,x],f=REC[vkey(k)];if(f){au=new Audio(f);au.playbackRate=+S.sp<.3?.8:1;au.onended=()=>done?.();au.play().catch(()=>{});return true}const v=voice();if(!v){vtell(1);done?.();return false}const u=new SpeechSynthesisUtterance(s.replace(/<[^>]+>/g,''));u.voice=v;u.lang=v.lang;u.rate={0.2:.55,0.4:.8,0.8:1}[S.sp];u.onend=()=>done?.();speechSynthesis.speak(u);return true}
+const vtell=n=>{const e=$('vs');if(!e)return;const r=Object.keys(REC).length;e.innerHTML=r?E(`${r} recorded words are in use.`,`Maneno ${r} yaliyorekodiwa yanatumika.`)+' ':'';e.innerHTML+=voice()?E('Other words use this computer’s own voice.','Maneno mengine hutumia sauti ya kompyuta hii.'):E('<b>This computer has no English voice.</b> The teacher can read the words aloud, or add recordings below.','<b>Kompyuta hii haina sauti ya Kiswahili.</b> Mwalimu anaweza kusoma maneno kwa sauti, au kuongeza rekodi hapa chini.')};
+// voicePanel(words): goes in ctl on tabs with sound
+const voicePanel=w=>`<details class="vp"><summary>${E('Whose voice?','Sauti ya nani?')}</summary><p id="vs"></p><p>${E('To use a teacher’s voice, record each word as a sound file and name the file after the word, such as','Ili kutumia sauti ya mwalimu, rekodi kila neno kama faili la sauti na ulipe faili jina la neno hilo, kama')} <b>${vkey(w[0])}.mp3</b>. ${E('Then add the files here.','Kisha ongeza mafaili hapa.')}</p><p><input type="file" id="vf" accept="audio/*" multiple aria-label="${E('Add recordings','Ongeza rekodi')}"></p><p class="note">${E('File names on this tab','Majina ya mafaili ya sehemu hii')}: ${w.map(vkey).join(', ')}</p></details>`;
+addEventListener('change',e=>{if(e.target.id!=='vf')return;for(const f of e.target.files)REC[vkey(f.name.replace(/\.\w+$/,''))]=URL.createObjectURL(f);vtell();msg(E('The recordings are ready to use until this page is closed.','Rekodi ziko tayari kutumika hadi ukurasa huu ufungwe.'),'ok')});
+addEventListener('toggle',e=>{if(e.target.className==='vp')vtell()},true);
+const spk=`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" style="vertical-align:-5px"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path d="M16 8q3 4 0 8M18.500 5.500q5 6.500 0 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>`;
+// hum([[start, length, pitch from, pitch to, loudness]]): the tune of the voice with no words
+let ac=null;function hum(n,k=1){try{ac=ac||new AudioContext();ac.resume();const t0=ac.currentTime+.05;for(const[a,l,p,q,v]of n){const o=ac.createOscillator(),g=ac.createGain(),f=ac.createBiquadFilter();o.type='sawtooth';f.type='lowpass';f.frequency.value=700;o.frequency.setValueAtTime(p,t0+a*k);o.frequency.linearRampToValueAtTime(q,t0+(a+l)*k);g.gain.setValueAtTime(0,t0+a*k);g.gain.linearRampToValueAtTime(v*.25,t0+a*k+.04);g.gain.setValueAtTime(v*.25,t0+(a+l)*k-.05);g.gain.linearRampToValueAtTime(0,t0+(a+l)*k);o.connect(f).connect(g).connect(ac.destination);o.start(t0+a*k);o.stop(t0+(a+l)*k+.05)}}catch(e){}}
+
+function begin(){setSp(S.sp);const go=d=>open(d&&T[d.m]?d.m:$('tabs').firstElementChild.dataset.m),h=null;h?.snapshot?.(()=>({m:S.m}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This simulation
+sorter('eng',{say:['Which search engine?','People need different things from the internet. Put each need under the engine that finds it best.','<b style="display:inline;font-size:inherit">A browser</b> (Chrome, Firefox, Edge, Safari, Opera) opens web pages. <b style="display:inline;font-size:inherit">A search engine</b> finds them.'],n:6,bw:170,
+bins:[['General','Google, Bing, Yahoo, DuckDuckGo','A general engine searches ordinary pages of the whole web.'],['Academic','Google Scholar','An academic engine searches books, journals and research articles.'],['Images','Google Images','An image search shows pictures.'],['Video','YouTube','A video search shows films and clips.']],
+items:[['The opening hours of a museum',0,'An ordinary web page gives this, so a general engine finds it.'],['The weather in Mwanza today',0,'A general engine finds news and weather pages.'],['A bus timetable from Arusha to Dodoma',0,'Timetables are on ordinary web pages.'],['A recipe for pilau in words',0,'Written recipes are on ordinary web pages.'],['The meaning of “photosynthesis”',0,'A general engine finds dictionaries and encyclopaedias.'],
+['A research article about malaria nets',1,'Research articles are in academic journals.'],['A university study on soil in Morogoro',1,'University studies are academic work.'],['A journal paper on teaching English',1,'“Journal” and “paper” point to academic work.'],
+['What Mount Kilimanjaro looks like',2,'You want to see it, so a picture answers best.'],['A drawing of a plant cell to copy',2,'A drawing is an image.'],['The flag of Tanzania',2,'You need to see its colours.'],
+['How to tie a tie, shown step by step',3,'Movement is easiest to follow in a video.'],['A recording of a school debate',3,'A debate has speaking and movement, so look for a video.'],['A demonstration of the high jump',3,'You need to see the movement.']]});
+
+// ---- Read the results
+const RP=[{q:'rufiji river',ask:[['the title link',0],['the web address',1],['the snippet, a short piece of the page',2],['the tab that shows only pictures',4]],hits:[['The Rufiji River and its delta','mito.mfano.ac.tz/rufiji','The Rufiji flows into the Indian Ocean. Its delta has wide mangrove forests …'],['Rufiji Beach Rooms: book today!','vyumba.mfano.com/rufiji','Best prices this week only. Call now and get a free breakfast …'],['Rufiji football club results','michezo.mfano.co.tz/rufiji','Saturday’s match ended two goals to one …']],
+ need:'You must write about the trees of the Rufiji delta. Which result will you open?',best:0,why:['Right. The snippet mentions mangrove forests, and .ac.tz is the address of a college or university.','This page sells rooms. The title and the snippet both advertise.','This page is about a football team that has the same name.']}];
+let R;tab('res',{say:['Parts of a results page','A results page has tabs at the top. Below them, each result has a title link, an address and a snippet. Read all three before you open a page.'],
+enter(){R={i:0,ok:-1,bad:-1,b:-1};this.draw()},
+draw(){const p=RP[0],a=p.ask[R.i];B.innerHTML=`<div class="paper"><p class="note">Practice search: <b>${p.q}</b></p><div class="row" style="margin:8px 0;border-bottom:1px solid var(--line)">${['All','Images','Videos','News'].map((t,i)=>`<button class="part ${R.ok===3+i&&i?'ok':''} ${R.bad===3+i?'no':''}" style="width:auto" data-p="${3+i}">${t}</button>`).join('')}</div><div class="resu" style="border:0;padding:0">${p.hits.map((h,j)=>`<div style="padding:8px 0;border-bottom:1px solid var(--line)" data-h="${j}">${[`<b>${h[0]}</b>`,`<u>${h[1]}</u>`,h[2]].map((t,k)=>`<button class="part ${R.ok===k&&a&&R.at===j?'ok':''} ${R.bad===k&&R.at===j?'no':''} ${!a&&R.b===j?j===p.best?'ok':'no':''}" data-p="${k}">${t}</button>`).join('')}</div>`).join('')}</div></div>`;
+ if(R.ok<0&&R.bad<0&&R.b<0)msg(a?`Tap <b>${a[0]}</b>.`:`<b>${p.need}</b>`);act(a?[R.ok>=0&&['Next',()=>{R.i++;R.ok=R.bad=-1;this.draw()},'go']]:[R.b===p.best&&['Start again',()=>this.enter(),'go']])},
+click(e){const t=e.target.closest('[data-p]');if(!t)return;const k=+t.dataset.p,p=RP[0],a=p.ask[R.i],j=+(t.closest('[data-h]')?.dataset.h??-1),N=['the title link. It is large and you press it to open the page','the web address. It shows who owns the page','the snippet. It shows a few words from the page','the “All” tab','the “Images” tab','the “Videos” tab','the “News” tab'];
+ if(!a){if(j<0)return;R.b=j;msg(p.why[j],j===p.best?'ok':'no');return this.draw()}if(R.ok>=0)return;R.at=j;if(k===a[1]){R.ok=k;R.bad=-1;msg(`Yes, this is ${N[k]}.`,'ok')}else{R.bad=k;msg(`This is ${N[k]}. Look for ${a[0]}.`,'no')}this.draw()}});
+
+// ---- The practice web: [title, address, text]
+const WEB=[['The Rufiji River and its delta','mito.mfano.ac.tz/rufiji','The Rufiji River flows into the Indian Ocean. Mangrove forest covers much of the delta.'],['Rivers of Tanzania','ramani.mfano.go.tz/mito','The Rufiji, the Pangani and the Ruvuma flow to the Indian Ocean.'],['Fishing on the Rufiji','habari.mfano.co.tz/rufiji','Families near the river catch fish and prawns.'],['Rufiji football club results','michezo.mfano.co.tz/rufiji','The match ended two goals to one.'],['Rufiji Beach Rooms','vyumba.mfano.com/rufiji','Book your room today. Best prices.'],['Bridges over the Pangani','habari.mfano.co.tz/pangani','A new bridge crosses the Pangani River.'],
+['The jaguar, a big cat of the Americas','wanyama.mfano.org/jaguar','The jaguar is an animal of the forests of Central and South America. It swims well.'],['What a jaguar eats','wanyama.mfano.org/jaguar-food','This animal hunts deer, fish and caimans.'],['Jaguar or leopard? Look at the spots','wanyama.mfano.org/spots','A jaguar has small dots inside its rings. A leopard does not.'],['Jaguar car for sale','magari.mfano.com/jaguar','Jaguar car, one owner, good price.'],['Jaguar car spare parts','magari.mfano.com/parts','Doors, lights and tyres for your Jaguar car.'],['History of the Jaguar car','magari.mfano.com/history','The car company began in England.'],['Jaguar car hire','magari.mfano.com/hire','Hire a Jaguar car for a wedding.'],['Fast cars of the year','habari.mfano.com/cars','We drive a Jaguar car and four others.'],
+['Unity is strength: a story','hadithi.mfano.org/unity','A father shows his sons that sticks tied together do not break. Unity is strength.'],['Proverbs in English','lugha.mfano.ac.tz/proverbs','Unity is strength. Many hands make light work.'],['Unity Gym: build your strength','gym.mfano.com/unity','Train with us for strength at our Unity Street gym.'],['Strength training for runners','michezo.mfano.com/strength','Weekly exercises for strength.'],['Unity Day speeches','habari.mfano.co.tz/unity','The speaker said that unity gives a nation its strength.'],
+['Malaria: how to protect your family','afya.mfano.go.tz/malaria','Sleep under a treated net. If you have a fever, go for a test early.'],['Malaria figures by region','takwimu.mfano.go.tz/malaria','Tables of malaria cases for each region.'],['Magic malaria drink','duka.mfano.com/malaria','Doctors hate this drink! Buy three bottles today.'],['My aunt cured malaria with soap','blogu.mfano.com/malaria','She told me and I believe her.'],['Malaria nets: a study','utafiti.mfano.ac.tz/nets','A study of treated nets in forty villages.'],['Malaria forum: ask anyone','gumzo.mfano.com/malaria','Post your question about malaria. No names needed.'],
+['Growing apple trees in Njombe','kilimo.mfano.go.tz/apple','Apple trees grow well in the cool highlands. Prune the tree each year.'],['Apple pests and how to stop them','kilimo.mfano.ac.tz/apple-pests','Insects can damage the fruit. Check each apple tree.'],['Apple phone prices','simu.mfano.com/apple','The newest Apple phone, screen and battery.'],['Repair your Apple phone','simu.mfano.com/repair','Broken Apple phone screen? We repair it in one day.'],['Apple phone or another phone?','simu.mfano.com/compare','We compare two phone cameras.'],['Apple cake recipe','mapishi.mfano.com/apple-cake','You need three apples, flour, eggs and sugar.'],
+['Maize planting dates by region','kilimo.mfano.go.tz/maize-dates','Planting dates for maize in every region. Plant when the rains are steady.'],['Maize planting: a beginner’s page','shamba.mfano.com/maize','Choose good seed. Ask your neighbours about dates for planting.'],['Maize flour prices','soko.mfano.co.tz/maize','Prices of maize flour this week.'],['Bean planting dates','kilimo.mfano.go.tz/beans','Planting dates for beans in every region.'],['Growing dates in the desert','matunda.mfano.com/dates','Dates are a sweet fruit. Planting them needs patience.'],['Maize diseases: a study','utafiti.mfano.ac.tz/maize','Leaf diseases of maize in the lake zone.'],
+['Serengeti: the great migration','hifadhi.mfano.go.tz/serengeti','Wildebeest and zebra move through the Serengeti each year.'],['Serengeti safari offers','safari.mfano.com/serengeti','Book your safari now.'],['Climbing Mount Kilimanjaro','hifadhi.mfano.go.tz/kilimanjaro','Kilimanjaro is the highest mountain in Africa at 5,895 metres.'],['Kilimanjaro Coffee House','kahawa.mfano.com/kilimanjaro','Fresh coffee every morning.'],['Examination results','mitihani.mfano.go.tz/results','Choose the year and the school to see examination results.'],['Examination tips from a student','blogu.mfano.com/exams','I read past papers and I sleep early.'],['Library opening hours','maktaba.mfano.go.tz/hours','The library opens at 8 in the morning.'],['How to join the online library','maktaba.mfano.go.tz/join','Register to read books online.'],['Dodoma bus timetable','mabasi.mfano.co.tz/dodoma','Buses leave at six, eight and ten.']].map(([t,u,x],i)=>({i,t,u,x,all:' '+(t+' '+x).toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,' ')+' '}));
+const STOP=new Set('a an the is are was were do does did what which who where when how why of in on to for and or i you my your it about me can that this with from at by'.split(' '));
+const stem=w=>w.length>3?w.replace(/ies$/,'y').replace(/([^s])s$/,'$1'):w,has=(p,w)=>p.all.split(' ').some(x=>stem(x)===stem(w));
+function find(q){q=q.toLowerCase().replace(/[“”„]/g,'"').replace(/[’']/g,'').replace(/[−–—]/g,'-');const o={ph:[],no:[],site:'',w:[],stop:[],tip:''};if((q.match(/"/g)||[]).length%2)o.tip='A quotation mark is missing. Put one before and one after the words.';if(/(^|\s)-\s/.test(q))o.tip='There is a space after the minus sign. Join it to the word, like -car.';if(/site:\s/.test(q+' ')||/site\s*:\s+\S/.test(q))o.tip='Do not leave a space after site: and write the address at once, like site:go.tz';
+ q=q.replace(/"([^"]+)"/g,(m,x)=>{o.ph.push(x.replace(/[^a-z0-9]+/g,' ').trim());return' '}).replace(/(^|\s)-(\w+)/g,(m,s,x)=>{o.no.push(x);return' '}).replace(/site:\.?(\S+)/g,(m,x)=>{o.site=x;return' '});for(const w of q.split(/[^a-z0-9:]+/))if(w)STOP.has(w)?o.stop.push(w):o.w.push(w.replace(':',''));
+ const r=o.w.length||o.ph.length||o.site?WEB.filter(p=>o.w.every(w=>has(p,w))&&o.ph.every(x=>p.all.includes(' '+x+' '))&&!o.no.some(w=>has(p,w))&&(!o.site||(p.u.split('/')[0]+'/').endsWith('.'+o.site.replace(/\/$/,'')+'/')||p.u.split('/')[0]===o.site)):[];
+ const sc=p=>[...o.w,...o.ph].reduce((a,w)=>a+(p.t.toLowerCase().includes(stem(w))?3:0),0);o.r=[...r].sort((a,b)=>sc(b)-sc(a));return o}
+const sheets=o=>`<div class="sheets" aria-hidden="true">${WEB.map(p=>`<i class="${o?o.r.includes(p)?'hit':'off':''}"></i>`).join('')}</div>`;
+// ---- Pick keywords
+const KQ=[['What kind of forest grows in the delta of the Rufiji River?',['forest','delta','rufiji','river'],[0]],['How can I protect my family from malaria?',['protect','family','malaria'],[19]],['When should farmers plant maize in my region?',['plant','maize','region'],[31]],['Which is the highest mountain in Africa?',['highest','mountain','africa'],[39]]];
+let K={i:0,on:[]};tab('key',{say:['Keywords carry the meaning','Tap the words that a page about this <b style="display:inline;font-size:inherit">must</b> contain. Leave the small words out. The sheets show how many pages are left.'],
+enter(){K.on=[];this.draw()},
+draw(){const q=KQ[K.i],w=q[0].replace('?','').split(' '),o=K.on.length?find(K.on.map(i=>w[i]).join(' ')):null,sm=K.on.filter(i=>STOP.has(w[i].toLowerCase())||/^(kind|should|grows)$/i.test(w[i])),good=o&&o.r.length&&o.r.length<=2&&q[2].every(i=>o.r.some(p=>p.i===i))&&!sm.length;
+ B.innerHTML=`<p class="need">Someone asks:</p><div class="row">${w.map((x,i)=>`<button class="card tok ${K.on.includes(i)?'on':''}" data-w="${i}" aria-pressed="${K.on.includes(i)}">${x}</button>`).join('')}</div>${sheets(o)}<div class="resu"${o&&o.r.length&&o.r.length<9?'':' hidden'}>${o?o.r.map(p=>`<div style="padding:6px 0"><b>${p.t}</b><u>${p.u}</u></div>`).join(''):''}</div>`;
+ if(!o)msg(`All ${WEB.length} pages of the practice web are here. Tap the first keyword.`);else if(good)msg(`<b>${K.on.map(i=>w[i].toLowerCase()).join(' ')}</b> leaves ${o.r.length} page${o.r.length>1?'s':''}, and it answers the question.`,'ok');else if(sm.length)msg(`“${w[sm[0]]}” is on too many pages to help. Tap it again to remove it.`,'no');else msg(o.r.length?`${o.r.length} page${o.r.length>1?'s':''} left. ${o.r.length>2?'Add another keyword.':'None of them answers the question yet. Change a word.'}`:'No page has all these words. Tap one again to remove it.');
+ act([K.on.length&&['Clear',()=>this.enter()],good&&['Next question',()=>{K.i=(K.i+1)%KQ.length;this.enter()},'go']])},
+click(e){const b=e.target.closest('[data-w]');if(!b)return;const i=+b.dataset.w;K.on=K.on.includes(i)?K.on.filter(x=>x!==i):[...K.on,i];this.draw()}});
+// ---- Narrow the search
+const MI=[{n:'Find out what kind of forest covers the Rufiji delta.',s:'rufiji',max:3,a:[0],t:'Add the word <b>river</b> or <b>delta</b>.'},{n:'Find out what the jaguar eats. You want the animal, not the car.',s:'jaguar',max:3,a:[7],t:'Take the cars away: add <b>-car</b>.',op:'-'},{n:'Find the story called “Unity is strength”, in those exact words.',s:'unity strength',max:2,a:[14],t:'Put quotation marks around the words: <b>"unity is strength"</b>.',op:'"'},{n:'Find what the government advises about malaria.',s:'malaria',max:2,a:[19],t:'Search only government addresses: add <b>site:go.tz</b>.',op:'site'},{n:'Find how to grow apple trees. You do not want phones.',s:'apple',max:3,a:[25],t:'Use <b>-phone</b>, or a second keyword such as <b>tree</b>.',op:'-'},{n:'Find the government page with planting dates for maize.',s:'maize',max:1,a:[31],t:'Join two tools: <b>"planting dates" maize site:go.tz</b>',op:'site'}];
+let M={i:0,q:'',o:null,open:null,tr:0,won:{}};
+const LB=tab('lab',{say:['Narrow the search','Type a search and press Search. If too many pages come back, change it. The three tools below do the hard work.'],
+enter(){M.q=MI[M.i].s;M.o=null;M.open=null;M.tr=0;ctl(`<table><tr><th>Tool</th><th>What it does</th></tr><tr><td><button data-ins='"'>" "</button></td><td>Finds these exact words, in this order</td></tr><tr><td><button data-ins="-">-</button></td><td>Removes pages with this word</td></tr><tr><td><button data-ins="site:go.tz">site:</button></td><td>Searches one kind of address. .go.tz is government and .ac.tz is a college or university</td></tr></table>`);this.draw()},
+draw(){const m=MI[M.i],o=M.o;if(M.open!=null){const p=WEB[M.open],ok=m.a.includes(p.i);B.innerHTML=`<p class="need">${m.n}</p><div class="paper"><p class="note" style="overflow-wrap:anywhere">${p.u}</p><p class="big">${p.t}</p><p style="font-size:18px">${p.x}</p></div>`;const few=o.r.length<=m.max;if(ok&&few){M.won[M.i]=1;msg(`This page answers it, and your search gave only ${o.r.length} result${o.r.length>1?'s':''}.`,'ok')}else if(ok)msg(`This page answers it. Your search gave ${o.r.length} results, though. Can you bring it down to ${m.max}?`);else msg('This page does not answer the question. Go back and look again.','no');act([['Back to the results',()=>{M.open=null;this.draw()}],ok&&few&&[M.i<5?'Next task':'Start again',()=>{M.i=(M.i+1)%6;act();this.enter()},'go']]);return}
+ B.innerHTML=`<p class="note">Task ${M.i+1} of 6</p><p class="need">${m.n}</p><div class="sbox"><input id="q" type="text" value="${esc(M.q)}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Search the practice web"><button class="go" id="gq">Search</button></div>${sheets(o)}<div class="resu"${o&&o.r.length?'':' hidden'}>${o?o.r.map(p=>`<button data-r="${p.i}"><b>${p.t}</b><u>${p.u}</u>${p.x}</button>`).join(''):''}</div>`;
+ const q=$('q');q.oninput=()=>M.q=q.value;q.onkeydown=e=>{if(e.key==='Enter')this.go()};$('gq').onclick=()=>this.go();
+ if(!o)msg(`The practice web has ${WEB.length} pages. Press Search to see what <b>${esc(M.q)}</b> finds.`);else if(o.tip)msg(o.tip,'no');else if(!o.r.length)msg('No page matches. Check the spelling, or remove a word.','no');else msg(`<b>${o.r.length} page${o.r.length>1?'s':''}.</b> ${o.r.length>m.max?M.tr>1?m.t:'That is more than you need. Change the search.':'Open the page that answers the task.'} ${o.stop.length?`The engine passed over “${o.stop.join('”, “')}”.`:''}`);
+ act(Object.keys(M.won).length?[[`${Object.keys(M.won).length} of 6 done`,()=>{},'',1]]:[])},
+go(){M.o=find(M.q);M.tr++;$('q').blur?.();this.draw()},
+click(e){const b=e.target.closest('[data-r]');if(b){M.open=+b.dataset.r;this.draw()}}});
+$('ctl').addEventListener('click',e=>{const b=e.target.closest('[data-ins]'),q=$('q');if(!b||!q)return;const k=b.dataset.ins,v=q.value.trimEnd();if(k==='"'){const s=q.selectionStart,n=q.selectionEnd,x=n>s?q.value.slice(s,n):v;q.value=n>s?q.value.slice(0,s)+'"'+x.trim()+'"'+q.value.slice(n):'"'+x+'"'}else q.value=v+' '+k;M.q=q.value;q.focus();q.setSelectionRange(q.value.length,q.value.length);msg(k==='"'?'Quotation marks added. Move them if they hold the wrong words.':k==='-'?'Now type the word you do not want, joined to the minus sign.':'The search now covers only .go.tz addresses. Press Search.')});
+T.res.test=async x=>{for(const k of [0,1,2,4]){x.A(`[data-p="${k}"]`)[0].click();if(x.$('#msg').className!=='ok')return'bad '+k;x.$('#act .go').click()}x.$('[data-h="0"] .part').click();return x.$('#msg').className};
+T.key.test=async x=>{const o=[];for(const q of KQ){const w=q[0].replace('?','').split(' ');q[1].forEach(k=>x.$(`[data-w="${w.findIndex(v=>v.toLowerCase()===k)}"]`).click());o.push(x.$('#msg').className||'NOT GOOD '+q[1]);x.$('#act .go')?.click()}return o.join()};
+T.lab.test=async x=>{const o=[];for(const[i,q]of['rufiji delta','jaguar animal -car','"unity is strength" story','malaria site:go.tz','apple tree -phone','"planting dates" maize site:go.tz'].entries()){x.$('#q').value=q;x.$('#q').oninput();x.$('#gq').click();const n=M.o.r.length;x.$(`[data-r="${MI[i].a[0]}"]`)?.click();o.push(n+(x.$('#msg').className||'?'));x.$('#act .go')?.click()}for(const m of MI)o.push(m.s+' '+find(m.s).r.length);o.push(find('jaguar - car').tip.slice(0,20),find('malaria site: go.tz').tip.slice(0,20));return o.join(', ')};
+practice([['What does a search engine do?',['Finds web pages that match your words','Opens and shows web pages','Protects a computer from viruses','Connects a phone to electricity'],'A search engine finds pages. A browser, such as Chrome or Firefox, opens them.'],
+['Which search finds pages about the fruit and not the phone?',['apple -phone','apple phone','apple - phone','"apple phone"'],'The minus sign joined to “phone” removes pages with that word.'],
+['You need research articles about soil. Which engine fits best?',['Google Scholar','YouTube','Google Images','A weather page'],'Google Scholar searches journals, books and studies.'],
+['Which search looks only at government pages?',['fertiliser site:go.tz','fertiliser go.tz -site','"fertiliser government"','site: go.tz fertiliser'],'Write site: and the address with no space between them.'],
+['What do quotation marks ask for?',['Those exact words in that order','Pages written by a famous person','Pages without those words','Only new pages'],'The words must appear together, in the same order.'],
+['Which are the best keywords for “How do I look after a young mango tree?”',['mango tree care','how do I look after','a young the','tree'],'“Mango”, “tree” and “care” carry the meaning.'],
+['A result has the address shamba.mfano.ac.tz. What does .ac.tz tell you?',['It belongs to a college or university in Tanzania','It belongs to a shop','It is a video','It is an advertisement'],'.ac.tz is for academic institutions and .go.tz is for government.'],
+['Which part of a result shows a few words from the page?',['The snippet','The title link','The address','The tab'],'Read the snippet to guess what the page contains.']]);
+begin();
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

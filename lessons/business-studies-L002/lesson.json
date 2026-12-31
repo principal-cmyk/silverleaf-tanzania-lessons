@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The links in this lesson need the internet.",
+   "On two screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -306,6 +307,21 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "money-farm-to-table",
+       "tab": "bc",
+       "at": 2,
+       "title": "Put the people in a rice chain in order",
+       "intro": "Here you put the people who bring rice to a family in the right order. It is a different product from the maize cards, but the thinking is the same.",
+       "tasks": [
+        "Press **Rice**. The cards for the people are mixed up.",
+        "Drag the next card into the glowing box. Start with the person who begins the chain and end with the person who uses the rice. You can also tap a card.",
+        "If the simulation says “Not the next one”, read the hint and try another card.",
+        "When the chain is complete, press **Send the product along the chain** and watch the rice travel.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Order the six maize cards"
@@ -1295,6 +1311,21 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "money-farm-to-table",
+       "tab": "rl",
+       "at": 22,
+       "title": "Take the lorry driver out of the chain",
+       "intro": "The simulation uses tomatoes, not sugar. The idea is the same: take one person out of the chain and see what happens.",
+       "tasks": [
+        "Make sure **Tomatoes** is chosen.",
+        "First make your **prediction**. If there is no lorry driver, will the buyer pay less, pay more, or get nothing?",
+        "Press **Lorry driver** to take that link away.",
+        "Read the words that explain the picture. What happens to the tomatoes on the farm? What happens to the price in the town?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "No lorries for a month"
@@ -2187,5 +2218,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book."
+ }
 }

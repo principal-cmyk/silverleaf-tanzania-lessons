@@ -488,3 +488,12 @@ input[type=checkbox],input[type=radio]{accent-color:var(--navy)}
 .q .fb{overflow-wrap:anywhere}
 @media (max-width:560px){.retry-banner .btn,.retry-row .btn{flex:1 1 100%}}
 /* end retry rule */
+
+/* A simulation card (lesson.js simNode): the picture of the simulation, what it is for, and the button that opens it in the reader panel */
+.src.sim{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:8px 18px;align-items:center;border-left-color:var(--gold)}
+.src.sim.nopic{grid-template-columns:minmax(0,1fr)}
+.sim-thumb{display:block;width:100%;height:auto;aspect-ratio:11/8;object-fit:cover;border-radius:10px;background:#0f2a2e}
+.sim-body h3{margin:.15em 0 .3em;color:var(--navy)}
+.sim-intro{margin:0 0 12px}
+.sim-body .hint{margin:8px 0 0}
+@media (max-width:520px){.src.sim{grid-template-columns:minmax(0,1fr)}.sim-thumb{max-height:190px;aspect-ratio:auto}.sim-body .btn{width:100%}}

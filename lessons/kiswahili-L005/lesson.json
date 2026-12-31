@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari la Kiswahili na kalamu. Utahitaji pia Kitabu chako cha Mwanafunzi cha Kiswahili Kidato cha Kwanza; utasoma ukurasa wa tano hadi wa saba. Utasema salamu kwa sauti, kwa hiyo kaa mahali unapoweza kuzungumza.",
+   "Kwenye skrini mbili unaweza pia kujaribu uigaji wa salamu na maneno ya adabu. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -449,6 +450,25 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "kiswahili-mawasiliano-salamu",
+       "tab": "sal",
+       "at": 6,
+       "title": "Chagua salamu inayofaa kwa kila mtu",
+       "intro": "Mwanafunzi anakutana na watu mbalimbali. Chagua salamu inayofaa, kisha uone jibu lake.",
+       "tasks": [
+        "Soma tukio la kwanza: ni nani, yuko wapi, na ni wakati gani.",
+        "Chagua salamu moja kati ya tatu. Ukikosea, soma sababu na ujaribu nyingine.",
+        "Ukipatia, tazama jibu la mtu uliyemsalimu. Kisha bonyeza **Endelea**.",
+        "Fanya angalau matukio matatu ya kwanza. Linganisha salamu ya rafiki mmoja na salamu ya wanafunzi wengi, pamoja na jibu la kila moja.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Salamu na majibu yake"
@@ -1393,6 +1413,25 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "kiswahili-mawasiliano-salamu",
+       "tab": "ada",
+       "at": 3,
+       "title": "Weka hali chini ya neno la adabu",
+       "intro": "Kila hali ina neno lake la heshima. Baada ya kila jibu sahihi, utaona sentensi ya mfano ya kusema.",
+       "tasks": [
+        "Buruta kila kadi hadi kwenye kisanduku chake. Unaweza pia kugusa kadi, kisha kisanduku.",
+        "Soma hali iliyo kwenye kila kadi, kisha uamue neno la adabu linalofaa kati ya **Tafadhali**, **Asante**, **Samahani**, **Pole**, **Karibu** na **Hongera**.",
+        "Soma sentensi ya mfano baada ya kila jibu sahihi, na uone inaanzaje.",
+        "Ukimaliza kadi za kwanza, bonyeza **Kadi zaidi** ili upate nyingine.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Andika upya kwa adabu"
@@ -2165,5 +2204,9 @@
    "url": "https://www.youtube.com/watch?v=o7gwb1Pl8rY"
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "Kwenye skrini mbili unaweza pia kujaribu uigaji wa salamu na maneno ya adabu. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+ }
 }

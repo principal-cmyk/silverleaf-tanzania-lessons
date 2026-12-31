@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physical and human geography</title>
+<meta name="claude:search" content="A first lesson in secondary school geography. Students tap mountains, rain, farms, roads and other features in a village scene, sort them into physical and human geography, and draw lines that show how one feature affects another. Also covers the branches of geography.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1f3322;--soft:#566b58;--line:#d5e2d3;--main:#2c6b3a;--stage:#bfe0ef;--tint:#f1f8ef;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{white-space:pre-line}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Physical and human geography simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Physical and human geography</h1>
+  <div class="row" id="tabs"><button data-m="sor">Physical or human?</button><button data-m="lnk">Draw the links</button><button data-m="bra">Branches</button><button data-m="prac">Practice</button></div>
+<section class="m" id="s-sor"><p class="say" id="sorS" aria-live="polite"></p>
+<div class="row" data-g="fk"><b>This feature is</b><button data-v="phy">Physical: made by nature</button><button data-v="hum">Human: made or done by people</button></div>
+<p id="fkR" aria-live="polite"></p>
+<div class="row"><button id="sorN">Show me another feature</button><button id="sorZ">Start again</button></div>
+<div class="nums"><div><span>Physical</span><strong id="sorA"></strong></div><div><span>Human</span><strong id="sorB"></strong></div><div><span>Right at the first try</span><strong id="sorC"></strong></div></div>
+</section>
+<section class="m" id="s-lnk"><p class="say" id="lnkS" aria-live="polite"></p>
+<details><summary>How to do this</summary><ol><li>Press one feature and keep holding.</li><li>Drag the line to a feature that it affects.</li><li>Let go, and read how the first one affects the second.</li></ol></details>
+<div class="row"><button id="lnkH">Show me a link</button><button id="lnkZ">Start again</button></div>
+<table><thead><tr><th>Link</th><th>Kind</th></tr></thead><tbody id="lnkB"></tbody></table>
+<p id="lnkX"></p>
+</section>
+<section class="m" id="s-bra"><p class="say" id="braS" aria-live="polite"></p>
+<div class="row" data-g="bk"><b>Which branch studies this question?</b><button data-v="geo">Geomorphology</button><button data-v="cli">Climatology</button><button data-v="bio">Biogeography and soils</button><button data-v="pop">Population geography</button><button data-v="set">Settlement geography</button><button data-v="eco">Economic geography</button></div>
+<p id="bkR" aria-live="polite"></p>
+<div class="row"><button id="braN">Next question</button></div>
+<div class="nums"><div><span>Question</span><strong id="braA"></strong></div><div><span>Right at the first try</span><strong id="braB"></strong></div></div>
+</section>
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band"><div class="in"><h2>Two parts of one subject</h2><div class="two">
+ <div><h3>Physical geography</h3><p>Studies the things that nature makes: landforms, rocks, weather, climate, rivers, soils, plants and animals.</p></div>
+ <div><h3>Human geography</h3><p>Studies people and what they do: population, settlement, farming, industry, trade, transport and tourism.</p></div>
+</div><p>Many things have both sides. A forest is physical, but a forest that people planted for timber is also human work. Say which part you mean.</p></div></div>
+<div class="band" style="padding-top:0"><div class="in"><h2>Think, then test it above</h2>
+<details><summary>Is a bridge physical or human?</summary><p>Human. People build it. The river under it is physical, and it is the reason for the bridge.</p></details>
+<details><summary>Name one way in which people change a physical feature.</summary><p>They cut the forest for firewood and farms. Then the rain washes the soil away more easily.</p></details>
+<details><summary>Why does a geographer study both parts?</summary><p>Because each affects the other. Rain and soil decide what people can grow, and people change the land.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>About the scene</h2>
+<p>The village and the mountain are drawn for practice and are not one real place. The links are the usual examples from Form One geography. You may find more links than the table holds.</p></div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#1f3322';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+const rr=i=>{const v=Math.sin(i*12.9898+1)*43758.5;return v-Math.floor(v)},r2=v=>Math.round(v*100)/100,f2=v=>v.toFixed(2),sig=v=>+v.toPrecision(3),near=(a,b,t)=>Math.abs(a-b)<=t*Math.abs(b);
+const vary=(v,p)=>v*(1+(rnd()*2-1)*p),num=id=>{const s=$(id).value.trim().replace(',','.');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const col=(a,b,t)=>a.map((v,i)=>mix(v,b[i],cl(t))),css=(a,o=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${o})`;
+const rows=a=>a.map(r=>'<tr>'+r.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('');
+let hint={},tries={}; // short messages, and wrong attempts at each calculation
+// Judge a calculation against the student's own readings. The first miss gives a hint, the second the working.
+function judge(id,out,own,tol,good,help,work){const v=num(id);let s;if(isNaN(v)){tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Type your answer first. If you are stuck, press Check again to see the working.':'Here is the working:\n'+work}else if(near(v,own,tol)){s='Correct. '+good;tries[id]=0}else{tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Not yet. '+help:'Here is the working:\n'+work}$(out).textContent=s}
+// ---- Geography kit: sky, small drawings, blocks of land, maps
+const DG=Math.PI/180,f1=v=>v.toFixed(1),lp=(a,b,t)=>a+(b-a)*t,fmt=n=>Math.round(n).toLocaleString('en-GB').replace(/,/g,' ');
+const ln=(a,b,f,w=1.6,d)=>{c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';if(d)c.setLineDash(d);c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke();c.setLineDash([])};
+const poly=(p,f,s,w)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.closePath();paint(f,s,w)};
+const lab=(s,x,y,al=0,o)=>{if(S.lab)txt(s,x,y,al,o)};
+// chk('a1',()=>[answer,tolerance,'praise','hint','working']) makes the answer box a1 work. okd('a1') says if it is right. clr empties boxes.
+const ANS={},chk=(k,f)=>{ANS[k]=f;$(k+'C').onclick=()=>{judge(k+'X',k+'R',...f());sync()};$(k+'X').onkeydown=e=>{if(e.key==='Enter')$(k+'C').click()}},okd=k=>/^Correct/.test($(k+'R').textContent),clr=(...a)=>a.forEach(k=>{$(k+'X').value='';$(k+'R').textContent='';tries[k+'X']=0});
+const pickOne=a=>a[Math.floor(rnd()*a.length)];
+function sky(a='#8ec5ea',b='#e9f3f4'){const L=-ox/sc,T=-oy/sc,g=c.createLinearGradient(0,T,0,T+H/sc);g.addColorStop(0,a);g.addColorStop(1,b);c.fillStyle=g;c.fillRect(L,T,W/sc,H/sc)}
+const fill=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+const cloud=(x,y,s,f='#fff',a=1)=>{c.globalAlpha=a;[[0,0,16],[15,-7,19],[33,-2,15],[-14,4,11],[46,5,10]].forEach(q=>dot(x+q[0]*s,y+q[1]*s,q[2]*s,f));c.fillStyle=f;box(x-22*s,y+2*s,76*s,13*s,6*s);c.fill();c.globalAlpha=1};
+const sun=(x,y,r)=>{dot(x,y,r*1.9,'rgba(255,226,120,.25)');dot(x,y,r*1.4,'rgba(255,220,100,.4)');dot(x,y,r,'#ffd23f')};
+const tree=(x,y,s=1,f='#3f7d35')=>{c.fillStyle='#6b4a2b';c.fillRect(x-1.4*s,y-9*s,2.8*s,9*s);dot(x,y-14*s,7*s,f);dot(x-4.5*s,y-11*s,5*s,f);dot(x+4.5*s,y-11*s,5*s,f);dot(x-2*s,y-16*s,3.4*s,'rgba(255,255,255,.18)')};
+const acacia=(x,y,s=1)=>{ln([x,y],[x-1*s,y-10*s],'#5e4327',1.8*s);ln([x-1*s,y-8*s],[x-7*s,y-14*s],'#5e4327',1.1*s);ln([x-1*s,y-8*s],[x+6*s,y-14*s],'#5e4327',1.1*s);oval(x,y-15*s,12*s,3.6*s,'#5d7c2e');oval(x-2*s,y-16.5*s,8*s,2.4*s,'#7d9b41')};
+const palm=(x,y,s=1)=>{c.strokeStyle='#7a5a36';c.lineWidth=2*s;c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x+1*s,y-12*s,x+5*s,y-20*s);c.stroke();c.strokeStyle='#3d7a3a';c.lineWidth=2*s;for(let i=0;i<7;i++){const a=-Math.PI*i/6;c.beginPath();c.moveTo(x+5*s,y-20*s);c.quadraticCurveTo(x+5*s+Math.cos(a)*7*s,y-24*s+Math.sin(a)*5*s,x+5*s+Math.cos(a)*12*s,y-16*s+Math.sin(a)*7*s);c.stroke()}};
+const house=(x,y,s=1,w='#f1e3c8',r='#a8452c')=>{c.fillStyle=w;c.fillRect(x-9*s,y-9*s,18*s,9*s);poly([[x-11*s,y-9*s],[x-6*s,y-16*s],[x+6*s,y-16*s],[x+11*s,y-9*s]],r);c.fillStyle='#5b3a21';c.fillRect(x-2*s,y-6*s,4*s,6*s);c.fillStyle='#7fa8bd';c.fillRect(x+4*s,y-7*s,3*s,3*s)};
+const man=(x,y,s=1,f='#1d5fa8')=>{ln([x-2*s,y],[x-1*s,y-7*s],'#2b2b3a',2*s);ln([x+2*s,y],[x+1*s,y-7*s],'#2b2b3a',2*s);c.fillStyle=f;box(x-3.6*s,y-16*s,7.2*s,10*s,2*s);c.fill();dot(x,y-19.5*s,3.4*s,'#6b4226')};
+const boat=(x,y,s=1)=>{poly([[x-11*s,y-3*s],[x+12*s,y-3*s],[x+7*s,y+3*s],[x-8*s,y+3*s]],'#6b3f20');ln([x,y-3*s],[x,y-24*s],'#4c2c14',1.3*s);poly([[x+1*s,y-24*s],[x+12*s,y-7*s],[x+1*s,y-5*s]],'#fbf6e8','#b9ae92',.6)};
+// Bearings: 0 is north and they run clockwise.
+const brg=(a,b)=>(Math.atan2(b[0]-a[0],a[1]-b[1])/DG+360)%360,toB=(p,b,d)=>[p[0]+Math.sin(b*DG)*d,p[1]-Math.cos(b*DG)*d],b3=v=>String(Math.round(v)%360).padStart(3,'0')+'°';
+const PTS16=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'],FULL={N:'north',E:'east',S:'south',W:'west'},pt16=b=>PTS16[Math.round(b/22.5)%16],pt8=b=>PTS16[Math.round(b/45)%8*2];
+function rose(x,y,r){for(let i=0;i<8;i++){const b=i*45,R=i%2?r*.62:r,a=toB([x,y],b,R),l=toB([x,y],b-45/2,r*.24),q=toB([x,y],b+45/2,r*.24);poly([[x,y],l,a],i%2?'#7f8ba0':'#22304a');poly([[x,y],q,a],i%2?'#c3cad6':'#fff','#22304a',.7)}['N','E','S','W'].forEach((s,i)=>{const p=toB([x,y],i*90,r+9);txt(s,p[0],p[1],0,{b:1,bg:0,c:i?INK:'#b3261e'})})}
+// Smooth noise, the same each time
+const NG=(()=>{const a=new Float32Array(4096);for(let i=0;i<4096;i++)a[i]=rr(i+7);return a})(),nz=(x,y)=>{const i=Math.floor(x),j=Math.floor(y),u=x-i,v=y-j,s=u*u*(3-2*u),t=v*v*(3-2*v),g=(a,b)=>NG[((a&63)*64+(b&63))&4095];return lp(lp(g(i,j),g(i,j+1),t),lp(g(i+1,j),g(i+1,j+1),t),s)*2-1},fbm=(x,y)=>nz(x,y)*.55+nz(x*2.1+9,y*2.1)*.28+nz(x*4.3,y*4.3+5)*.17;
+/* A block of land seen from the front and above, with its cut face showing the rocks.
+   u runs 0 to 1 from left to right, v 0 to 1 from front to back, heights are in drawing units.
+   show(key,fn): when key changes, fn fills H (height) and A (water level, NO for none), then the picture is made again.
+   P(u,v,h) gives the place on the screen, at(u,v) the height. */
+const NO=-1e9;
+function land({nx=300,ny=130,x=10,w=380,y=330,d=150,base=44,top=150,col,front,sea=[[96,176,190],[18,84,128]]}){
+  const q=nx/w,RH=Math.ceil((top+d+base)*q),yb=(top+d)*q,cv2=document.createElement('canvas');cv2.width=nx;cv2.height=RH;const g=cv2.getContext('2d'),im=g.createImageData(nx,RH),D=im.data,Hh=new Float32Array(nx*ny),A=new Float32Array(nx*ny).fill(NO),G=new Float32Array(nx*ny),C=[0,0,0];
+  for(let j=0;j<ny;j++)for(let i=0;i<nx;i++)G[j*nx+i]=fbm(i/nx*9,j/ny*5);
+  const L={sea,H:Hh,A,G,nx,ny,key:null,t:0,x,y,w,d,base,
+   each(f){for(let j=0,k=0;j<ny;j++)for(let i=0;i<nx;i++,k++)f(i/(nx-1),j/(ny-1),k,i,j)},
+   at(u,v){return Hh[Math.round(cl(v)*(ny-1))*nx+Math.round(cl(u)*(nx-1))]},P:(u,v,h=0)=>[x+u*w,y-v*d-h],G2:(u,v,e=0)=>[x+u*w,y-v*d-Math.max(L.at(u,v),A[Math.round(cl(v)*(ny-1))*nx+Math.round(cl(u)*(nx-1))])-e],
+   paint(){D.fill(0);const set=(i,yy,r,g,b)=>{const p=(yy*nx+i)*4;D[p]=r;D[p+1]=g;D[p+2]=b;D[p+3]=255},ce=nx/w;
+    for(let i=0;i<nx;i++){const u=i/(nx-1),h0=Hh[i],a0=A[i],s0=Math.max(0,Math.ceil(yb-Math.max(h0,a0)*q));
+     for(let yy=RH-1;yy>=s0;yy--){const h=(yb-yy)/q;if(h>h0){C[0]=sea[1][0]*.8+26;C[1]=sea[1][1]*.8+44;C[2]=sea[1][2]*.8+46}else front(u,h,h0,C);const e=h0-h<1.2&&h<=h0?.72:.94+.06*NG[(i*7+yy*13)&4095];set(i,yy,C[0]*e,C[1]*e,C[2]*e)}
+     let yt=s0;for(let j=0;j<ny;j++){const k=j*nx+i,h=Hh[k],wet=A[k]>h,z=wet?A[k]:h,sy=Math.max(0,Math.floor(yb-j/ny*d*q-z*q));if(sy>=yt)continue;
+      const l=i?k-1:k,r=i<nx-1?k+1:k,f=j?k-nx:k,b=j<ny-1?k+nx:k,dx=(Hh[r]-Hh[l])/((r-l)||1)*ce,dz=(Hh[b]-Hh[f])/(((b-f)/nx)||1)/(d/ny)*.62;let e;
+      if(wet){const p=cl((A[k]-h)/14);C[0]=lp(sea[0][0],sea[1][0],p);C[1]=lp(sea[0][1],sea[1][1],p);C[2]=lp(sea[0][2],sea[1][2],p);e=.97+.07*G[k]}
+      else{const m=Math.sqrt(dx*dx+dz*dz+1);col(u,j/(ny-1),h,m-1,G[k],C);e=.34+.82*Math.max(0,(dx*.6+.7+dz*.42)/m);e=Math.min(1.25,e)*(.95+.1*NG[(k*31)&4095])}
+      for(let yy=yt-1;yy>=sy;yy--)set(i,yy,Math.min(255,C[0]*e),Math.min(255,C[1]*e),Math.min(255,C[2]*e));yt=sy}}
+    g.putImageData(im,0,0)},
+   show(key,fn){const n=performance.now();if(key!==L.key&&(n-L.t>50||L.key==null)){L.key=key;L.t=n;fn(L);L.paint()}oval(x+w/2,y+base+4,w*.5,9,'rgba(30,50,60,.16)');c.drawImage(cv2,x,y-d-top,w,RH/q)}};return L}
+const tint=(C,a,b,t)=>{t=cl(t);C[0]=lp(a[0],b[0],t);C[1]=lp(a[1],b[1],t);C[2]=lp(a[2],b[2],t)};
+const GRASS=[128,164,78],DRYG=[186,176,104],ROCK=[150,132,112],SAND=[226,204,150],SNOW=[246,250,253],SOIL=[158,104,62],WOOD=[70,118,58];
+const turf=(u,v,h,s,g,C)=>{tint(C,GRASS,DRYG,.5+g);if(s>.35)tint(C,C,ROCK,(s-.35)*2.2)};
+const beds=(B,wob=0)=>(u,h,h0,C)=>{const z=h+wob*Math.sin(u*9);const b=B.find(q=>z>=q[0])||B[B.length-1];C[0]=b[1][0];C[1]=b[1][1];C[2]=b[1][2]};
+// Maps. Rings are stored as steps, unpack them to degrees.
+const undo=(a,k)=>{const o=[];let x=0,y=0;for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o.push([x/k,y/k])}return o};
+const inside=(p,r)=>{let t=false;for(let i=0,j=r.length-1;i<r.length;j=i++)if(r[i][1]>p[1]!==r[j][1]>p[1]&&p[0]<(r[j][0]-r[i][0])*(p[1]-r[i][1])/(r[j][1]-r[i][1])+r[i][0])t=!t;return t};
+const unb=s=>{const b=atob(s),u=new Uint8Array(b.length);for(let i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u};
+Object.assign(S,{fk:'',bk:''});
+// name, x, y, physical, what to say, radius
+const FE=[['Mountain',282,92,1,'Movements inside the Earth or volcanoes make mountains.',30],['Rain',182,92,1,'Rain is part of the weather.',24],['Sun',52,62,1,'The Sun heats the land, the sea and the air.',20],['Forest',350,190,1,'These trees grew without people.',24],['River',206,212,1,'Water from the mountain cut this valley.',17],['Lake',66,356,1,'Water collected in low land.',26],['Elephants',338,352,1,'Wild animals belong to nature.',26],['Soil',214,338,1,'Soil forms from rock and from dead plants.',18],['Village',104,214,0,'People built these homes. A village is a settlement.',24],['School',36,206,0,'People built the school for education.',18],['Farm',282,290,0,'People cleared the land and planted maize.',26],['Road',330,262,0,'People built the road for transport.',18],['Bridge',193,257,0,'People built it to cross the river.',14],['Market',92,280,0,'People meet here to buy and sell.',20],['Fishing boat',112,342,0,'Fishing is work that people do.',18],['Lodge',250,176,0,'People built it for tourists.',16]],fi=n=>FE.findIndex(q=>q[0]===n);
+let G1;const gNew=()=>{G1={sel:0,ok:{},miss:{},first:0}};gNew();
+const elephant=(x,y,s,d=1)=>{c.save();c.translate(x,y);c.scale(s*d,s);c.fillStyle='#7b7f86';c.beginPath();c.ellipse(0,-11,12,8,0,0,TAU);c.fill();[-8,-3,4,8].forEach(q=>c.fillRect(q-1.8,-8,3.6,8));dot(12,-14,6.4);c.strokeStyle='#7b7f86';c.lineWidth=3;c.lineCap='round';c.beginPath();c.moveTo(17,-13);c.quadraticCurveTo(21,-6,18,-1);c.stroke();c.fillStyle='#666a71';c.beginPath();c.ellipse(9,-14,4,5.6,.2,0,TAU);c.fill();ln([16,-10],[20,-9],'#fff',1.4);dot(14.5,-15.5,.9,'#111');c.restore()};
+const RV1=curve([[262,150],[236,176],[204,206],[196,238],[190,262],[168,292],[138,318],[104,340]]),RD1=curve([[-60,262],[40,252],[110,250],[190,256],[262,252],[330,262],[460,256]]);
+function view1(t){const L=-ox/sc,R=L+W/sc,B=400+oy/sc;sky('#86c3ea','#e9f4f2');sun(52,62,15);poly([[L,176],[30,150],[90,168],[150,146],[210,172],[R,150],[R,B],[L,B]],'#9dbd8c');poly([[150,186],[190,148],[226,112],[252,88],[282,58],[306,82],[336,112],[372,146],[430,186]],'#8b8a86');poly([[282,58],[306,82],[318,94],[300,92],[290,104],[280,90],[266,100],[252,88]],'#fff');poly([[282,58],[336,112],[372,146],[430,186],[300,186]],'rgba(30,40,50,.16)');const g=c.createLinearGradient(0,176,0,B);g.addColorStop(0,'#9cc06c');g.addColorStop(1,'#83ad55');c.fillStyle=g;c.fillRect(L,178,R-L,B);
+ cloud(166,84,1.1,'#8593a0');for(let i=0;i<22;i++){const f=(t*.9+rr(i))%1,x=146+rr(i+4)*74;ln([x,100+f*56],[x-2,107+f*56],`rgba(40,95,170,${.75*(1-f*.5)})`,1.5)}
+ tube(RV1,11,'#4b9cc9','#d6c793');c.fillStyle='#4b9cc9';oval(60,360,66,30,'#d6c793');oval(60,360,62,27,'#4b9cc9');for(let i=0;i<5;i++)ln([20+i*20+Math.sin(t+i)*3,350+i%3*8],[32+i*20+Math.sin(t+i)*3,350+i%3*8],'rgba(255,255,255,.5)',1.3);
+ for(let i=0;i<17;i++)tree(316+rr(i)*(R-316),176+i*2.6,1.25+rr(i+3)*.4,'#33692f');
+ tube(RD1,11,'#c9a56e','#a7834f');ln([180,248],[180,266],'#6b4a2b',3);c.fillStyle='#8a6a44';c.fillRect(178,250,32,12);for(let i=0;i<5;i++)ln([180+i*7,249],[180+i*7,263],'#5d4427',1.2);ln([178,248],[210,248],'#5d4427',2);ln([178,264],[210,264],'#5d4427',2);
+ [[82,206],[108,200],[130,212],[96,226],[122,232]].forEach((p,i)=>house(p[0],p[1],1.15,'#f1e3c8',i%2?'#a8452c':'#b7bdc1'));c.fillStyle='#f6efdc';c.fillRect(14,196,44,17);poly([[10,197],[18,186],[54,186],[62,197]],'#2f6ea5');for(let i=0;i<4;i++){c.fillStyle='#7fa8bd';c.fillRect(18+i*10,201,6,6)}ln([64,213],[64,180],'#555',1.4);poly([[64,180],[78,183],[64,187]],'#1a8a3a');
+ poly([[246,272],[318,272],[334,310],[238,310]],'#b58a50');for(let i=0;i<4;i++)for(let j=0;j<8;j++){const y=279+i*9,x=250-i*2.4+j*(9.4+i*.7);ln([x,y+3],[x,y-6],'#4f8f35',2);ln([x,y-2],[x+4,y-6],'#6fb04b',1.6)}
+ for(let i=0;i<3;i++){const x=66+i*20;c.fillStyle='#e7d9b8';c.fillRect(x,276,16,12);poly([[x-2,277],[x+3,268],[x+13,268],[x+18,277]],['#d8443a','#f0b32e','#2f8f83'][i]);dot(x+5,287,2,'#e06a2c');dot(x+10,287,2,'#7da83a')}man(130,290,.9,'#8a3f7a');man(60,292,.9,'#1d5fa8');
+ c.fillStyle='#b27a45';c.fillRect(234,166,32,15);poly([[229,167],[240,155],[260,155],[271,167]],'#6d4a28');c.fillStyle='#ffe9a8';c.fillRect(239,170,6,6);c.fillRect(254,170,6,6);
+ boat(112,350,1);man(110,347,.6,'#d8602a');poly([[196,330],[234,328],[238,352],[192,354]],'#7a4d2b');for(let i=0;i<14;i++)dot(198+rr(i)*36,334+rr(i+8)*16,1.2,i%2?'#a3703f':'#4f3018');ln([194,330],[236,327],'#5f9a3a',3);
+ elephant(322,362,1.3);elephant(352,356,1,-1);acacia(384,350,1.3)}
+const tag1=(i,f)=>{const q=FE[i];txt(q[0],q[1],q[2]+q[5]*.78,0,{b:1,s:8,bg:f,c:'#fff'})};
+$('sorN').onclick=()=>{for(let k=1;k<=FE.length;k++){const j=(G1.sel+k)%FE.length;if(!G1.ok[j]){G1.sel=j;break}}S.fk='';$('fkR').textContent='';sync()};$('sorZ').onclick=()=>{gNew();S.fk='';$('fkR').textContent='';sync()};
+ON.fk=v=>{const i=G1.sel,q=FE[i],r=v==='phy';if(r===!!q[3]){if(!G1.ok[i]){G1.ok[i]=1;if(!G1.miss[i])G1.first++}$('fkR').textContent=`Correct. ${q[4]}`}else{G1.miss[i]=1;$('fkR').textContent=`Not correct. Ask yourself: would ${q[0].toLowerCase()==='elephants'?'they':'it'} be here if no people had ever lived here?`}};
+const nOK=p=>FE.filter((q,i)=>G1.ok[i]&&!!q[3]===p).length;
+SC.sor={enter(){},step(){},draw(t){view1(t);FE.forEach((q,i)=>{if(G1.ok[i])tag1(i,q[3]?'#2c6b3a':'#b0441f')});const q=FE[G1.sel];c.strokeStyle='#ffc93c';c.lineWidth=4;c.beginPath();c.arc(q[1],q[2],q[5]+3,0,TAU);c.stroke();if(!G1.ok[G1.sel])txt(q[0],q[1],q[2]+q[5]*.78,0,{b:1,s:9});c.fillStyle='rgba(255,255,255,.9)'},
+text(){const n=Object.keys(G1.ok).length,q=FE[G1.sel];put('sorA',nOK(true)+' of 8');put('sorB',nOK(false)+' of 8');put('sorC',G1.first+' of '+FE.length);say('sorS',n===16?'All 16 features are sorted':q[0],n===16?'Green names are physical. Orange names are human.':'Did nature make it, or did people? You can also press any other feature in the picture.')}};
+// ---- Links
+const LK=[['Mountain','Rain','Wet air must rise over the mountain. It cools, and rain falls.'],['Rain','River','Rain fills the river.'],['Rain','Farm','The maize needs rain. In a dry year the harvest is small.'],['River','Lake','The river carries water and mud into the lake.'],['River','Bridge','People must build a bridge to cross the river.'],['River','Village','People settled here because water is near.'],['Soil','Farm','Deep, dark soil gives a better harvest.'],['Farm','Market','Farmers sell their maize in the market.'],['Road','Market','Traders and buyers come by road.'],['Lake','Fishing boat','The fish in the lake give people work.'],['Mountain','Lodge','Tourists come to climb the mountain, so people built a lodge.'],['Elephants','Lodge','Tourists come to see wild animals.'],['Village','Forest','People cut trees for firewood and building.'],['Farm','Soil','Bare fields lose soil when heavy rain falls.'],['Sun','Rain','The Sun heats water. It rises as vapour and later falls as rain.'],['Farm','Elephants','New farms take land from wild animals.'],['Lodge','Village','The lodge gives work to people of the village.'],['Forest','Soil','Roots and leaves hold the soil in place.']];let L1;const lNew=()=>{L1={d:[],from:-1,x:0,y:0,last:-1,msg:''}};lNew();const kd=l=>{const f=n=>FE[fi(n)][3]?'physical':'human';return f(l[0])+' → '+f(l[1])};
+const try1=(a,b)=>{const A=FE[a][0],B=FE[b][0],k=LK.findIndex(l=>l[0]===A&&l[1]===B);if(k>=0){if(!L1.d.includes(k))L1.d.push(k);L1.last=k;L1.msg=''}else{const r=LK.findIndex(l=>l[0]===B&&l[1]===A);L1.msg=r>=0?`This link runs the other way: from ${B.toLowerCase()} to ${A.toLowerCase()}. Try it.`:`${A} to ${B.toLowerCase()} is not in this list. If you can explain it, tell your teacher. It may be a good answer.`}};
+$('lnkH').onclick=()=>{const k=LK.findIndex((l,i)=>!L1.d.includes(i));if(k>=0){L1.d.push(k);L1.last=k;L1.msg=''}sync()};$('lnkZ').onclick=()=>{lNew();sync()};
+const lnkA=(l,f,w)=>{const a=FE[fi(l[0])],b=FE[fi(l[1])],d=Math.hypot(b[1]-a[1],b[2]-a[2]),ux=(b[1]-a[1])/d,uy=(b[2]-a[2])/d;arrow(a[1]+ux*13,a[2]+uy*13,b[1]-ux*13,b[2]-uy*13,w,f)};
+SC.lnk={enter(){},step(){},draw(t){view1(t);c.fillStyle='rgba(255,255,255,.28)';c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc);L1.d.forEach(k=>{if(k!==L1.last)lnkA(LK[k],'rgba(35,55,75,.6)',3)});if(L1.last>=0)lnkA(LK[L1.last],'#d8401f',6);FE.forEach(q=>{dot(q[1],q[2],10,q[3]?'#2c6b3a':'#b0441f');c.strokeStyle='#fff';c.lineWidth=2;c.stroke();txt(q[0],q[1],q[2]+18,0,{b:1,s:7.6})});if(L1.from>=0){const a=FE[L1.from];arrow(a[1],a[2],L1.x,L1.y,5,'#ffc93c')}},
+text(){const n=L1.d.length,l=LK[L1.last];say('lnkS',L1.msg?'Not in the list':l?`${l[0]} → ${l[1].toLowerCase()}`:'How does one feature affect another?',L1.msg||(l?l[2]:'Drag from one dot to another. Green dots are physical and orange dots are human.'));put('lnkB',n?rows(L1.d.slice().reverse().map(k=>[`${LK[k][0]} → ${LK[k][1].toLowerCase()}`,kd(LK[k])])):rows([['…','']]));put('lnkX',n?`${n} of ${LK.length} links found.`:'')}};
+// ---- Branches
+const BR=[['How did this mountain form?','Mountain','geo','Geomorphology studies landforms and how they are made.'],['Why does more rain fall on this side?','Rain','cli','Climatology studies weather and climate.'],['Why do so many young people leave the village?','Village','pop','Population geography studies numbers of people and their movements.'],['Which plants and animals live in this forest?','Forest','bio','Biogeography studies plants, animals and the soils they need.'],['Why did people build their homes here?','Village','set','Settlement geography studies where people live and the patterns of their homes.'],['What do farmers earn from their maize?','Farm','eco','Economic geography studies farming, industry, trade and transport.'],['How does the river cut its valley?','River','geo','A valley is a landform, so this is geomorphology.'],['How many tourists sleep in the lodge each year?','Lodge','eco','Tourism is an economic activity.']];let B1={i:0,f:0,miss:0,done:0};
+ON.bk=v=>{const q=BR[B1.i];if(v===q[2]){if(!B1.done&&!B1.miss)B1.f++;B1.done=1;$('bkR').textContent='Correct. '+q[3]}else{B1.miss=1;$('bkR').textContent='Not this branch. '+BR.find(k=>k[2]===v)[3]}};$('braN').onclick=()=>{if(B1.i===7)B1.f=0;B1.i=(B1.i+1)%8;B1.miss=B1.done=0;S.bk='';$('bkR').textContent='';sync()};
+SC.bra={enter(){},step(){},draw(t){view1(t);const q=BR[B1.i],f=FE[fi(q[1])];c.save();c.beginPath();c.rect(-ox/sc,-oy/sc,W/sc,H/sc);c.arc(f[1],f[2],f[5]+8,0,TAU,true);c.fillStyle='rgba(15,35,30,.5)';c.fill('evenodd');c.restore();c.strokeStyle='#ffc93c';c.lineWidth=4;c.beginPath();c.arc(f[1],f[2],f[5]+8,0,TAU);c.stroke();c.fillStyle='#fff';box(14,34,372,34,8);c.fill();txt(q[0],200,51,0,{b:1,s:11,bg:0})},
+text(){put('braA',B1.i+1+' of 8');put('braB',String(B1.f));say('braS',BR[B1.i][0],'Look at what the question is about: land, weather, living things, people, homes or work?')}};
+const NEXT={sor:()=>G1.ok[G1.sel]?Object.keys(G1.ok).length<16?'sorN':'':'fk:?',lnk:()=>L1.d.length<LK.length?'lnkH':'',bra:()=>B1.done?'braN':'bk:?'},TIP={'fk:?':'Physical or human?',sorN:'Press another feature',lnkH:'Drag from one dot to another',braN:'Next question','bk:?':'Which branch of geography?'},WAIT={sor:n=>n?'':'Well done. All 16 are sorted',lnk:n=>n?'':'You found every link in the list',bra:()=>''};
+const HANDS={sor:()=>FE.map((q,i)=>({n:'f'+i,r:[q[1]-q[5]*.8,q[2]-q[5]*.8,q[5]*1.6,q[5]*1.6],fn:()=>{G1.sel=i;S.fk='';$('fkR').textContent='';sync()}})),lnk:()=>FE.map((q,i)=>({n:'l'+i,r:[q[1]-13,q[2]-13,26,26],mv:(dx,dy,x,y)=>{L1.from=i;L1.x=x;L1.y=y},end:()=>{const j=FE.findIndex((p,k)=>k!==i&&Math.hypot(p[1]-L1.x,p[2]-L1.y)<20);L1.from=-1;if(j>=0)try1(i,j);sync()},tip:'Keep holding and drag to another dot'})),bra:()=>[]};
+// Moving things on the bench. HANDS[scene]() lists them: b button it stands for, r area [x,y,w,h], tip advice,
+// to [x,y,radius,name] where to drop it, g picture that follows the pointer, mv(dx,dy,x,y) for things that slide with the pointer.
+// NEXT[scene]() names the next button, TIP its advice, WAIT[scene]() what to say while nothing needs doing.
+let hold=null,over=null,note='',noteT=0;
+{const T0=$('tabs').onclick;$('tabs').onclick=e=>{noteT=0;hint={};T0(e)}}
+const things=()=>(HANDS[scene()]?.()||[]).filter(i=>!i.b||!$(i.b).disabled),xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]};
+const pick=(x,y)=>things().find(({r})=>x>r[0]-6&&x<r[0]+r[2]+6&&y>r[1]-6&&y<r[1]+r[3]+6);
+const act=(i,x,y)=>{noteT=0;i.fn?i.fn(x,y):i.b&&$(i.b).click()},tell=s=>{note=s;noteT=performance.now()+3800};
+cv.onclick=null;
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0])))e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),i=pick(x,y);if(!i||e.button)return;try{cv.setPointerCapture(e.pointerId)}catch{}hold={i,x,y,X:x,Y:y,far:false}};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(hold){const h=hold,dx=x-h.x,dy=y-h.y;h.x=x;h.y=y;if(Math.hypot(x-h.X,y-h.Y)>6)h.far=true;if(h.i.mv){h.i.mv(dx,dy,x,y);sync()}}else over=pick(x,y);cv.style.cursor=hold?'grabbing':over?over.to||over.mv?'grab':'pointer':''};
+cv.onpointerup=()=>{const h=hold;hold=null;cv.style.cursor='';if(!h)return;const i=h.i;if(i.mv){h.far?i.end?.():tell(i.tip);return}if(!h.far||!i.to){act(i,h.x,h.y);return}
+ i.bad&&Math.hypot(h.x-i.bad[0],h.y-i.bad[1])<i.bad[2]?tell(i.bad[3]):Math.hypot(h.x-i.to[0],h.y-i.to[1])<i.to[2]?act(i,h.x,h.y):tell(`Drop it on ${i.to[3]}`)};
+cv.onpointercancel=()=>{hold=null};
+for(const k in HANDS){const D=SC[k].draw,X=SC[k].text;
+ SC[k].draw=t=>{D(t);const l=things(),n=NEXT[k](),i=l.find(v=>(v.n||v.b)===n);if(i&&!hold){const [x,y,w,h]=i.r,q=S.run?1.5+Math.sin(t*2.4)*1.5:0;c.strokeStyle='#ffc93c';c.lineWidth=3;box(x-4-q,y-4-q,w+8+q*2,h+8+q*2,10);c.stroke()}
+  if(hold?.i.to){const [x,y,r]=hold.i.to;c.setLineDash([7,6]);c.strokeStyle='#ffc93c';c.lineWidth=3.5;c.beginPath();c.arc(x,y,r*.62,0,7);c.stroke();c.setLineDash([]);if(hold.far)hold.i.g(hold.x,hold.y)}
+  const w=WAIT[k]?.(n),m=performance.now()<noteT?note:hold?.i.to?`Drop it on ${hold.i.to[3]}`:!S.run?'Paused. Press Play':w||i?.tip||TIP[n];if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:11})};
+ SC[k].text=()=>{X();const n=NEXT[k]();all(`#s-${k} button,#s-${k} input[type=text]`).forEach(b=>b.classList.toggle('go',!!n&&(b.id===n||b.parentNode.dataset.g+':'+b.dataset.v===n||/I$/.test(n)&&b.id===n.slice(0,-1)+'J')))}}
+const go=(o,f)=>()=>{Object.assign(S,o);f?.()},sf=n=>go({fk:''},()=>{gNew();G1.sel=fi(n);$('fkR').textContent=''});
+Q=[
+['Which of these is a physical feature?','sor',sf('River'),null,[['A river','Nature made it.'],['A bridge','People build bridges.'],['A market','People made it for trade.'],['A road','People build roads.']]],
+['Which of these belongs to human geography?','sor',sf('Farm'),null,[['Farming','It is work that people do.'],['Rainfall','It is part of climate.'],['Mountains','They are landforms.'],['Wild animals','They belong to nature.']]],
+['A river makes people build a bridge. What kind of link is this?','lnk',go({},()=>{lNew()}),()=>{L1.d=[4];L1.last=4},[['Physical affects human','The river is physical and the bridge is human.'],['Human affects physical','That would be people changing the river.'],['Physical affects physical','A bridge is not physical geography.'],['There is no link','Without the river there would be no bridge.']]],
+['Which is an example of people changing a physical feature?','lnk',go({},()=>{lNew()}),()=>{L1.d=[12];L1.last=12},[['Cutting the forest for firewood','People act, and the forest changes.'],['Rain filling the river','Both are physical.'],['Farmers selling in the market','Both are human.'],['A mountain causing rain','Both are physical.']]],
+['Which branch studies how mountains and valleys form?','bra',go({bk:''},()=>{B1={i:0,f:0,miss:0,done:0}}),null,[['Geomorphology','It studies landforms.'],['Climatology','It studies weather and climate.'],['Settlement geography','It studies where people live.'],['Economic geography','It studies work and trade.']]],
+['Which branch would study why families move to town?','bra',go({bk:''},()=>{B1={i:2,f:0,miss:0,done:0}}),null,[['Population geography','Movement of people is migration.'],['Biogeography','It studies plants and animals.'],['Geomorphology','It studies landforms.'],['Climatology','It studies climate.']]],
+['What does geography study?','sor',sf('Village'),null,[['The Earth, its people, and how they affect each other','It joins physical and human geography.'],['Only maps and flags','Maps are a tool of geography.'],['Only rocks','That is geology.'],['Only events of the past','That is history.']]]];
+begin('sor');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

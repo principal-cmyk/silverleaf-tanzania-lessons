@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Geography Student’s Book. The links in this lesson need the internet.",
+   "On two screens you can also try a simulation that shows how one feature affects another. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -499,6 +500,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "geography-physical-human",
+       "tab": "lnk",
+       "at": 5,
+       "title": "Test an arrow: does the first lead to the second?",
+       "intro": "Join two dots with an arrow. The simulation tells you how the first one affects the second, or says that the link runs the other way.",
+       "tasks": [
+        "Press and hold the river dot. Drag the line to the lake dot and let go. Read the words.",
+        "Do the same from the lake dot to the fishing boat dot. Read the words.",
+        "Now try the fishing boat dot to the lake dot. Read the message.",
+        "Compare the three messages. Do they all say that the first thing leads to the second?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Which arrow points the wrong way?"
@@ -1003,6 +1019,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "geography-physical-human",
+       "tab": "lnk",
+       "at": 4,
+       "title": "Follow links that start at a human dot",
+       "intro": "Orange dots are human features and green dots are physical features. Here you follow some links that start at an orange dot.",
+       "tasks": [
+        "Press and hold the village dot. Drag the line to the forest dot and let go. Read the words.",
+        "Look at the table. What does the Kind column say for this link?",
+        "Now try the farm dot to the soil dot. Read the words, and look at the Kind column again.",
+        "Try the farm dot to the elephants dot too. Read the words.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Spot the mistake: people and nature"
@@ -1908,5 +1939,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation that shows how one feature affects another. It is extra practice. It does not replace your exercise book."
+ }
 }

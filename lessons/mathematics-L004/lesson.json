@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Maths book (or its online copy). You need the internet for a video of under 4 minutes.",
+   "On two screens you can also try a simulation: you compare the price of 100 g in two packs of sugar or other goods. It is extra practice. It does not replace your working in the exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -941,6 +942,21 @@
         }
        ],
        "of": 23
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-estimation-ratio-money",
+       "tab": "bb",
+       "at": 7,
+       "title": "Compare two packs of sugar",
+       "intro": "The simulation works out the price of 100 g in each pack. Then you can compare the two packs for the same weight.",
+       "tasks": [
+        "First make your **prediction**. Is the 2 kg pack cheaper for each kilogram than the 1 kg pack?",
+        "Set **Packet A, grams** to **1000 g** and **Price of A** to **3,100**. Set **Packet B, grams** to **2000 g** and **Price of B** to **6,400**.",
+        "Press **Show me, step by step**, then press **Next step** until the end. Read the price of 100 g in each pack.",
+        "Which pack costs less for 100 g? Was your prediction right? Use the price of 100 g to work out the price of 1 kg in each pack.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "“2 kg for TZS 6,400 is cheaper than 1 kg for TZS 3,100”"
@@ -1255,6 +1271,21 @@
         }
        ],
        "of": 23
+      },
+      {
+       "kind": "sim",
+       "sim": "maths-estimation-ratio-money",
+       "tab": "bb",
+       "at": 4,
+       "title": "Is the cheaper pack the better buy?",
+       "intro": "The simulation compares the price of 100 g in two packs. It shows price only, not quality.",
+       "tasks": [
+        "Look at the two packs when the simulation opens. Which pack costs less to buy, A or B?",
+        "Press **Show me, step by step**, then press **Next step** until the end. Read the price of 100 g in each pack.",
+        "Which pack is the better buy? Is it the pack that costs less to buy?",
+        "Press **Another product**. Press **Show me, step by step**, then press **Next step** until the end. Read the result. Do this two or three times. Is the pack that costs less always the better buy?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Is the cheapest item always the best buy?"
@@ -1882,5 +1913,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation: you compare the price of 100 g in two packs of sugar or other goods. It is extra practice. It does not replace your working in the exercise book."
+ }
 }

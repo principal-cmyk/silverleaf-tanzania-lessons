@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil, a ruler and your Form One Geography Student’s Book. If you have them, keep the field tables and sketches from your last lesson ready. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation that shows how one feature affects another. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -624,6 +625,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "geography-physical-human",
+       "tab": "lnk",
+       "at": 5,
+       "title": "Join two features with an arrow and read the words",
+       "intro": "Green dots are physical features and orange dots are human features. You join two dots with an arrow, and the simulation says how the first one affects the second.",
+       "tasks": [
+        "Press and hold the rain dot. Drag the line to the farm dot and let go. Read the words.",
+        "Look at the colours of the two dots. Which one is physical, and which one is human?",
+        "Look at the table. The Kind column tells you what kind of link it is.",
+        "Press **Show me a link** a few times. Find links that start at a green dot and end at an orange dot. How do the words say that the green feature helps people?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "An arrow on your chart"
@@ -1903,5 +1919,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation that shows how one feature affects another. It is extra practice. It does not replace your exercise book."
+ }
 }

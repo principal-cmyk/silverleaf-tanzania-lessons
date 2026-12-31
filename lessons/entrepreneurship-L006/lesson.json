@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book and a pencil. There is no guest in this video: you practise on a true story. The links in this lesson need the internet.",
+   "On two screens you can also try a simulation: one sorts questions, and one scores a problem. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -326,6 +327,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "entrepreneurship-customer-interview",
+       "tab": "qs",
+       "at": 4,
+       "title": "Sort questions: which ones ask for a story?",
+       "intro": "You sort ten questions that someone might ask a business owner. After each card, the simulation tells you why.",
+       "tasks": [
+        "Read the first card. Does the answer need a story, or is one word or number enough?",
+        "Press **Open**, **Closed** or **Leading**. The simulation explains each word. You can also drag the card.",
+        "If the simulation says “Not there yet”, read the hint and try another basket.",
+        "Sort all ten cards. Read the reason after each one.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Three open questions"
@@ -1117,6 +1133,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "money-idea-scorecard",
+       "tab": "sc",
+       "at": 6,
+       "title": "Practise the four questions on a different problem",
+       "intro": "First practise the four questions on a problem in the simulation. Then use the same questions for the school bags in the lesson.",
+       "tasks": [
+        "Press **Empty phone batteries**. Read the facts about this problem.",
+        "For each of the four questions, drag the circle to 1, 2 or 3. You can also tap the number.",
+        "Press **Check my scores**. If the simulation says “Look again”, read the facts and change the score.",
+        "Read the total out of 12 and the words about it.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Is it a real problem?"
@@ -1656,5 +1687,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation: one sorts questions, and one scores a problem. It is extra practice. It does not replace your exercise book."
+ }
 }

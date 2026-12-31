@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil, your notes from the field trip (or think of a place you know, such as a garage or a maize mill) and your Form One Physics Student’s Book, to read pages 6 to 11. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation: a thermometer that you put in hot water and take out again. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -909,6 +910,20 @@
         }
        ],
        "of": 20
+      },
+      {
+       "kind": "sim",
+       "sim": "science-measurement-lab",
+       "tab": "oth",
+       "at": 8,
+       "title": "Watch the liquid in a thermometer",
+       "intro": "A thermometer has a red liquid in a thin glass tube. See what the liquid does when the thermometer gets hot, and when it cools.",
+       "tasks": [
+        "Under **Instrument**, check that **Thermometer** is chosen. Look at the red liquid in the tube.",
+        "Press **Put it in the water**. The water is hot. Watch the red liquid. Does it rise or fall?",
+        "Wait until the liquid stops moving. Then press **Take it out**. The thermometer cools in the air. Watch the red liquid. Does it rise or fall?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "A thermometer on a classroom wall"
@@ -2114,5 +2129,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: a thermometer that you put in hot water and take out again. It is extra practice. It does not replace your exercise book."
+ }
 }

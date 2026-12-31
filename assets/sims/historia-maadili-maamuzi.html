@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="sw"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maadili: maamuzi na matokeo yake</title>
+<meta name="claude:search" content="Historia ya Tanzania na Maadili: fanya maamuzi shuleni na kijijini uone matokeo kwa wengine, tambua aina za rushwa, na linganisha maadili ya jadi na tunu za Taifa za leo. Values, decisions, corruption and national values. Kiswahili and English.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1f2a1c;--soft:#57634f;--line:#d9dfcd;--main:#7a3b1a;--stage:#dfeccf;--tint:#f6ede4;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:7em}[data-l]{display:none}:root[lang=en] [data-l=en],:root[lang=sw] [data-l=sw]{display:inline}.wait{background:var(--tint);border-left:0;border-radius:8px;padding:10px 14px;font-size:14px;line-height:1.4}.bn{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,190px),1fr));gap:8px}.bn button.go{font-weight:500}.bn .no{background:#fbe6e1;border-color:var(--no)}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{min-height:3em}.ask input{flex:1 1 8em}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Maadili: maamuzi na matokeo yake simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1><span data-l="en" lang="en">Maadili: decisions and their results</span><span data-l="sw" lang="sw">Maadili: maamuzi na matokeo yake</span></h1>
+  <div class="row" data-g="lang"><button data-v="en" lang="en">English</button><button data-v="sw" lang="sw">Kiswahili</button></div>
+  <div class="row" id="tabs"><button data-m="sh">Shuleni</button><button data-m="kj">Kijijini</button><button data-m="ru">Aina za rushwa</button><button data-m="tu">Zamani na leo</button><button data-m="prac">Mazoezi</button></div>
+  <section class="m" id="s-sh">
+   <p class="say" id="sh_S" aria-live="polite"></p>
+<div class="top"><span id="sh_C"></span><output id="sh_K"></output></div><div class="bn" id="sh_BN"></div><div class="row"><button id="sh_X"></button><button id="sh_Y"><span data-l="en" lang="en">Back</span><span data-l="sw" lang="sw">Rudi</span></button><button id="sh_Z"><span data-l="en" lang="en">Start again</span><span data-l="sw" lang="sw">Anza upya</span></button></div>
+  </section>
+  <section class="m" id="s-kj">
+   <p class="say" id="kj_S" aria-live="polite"></p>
+<div class="top"><span id="kj_C"></span><output id="kj_K"></output></div><div class="bn" id="kj_BN"></div><div class="row"><button id="kj_X"></button><button id="kj_Y"><span data-l="en" lang="en">Back</span><span data-l="sw" lang="sw">Rudi</span></button><button id="kj_Z"><span data-l="en" lang="en">Start again</span><span data-l="sw" lang="sw">Anza upya</span></button></div>
+  </section>
+  <section class="m" id="s-ru">
+   <p class="say" id="ru_S" aria-live="polite"></p>
+<div class="top"><span id="ru_C"></span><output id="ru_K"></output></div><div class="bn" id="ru_BN"></div><div class="row"><button id="ru_H"><span data-l="en" lang="en">Show me this one</span><span data-l="sw" lang="sw">Nionyeshe hii</span></button><button id="ru_Z"><span data-l="en" lang="en">Start again</span><span data-l="sw" lang="sw">Anza upya</span></button></div>
+  </section>
+  <section class="m" id="s-tu">
+   <p class="say" id="tu_S" aria-live="polite"></p>
+<div class="top"><span id="tu_C"></span><output id="tu_K"></output></div><div class="bn" id="tu_BN"></div><div class="row"><button id="tu_H"><span data-l="en" lang="en">Show me this one</span><span data-l="sw" lang="sw">Nionyeshe hii</span></button><button id="tu_Z"><span data-l="en" lang="en">Start again</span><span data-l="sw" lang="sw">Anza upya</span></button></div>
+  </section>
+
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt"><span data-l="en" lang="en">Next question</span><span data-l="sw" lang="sw">Swali linalofuata</span></button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b><span data-l="en" lang="en">Speed</span><span data-l="sw" lang="sw">Kasi</span></b><button data-v="0.2"><span data-l="en" lang="en">Slow</span><span data-l="sw" lang="sw">Polepole</span></button><button data-v="0.4"><span data-l="en" lang="en">Normal</span><span data-l="sw" lang="sw">Kawaida</span></button><button data-v="0.8"><span data-l="en" lang="en">Fast</span><span data-l="sw" lang="sw">Haraka</span></button></div><button id="pause" aria-pressed="false"></button><button id="names" aria-pressed="true"><span data-l="en" lang="en">Labels</span><span data-l="sw" lang="sw">Majina</span></button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2><span data-l="en" lang="en">How to use this page</span><span data-l="sw" lang="sw">Jinsi ya kutumia ukurasa huu</span></h2><div class="three">
+ <div><h3><span data-l="en" lang="en">Drag it or press it</span><span data-l="sw" lang="sw">Buruta au bonyeza</span></h3><p><span data-l="en" lang="en">Move the glowing card with a finger or the mouse. You can also press the buttons beside the picture. With a keyboard, use the Tab key to reach the buttons.</span><span data-l="sw" lang="sw">Sogeza kadi inayong'aa kwa kidole au kipanya. Unaweza pia kubonyeza vitufe vilivyo kando ya picha. Kwa kibodi, tumia Tab kufikia vitufe.</span></p></div>
+ <div><h3><span data-l="en" lang="en">Read why</span><span data-l="sw" lang="sw">Soma sababu</span></h3><p><span data-l="en" lang="en">After every card the page says why it belongs there. A wrong place costs nothing: read the hint and try again.</span><span data-l="sw" lang="sw">Baada ya kila kadi ukurasa unaeleza sababu. Kukosea hakuna hasara: soma dokezo ujaribu tena.</span></p></div>
+ <div><h3><span data-l="en" lang="en">Go at your own pace</span><span data-l="sw" lang="sw">Nenda kwa kasi yako</span></h3><p><span data-l="en" lang="en">Slow makes every movement slower and Pause stops it. “Show me this one” gives the answer when you are stuck.</span><span data-l="sw" lang="sw">“Polepole” hupunguza kasi ya kila kitu na “Simama” husimamisha. “Nionyeshe hii” hutoa jibu ukikwama.</span></p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2><span data-l="en" lang="en">Mistakes to catch in class</span><span data-l="sw" lang="sw">Makosa ya kusahihisha darasani</span></h2><div class="three">
+ <div><h3><span data-l="en" lang="en">“A small gift for tea is not a bribe”</span><span data-l="sw" lang="sw">“Hela ndogo ya chai si rushwa”</span></h3><p><span data-l="en" lang="en">If it is given to get a service or a favour, it is a bribe, however small.</span><span data-l="sw" lang="sw">Ikitolewa ili kupata huduma au upendeleo, ni hongo hata ikiwa ndogo.</span></p></div>
+ <div><h3><span data-l="en" lang="en">“In the past nobody punished wrongdoers”</span><span data-l="sw" lang="sw">“Zamani wakosaji hawakuadhibiwa”</span></h3><p><span data-l="en" lang="en">Clans and chiefs gave fines and other punishments. Thieves and takers of bribes were punished too.</span><span data-l="sw" lang="sw">Koo na watemi walitoza faini na kutoa adhabu nyingine. Wezi na wala rushwa nao waliadhibiwa.</span></p></div>
+ <div><h3><span data-l="en" lang="en">“All change in culture is bad”</span><span data-l="sw" lang="sw">“Mabadiliko yote ya utamaduni ni mabaya”</span></h3><p><span data-l="en" lang="en">A community keeps what is good and leaves what harms people.</span><span data-l="sw" lang="sw">Jamii huhifadhi mema na kuacha yanayoumiza watu.</span></p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2><span data-l="en" lang="en">Think, then check above</span><span data-l="sw" lang="sw">Fikiri, kisha hakiki hapo juu</span></h2>
+<details><summary><span data-l="en" lang="en">Can one honest person change a class?</span><span data-l="sw" lang="sw">Je, mtu mmoja mwaminifu anaweza kubadilisha darasa?</span></summary><p><span data-l="en" lang="en">Try it: in “At school” change one choice only and look at the meters.</span><span data-l="sw" lang="sw">Jaribu: katika “Shuleni” badili uamuzi mmoja tu na utazame vipimo.</span></p></details>
+<details><summary><span data-l="en" lang="en">Who loses when the money for a school roof is stolen?</span><span data-l="sw" lang="sw">Nani anapoteza fedha za paa la shule zikiibwa?</span></summary><p><span data-l="en" lang="en">Every student who learns under the leaking roof, and the whole village.</span><span data-l="sw" lang="sw">Kila mwanafunzi anayesoma chini ya paa linalovuja, na kijiji kizima.</span></p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2><span data-l="en" lang="en">Notes for the teacher</span><span data-l="sw" lang="sw">Maelezo kwa mwalimu</span></h2>
+<p><span data-l="en" lang="en">This page follows lessons L002, L008, L016 to L018 (Term 1) and L023 (Term 2) of the Form One 2027 scheme: good and bad acts, corruption (pages 31 to 33 of the Student’s Book), and the national values (page 24). Reports of corruption go to TAKUKURU, number 113.</span><span data-l="sw" lang="sw">Ukurasa huu unafuata vipindi L002, L008, L016 hadi L018 (Muhula wa 1) na L023 (Muhula wa 2) vya azimio la Kidato cha Kwanza 2027: matendo yanayofaa na yasiyofaa, rushwa (Kitabu uk. 31–33) na tunu za taifa (uk. 24). Taarifa za rushwa hutolewa TAKUKURU, namba 113.</span></p>
+<p><span data-l="en" lang="en">The meters show direction only. They are not measured. The stories are invented.</span><span data-l="sw" lang="sw">Vipimo vinaonesha mwelekeo tu. Si vipimo halisi. Visa ni vya kubuni.</span></p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',lang:'sw',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#1f2a1c';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+// Every text may hold {{English|Kiswahili}}. tr keeps the language in use.
+const tr=s=>String(s).replace(/\{\{(.*?)\|(.*?)\}\}/gs,(_,e,k)=>S.lang==='sw'?k:e);
+function txt(s,x,y,al=0,o={}){s=tr(s);const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;if(!o.n&&!S.nc)X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){a=tr(a);b=tr(b);if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{h=tr(h);if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=tr(S.run?'{{Pause|Simama}}':'{{Play|Endelea}}');$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.closest('[data-v]')?.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?tr(`{{${S.score} right of ${S.done}|Sahihi ${S.score} kati ya ${S.done}}}`):''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=tr(`{{Question|Swali la}} ${S.qi+1} {{of|kati ya}} ${Q.length}`);$('prQ').textContent=tr(q[0]);$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${tr(q[4][i][0])}</button>`).join('');$('fb').textContent=tr('{{Choose an answer.|Chagua jibu.}}');score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+tr(o[k][0])});$('fb').textContent=tr(ans?`{{Not quite.|Bado.}} ${o[ans][1]||''} {{The correct answer is marked.|Jibu sahihi limewekwa alama.}} ${o[0][1]}`:'{{Correct.|Sahihi.}} '+o[0][1]);q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+// ---- Shared by the Historia, Bible and Islamic pages. Drawing helpers and tabs come from src-maths/kit-maths.js.
+const near=(a,b,t)=>Math.abs(a-b)<=t,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)],shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=ri(0,i);[a[i],a[j]]=[a[j],a[i]]}return a};
+const RAD=Math.PI/180,BL='#1d4ed8',RE='#c2261a',GN='#15803d',OR='#d9660a',PU='#7e22ce',GY='#64748b';
+const T=(s,x,y,z=13,al=0,col,b)=>txt(String(s),x,y,al,{bg:0,s:z,c:col,b}),V=(s,x,y,z=13,al=0,col,b)=>{if(S.lab)txt(String(s),x,y,al,{s:z,c:col,b})};
+const L=(x,y,X,Y,f=INK,w=1.6,d)=>{c.save();if(d)c.setLineDash(d===1?[6,4]:d);c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke();c.restore()};
+const G=(p,f,s,w=1.6,open)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));if(!open)c.closePath();paint(f,s,w)};
+const fade=(a,f)=>{if(a<=0)return;c.save();c.globalAlpha*=cl(a);f();c.restore()};
+const bg=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+function wood(){bg('#b27a47');c.strokeStyle='rgba(70,34,8,.22)';c.lineWidth=1;const l=-ox/sc,w=W/sc;for(let y=-oy/sc+6,i=0;y<H/sc;y+=13+i%3*6,i++){c.beginPath();c.moveTo(l,y);c.bezierCurveTo(l+w*.3,y+5,l+w*.6,y-5,l+w,y+2);c.stroke()}}
+const sheet=(x=12,y=34,w=376,h=356)=>{c.fillStyle='rgba(40,18,4,.3)';box(x+3,y+4,w,h,3);c.fill();box(x,y,w,h,3);c.fillStyle='#fffef9';c.fill()};
+const at2=(p,q,t)=>[mix(p[0],q[0],t),mix(p[1],q[1],t)],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+function person(x,y,h,f='#1d4ed8',dir=1,w=0){const u=h/10,k=Math.sin(w)*u*1.1;L(x,y-u*4.4,x-k-u*.3,y,'#26303d',u*1.1);L(x,y-u*4.4,x+k+u*.3,y,'#26303d',u*1.1);box(x-u*1.05,y-u*7.6,u*2.1,u*3.8,u*.6);c.fillStyle=f;c.fill();L(x,y-u*7,x+dir*u*1.3,y-u*5-k*.3,'#6b4226',u*.7);dot(x,y-u*8.8,u*1.15,'#6b4226');c.fillStyle='#1c1410';c.beginPath();c.arc(x,y-u*9.05,u*1.15,Math.PI,0);c.fill();dot(x+dir*u*.9,y-u*8.7,u*.22,'#6b4226')}
+// ---- Tabs. tab(k,d): d.s start state, steps(z) list of [title,text,seconds], say(z), draw(z,q,t), grabs(z), tip(z), step(z,dt), on(z,id).
+// q(n) runs from 0 to 1 while step n happens and stays 1 afterwards.
+const TB={};let hold=null,over=null,sel=0,kb=false;
+S.inp={};S.rm=!S.run;S.run=true;
+const go=(k,i)=>{const z=S[k];z.i=i;z.p=S.rm?1:0;S.run=true;sync()},reset=k=>{const z=S[k];z.i=0;z.p=1};
+function tab(k,d){TB[k]=d;S[k]=Object.assign({i:0,p:1},d.s);const B=x=>$(k+'_'+x);
+ if(B('N')){B('N').onclick=()=>{const z=S[k],n=d.steps(z).length;if(z.p<1)z.p=1;else if(z.i<n-1)go(k,z.i+1)};B('B').onclick=()=>{const z=S[k];if(z.i)go(k,z.i-1);if(!z.i)z.p=1};B('Z').onclick=()=>{d.again?.(S[k]);reset(k);sync()}}
+ all(`#s-${k} input[type=range],#s-${k} [data-g]`).forEach(e=>{const id=e.id||e.dataset.g;ON[id]=()=>{const z=S[k];if(d.steps)reset(k);d.on?.(z,id)};if(e.id&&!OUT[id])OUT[id]=v=>nf(v)});
+ SC[k]={enter(){const z=S[k];sel=0;d.enter?.(z);},
+  step(dt){const z=S[k],s=d.steps?.(z)[z.i];if(z.p<1)z.p=Math.min(1,z.p+dt/(s?.[2]||1.5));d.step?.(z,dt)},
+  draw(t){const z=S[k],q=n=>z.i>n?1:z.i===n?ss(0,1,z.p):0;c.lineCap='butt';d.draw(z,q,t);const g=d.grabs?.(z)||[],G0=hold&&g[hold.j]||null;
+   g.forEach((h,j)=>{if(h.own)return;const r=h.r||9,a=S.run&&!z.used?3+Math.sin(t*3)*3:0,on=hold?.j===j||kb&&sel===j;if(a||on){c.beginPath();c.arc(h.x,h.y,r+3+a,0,7);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()}dot(h.x,h.y,r,h.f||OR);c.lineWidth=2.5;c.strokeStyle='#fff';c.stroke()});
+   const s=d.steps?.(z),m=!S.run?'{{Paused. Press Play|Imesimama. Bonyeza Endelea}}':G0?G0.tip:d.tip?.(z)||(s&&z.i<s.length-1&&z.p>=1?'{{Press “Next step”|Bonyeza “Hatua inayofuata”}}':g.length&&!z.used?g[0].tip:'');if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:12})},
+  text(){const z=S[k],s=d.steps?.(z),a=d.say?.(z)||s?.[z.i];if(a)say(k+'_S',a[0],a[1]);if(B('N')){const e=z.i>=s.length-1;B('N').disabled=e&&z.p>=1;B('N').textContent=tr(e?'{{All steps shown|Hatua zote zimeoneshwa}}':z.i?'{{Next step|Hatua inayofuata}}':'{{Show me, step by step|Nionyeshe hatua kwa hatua}}');B('N').classList.toggle('go',!e);B('B').disabled=!z.i}}}}
+const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]},gr=()=>TB[scene()]?.grabs?.(S[scene()])||[];
+const pick=(x,y)=>{let b=-1,m=1e9;gr().forEach((h,j)=>{const d=h.w?Math.abs(x-h.x)<h.w/2+4&&Math.abs(y-h.y)<h.h/2+4?0:1e9:Math.hypot(x-h.x,y-h.y);if(d<(h.r||9)+15&&d<m){m=d;b=j}});return b};
+const moved=(h,x,y)=>{S[scene()].used=1;h.mv?.(x,y);sync()};
+cv.onclick=null;cv.tabIndex=0;cv.style.touchAction='pan-y';
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0]))>=0)e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),j=pick(x,y);kb=false;if(e.button)return;if(j<0){TB[scene()]?.tap?.(S[scene()],x,y);sync();return}try{cv.setPointerCapture(e.pointerId)}catch{}const h=gr()[j];hold={j,dx:h.x-x,dy:h.y-y,X:x,Y:y,far:0};sel=j};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(!hold){cv.style.cursor=pick(x,y)>=0?'grab':'';return}cv.style.cursor='grabbing';if(Math.hypot(x-hold.X,y-hold.Y)>4)hold.far=1;const h=gr()[hold.j];if(hold.far&&h)moved(h,x+hold.dx,y+hold.dy)};
+cv.onpointerup=e=>{const o=hold;hold=null;cv.style.cursor='';if(!o)return;const h=gr()[o.j];if(!h)return;if(o.far)h.end?.(...xy(e));else if(h.fn){S[scene()].used=1;h.fn();sync()}};cv.onpointercancel=()=>{hold=null};
+cv.onkeydown=e=>{const g=gr();if(!g.length)return;sel%=g.length;const h=g[sel],d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d&&h.mv){e.preventDefault();kb=true;const n=h.st||4;moved(h,h.x+d[0]*n,h.y+d[1]*n);if(!e.repeat)h.key?.()}else if(e.key==='Enter'){e.preventDefault();if(kb||g.length<2){if(h.fn&&!h.mv){h.fn();sync()}else sel=(sel+1)%g.length}kb=true}else if(e.key===' '&&(h.fn||h.end)){e.preventDefault();h.fn?h.fn():h.end(h.x,h.y);sync()}};cv.onblur=()=>{kb=false};
+const btn=(id,f)=>{$(id).onclick=()=>{f();sync()}};
+
+// -- engines
+// Language: S.lang is 'en' or 'sw'. TABN holds the names of the tabs in both.
+const relang=()=>{document.documentElement.lang=S.lang;all('#tabs button').forEach(b=>{const n=b.dataset.m==='prac'?'{{Practice|Mazoezi}}':TABN[b.dataset.m];if(n)b.textContent=tr(n)});if(S.m==='prac'&&Q.length){$('prN').textContent=tr(`{{Question|Swali la}} ${S.qi+1} {{of|kati ya}} ${Q.length}`);$('prQ').textContent=tr(Q[S.qi][0]);all('#opts button').forEach(b=>{const k=+b.dataset.o;b.textContent=(b.className==='ok'?'✓ ':b.className==='no'?'✗ ':'')+tr(Q[S.qi][4][k][0])});$('fb').textContent='';score()}};
+ON.lang=relang;
+// Paragraphs on the picture. lines() splits text to a width, para() draws it centred on y.
+const pxs=z=>Math.max(13,z*sc)/sc;
+function lines(s,w,z=13,b){const px=pxs(z);c.font=`${b?700:500} ${px}px ${FT}`;const o=[];for(const l of tr(s).split('\n')){let a='';for(const v of l.split(' ')){const n=a?a+' '+v:v;if(c.measureText(n).width>w&&a){o.push(a);a=v}else a=n}o.push(a)}o.lh=px*1.22;return o}
+function para(s,x,y,w,z=13,col=INK,b=0,al=0,n=0){const l=lines(s,w,z,b),t=y-(l.length-1)*l.lh/2;l.forEach((v,i)=>txt(v,x,t+i*l.lh,al,{bg:0,s:z,c:col,b,n}));return l.length*l.lh}
+function card(x,y,w,h,s,o={}){c.save();if(o.a!=null)c.globalAlpha*=o.a;c.fillStyle='rgba(20,20,40,.28)';box(x-w/2+2,y-h/2+3,w,h,7);c.fill();box(x-w/2,y-h/2,w,h,7);paint(o.f||'#fffdf6',o.s||'#8a7a5c',o.lw||1.3);let z=o.z||14;while(z>9&&lines(s,w-14,z,1).length*pxs(z)*1.22>h-6)z-=1;para(s,x,y,w-14,z,o.c||INK,1,0,1);c.restore()}
+const glow=(x,y,w,h,t,r=8)=>{box(x-w/2-3,y-h/2-3,w+6,h+6,r+3);c.strokeStyle='#ffc93c';c.lineWidth=S.run?3.5+Math.sin(t*5)*1.5:4;c.stroke()};
+const GO='✓ ',NO='✗ ';
+// sorter: one card at a time goes to the place where it belongs. Drag it, or press the place's button.
+// o: bins(z) [{n,x,y,w,h,c,why}], cards [{t,b,w,s}], or places on a map: cards with x,y (functions of nothing) and no bins.
+function sorter(k,o){const H={x:200,y:352,w:300,h:58,...o.home},cs=()=>typeof o.cards==='function'?o.cards(S[k]):o.cards,bs=()=>o.bins?o.bins(S[k]):[];
+ const fresh=z=>{let a=shuf(cs().map((_,i)=>i));if(o.n)a=a.slice(0,o.n);Object.assign(z,{q:a,n:0,put:[],miss:0,one:0,msg:null,bad:[],at:null,f:0,to:null})};
+ const cur=z=>z.n<z.q.length?cs()[z.q[z.n]]:null,name=(a,b)=>o.bins?bs()[b].n:a.t;
+ const fly=(z,x,y,free)=>{const a=cur(z);z.fr=[x,y];z.f=.001;if(!free&&!z.bad.length)z.one++;z.msg=[(free?'':GO)+(o.bins?bs()[a.b].l||bs()[a.b].n:a.t),a.w||''];if(S.rm)land(z)};
+ const land=z=>{z.put.push([z.q[z.n],cur(z).b]);z.n++;z.f=0;z.bad=[];z.at=null;o.placed?.(z)};
+ const tryBin=(z,b,x,y)=>{const a=cur(z);if(!a||z.f)return;if(b===a.b)fly(z,x,y);else{z.miss++;if(!z.bad.includes(b))z.bad.push(b);z.at=null;const B=bs()[b];z.msg=[NO+'{{Not there yet|Bado, si hapo}}',(B.why?B.why+' ':'')+(a.h?a.h+' ':'')+'{{Try another place.|Jaribu mahali pengine.}}']}};
+ const drop=(z,x,y)=>{const a=cur(z);if(!a||z.f)return;if(!o.bins){const p=a.p();if(Math.hypot(x-p[0],y-p[1])<=(o.near||20))fly(z,x,y);else{z.miss++;z.bad.push(0);z.at=null;const ew=p[0]-x,ns=p[1]-y,far=Math.hypot(ew,ns);z.msg=[NO+'{{Not there yet|Bado, si hapo}}',`{{Go further|Sogea zaidi}} ${Math.abs(ns)>far*.38?ns<0?o.lr?'{{up|juu}}':'{{north|kaskazini}}':o.lr?'{{down|chini}}':'{{south|kusini}}':''}${Math.abs(ns)>far*.38&&Math.abs(ew)>far*.38?'{{-|-}}':''}${Math.abs(ew)>far*.38?ew<0?o.lr?'{{left|kushoto}}':'{{west|magharibi}}':o.lr?'{{right|kulia}}':'{{east|mashariki}}':''}. ${a.h||''}`]}return}
+  const j=bs().findIndex(b=>x>b.x-8&&x<b.x+b.w+8&&y>b.y-8&&y<b.y+b.h+8);j<0?z.at=null:tryBin(z,j,x,y)};
+ tab(k,{s:{},enter:z=>{if(!z.q)fresh(z)},
+  step(z,dt){if(z.f){z.f=Math.min(1,z.f+dt/(o.sec||.9));if(z.f>=1)land(z)}o.step?.(z,dt)},
+  say(z){const a=cur(z),N=z.q.length;if(!a){const e=o.end?.(z);return[e?.[0]||'{{All in place|Zote zimewekwa}}',`${z.msg?.[1]?'':''}${e?.[1]?e[1]+' ':''}{{${z.one} of ${N} right the first time.|${z.one} kati ya ${N} zilikuwa sahihi mara ya kwanza.}}`]}
+   if(z.msg)return[z.msg[0],z.msg[1]+(z.f?'':'')];return[o.intro[0],o.intro[1]]},
+  tip(z){const a=cur(z);return!a?'':z.f?'':z.n||z.used?'':o.tip||'{{Drag the card to its place|Buruta kadi hadi mahali pake}}'},
+  draw(z,q,t){o.bg(z,t);const B=bs();B.forEach((b,j)=>{const it=z.put.filter(p=>p[1]===j).map(p=>p[0]);(o.bin||dbin)(b,j,it,z,t,cs())});o.over?.(z,t,cs());const a=cur(z);if(!a)return;let x=H.x,y=H.y,s=1;
+   if(z.f){const p=o.at?o.at(z,a,z.put.filter(p=>p[1]===a.b).length):o.bins?[B[a.b].x+B[a.b].w/2,B[a.b].y+B[a.b].h/2]:a.p(),e=ss(0,1,z.f);x=mix(z.fr[0],p[0],e);y=mix(z.fr[1],p[1],e);s=mix(1,.45,e)}else if(z.at){x=z.at[0];y=z.at[1]}
+   c.save();S.nc=1;c.translate(x,y);c.scale(s,s);if(!z.f&&!hold)glow(0,0,H.w,H.h,t);const n=z.q.length-z.n-1;if(!z.f&&!z.at&&n>0){box(-H.w/2+4,-H.h/2+4,H.w,H.h,7);paint('#e9e2cf','#8a7a5c',1)}(o.face||((a)=>card(0,0,H.w,H.h,a.t)))(a,H,z);S.nc=0;c.restore();if(z.at&&!o.bins){dot(x,y+H.h/2+7,4,RE)}},
+  grabs(z){const a=cur(z);if(!a||z.f)return[];const p=z.at||[H.x,H.y];return[{x:p[0],y:p[1],w:H.w,h:H.h,own:1,st:8,tip:o.bins?'{{Let go over the right place|Achia juu ya mahali sahihi}}':'{{The red dot marks the place|Nukta nyekundu ndiyo mahali}}',mv(x,y){z.at=[x,y]},end(x,y){z.at?drop(z,o.bins?x:z.at[0],o.bins?y:z.at[1]+H.h/2+7):0}}]},
+  on(z,id){fresh(z);o.on?.(z,id)}});
+ const T0=SC[k].text;SC[k].text=()=>{T0();const z=S[k],a=cur(z);if($(k+'_BN'))put(k+'_BN',a&&o.bins?bs().map((b,j)=>`<button data-b="${j}"${z.bad.includes(j)?' class="no"':''}>${b.l||b.n}</button>`).join(''):'');if($(k+'_C')){put(k+'_C',a?`<b>${a.t}</b>`:'');put(k+'_K',`${Math.min(z.n+(a?1:0),z.q.length)} / ${z.q.length}`);$(k+'_H').disabled=!a||!!z.f;$(k+'_Z').classList.toggle('go',!a)}};
+ if($(k+'_BN'))$(k+'_BN').onclick=e=>{const b=e.target.closest('[data-b]');if(b){S[k].used=1;tryBin(S[k],+b.dataset.b,H.x,H.y);sync()}};
+ if($(k+'_H'))btn(k+'_H',()=>{const z=S[k];z.used=1;if(cur(z)&&!z.f)fly(z,H.x,H.y,1)});if($(k+'_Z'))btn(k+'_Z',()=>fresh(S[k]));S[k].fresh=()=>fresh(S[k])}
+function dbin(b,j,it,z,t,C){box(b.x,b.y,b.w,b.h,8);paint(b.f||'rgba(255,255,255,.93)',b.c||INK,2);const l=lines(b.n,b.w-8,13,1),h=l.length*l.lh+8;c.save();box(b.x,b.y,b.w,b.h,8);c.clip();c.fillStyle=b.c||INK;c.fillRect(b.x,b.y,b.w,h);c.restore();l.forEach((v,i)=>txt(v,b.x+b.w/2,b.y+4+l.lh*(i+.5),0,{bg:0,s:13,b:1,c:'#fff'}));const n=Math.floor((b.h-h-4)/(pxs(13)*1.25)),v=it.slice(-n);v.forEach((i,m)=>{const s=lines(C[i].s||C[i].t,b.w-12,13);T(s.length>1?s[0]+'…':s[0],b.x+b.w/2,b.y+h+pxs(13)*(.75+m*1.25),13)})}
+// order: choose the next step from the cards at the bottom. The picture then shows that step.
+function order(k,o){const it=()=>typeof o.items==='function'?o.items(S[k]):o.items,N=()=>it().length,W=o.cw||124,H=o.ch||66,Y=o.cy||360;
+ const deal=z=>{const r=shuf([...Array(N())].map((_,i)=>i).filter(i=>i>z.i)).slice(0,(o.choices||3)-1);z.C=z.i<N()?shuf([z.i,...r]):[]};
+ const fresh=z=>{Object.assign(z,{i:0,p:1,miss:0,one:0,bad:[],msg:null,drag:null});deal(z)};
+ const pickc=(z,j,free)=>{if(z.p<1||z.i>=N())return;const a=it()[j],w=it()[z.i];z.drag=null;if(j===z.i){if(!z.bad.length&&!free)z.one++;z.i++;z.p=S.rm?1:0;z.bad=[];z.msg=[`${z.i}. ${a.t}`,a.w||''];S.run=true;deal(z)}else{z.miss++;z.bad.push(j);z.msg=[NO+'{{Not yet|Bado}}',o.late?.(z,j)||`“${a.t}” {{comes later.|huja baadaye.}} ${w.h||''}`]}};
+ const cx=(z,m)=>200+(m-(z.C.length-1)/2)*(W+8);
+ tab(k,{s:{},enter:z=>{if(!z.C)fresh(z)},step(z,dt){if(z.p<1)z.p=Math.min(1,z.p+dt/(it()[z.i-1]?.sec||o.sec||2)-dt/1.5);o.step?.(z,dt)},
+  say(z){if(z.i>=N()&&z.p>=1){const e=o.end(z);return[e[0],`${e[1]} {{${z.one} of ${N()} right the first time.|${z.one} kati ya ${N()} zilikuwa sahihi mara ya kwanza.}}`]}return z.msg||o.intro},
+  tip:z=>z.i>=N()||z.p<1?'':!z.used?'{{Which comes first? Drag the card up, or press it|Ipi inaanza? Buruta kadi juu, au ibonyeze}}':'',
+  draw(z,q,t){o.draw(z,n=>z.i>n?1:z.i===n?ss(0,1,z.p):0,t);if(z.p<1)return;z.C.forEach((j,m)=>{const d=z.drag&&z.drag[0]===j,x=d?z.drag[1]:cx(z,m),y=d?z.drag[2]:Y,b=z.bad.includes(j);if(!z.used&&!hold)glow(x,y,W,H,t);card(x,y,W,H,it()[j].t,{a:b?.55:1,z:13,s:b?RE:'#8a7a5c'})})},
+  grabs(z){return z.p<1?[]:z.C.map((j,m)=>{const d=z.drag&&z.drag[0]===j;return{x:d?z.drag[1]:cx(z,m),y:d?z.drag[2]:Y,w:W,h:H,own:1,st:10,tip:'{{Let go in the picture|Achia kwenye picha}}',mv(x,y){z.drag=[j,x,y]},end(x,y){y<Y-H*.55?pickc(z,j):z.drag=null},fn(){pickc(z,j)}}})},
+  on(z,id){fresh(z);o.on?.(z,id)}});
+ const T0=SC[k].text;SC[k].text=()=>{T0();const z=S[k],r=z.p>=1&&z.i<N();if($(k+'_BN'))put(k+'_BN',z.C.map(j=>`<button data-b="${j}"${z.bad.includes(j)?' class="no"':''}${r?'':' disabled'}>${it()[j].t}</button>`).join(''));put(k+'_C',z.i<N()?'<b>{{What comes next?|Nini kinafuata?}}</b>':'');put(k+'_K',`${z.i} / ${N()}`);$(k+'_H').disabled=!r;$(k+'_Z').classList.toggle('go',z.i>=N());if($(k+'_L'))put(k+'_L',it().slice(0,z.i).map(a=>`<li>${a.t}</li>`).join(''))};
+ $(k+'_BN').onclick=e=>{const b=e.target.closest('[data-b]');if(b){S[k].used=1;pickc(S[k],+b.dataset.b);sync()}};btn(k+'_H',()=>{const z=S[k];z.used=1;pickc(z,z.i,1)});btn(k+'_Z',()=>fresh(S[k]))}
+// Practice: PQ(question, [right, wrong, wrong, wrong], fact, picture). A wrong option may be [text, why].
+let BD=['',null];const PQ=(q,o,f,d)=>[q,'brd',()=>{BD=['',d]},()=>{BD=[f,d]},o.map((v,i)=>Array.isArray(v)?v:[v,''])];
+SC.brd={draw(t){(PG.board||(()=>bg('#e9dfc8')))(t);if(BD[1])BD[1](t);const y=BD[1]?300:200,h=BD[1]?130:200;box(24,y-h/2,352,h,10);paint('rgba(255,253,246,.96)','#8a7a5c',1.6);para(BD[0]||'{{Think first, then choose an answer.|Fikiri kwanza, kisha chagua jibu.}}',200,y,320,BD[0]?16:15,BD[0]?INK:GY,1)}};
+const PG={};
+// ---- Maps. mapOf(data box, picture box) gives px,py; polygons are stored as steps.
+const dec=a=>{let x=0,y=0;const o=[];for(let i=0;i<a.length;i+=2){x+=a[i];y+=a[i+1];o.push([x/100,y/100])}return o};
+function mapOf(w,e,s,n,l,t,W0){const k=Math.cos((s+n)/2*RAD),u=W0/((e-w)*k),h=(n-s)*u;return{l,t,w:W0,h,px:x=>l+(x-w)*k*u,py:y=>t+(n-y)*u,km:d=>d/111.2*u}}
+const ring=(M,p)=>{p.forEach((q,i)=>i?c.lineTo(M.px(q[0]),M.py(q[1])):c.moveTo(M.px(q[0]),M.py(q[1])));c.closePath()};
+const clipTo=(M,f)=>{c.save();c.beginPath();c.rect(M.l,M.t,M.w,M.h);c.clip();f();c.restore()};
+const geoLine=(M,p,col,w,d)=>{c.save();c.beginPath();p.forEach(q=>c.lineTo(M.px(q[0]),M.py(q[1])));c.strokeStyle=col;c.lineWidth=w;c.lineJoin=c.lineCap='round';if(d)c.setLineDash(d);c.stroke();c.restore()};
+const pin=(x,y,f=RE,r=5)=>{c.beginPath();c.moveTo(x,y);c.quadraticCurveTo(x-r*1.5,y-r*2,x-r,y-r*3);c.arc(x,y-r*2.8,r,Math.PI,0);c.quadraticCurveTo(x+r*1.5,y-r*2,x,y);paint(f,'#fff',1.2);dot(x,y-r*2.8,r*.4,'#fff')};
+// Scenery
+const hill=(x,y,w,h,f)=>{c.beginPath();c.moveTo(x-w/2,y);c.bezierCurveTo(x-w*.25,y-h*.2,x-w*.15,y-h,x,y-h);c.bezierCurveTo(x+w*.15,y-h,x+w*.25,y-h*.2,x+w/2,y);c.fillStyle=f;c.fill()};
+const sky=(y=300,g='#8fb564',a='#a9d6f2',b='#eaf6fb')=>{const s=c.createLinearGradient(0,-oy/sc,0,y);s.addColorStop(0,a);s.addColorStop(1,b);bg(s);c.fillStyle=g;c.fillRect(-ox/sc,y,W/sc,H/sc)};
+const tree=(x,y,h,f='#3d7a35')=>{c.fillStyle='#6b4a2a';c.fillRect(x-h*.05,y-h*.5,h*.1,h*.5);for(const[a,b,r]of[[-.22,-.6,.22],[.2,-.62,.22],[0,-.82,.26]])dot(x+a*h,y+b*h,r*h,f)};
+const acacia=(x,y,h,f='#5d8a3a')=>{L(x,y,x,y-h*.6,'#6b4a2a',h*.06);L(x,y-h*.45,x-h*.3,y-h*.72,'#6b4a2a',h*.04);L(x,y-h*.45,x+h*.3,y-h*.72,'#6b4a2a',h*.04);oval(x,y-h*.78,h*.55,h*.13,f)};
+const hut=(x,y,s,w='#b98352',r='#a98a4e')=>{c.fillStyle=w;c.fillRect(x-s*.42,y-s*.5,s*.84,s*.5);c.fillStyle='#4a2f1a';c.fillRect(x-s*.1,y-s*.36,s*.2,s*.36);G([[x-s*.62,y-s*.42],[x,y-s*1.05],[x+s*.62,y-s*.42]],r,'#7d6230',1.2);c.strokeStyle='rgba(90,66,26,.5)';c.lineWidth=.8;for(let i=-4;i<5;i++){c.beginPath();c.moveTo(x,y-s*1.05);c.lineTo(x+i*s*.14,y-s*.42);c.stroke()}};
+const sun=(x,y,r,f='#ffd34d')=>{c.save();c.globalAlpha=.35;dot(x,y,r*1.5,f);c.restore();dot(x,y,r,f)};
+// ---- choose: decisions one after another. Every option changes the picture, so good and bad choices can be compared.
+// o: D [{q,o:[{t,w,v,m}]}] v -1..1 goes to the picture, m [..] moves the meters; draw(v,t,z); meters [{n,c}]; end(z,sum)
+function choose(k,o){const D=()=>o.D,N=()=>D().length,W=o.cw||186,Y=o.cy||362,H=o.ch||58;
+ const fresh=z=>Object.assign(z,{d:0,c:Array(N()).fill(-1),v:Array(N()).fill(0),t:Array(N()).fill(0),mv:(o.meters||[]).map(()=>.5),done:0,drag:null});
+ const pick=(z,j)=>{const d=D()[z.d];z.c[z.d]=j;z.t[z.d]=d.o[j].v;z.drag=null;S.run=true};
+ const lev=(z,m)=>cl(.5+z.c.reduce((a,j,i)=>a+(j<0?0:D()[i].o[j].m?.[m]||0),0),.04,.98);
+ const cx=(z,j)=>{const n=D()[z.d].o.length;return 200+(j-(n-1)/2)*((n>2?126:W)+8)},cw=z=>D()[z.d].o.length>2?126:W;
+ tab(k,{s:{},enter:z=>{if(!z.c)fresh(z)},step(z,dt){const q=S.rm?1:Math.min(1,dt*1.6);z.t.forEach((g,i)=>z.v[i]+=(g-z.v[i])*q);(o.meters||[]).forEach((_,m)=>z.mv[m]+=(lev(z,m)-z.mv[m])*q)},
+  say(z){if(z.done)return o.end(z,z.t.reduce((a,b)=>a+b,0),N());const j=z.c[z.d];if(j<0)return[D()[z.d].h||o.intro[0],z.d?D()[z.d].q:o.intro[1]];const p=D()[z.d].o[j];return[(p.v>0?GO:NO)+p.t,p.w]},
+  tip:z=>z.used||z.done?'':'{{Choose, and watch what changes|Chagua, uone kinachobadilika}}',
+  draw(z,q,t){o.draw(z.v,t,z);(o.meters||[]).forEach((m,i)=>{const n=o.meters.length,w=o.mw||80,x=200+(i-(n-1)/2)*(w+12)-w/2,y=o.my||32;box(x-4,y,w+8,32,6);c.fillStyle='rgba(255,255,255,.9)';c.fill();T(m.n,x,y+10,13,-1,INK,1);box(x,y+20,w,7,3);c.fillStyle='#d9dde2';c.fill();const l=z.mv[i];box(x,y+20,Math.max(5,w*l),7,3);c.fillStyle=l<.35?RE:l<.55?'#e0a021':GN;c.fill()});
+   if(z.done)return;const d=D()[z.d],a=lines(d.q,360,14,1),h=a.length*a.lh+10,b=Y-H/2-h-6;box(10,b,380,h,7);c.fillStyle='rgba(20,36,58,.92)';c.fill();a.forEach((l,i)=>txt(l,200,b+5+a.lh*(i+.5),0,{bg:0,s:14,b:1,c:'#fff'}));
+   d.o.forEach((p,j)=>{const g=z.drag&&z.drag[0]===j,x=g?z.drag[1]:cx(z,j),y=g?z.drag[2]:Y,on=z.c[z.d]===j;if(!z.used&&!hold)glow(x,y,cw(z),H,t);card(x,y,cw(z),H,p.t,{z:13,lw:on?3:1.3,s:on?(p.v>0?GN:RE):'#8a7a5c',a:z.c[z.d]<0||on?1:.72})})},
+  grabs(z){if(z.done)return[];return D()[z.d].o.map((p,j)=>{const g=z.drag&&z.drag[0]===j;return{x:g?z.drag[1]:cx(z,j),y:g?z.drag[2]:Y,w:cw(z),h:H,own:1,st:10,tip:'{{Let go in the picture|Achia kwenye picha}}',mv(x,y){z.drag=[j,x,y]},end(x,y){y<Y-H*.6?pick(z,j):z.drag=null},fn(){pick(z,j)}}})},
+  on(z){fresh(z)}});
+ const T0=SC[k].text;SC[k].text=()=>{T0();const z=S[k],l=z.d===N()-1,r=z.c[z.d]>=0;put(k+'_BN',z.done?'':D()[z.d].o.map((p,j)=>`<button data-b="${j}"${z.c[z.d]===j?` class="${p.v>0?'ok':'no'}"`:''}>${p.t}</button>`).join(''));put(k+'_C',z.done?'':`<b>${D()[z.d].q}</b>`);put(k+'_K',z.done?'':`${z.d+1} / ${N()}`);$(k+'_X').disabled=z.done||!r;$(k+'_X').classList.toggle('go',!z.done&&r);$(k+'_X').textContent=tr(l?'{{See the result|Ona matokeo}}':'{{Next decision|Uamuzi unaofuata}}');$(k+'_Y').disabled=!z.d&&!z.done;$(k+'_Z').classList.toggle('go',!!z.done)};
+ $(k+'_BN').onclick=e=>{const b=e.target.closest('[data-b]');if(b){S[k].used=1;pick(S[k],+b.dataset.b);sync()}};
+ btn(k+'_X',()=>{const z=S[k];z.d<N()-1?z.d++:z.done=1});btn(k+'_Y',()=>{const z=S[k];z.done?z.done=0:z.d--});btn(k+'_Z',()=>fresh(S[k]))}
+// Animals and other small pictures
+const cow=(x,y,s,f='#8a4a2a')=>{c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=f;box(-16,-22,30,13,5);c.fill();oval(-9,-23,6,5,f);for(const a of[-13,-8,7,11])c.fillRect(a,-12,3,12);G([[12,-22],[22,-26],[25,-18],[16,-15]],f);c.beginPath();c.moveTo(19,-26);c.quadraticCurveTo(16,-34,22,-37);c.moveTo(22,-25);c.quadraticCurveTo(28,-31,26,-37);c.strokeStyle='#efe6cf';c.lineWidth=1.8;c.stroke();oval(-2,-17,5,3.5,'#f1e2cc');c.restore()};
+const sheep=(x,y,s,f='#f1ece0')=>{c.save();c.translate(x,y);c.scale(s,s);for(const a of[-9,-4,5,10])c.fillStyle='#4a3a2c',c.fillRect(a-1,-7,2.4,7);for(const[a,b,r]of[[-7,-12,7],[0,-14,8],[7,-12,7],[0,-9,8]])dot(a,b,r,f);oval(15,-15,5,4,'#4a3a2c');c.restore()};
+const goat=(x,y,s,f='#a0643a')=>{c.save();c.translate(x,y);c.scale(s,s);c.fillStyle=f;box(-12,-19,23,10,4);c.fill();for(const a of[-10,-6,5,8])c.fillRect(a,-10,2.4,10);G([[8,-18],[15,-27],[21,-24],[17,-19],[11,-13]],f);L(15,-26,11,-33,'#3a2c20',2);L(17,-26,14,-34,'#3a2c20',2);L(-12,-18,-15,-22,f,2);c.restore()};
+const fish=(x,y,s,f='#e58a2b',d=1)=>{c.save();c.translate(x,y);c.scale(s*d,s);oval(0,0,10,5,f);G([[-8,0],[-15,-5],[-15,5]],f);dot(6,-1,1.2,'#111');c.restore()};
+const bird=(x,y,s,w=0,f='#2b3442')=>{const k=Math.sin(w)*4;c.beginPath();c.moveTo(x-10*s,y-(3+k)*s);c.quadraticCurveTo(x-4*s,y-(6+k)*s,x,y);c.quadraticCurveTo(x+4*s,y-(6+k)*s,x+10*s,y-(3+k)*s);c.strokeStyle=f;c.lineWidth=2.2*s;c.lineCap='round';c.stroke()};
+const giraffe=(x,y,s)=>{c.save();c.translate(x,y);c.scale(s,s);const f='#d9a441';c.fillStyle=f;box(-14,-32,24,13,5);c.fill();for(const a of[-12,-7,3,7])c.fillRect(a,-22,2.6,22);G([[3,-30],[13,-62],[19,-62],[10,-24]],f);oval(20,-63,7,4,f);L(16,-66,16,-71,'#8a5a1a',1.6);for(const[a,b]of[[-9,-28],[-2,-26],[4,-30],[8,-40],[12,-51]])dot(a,b,2.3,'#8a5a1a');c.restore()};
+const elephant=(x,y,s)=>{c.save();c.translate(x,y);c.scale(s,s);const f='#7f858c';oval(0,-24,22,15,f);c.fillStyle=f;for(const a of[-17,-8,6,13])c.fillRect(a,-16,7,16);oval(22,-30,11,11,f);oval(16,-30,7,10,'#6d737a');c.beginPath();c.moveTo(29,-28);c.quadraticCurveTo(38,-16,33,-3);c.strokeStyle=f;c.lineWidth=6;c.stroke();L(28,-22,35,-19,'#f4efe0',2.4);dot(26,-32,1.4,'#111');c.restore()};
+const cloud=(x,y,s,f='#fff')=>{for(const[a,b,r]of[[-16,0,10],[-4,-6,13],[10,-3,11],[20,2,8]])dot(x+a*s,y+b*s,r*s,f)};
+const TABN={"sh": "{{At school|Shuleni}}", "kj": "{{In the village|Kijijini}}", "ru": "{{Kinds of corruption|Aina za rushwa}}", "tu": "{{Then and now|Zamani na leo}}"};
+const face=(x,y,r,m,col)=>{dot(x,y+r*1.5,r*1.05,col);c.fillStyle=col;c.fillRect(x-r*1.05,y+r*1.5,r*2.1,r*1.4);dot(x,y,r,'#7a4e30');c.beginPath();c.ellipse(x,y-r*.3,r*1.02,r*.75,0,Math.PI,0);c.fillStyle='#221813';c.fill();for(const d of[-1,1])dot(x+d*r*.36,y+r*.02,r*.1,'#1c1009');c.beginPath();c.moveTo(x-r*.4,y+r*.46-m*r*.1);c.quadraticCurveTo(x,y+r*(.46+m*.34),x+r*.4,y+r*.46-m*r*.1);c.strokeStyle='#1c1009';c.lineWidth=r*.12;c.lineCap='round';c.stroke()};
+const FC=['#2f6b8f','#a8432b','#2e6b3a','#c2761a','#6d5a92','#b8476a','#3a7d7a'];
+const cls=(v,t)=>{const s=v.reduce((a,b)=>a+b,0)/v.length;bg(`rgb(${mix(200,226,cl(.5+s/2))|0},${mix(196,238,cl(.5+s/2))|0},${mix(186,214,cl(.5+s/2))|0})`);c.fillStyle='#d8c6a0';c.fillRect(-600,250,1600,900);box(116,126,168,74,4);paint('#2c5a45','#7a5230',5);T(s>.4?'{{We can trust each other|Tunaaminiana}}':s<-.4?'{{Who can I trust?|Nimwamini nani?}}':'Maadili',200,163,s>.4||s<-.4?14:22,0,'#eef6ea',1);
+ [[70,232],[135,246],[200,238],[265,246],[330,232]].forEach(([x,y],i)=>face(x,y-6+Math.sin(t*1.5+i)*1.2,19,Math.max(-1,Math.min(1,s*1.2+(v[i%v.length]||0)*.35)),FC[i]));for(let i=0;i<5;i++){c.fillStyle='#a5744a';c.fillRect(38+i*65,288,60,8);c.fillRect(42+i*65,296,5,20);c.fillRect(89+i*65,296,5,20)}
+ if(v[3]<-.3)for(let i=0;i<6;i++){c.save();c.translate(20+i*66,326+(i%2)*6);c.rotate(i);c.fillStyle='#fff';c.fillRect(-6,-4,12,8);c.restore()}};
+choose('sh',{mw:120,meters:[{n:'{{Trust|Uaminifu}}'},{n:'{{Unity|Umoja}}'}],draw:cls,intro:['{{Four things in one week|Mambo manne kwa wiki moja}}','{{Every decision touches others. Choose, and watch the faces in the class.|Kila uamuzi unagusa wengine. Chagua, na utazame nyuso za darasa.}}'],
+D:[{q:'{{You find 5,000 shillings on the classroom floor.|Umeokota shilingi 5,000 darasani.}}',o:[{t:'{{Keep it and say nothing|Weka mfukoni, nyamaza}}',v:-1,m:[-.2,-.06],w:'{{It was Asha’s bus fare. She walks home, and everyone suspects everyone.|Ilikuwa nauli ya Asha. Anatembea kwa miguu, na kila mtu anamshuku mwenzake.}}'},{t:'{{Give it to the teacher|Mpe mwalimu}}',v:1,m:[.16,.06],w:'{{Asha gets her fare. Honesty (uadilifu) is a national value.|Asha anapata nauli yake. Uadilifu ni tunu ya Taifa.}}'}]},
+{q:'{{A new student speaks Kiswahili with an accent, and some laugh.|Mwanafunzi mgeni ana lafudhi tofauti, na wengine wanamcheka.}}',o:[{t:'{{Laugh with them|Cheka nao}}',v:-1,m:[-.05,-.22],w:'{{He stops answering in class. A person’s dignity (utu) was hurt.|Anaacha kujibu darasani. Utu wake umeumizwa.}}'},{t:'{{Sit with him and help|Kaa naye na umsaidie}}',v:1,m:[.06,.18],w:'{{He makes a friend and joins in. Respect for difference builds unity.|Anapata rafiki na anashiriki. Kuheshimu tofauti hujenga umoja.}}'}]},
+{q:'{{It is your group’s turn to clean, but a football match has begun.|Ni zamu ya kundi lenu kufanya usafi, lakini mechi imeanza.}}',o:[{t:'{{Go to the match|Nenda kwenye mechi}}',v:-1,m:[-.08,-.12],w:'{{Two friends do all the work. They will not trust the group next time.|Rafiki wawili wanafanya kazi yote. Hawatakiamini kikundi tena.}}'},{t:'{{Clean quickly together, then play|Safisheni pamoja haraka, kisha mcheze}}',v:1,m:[.08,.14],w:'{{Like the Wasukuma, who worked their fields in turns, many hands made it light.|Kama Wasukuma waliolima kwa zamu, mikono mingi ilifanya kazi kuwa nyepesi.}}'}]},
+{q:'{{A friend sends you the answers to tomorrow’s test.|Rafiki amekutumia majibu ya mtihani wa kesho.}}',o:[{t:'{{Read and share them|Yasome na uyasambaze}}',v:-1,m:[-.2,-.05],w:'{{The test is cancelled, and those who studied lose too.|Mtihani unafutwa, na waliosoma kwa bidii nao wanapoteza.}}'},{t:'{{Delete them and tell the teacher|Yafute na umwambie mwalimu}}',v:1,m:[.18,.04],w:'{{The test is fair. Your mark shows what you know.|Mtihani ni wa haki. Alama yako inaonesha unachojua.}}'}]}],
+end:(z,s,n)=>s===n?['{{A class that can trust|Darasa linaloaminiana}}','{{Now go back, change one decision only, and see who is hurt.|Sasa rudi, badili uamuzi mmoja tu, uone nani anaumia.}}']:s===-n?['{{A class of suspicion|Darasa la kushukiana}}','{{Each act looked small. Go back and repair one at a time.|Kila tendo lilionekana dogo. Rudi urekebishe moja baada ya jingine.}}']:['{{Some good, some harm|Mema kiasi, madhara kiasi}}','{{Which decision hurt others most? Go back and change it.|Uamuzi gani uliwaumiza wengine zaidi? Rudi uubadili.}}']});
+const vil=(v,t)=>{sky(214,'#a9c477','#cfe2ee','#f6f1dc');hill(80,214,150,34,'#93b06a');const[r,b,h,f]=v;
+ G([[150,214],[190,214],[250,420],[60,420]],b>.2?'#cdb68a':'#a98f66');if(b<-.2)for(let i=0;i<6;i++)oval(130+((i*37)%70),250+i*18,13,5,'#6f5a3a');else if(b>.2)for(let i=0;i<5;i++)L(166-i*4,232+i*18,166-i*5,242+i*18,'#fff8e6',3);
+ c.fillStyle='#e9dcb8';c.fillRect(20,150,110,64);G([[10,152],[75,116],[140,152]],r<-.2?'#8f7a66':'#a8432b');if(r<-.2)for(const x of[46,80,104]){G([[x,136],[x+12,134],[x+8,146],[x-2,146]],'#4a5a66')}c.fillStyle='#6b4a2a';c.fillRect(66,180,18,34);for(const x of[34,98]){c.fillStyle='#8fb4c4';c.fillRect(x,168,18,16)}T('{{School|Shule}}',75,160,13,0,'#5a3d22',1);
+ c.fillStyle='#f4f4ee';c.fillRect(250,146,112,68);G([[242,148],[306,120],[370,148]],'#3a7d7a');box(292,156,28,22,2);c.fillStyle='#fff';c.fill();c.fillStyle='#c22';c.fillRect(303,159,6,16);c.fillRect(298,164,16,6);c.fillStyle='#6b4a2a';c.fillRect(298,184,18,30);T('{{Clinic|Zahanati}}',306,140,13,0,'#fff',1);
+ const n=h>.2?1:h<-.2?6:3;for(let i=0;i<n;i++)person(330+i*11-(n>4?28:0),232+(i%2)*4,30,FC[i%7],-1);if(f>.2)for(const[x,y]of[[250,300],[290,316],[330,296],[370,314]])tree(x,y,46);else if(f<-.2)for(const[x,y]of[[250,300],[290,316],[330,296],[370,314]]){c.fillStyle='#8a6238';c.fillRect(x-5,y-10,10,10);oval(x,y-10,5,2.4,'#c9a06a')}else for(const[x,y]of[[250,300],[330,296]])tree(x,y,34);
+ const s=v.reduce((a,b)=>a+b,0);person(110,300,46,'#c2761a',1,s>1?Math.sin(t*3)*.3:0)};
+choose('kj',{mw:120,meters:[{n:'{{Services|Huduma}}'},{n:'{{Trust|Uaminifu}}'}],draw:vil,intro:['{{You lead the village for a year|Unaongoza kijiji kwa mwaka mmoja}}','{{Four decisions. Selflessness, fairness, responsibility and honesty are the four guards against corruption.|Maamuzi manne. Kutokuwa na ubinafsi, kutokuwa na upendeleo, kuwajibika na uaminifu ni misingi minne ya kupambana na rushwa.}}'],
+D:[{q:'{{Money has come for the school roof. A trader offers you a share if he gets the job.|Fedha za paa la shule zimefika. Mfanyabiashara anakupa mgao ukimpa kazi.}}',o:[{t:'{{Take the share|Pokea mgao}}',v:-1,m:[-.16,-.18],w:'{{Cheap iron sheets are used, and the roof leaks on the children. This is a bribe (hongo).|Mabati hafifu yanatumika, na paa linavujia watoto. Hii ni hongo.}}'},{t:'{{Open the bids in public|Fungua zabuni hadharani}}',v:1,m:[.12,.14],w:'{{The best offer wins and all can see why. This is openness (uwazi).|Ombi bora linashinda na wote wanaona sababu. Huu ni uwazi.}}'}]},
+{q:'{{The road money is in your office. Your brother needs a loan.|Fedha za barabara ziko ofisini kwako. Kaka yako anahitaji mkopo.}}',o:[{t:'{{Lend him the road money|Mkopeshe fedha za barabara}}',v:-1,m:[-.16,-.14],w:'{{The road stays broken, and a sick person reaches the clinic late. This is embezzlement (ubadhirifu).|Barabara inabaki mbovu, na mgonjwa anachelewa zahanati. Huu ni ubadhirifu.}}'},{t:'{{Keep public money for the road|Tumia fedha kwa barabara tu}}',v:1,m:[.14,.08],w:'{{Carts and ambulances pass. Help your brother from your own pocket.|Mikokoteni na magari ya wagonjwa yanapita. Msaidie kaka kwa fedha zako mwenyewe.}}'}]},
+{q:'{{The clinic needs a nurse. Your cousin applied but failed the test.|Zahanati inahitaji muuguzi. Binamu yako aliomba lakini alishindwa usaili.}}',o:[{t:'{{Give the cousin the job|Mpe binamu kazi}}',v:-1,m:[-.14,-.12],w:'{{Patients wait in a long line and some get the wrong care. This is favouritism (upendeleo).|Wagonjwa wanapanga foleni ndefu, na wengine wanahudumiwa vibaya. Huu ni upendeleo.}}'},{t:'{{Hire the one who passed|Ajiri aliyefaulu}}',v:1,m:[.14,.1],w:'{{The line is short and people are treated well.|Foleni ni fupi na watu wanahudumiwa vizuri.}}'}]},
+{q:'{{Someone wants to cut the old ritual forest for charcoal and offers you a goat.|Mtu anataka kukata msitu wa kale wa matambiko kwa mkaa na anakupa mbuzi.}}',o:[{t:'{{Take the goat|Pokea mbuzi}}',v:-1,m:[-.08,-.14],w:'{{The stream dries. The old people guarded this forest for a reason.|Kijito kinakauka. Wazee walikuwa na sababu ya kuutunza msitu huu.}}'},{t:'{{Refuse, and call the elders|Kataa, na uwaite wazee}}',v:1,m:[.08,.14],w:'{{The forest stays, with its water, bees and history. Heritage is protected.|Msitu unabaki, pamoja na maji, nyuki na historia yake. Urithi umelindwa.}}'}]}],
+end:(z,s,n)=>s===n?['{{A village that works|Kijiji kinachoendelea}}','{{Public money became a roof, a road and a clinic. Now change one decision and see who pays.|Fedha za umma zimekuwa paa, barabara na zahanati. Sasa badili uamuzi mmoja uone nani analipa gharama.}}']:s===-n?['{{Everyone paid for it|Wote wamelipa gharama}}','{{Citizens can report corruption to TAKUKURU on 113. Go back and repair it.|Raia wanaweza kutoa taarifa ya rushwa TAKUKURU kwa 113. Rudi urekebishe.}}']:['{{Some services work|Baadhi ya huduma zinafanya kazi}}','{{Find the decision that hurt the village, and change it.|Tafuta uamuzi uliokiumiza kijiji, uubadili.}}']});
+const lst=(g,o)=>(b,j,it,z,t,C)=>{box(b.x,b.y,b.w,b.h,9);paint('#fffdf2',b.c,2.2);c.save();c.clip();c.fillStyle=b.c;c.fillRect(b.x,b.y,b.w,27);c.restore();T(b.n,b.x+b.w/2,b.y+14,b.fs||15,0,'#fff',1);it.forEach((i,m)=>para(C[i].s,b.x+b.w/2,b.y+(o||50)+m*g,b.w-10,14,INK))};
+const RB=[['{{Bribe|Hongo}}','#a8321f','{{Something given to get a service or favour.|Kitu kinachotolewa ili kupata huduma au upendeleo.}}'],['{{Embezzlement|Ubadhirifu}}','#8a5a1a','{{Public money or property used for oneself.|Mali au fedha za umma kutumika kwa manufaa binafsi.}}'],['{{Unexplained wealth|Mali isiyoelezeka}}','#6d4a8a','{{Wealth that the owner cannot explain.|Mali ambayo mwenyewe hawezi kuieleza.}}'],['{{Not corruption|Si rushwa}}','#2e6b3a','{{This is honest.|Hili ni halali.}}']].map((b,i)=>({n:b[0],l:b[0],c:b[1],why:b[2],x:8+(i%2)*195,y:30+Math.floor(i/2)*140,w:189,h:134}));
+sorter('ru',{home:{y:354,h:66,w:350},n:9,intro:['{{What is this act?|Tendo hili ni nini?}}','{{Three kinds of corruption, and acts that are honest.|Aina tatu za rushwa, na matendo ya halali.}}'],bg(){bg('#efe3d6')},bins:()=>RB,bin:lst(30),cards:[[0,'{{2,000 shillings “for tea” so that an officer forgets a fault|Sh. 2,000 “ya chai” ili afisa asahau kosa}}','{{“Tea money”|“Hela ya chai”}}','{{The size does not matter.|Ukubwa haujalishi.}}'],[0,'{{A parent pays to get a child a place without the right marks|Mzazi analipa ili mtoto apate nafasi bila alama}}','{{Buying a place|Kununua nafasi}}','{{Another child loses the place.|Mtoto mwingine anapoteza nafasi.}}'],[1,'{{The cashier uses school fees to buy a motorcycle|Mhasibu anatumia ada za shule kununua pikipiki}}','{{Using school fees|Kutumia ada}}','{{The money belonged to the school.|Fedha zilikuwa za shule.}}'],[1,'{{A public car carries a private harvest every week|Gari la umma linabeba mavuno binafsi kila wiki}}','{{Private use of a car|Gari la umma}}','{{Fuel and repairs are paid by the public.|Mafuta na matengenezo hulipwa na umma.}}'],[2,'{{An officer on a small salary owns three large houses and cannot say how|Afisa mwenye mshahara mdogo ana nyumba tatu kubwa na hawezi kueleza}}','{{Three houses|Nyumba tatu}}','{{The law asks for an explanation.|Sheria inadai maelezo.}}'],[2,'{{A clerk has millions in the bank with no known source|Karani ana mamilioni benki bila chanzo kinachojulikana}}','{{Unknown millions|Mamilioni}}','{{TAKUKURU may ask.|TAKUKURU inaweza kuhoji.}}'],[3,'{{Paying the fee at the counter and getting a receipt|Kulipa ada dirishani na kupewa risiti}}','{{Fee with a receipt|Ada na risiti}}','{{A receipt shows that the money is public.|Risiti inaonesha fedha ni za umma.}}'],[3,'{{Neighbours bring food to a family in mourning|Majirani wanapeleka chakula kwa wafiwa}}','{{Food for mourners|Chakula kwa wafiwa}}','{{Nothing is asked in return.|Hakuna kinachodaiwa.}}'],[3,'{{A farmer sells maize and builds a house over ten years|Mkulima anauza mahindi na kujenga nyumba kwa miaka kumi}}','{{House from farming|Nyumba ya kilimo}}','{{The source is clear.|Chanzo kinajulikana.}}']].map(e=>({b:e[0],t:e[1],s:e[2],w:e[3]})),end:()=>['{{You can name it, so you can refuse it|Unaitambua, hivyo unaweza kuikataa}}','{{Report corruption: TAKUKURU, 113.|Toa taarifa ya rushwa: TAKUKURU, 113.}}']});
+const VB=[['{{Solidarity, unity|Mshikamano, umoja}}','#1f6480','{{Doing things together.|Kufanya mambo pamoja.}}'],['{{Responsibility|Uwajibikaji}}','#8a5a1a','{{Doing your duty.|Kutimiza wajibu.}}'],['{{Integrity|Uadilifu}}','#6d4a8a','{{Being honest even when not seen.|Kuwa mkweli hata usipoonekana.}}'],['{{Human dignity|Utu}}','#2e6b3a','{{Respect and care for each person.|Kumheshimu na kumjali kila mtu.}}']].map((b,i)=>({n:b[0],l:b[0],c:b[1],why:b[2],x:8+(i%2)*195,y:30+Math.floor(i/2)*140,w:189,h:134}));
+sorter('tu',{home:{y:354,h:66,w:350},intro:['{{Old practice, living value|Desturi ya zamani, tunu iliyo hai}}','{{Which value does it teach? Two cards for each: one from the past, one from today.|Linafundisha tunu gani? Kadi mbili kwa kila moja: ya zamani na ya leo.}}'],bg(){bg('#dfeccf')},bins:()=>VB,bin:lst(44,54),cards:[[0,'{{Then: Wasukuma worked each family’s field in turns|Zamani: Wasukuma walilima mashamba kwa zamu}}','{{Then: fields in turns|Zamani: kulima kwa zamu}}','{{Everyone helped and was helped.|Kila mmoja alisaidia na kusaidiwa.}}'],[0,'{{Now: a village builds a classroom together|Leo: kijiji kinajenga darasa kwa pamoja}}','{{Now: building together|Leo: kujenga pamoja}}','{{Msaragambo and other joint projects.|Msaragambo na miradi mingine ya pamoja.}}'],[1,'{{Then: Maasai morani guarded herds and people|Zamani: morani wa Kimasai walilinda mifugo na jamii}}','{{Then: morani on guard|Zamani: morani walinzi}}','{{Each age group had its duty.|Kila rika lilikuwa na wajibu wake.}}'],[1,'{{Now: a student does the cleaning turn without being told|Leo: mwanafunzi anafanya zamu ya usafi bila kuambiwa}}','{{Now: doing your turn|Leo: kufanya zamu}}','{{Duty begins with small things.|Wajibu huanza na mambo madogo.}}'],[2,'{{Then: chiefs punished thieves and takers of bribes|Zamani: watemi waliwaadhibu wezi na wala rushwa}}','{{Then: thieves punished|Zamani: wezi waliadhibiwa}}','{{Rules protected everyone.|Kanuni zililinda wote.}}'],[2,'{{Now: a shopkeeper returns extra change|Leo: muuza duka anarudisha chenji iliyozidi}}','{{Now: returning change|Leo: kurudisha chenji}}','{{Honest when no one would know.|Mkweli hata kama hakuna anayejua.}}'],[3,'{{Then: families cared for the old and the weak|Zamani: familia zilitunza wazee na wasiojiweza}}','{{Then: care for the old|Zamani: kutunza wazee}}','{{Every person had worth.|Kila mtu alikuwa na thamani.}}'],[3,'{{Now: you give your seat on the bus to a sick person|Leo: unampisha mgonjwa kiti kwenye basi}}','{{Now: giving your seat|Leo: kumpisha kiti}}','{{You saw a person, not a stranger.|Uliona mtu, si mgeni.}}']].map(e=>({b:e[0],t:e[1],s:e[2],w:e[3]})),end:()=>['{{Values travel through time|Maadili husafiri katika wakati}}','{{Ask an elder at home for one more example.|Mwulize mzee nyumbani mfano mmoja zaidi.}}']});
+PG.board=t=>cls([1,1,1,1],0);
+Q=[
+PQ('{{A cashier uses the clinic’s money for his wedding. What is it?|Mhasibu ametumia fedha za zahanati kwa harusi yake. Hii ni nini?}}',['{{Embezzlement|Ubadhirifu}}',['{{A bribe|Hongo}}','{{A bribe is given to get a favour.|Hongo hutolewa ili kupata upendeleo.}}'],'{{A loan|Mkopo}}','{{A gift|Zawadi}}'],'{{Public money was used for himself.|Fedha za umma zimetumika kwa manufaa binafsi.}}'),
+PQ('{{To whom do citizens report corruption?|Raia hutoa taarifa za rushwa wapi?}}',['{{TAKUKURU, number 113|TAKUKURU, namba 113}}','{{TANESCO|TANESCO}}','{{The post office|Posta}}','{{Nobody|Hakuna}}'],'{{Four guards: no selfishness, no favouritism, responsibility, honesty.|Misingi minne: kutokuwa na ubinafsi, kutokuwa na upendeleo, kuwajibika, uaminifu.}}'),
+PQ('{{Which of these is a national value?|Ipi kati ya hizi ni tunu ya Taifa?}}',['{{Integrity|Uadilifu}}','{{Favouritism|Upendeleo}}','{{Selfishness|Ubinafsi}}','{{Laziness|Uvivu}}'],'{{Also unity, equality, freedom, dignity, patriotism, openness, responsibility and the national language.|Pia umoja, usawa, uhuru, utu, uzalendo, uwazi, uwajibikaji na lugha ya taifa.}}'),
+PQ('{{What did the Wasukuma’s work in turns teach?|Kilimo cha zamu cha Wasukuma kilifundisha nini?}}',['{{Solidarity|Mshikamano}}','{{Competition|Ushindani}}','{{Trade|Biashara}}','{{War|Vita}}'],'{{Each family was helped by all.|Kila familia ilisaidiwa na wote.}}'),
+PQ('{{A friend cheats in a test and asks you to keep quiet. What is best?|Rafiki amedanganya kwenye mtihani na anakuomba unyamaze. Kipi ni bora?}}',['{{Advise him to tell the truth, and do not cover it|Mshauri aseme ukweli, na usimfiche}}','{{Keep quiet for a gift|Nyamaza upewe zawadi}}','{{Cheat too|Danganya nawe}}','{{Laugh at him in public|Mcheke hadharani}}'],'{{Honesty with respect.|Uaminifu pamoja na heshima.}}')];
+relang();begin('sh');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

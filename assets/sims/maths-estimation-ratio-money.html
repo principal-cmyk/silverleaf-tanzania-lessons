@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estimation, ratio and money</title>
+<meta name="claude:search" content="Mathematics simulations for secondary school on significant figures, estimation, percentage error, sharing in a ratio, best buys, direct and inverse proportion, VAT, income tax (PAYE) and currency exchange with Tanzanian shillings. Also called a money maths or ratio lab.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#2a2210;--soft:#695d3f;--line:#e6dcc3;--main:#8a5a00;--stage:#fffdf5;--tint:#fbf4e2;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{min-height:3em}.ask input{flex:1 1 8em}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}#tabs button{flex:none}#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Estimation, ratio and money simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Estimation, ratio and money</h1>
+  <div class="row" id="tabs"><button data-m="sf">Significant figures</button><button data-m="es">Estimate and check</button><button data-m="rt">Share in a ratio</button><button data-m="bb">Best buy</button><button data-m="pr">Direct or inverse?</button><button data-m="vt">VAT</button><button data-m="tx">Income tax</button><button data-m="xr">Change money</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-sf">
+   <p class="say" id="sf_S" aria-live="polite"></p>
+<div class="row"><button id="sfc">Check my digits</button><button id="sfh">Show me</button><button id="sfw">Next number</button></div>
+<div class="row" data-g="sfN"><b>Then round it to</b><button data-v="0">Do not round</button><button data-v="1">1 figure</button><button data-v="2">2 figures</button><button data-v="3">3 figures</button></div>
+<div class="ask"><label for="sf_X" id="sf_Q"></label><div class="row"><input type="text" id="sf_X" autocomplete="off"><button id="sf_C">Check</button><button id="sf_Y">New question</button></div><p id="sf_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-es">
+   <p class="say" id="es_S" aria-live="polite"></p>
+<div class="row" data-g="esO"><b>Calculation</b><button data-v="×">Multiply</button><button data-v="+">Add</button><button data-v="÷">Divide</button></div>
+<div class="pair"><div><label class="top" for="esA"><b>First number</b><output id="esA-o"></output></label><input type="range" id="esA" min="1.1" max="98.9" step="0.1"></div><div><label class="top" for="esB"><b>Second number</b><output id="esB-o"></output></label><input type="range" id="esB" min="1.1" max="98.9" step="0.1"></div></div>
+<div class="row"><button id="es_N">Next step</button><button id="es_B">Back</button><button id="es_Z">Start again</button></div>
+<div class="ask"><label for="es_X" id="es_Q"></label><div class="row"><input type="text" id="es_X" autocomplete="off"><button id="es_C">Check</button><button id="es_Y">New question</button></div><p id="es_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-rt">
+   <p class="say" id="rt_S" aria-live="polite"></p>
+<div><label class="top" for="rtT"><b>Money to share (shillings)</b><output id="rtT-o"></output></label><input type="range" id="rtT" min="10000" max="200000" step="2000"></div>
+<div class="pair"><div><label class="top" for="rtA"><b>Asha’s parts</b><output id="rtA-o"></output></label><input type="range" id="rtA" min="1" max="6" step="1"></div><div><label class="top" for="rtB"><b>Juma’s parts</b><output id="rtB-o"></output></label><input type="range" id="rtB" min="1" max="6" step="1"></div><div><label class="top" for="rtC"><b>Neema’s parts</b><output id="rtC-o"></output></label><input type="range" id="rtC" min="0" max="6" step="1"></div></div>
+<div class="row"><button id="rt_N">Next step</button><button id="rt_B">Back</button><button id="rt_Z">Start again</button></div>
+<table><thead><tr><th>Name</th><th>Parts</th><th>Share</th><th>Percent</th></tr></thead><tbody id="rtt"></tbody></table>
+<div class="ask"><label for="rt_X" id="rt_Q"></label><div class="row"><input type="text" id="rt_X" autocomplete="off"><button id="rt_C">Check</button><button id="rt_Y">New question</button></div><p id="rt_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-bb">
+   <p class="say" id="bb_S" aria-live="polite"></p>
+<div class="pair"><div><label class="top" for="bbA"><b>Packet A, grams</b><output id="bbA-o"></output></label><input type="range" id="bbA" min="100" max="2000" step="50"></div><div><label class="top" for="bbP"><b>Price of A</b><output id="bbP-o"></output></label><input type="range" id="bbP" min="300" max="8000" step="100"></div><div><label class="top" for="bbB"><b>Packet B, grams</b><output id="bbB-o"></output></label><input type="range" id="bbB" min="100" max="2000" step="50"></div><div><label class="top" for="bbQ"><b>Price of B</b><output id="bbQ-o"></output></label><input type="range" id="bbQ" min="300" max="8000" step="100"></div></div>
+<div class="row"><button id="bbw">Another product</button></div>
+<div class="row"><button id="bb_N">Next step</button><button id="bb_B">Back</button><button id="bb_Z">Start again</button></div>
+<div class="ask"><label for="bb_X" id="bb_Q"></label><div class="row"><input type="text" id="bb_X" autocomplete="off"><button id="bb_C">Check</button><button id="bb_Y">New question</button></div><p id="bb_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-pr">
+   <p class="say" id="pr_S" aria-live="polite"></p>
+<div><label class="top" for="prX"><b>First amount</b><output id="prX-o"></output></label><input type="range" id="prX" min="1" max="10" step="1"></div>
+<div class="row" data-g="prG"><b>Your answer</b><button data-v="d">Direct</button><button data-v="i">Inverse</button><button data-v="n">Neither</button></div>
+<div class="row"><button id="prw">Next story</button></div>
+<table><thead><tr><th id="prh1"></th><th id="prh2"></th><th>y ÷ x</th><th>x × y</th></tr></thead><tbody id="prt"></tbody></table>
+<div class="ask"><label for="pr_X" id="pr_Q"></label><div class="row"><input type="text" id="pr_X" autocomplete="off"><button id="pr_C">Check</button><button id="pr_Y">New question</button></div><p id="pr_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-vt">
+   <p class="say" id="vt_S" aria-live="polite"></p>
+<div class="row" data-g="vtR"><b>Rate</b><button data-v="18">Tanzania mainland 18%</button><button data-v="15">Zanzibar 15%</button><button data-v="16">Kenya 16%</button></div>
+<div class="row" data-g="vtD"><b>Direction</b><button data-v="a">Add VAT</button><button data-v="t">Find the VAT inside a price</button></div>
+<div><label class="top" for="vtP"><b>Price (shillings)</b><output id="vtP-o"></output></label><input type="range" id="vtP" min="1000" max="200000" step="1000"></div>
+<div class="row"><button id="vt_N">Next step</button><button id="vt_B">Back</button><button id="vt_Z">Start again</button></div>
+<div class="ask"><label for="vt_X" id="vt_Q"></label><div class="row"><input type="text" id="vt_X" autocomplete="off"><button id="vt_C">Check</button><button id="vt_Y">New question</button></div><p id="vt_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-tx">
+   <p class="say" id="tx_S" aria-live="polite"></p>
+<div><label class="top" for="txS"><b>Salary for one month</b><output id="txS-o"></output></label><input type="range" id="txS" min="100000" max="3000000" step="10000"></div>
+<div class="row" data-g="txN"><b>Pension</b><button data-v="0">Do not take it off</button><button data-v="1">Take off 10% first</button></div>
+<div class="row"><button id="tx_N">Next step</button><button id="tx_B">Back</button><button id="tx_Z">Start again</button></div>
+<table><thead><tr><th>Part of the salary</th><th>Rate</th><th>Tax</th></tr></thead><tbody id="txt"></tbody></table>
+<div class="ask"><label for="tx_X" id="tx_Q"></label><div class="row"><input type="text" id="tx_X" autocomplete="off"><button id="tx_C">Check</button><button id="tx_Y">New question</button></div><p id="tx_R" aria-live="polite"></p></div>
+  </section>
+  <section class="m" id="s-xr">
+   <p class="say" id="xr_S" aria-live="polite"></p>
+<div class="row" data-g="xrF"><b>You have</b><button data-v="T">TZS</button><button data-v="K">KES</button><button data-v="U">USD</button></div>
+<div class="row" data-g="xrG"><b>You want</b><button data-v="T">TZS</button><button data-v="K">KES</button><button data-v="U">USD</button></div>
+<div><label class="top" for="xrN"><b>How much you have</b><output id="xrN-o"></output></label><input type="range" id="xrN" min="1" max="1000" step="1"></div>
+<div><label class="top" for="xrU"><b>1 US dollar in TZS</b><output id="xrU-o"></output></label><input type="range" id="xrU" min="2000" max="3500" step="5"></div>
+<div><label class="top" for="xrK"><b>1 Kenyan shilling in TZS</b><output id="xrK-o"></output></label><input type="range" id="xrK" min="15" max="30" step="0.1"></div>
+<div class="row"><button id="xr_N">Next step</button><button id="xr_B">Back</button><button id="xr_Z">Start again</button></div>
+<div class="ask"><label for="xr_X" id="xr_Q"></label><div class="row"><input type="text" id="xr_X" autocomplete="off"><button id="xr_C">Check</button><button id="xr_Y">New question</button></div><p id="xr_R" aria-live="polite"></p></div>
+  </section>
+
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three">
+ <div><h3>Drag it</h3><p>Move the orange circles in the picture with a finger or the mouse. With a keyboard, press Tab until the picture is selected, then use the arrow keys. Enter picks the next circle.</p></div>
+ <div><h3>Go one step at a time</h3><p>The next button is yellow. Nothing moves on until you press “Next step”. “Back” shows a step again, and Slow makes every movement slower.</p></div>
+ <div><h3>Then try one yourself</h3><p>Answer the question under the controls. The first wrong answer gives a hint and the second shows the working. “New question” gives different numbers.</p></div>
+</div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Mistakes to catch in class</h2><div class="three">
+ <div><h3>Zeros at the front</h3><p>In 0.0045 the zeros only hold the places. The first significant figure is 4, so there are two.</p></div>
+ <div><h3>Sharing in 2 : 3 as halves and thirds</h3><p>Add the parts first: 2 + 3 = 5. The shares are 2/5 and 3/5 of the money.</p></div>
+ <div><h3>Taking 18% off to remove VAT</h3><p>The price with VAT is 118%, not 100%. Divide by 1.18 to find the price without VAT.</p></div>
+</div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>How many significant figures has 20.050?</summary><p>Five. The zeros between and after the figures count, because there is a decimal point.</p></details>
+<details><summary>Three friends share in the ratio 1 : 1 : 2. What percent does the last one get?</summary><p>50%, because 2 of the 4 parts are theirs.</p></details>
+<details><summary>6 people eat a sack of maize in 10 days. How long does it last for 12 people?</summary><p>5 days. This is inverse: twice the people, half the time.</p></details>
+<details><summary>A salary goes up from 1,000,000 to 1,010,000. Is 30% now taken from all of it?</summary><p>No. Only the last 10,000 is taxed at 30%, so the tax rises by 3,000.</p></details>
+<details><summary>The dollar becomes more expensive in shillings. Do you get more or fewer dollars for 100,000 shillings?</summary><p>Fewer.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>Notes for the teacher</h2>
+<p>This page covers approximation, ratio, proportion, percentages and taxes. The topics follow the <a href="https://maktaba.tetea.org/study-aids/o-level/syllabi/Syllabus%20-%20Basic%20Math%20-%20F1-F4%20-%202017.pdf">Basic Mathematics syllabus</a>. More on direct, inverse and joint variation is on the Functions, sequences and business page.</p>
+<p>The monthly tax bands for people living in mainland Tanzania, and the VAT rates of 18% for the mainland and 15% for Zanzibar, are in the <a href="https://www.tra.go.tz/images/uploads/pages/TAXES_AND_DUTIES_AT_A_GLANCE_2025_2026.pdf">Tanzania Revenue Authority guide for 2025/26</a>. A <a href="https://bac.co.tz/wp-content/uploads/2026/12/BAC_Tax_Pocket-Guide-2026-27_web.pdf">pocket guide for 2026/27</a> lists the same bands and rates. Rates can change each July, so check before using them for real pay.</p>
+<p>The exchange rates start near <a href="https://networthafrica.com/converter/dollar-to-tzs">1 dollar = 2,805 TZS</a> and <a href="https://exchangerate.guru/usd/kes/">1 dollar = 130 KES</a>, seen at the end of December 2026. They change every day, so move the sliders to today’s rate. Shop prices and salaries are made up.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#2a2210';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+// ---- Shared by all mathematics pages: numbers, drawing, instruments, steps, dragging, questions
+const r2=v=>Math.round(v*100)/100,near=(a,b,t)=>Math.abs(a-b)<=t,ri=(a,b)=>a+Math.floor(rnd()*(b-a+1)),any=a=>a[ri(0,a.length-1)];
+const nf=(v,d=2)=>{const s=(+v).toFixed(d);return(d?s.replace(/\.?0+$/,''):s).replace(/^-0$/,'0').replace('-','−')},tsh=v=>Math.round(v).toLocaleString('en-US');
+const sup=n=>String(n).replace(/[-−]/,'⁻').replace(/\d/g,d=>'⁰¹²³⁴⁵⁶⁷⁸⁹'[d]),sub=n=>String(n).replace(/\d/g,d=>'₀₁₂₃₄₅₆₇₈₉'[d]);
+const gcd=(a,b)=>b?gcd(b,a%b):Math.abs(a),lcm=(a,b)=>a*b/gcd(a,b),fr=(a,b)=>{const g=gcd(a,b)||1;if(b<0){a=-a;b=-b}return b/g===1?nf(a/g):nf(a/g)+'/'+b/g};
+const sgn=v=>v<0?'− '+nf(-v):'+ '+nf(v),par=v=>v<0?`(${nf(v)})`:nf(v),RAD=Math.PI/180;
+// a number as typed: 1,200 or 3/4 or −5 or 12 cm
+const num=id=>{let s=$(id).value.trim().replace(/[−–]/g,'-').replace(/\s/g,'').replace(/(\d),(?=\d{3}(\D|$))/g,'$1').replace(',','.').replace(/^[a-z]=/i,'');const m=/^(-?\d*\.?\d+)(?:\/(-?\d*\.?\d+))?(?:°|%|[a-z]+[²³]?)?$/i.exec(s);return m?m[2]?m[1]/m[2]:+m[1]:NaN};
+const BL='#1d4ed8',RE='#c2261a',GN='#15803d',OR='#d9660a',PU='#7e22ce',GY='#64748b';
+const T=(s,x,y,z=13,al=0,col,b)=>txt(String(s),x,y,al,{bg:0,s:z,c:col,b}),V=(s,x,y,z=13,al=0,col,b)=>{if(S.lab)txt(String(s),x,y,al,{s:z,c:col,b})};
+const L=(x,y,X,Y,f=INK,w=1.6,d)=>{c.save();if(d)c.setLineDash(d===1?[6,4]:d);c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(x,y);c.lineTo(X,Y);c.stroke();c.restore()};
+const G=(p,f,s,w=1.6,open)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));if(!open)c.closePath();paint(f,s,w)};
+const fade=(a,f)=>{if(a<=0)return;c.save();c.globalAlpha*=cl(a);f();c.restore()};
+const bg=f=>{c.fillStyle=f;c.fillRect(-ox/sc,-oy/sc,W/sc,H/sc)};
+function paper(u=20,f='#fffdf5',g='#cfe0ee'){bg(f);const l=-ox/sc,t=-oy/sc,r=l+W/sc,b=t+H/sc;c.strokeStyle=g;c.lineWidth=.7;c.beginPath();for(let x=Math.ceil(l/u)*u;x<r;x+=u){c.moveTo(x,t);c.lineTo(x,b)}for(let y=Math.ceil(t/u)*u;y<b;y+=u){c.moveTo(l,y);c.lineTo(r,y)}c.stroke()}
+function wood(){bg('#b27a47');c.strokeStyle='rgba(70,34,8,.22)';c.lineWidth=1;const l=-ox/sc,w=W/sc;for(let y=-oy/sc+6,i=0;y<H/sc;y+=13+i%3*6,i++){c.beginPath();c.moveTo(l,y);c.bezierCurveTo(l+w*.3,y+5,l+w*.6,y-5,l+w,y+2);c.stroke()}}
+const sheet=(x=12,y=34,w=376,h=356)=>{c.fillStyle='rgba(40,18,4,.3)';box(x+3,y+4,w,h,3);c.fill();box(x,y,w,h,3);c.fillStyle='#fffef9';c.fill()};
+const sky=(y=300,g='#8fb564')=>{const s=c.createLinearGradient(0,-oy/sc,0,y);s.addColorStop(0,'#a9d6f2');s.addColorStop(1,'#eaf6fb');bg(s);c.fillStyle=g;c.fillRect(-ox/sc,y,W/sc,H/sc)};
+// Angle mark at (x,y) from a to b degrees, anticlockwise from the right
+const arcA=(x,y,r,a,b,s=OR,f,w=2)=>{if(f){c.beginPath();c.moveTo(x,y);c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.closePath();c.fillStyle=f;c.fill()}c.beginPath();c.arc(x,y,r,-a*RAD,-b*RAD,b>a);c.strokeStyle=s;c.lineWidth=w;c.stroke()};
+const pol=(x,y,r,a)=>[x+r*Math.cos(a*RAD),y-r*Math.sin(a*RAD)],bear=(x,y,X,Y)=>(Math.atan2(y-Y,X-x)/RAD+360)%360;
+const sq90=(x,y,a,s=11,f=INK)=>{const p=pol(x,y,s,a),q=pol(x,y,s,a+90);G([p,[p[0]+q[0]-x,p[1]+q[1]-y],q],null,f,1.4,1)};
+const at2=(p,q,t)=>[mix(p[0],q[0],t),mix(p[1],q[1],t)],dist=(p,q)=>Math.hypot(p[0]-q[0],p[1]-q[1]);
+// Graph axes. x,y are ranges, sx,sy the grid step, lx,ly the step of the numbers. Returns px,py and the way back ix,iy.
+function axes(o){const{l=42,r=386,t=44,b=366,x,y,sx=1,sy=1,lx=sx,ly=sy,nx='x',ny='y',fx=nf,fy=nf}=o,px=v=>l+(r-l)*(v-x[0])/(x[1]-x[0]),py=v=>b-(b-t)*(v-y[0])/(y[1]-y[0]);
+ c.fillStyle='#fff';c.fillRect(l,t,r-l,b-t);c.strokeStyle='#bcd8c4';c.lineWidth=.8;c.beginPath();for(let v=x[0];v<=x[1]+1e-6;v+=sx){c.moveTo(px(v),t);c.lineTo(px(v),b)}for(let v=y[0];v<=y[1]+1e-6;v+=sy){c.moveTo(l,py(v));c.lineTo(r,py(v))}c.stroke();
+ const X=cl(px(0),l,r),Y=cl(py(0),t,b);L(l,Y,r,Y,INK,1.8);L(X,t,X,b,INK,1.8);for(let v=Math.ceil(x[0]/lx)*lx;v<=x[1]+1e-6;v+=lx)if(Math.abs(v)>1e-9||x[0]===0)T(fx(v),px(v),Y+10,11);for(let v=Math.ceil(y[0]/ly)*ly;v<=y[1]+1e-6;v+=ly)if(Math.abs(v)>1e-9)T(fy(v),X-4,py(v),11,1);T(nx,r,Y-10,13,1,INK,1);T(ny,X+7,t+5,13,-1,INK,1);
+ return{px,py,ix:v=>x[0]+(v-l)/(r-l)*(x[1]-x[0]),iy:v=>y[0]+(b-v)/(b-t)*(y[1]-y[0]),l,r,t,b,x,y}}
+const inA=(A,f)=>{c.save();c.beginPath();c.rect(A.l,A.t,A.r-A.l,A.b-A.t);c.clip();f();c.restore()};
+const plot=(f,A,s=BL,w=2.6,a=A.x[0],b=A.x[1])=>inA(A,()=>{c.beginPath();let on=0;for(let i=0;i<=160;i++){const v=mix(a,b,i/160),y=f(v);if(!isFinite(y)||Math.abs(y)>1e4){on=0;continue}on?c.lineTo(A.px(v),A.py(y)):c.moveTo(A.px(v),A.py(y));on=1}c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()});
+// Instruments
+function pencil(x,y,a=-50){c.save();c.translate(x,y);c.rotate(a*RAD);c.fillStyle='#2b2b2b';G([[0,0],[5,-2],[5,2]],'#2b2b2b');G([[4,-2],[15,-5],[15,5],[4,2]],'#eac58f');c.fillStyle='#e0a010';c.fillRect(15,-5,62,10);c.fillStyle='#f6c945';c.fillRect(15,-2,62,4);c.fillStyle='#b9c0c9';c.fillRect(77,-5,7,10);box(84,-5,10,10,3);c.fillStyle='#e58a8a';c.fill();c.restore()}
+function ruler(x,y,a,n,u){c.save();c.translate(x,y);c.rotate(-a*RAD);c.fillStyle='rgba(247,214,120,.86)';c.fillRect(-8,0,n*u+16,30);c.strokeStyle='#9a6b12';c.lineWidth=1;c.strokeRect(-8,0,n*u+16,30);c.beginPath();for(let i=0;i<=n*10;i++){const k=i*u/10;if(u<20&&i%5)continue;c.moveTo(k,0);c.lineTo(k,i%10?i%5?4:7:11)}c.strokeStyle='#3b2606';c.stroke();for(let i=0;i<=n;i++)if(u>=15||i%2===0){c.font=`600 11px ${FT}`;c.fillStyle='#3b2606';c.textAlign='center';c.textBaseline='middle';c.fillText(i,i*u,20)}c.restore();c.textAlign='left'}
+function protractor(x,y,r,a=0){c.save();c.translate(x,y);c.rotate(-a*RAD);c.beginPath();c.arc(0,0,r,Math.PI,0);c.lineTo(r,12);c.lineTo(-r,12);c.closePath();paint('rgba(170,215,240,.42)','#2b6c93',1.4);c.strokeStyle='#123';for(let i=0;i<=180;i++){const m=i%10===0?13:i%5===0?9:5,k=-i*RAD;c.lineWidth=i%10?.6:1.2;c.beginPath();c.moveTo(r*Math.cos(k),r*Math.sin(k));c.lineTo((r-m)*Math.cos(k),(r-m)*Math.sin(k));c.stroke()}
+ c.textAlign='center';c.textBaseline='middle';for(let i=0;i<=180;i+=10){const k=-i*RAD;for(const [q,v,f] of[[r-20,180-i,'#123'],[r-37,i,RE]]){if(r<120&&i%20&&f===RE)continue;c.save();c.translate(q*Math.cos(k),q*Math.sin(k));c.rotate(k+Math.PI/2);c.font=`600 ${r>120?11:9}px ${FT}`;c.fillStyle=f;c.fillText(v,0,0);c.restore()}}
+ c.strokeStyle='#2b6c93';c.lineWidth=1.2;c.beginPath();c.moveTo(-r,0);c.lineTo(r,0);c.moveTo(0,-10);c.lineTo(0,8);c.stroke();c.restore();dot(x,y,2.4,RE);c.textAlign='left'}
+function compass(x,y,X,Y){const d=Math.hypot(X-x,Y-y),h=Math.sqrt(Math.max(400,150*150-d*d/4)),mx=(x+X)/2+h*.12,my=(y+Y)/2-h;c.lineCap='round';L(mx,my,x,y,'#8a96a3',6);L(mx,my,x,y,'#d7dee5',2.4);L(mx,my,X,Y,'#8a96a3',6);L(mx,my,X,Y,'#d7dee5',2.4);const e=at2([X,Y],[mx,my],.42);L(X,Y,e[0],e[1],'#e0a010',7);dot(X,Y,2.2,'#222');dot(x,y,2,'#222');L(mx,my,mx+2,my-18,'#4c5866',8);dot(mx,my,7,'#4c5866')}
+function person(x,y,h,f='#1d4ed8',dir=1,w=0){const u=h/10,k=Math.sin(w)*u*1.1;L(x,y-u*4.4,x-k-u*.3,y,'#26303d',u*1.1);L(x,y-u*4.4,x+k+u*.3,y,'#26303d',u*1.1);box(x-u*1.05,y-u*7.6,u*2.1,u*3.8,u*.6);c.fillStyle=f;c.fill();L(x,y-u*7,x+dir*u*1.3,y-u*5-k*.3,'#6b4226',u*.7);dot(x,y-u*8.8,u*1.15,'#6b4226');c.fillStyle='#1c1410';c.beginPath();c.arc(x,y-u*9.05,u*1.15,Math.PI,0);c.fill();dot(x+dir*u*.9,y-u*8.7,u*.22,'#6b4226')}
+// A page of working: lines appear one by one. a = [text, step it belongs to, colour]
+const work=(a,x,y,q,h=22,z=14)=>a.forEach(([s,n,f],i)=>fade(n?q(n)*3-1.6:1,()=>T(s,x,y+i*h,z,-1,f)));
+// ---- Tabs. tab(k,d): d.s start state, steps(z) list of [title,text,seconds], say(z), draw(z,q,t), grabs(z), quiz(z), tip(z), step(z,dt), on(z,id).
+// q(n) runs from 0 to 1 while step n happens and stays 1 afterwards.
+const TB={};let hold=null,over=null,sel=0,kb=false;
+S.inp={};S.rm=!S.run;S.run=true;
+const go=(k,i)=>{const z=S[k];z.i=i;z.p=S.rm?1:0;S.run=true;sync()},reset=k=>{const z=S[k];z.i=0;z.p=1};
+function newQ(k){const z=S[k],r=TB[k].quiz(z);z.Q={q:r[0],a:r[1],h:r[2],w:r[3],t:r[4]??Math.max(.006,Math.abs(r[1])*.006),alt:r[5]||[],n:0,ok:0};$(k+'_X').value='';S.inp[k+'_X']='';$(k+'_R').textContent=''}
+function check(k){const z=S[k],Q=z.Q,v=num(k+'_X');if(isNaN(v)&&!Q.n){Q.n=1;Q.r='Type a number first. If you are stuck, press Check again to see the working.'}else if(near(v,Q.a,Q.t)){Q.ok=1;Q.r='✓ Correct. '+Q.w}else{Q.n++;const m=Q.alt.find(a=>near(v,a[0],Q.t));Q.r=m&&Q.n<3?'Not yet. '+m[1]:Q.n<2?'Not yet. '+Q.h:'Here is the working: '+Q.w}$(k+'_R').textContent=Q.r}
+function tab(k,d){TB[k]=d;S[k]=Object.assign({i:0,p:1},d.s);const B=x=>$(k+'_'+x);
+ if(B('N')){B('N').onclick=()=>{const z=S[k],n=d.steps(z).length;if(z.p<1)z.p=1;else if(z.i<n-1)go(k,z.i+1)};B('B').onclick=()=>{const z=S[k];if(z.i)go(k,z.i-1);if(!z.i)z.p=1};B('Z').onclick=()=>{d.again?.(S[k]);reset(k);sync()}}
+ if(B('X')){B('C').onclick=()=>check(k);B('Y').onclick=()=>newQ(k);B('X').oninput=()=>S.inp[k+'_X']=B('X').value;B('X').onkeydown=e=>{if(e.key==='Enter')check(k)}}
+ all(`#s-${k} input[type=range],#s-${k} [data-g]`).forEach(e=>{const id=e.id||e.dataset.g;ON[id]=()=>{const z=S[k];if(d.steps)reset(k);d.on?.(z,id)};if(e.id&&!OUT[id])OUT[id]=v=>nf(v)});
+ SC[k]={enter(){const z=S[k];sel=0;d.enter?.(z);if(B('X')){if(!z.Q)newQ(k);else{B('X').value=S.inp[k+'_X']||'';B('R').textContent=z.Q.r||''}put(k+'_Q',z.Q.q)}},
+  step(dt){const z=S[k],s=d.steps?.(z)[z.i];if(z.p<1)z.p=Math.min(1,z.p+dt/(s?.[2]||1.5));d.step?.(z,dt)},
+  draw(t){const z=S[k],q=n=>z.i>n?1:z.i===n?ss(0,1,z.p):0;c.lineCap='butt';d.draw(z,q,t);const g=d.grabs?.(z)||[],G0=hold&&g[hold.j]||null;
+   g.forEach((h,j)=>{if(h.own)return;const r=h.r||9,a=S.run&&!z.used?3+Math.sin(t*3)*3:0,on=hold?.j===j||kb&&sel===j;if(a||on){c.beginPath();c.arc(h.x,h.y,r+3+a,0,7);c.strokeStyle='#ffc93c';c.lineWidth=4;c.stroke()}dot(h.x,h.y,r,h.f||OR);c.lineWidth=2.5;c.strokeStyle='#fff';c.stroke()});
+   const s=d.steps?.(z),m=!S.run?'Paused. Press Play':G0?G0.tip:d.tip?.(z)||(s&&z.i<s.length-1&&z.p>=1?'Press “Next step”':g.length&&!z.used?g[0].tip:'');if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:12})},
+  text(){const z=S[k],s=d.steps?.(z),a=d.say?.(z)||s?.[z.i];if(a)say(k+'_S',a[0],a[1]);if(B('N')){const e=z.i>=s.length-1;B('N').disabled=e&&z.p>=1;B('N').textContent=e?'All steps shown':z.i?'Next step':'Show me, step by step';B('N').classList.toggle('go',!e);B('B').disabled=!z.i}
+   if(B('X')){put(k+'_Q',z.Q.q);const e=!B('N')||z.i>=s.length-1;B('C').classList.toggle('go',e&&!z.Q.ok&&!!B('X').value);B('Y').classList.toggle('go',e&&!!z.Q.ok)}}}}
+const xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]},gr=()=>TB[scene()]?.grabs?.(S[scene()])||[];
+const pick=(x,y)=>{let b=-1,m=1e9;gr().forEach((h,j)=>{const d=Math.hypot(x-h.x,y-h.y);if(d<(h.r||9)+15&&d<m){m=d;b=j}});return b};
+const moved=(h,x,y)=>{S[scene()].used=1;h.mv?.(x,y);sync()};
+cv.onclick=null;cv.tabIndex=0;cv.style.touchAction='pan-y';
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0]))>=0)e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),j=pick(x,y);kb=false;if(e.button)return;if(j<0){TB[scene()]?.tap?.(S[scene()],x,y);sync();return}try{cv.setPointerCapture(e.pointerId)}catch{}const h=gr()[j];hold={j,dx:h.x-x,dy:h.y-y,X:x,Y:y,far:0};sel=j};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(!hold){cv.style.cursor=pick(x,y)>=0?'grab':'';return}cv.style.cursor='grabbing';if(Math.hypot(x-hold.X,y-hold.Y)>4)hold.far=1;const h=gr()[hold.j];if(hold.far&&h)moved(h,x+hold.dx,y+hold.dy)};
+cv.onpointerup=e=>{const o=hold;hold=null;cv.style.cursor='';if(!o)return;const h=gr()[o.j];if(!h)return;if(o.far)h.end?.(...xy(e));else if(h.fn){S[scene()].used=1;h.fn();sync()}};cv.onpointercancel=()=>{hold=null};
+cv.onkeydown=e=>{const g=gr();if(!g.length)return;sel%=g.length;const h=g[sel],d={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(d&&h.mv){e.preventDefault();kb=true;const n=h.st||4;moved(h,h.x+d[0]*n,h.y+d[1]*n);if(!e.repeat)h.key?.()}else if(e.key==='Enter'){e.preventDefault();if(kb||g.length<2){if(h.fn&&!h.mv){h.fn();sync()}else sel=(sel+1)%g.length}kb=true}else if(e.key===' '&&(h.fn||h.end)){e.preventDefault();h.fn?h.fn():h.end(h.x,h.y);sync()}};cv.onblur=()=>{kb=false};
+const btn=(id,f)=>{$(id).onclick=()=>{f();sync()}};
+// Practice questions are worked on a blackboard
+let BD=[];SC.brd={draw(){bg('#e9dcc0');box(6,34,388,330,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(16,44,368,310);c.fillStyle='#c78a52';c.fillRect(6,364,388,9);c.fillStyle='#fff';c.fillRect(150,360,34,5);c.fillStyle='#f3e27a';c.fillRect(196,360,20,5);BD.forEach((s,i)=>txt(s,30,70+i*31,-1,{bg:0,s:i?15:16,b:!i,c:i?'#f4f2e6':'#f3e27a'}))}};
+const BQ=(q,b,a,o)=>[q,'brd',()=>{BD=b},()=>{BD=b.concat(a)},o]; // question, board before, board after, options (the first is right)
+Object.assign(S,{sfN:'0',esO:'×',esA:48.7,esB:21.3,rtT:120000,rtA:2,rtB:3,rtC:0,bbA:500,bbP:1800,bbB:1000,bbQ:3300,prX:4,prG:'',vtR:'18',vtD:'a',vtP:50000,txS:850000,txN:'0',xrF:'U',xrG:'T',xrN:50,xrU:2805,xrK:21.6});
+const nk=(v,d)=>nf(v,d).replace(/^\d{4,}/,m=>tsh(+m));
+const sfr=(v,n)=>{if(!v)return 0;const k=10**(n-1-Math.floor(Math.log10(Math.abs(v))+1e-12));return Math.round(v*k+1e-9)/k};
+// ---- Significant figures
+const SFP=['0.00450','3060','20.05','0.0708','5.300','704','0.6','100.0','0.090','8.0402','62.50','0.00031'],sfT=s=>{const d=[...s],f=d.findIndex(c=>/[1-9]/.test(c));return d.map((ch,i)=>ch==='.'?null:i<f?0:1)},sfWhy=(s,i)=>{const d=[...s],f=d.findIndex(c=>/[1-9]/.test(c));if(d[i]!=='0')return'not zero';if(i<f)return'only holds a place';return d.slice(i).some(c=>/[1-9]/.test(c))?'between figures':'after the point, it shows accuracy'};
+const sfX=(s,i)=>{const w=Math.min(50,370/s.length);return 200+(i-(s.length-1)/2)*w},sfU=s=>s==='3060'?[1,1,1,-1]:null;
+tab('sf',{s:{j:0,m:{},d:0},on(z){if(S.sfN!=='0'){z.d=1}},say(z){const s=SFP[z.j],t=sfT(s),n=t.filter(Boolean).length,N=+S.sfN;$('sfc').disabled=z.d===1;$('sfw').classList.toggle('go',z.d===1);if(N&&z.d===1){const r=sfr(+s,N);return[`${s} ≈ ${sfF(r,N)}`,N>=(s==='3060'?3:n)?`It has no more than ${N} figures, so it stays the same.`:`Start at the first figure that is not zero and keep ${N}. Look at the next figure: 5 or more rounds up. Zeros before the decimal point still hold their places.`]}if(z.d===1)return s==='3060'?['3 significant figures (or 4)','3, 0 and 6 count. The last zero counts only if the number was measured to the nearest unit. Without a decimal point we cannot tell, so we say 3.']:[`${n} significant figure${n>1?'s':''}`,'Green figures count. Grey zeros at the front only show where the point is.'];if(z.d===2)return['Look again',z.ms];return[`Which figures of ${s} are significant?`,'Press each figure that counts. Then press “Check my digits”.']},
+tip:z=>z.d===1?'':'Press the figures that count',
+draw(z){paper();const s=SFP[z.j],t=sfT(s),w=Math.min(50,370/s.length);[...s].forEach((ch,i)=>{const x=sfX(s,i);if(ch==='.'){dot(x,184,5,INK);return}const on=z.d===1?t[i]&&!(s==='3060'&&i===3):z.m[i];box(x-w/2+3,120,w-6,72,8);paint(on?z.d===1?'#bfe6c8':'#ffd98a':'#fff',on&&z.d===1?GN:'#8a7a55',on?3:1.6);T(ch,x,157,34,0,z.d===1&&!on?'#a39a84':INK,1)});if(z.d===1&&S.sfN==='0'){const seen=[...s].map((ch,i)=>ch==='.'?null:[i,s==='3060'&&i===3?'not sure':sfWhy(s,i)]).filter(Boolean),g=[];for(const [i,y] of seen){const l=g.at(-1);l&&l[1]===y?l[2]=i:g.push([i,y,i])}g.forEach((l,k)=>{const a=sfX(s,l[0]),b=sfX(s,l[2]),y=214+(g.length-1-k)*32;L(a,198,a,y,GY,1.2);if(b!==a)L(b,198,b,204,GY,1.2),L(a,204,b,204,GY,1.2);txt(l[1],(l[0]===l[2]?a:a)+2,y+8,-1,{s:14,b:1,bg:'#fffdf5'})})}
+ if(z.d===1&&S.sfN!=='0'){const N=+S.sfN,f=t.indexOf(1);let k=0,e=f;for(let i=f;i<s.length&&k<N;i++)if(s[i]!=='.'){k++;e=i}if(e<s.length-1)L(sfX(s,e)+w/2,104,sfX(s,e)+w/2,208,RE,3,1);txt('≈ '+sfF(sfr(+s,N),N),200,268,0,{bg:'#8a5a00',c:'#fff',s:28,b:1})}},
+grabs(z){const s=SFP[z.j];return z.d===1?[]:[...s].flatMap((ch,i)=>ch==='.'?[]:[{x:sfX(s,i),y:156,r:14,own:1,tip:ch,fn(){z.m[i]=!z.m[i];z.d=0}}])},
+quiz(){const t=ri(0,2);if(t===0){const l=['0.0','0.00','',''][ri(0,3)],a=ri(1,9)+String(any(['0',ri(1,9)]))+ri(1,9)+(l?any(['','0']):''),s=l+a;return[`How many significant figures has ${s}?`,a.length,'Start counting at the first figure that is not zero.',`${a.split('').join(', ')}: ${a.length} figures.`,,l?[[s.replace('.','').length,'Do not count the zeros at the front.']]:[]]}const n=ri(1,3),v=t===1?ri(10001,98999):ri(10001,98999)/10**ri(5,7);return[`Write ${nf(v,9)} correct to ${n} significant figure${n>1?'s':''}.`,sfr(v,n),`Keep ${n} figure${n>1?'s':''} from the first one that is not zero. Look at the next figure.`,`It is ${sfF(sfr(v,n),n)}.`,sfr(v,n)*1e-6]}});
+const sfF=(v,n)=>{const d=Math.max(0,n-1-Math.floor(Math.log10(Math.abs(v))+1e-9));return v.toFixed(Math.min(9,d))};
+btn('sfc',()=>{const z=S.sf,s=SFP[z.j],t=sfT(s);z.used=1;const bad=[...s].findIndex((ch,i)=>ch!=='.'&&!(s==='3060'&&i===3)&&!!t[i]!==!!z.m[i]);if(bad<0)z.d=1;else{z.d=2;z.ms=t[bad]?s[bad]==='0'?`One zero you left out counts: it is ${sfWhy(s,bad)}.`:`${s[bad]} is not zero, so it always counts.`:'A zero at the front does not count. It only holds a place.'}});btn('sfh',()=>{S.sf.d=1;S.sf.used=1});btn('sfw',()=>{const z=S.sf;z.j=(z.j+1)%SFP.length;z.m={};z.d=0;S.sfN='0'});
+// ---- Estimation
+OUT.esA=OUT.esB=v=>nf(v,1);const esR=()=>{const a=S.esA,b=S.esB,o=S.esO,f=(p,q)=>o==='×'?p*q:o==='+'?p+q:p/q,A=sfr(a,1),B=sfr(b,1);return{a,b,o,A,B,x:f(a,b),e:f(A,B)}};
+tab('es',{steps(){const {a,b,o,A,B,x,e}=esR(),p=Math.abs(e-x)/x*100;return[[`${nf(a)} ${o} ${nf(b)}`,'About how large is the answer? Make a quick estimate before you use a calculator.'],['Round each number to 1 significant figure',`${nf(a)} ≈ ${A} and ${nf(b)} ≈ ${B}.`],['Estimate',`${A} ${o} ${B} = ${nk(e)}.`],['The exact answer',`${nf(a)} ${o} ${nf(b)} = ${nk(x,3)}. `+(p<60?'It is near the estimate, so no figure was typed wrongly.':'The numbers were far from the rounded ones, so this estimate is rough.'),2],['How large is the error?',`Error = ${nk(Math.abs(e-x),3)}. Percentage error = error ÷ exact × 100% = ${nf(p,1)}%.`]]},
+draw(z,q){paper();const {a,b,o,A,B,x,e}=esR(),m=Math.max(x,e),p=Math.abs(e-x)/x*100;T(`${nf(a)} ${o} ${nf(b)}`,200,46,26,0,INK,1);fade(q(1),()=>T(`${A} ${o} ${B}${z.i>1?' = '+nk(e):''}`,200,78,24,0,'#b45309',1));if(o==='×'){const k=150/Math.max(a,b,A,B),X=60,Y=112;c.fillStyle='rgba(29,78,216,.28)';c.fillRect(X,Y,a*k,b*k);c.strokeStyle=BL;c.lineWidth=2;c.strokeRect(X,Y,a*k,b*k);T(nf(a),X+a*k/2,Y+Math.max(b,B)*k+11,14,0,BL,1);T(nf(b),X-7,Y+b*k/2,14,1,BL,1);fade(q(1),()=>{c.save();c.setLineDash([7,4]);c.strokeStyle='#b45309';c.lineWidth=3;c.strokeRect(X,Y,A*k,B*k);c.restore();T(A,X+A*k/2,Y-10,14,0,'#b45309',1);T(B,X+Math.max(a,A)*k+7,Y+B*k/2,14,-1,'#b45309',1)});T('exact: blue',258,190,14,-1,BL,1);fade(q(1),()=>T('estimate: orange',258,214,14,-1,'#b45309',1))}
+ const y=o==='×'?296:170,bar=(v,yy,f,s,u)=>fade(u,()=>{c.fillStyle=f;c.fillRect(30,yy,v/m*250*u,26);T(s,36+v/m*250,yy+13,14,-1,INK,1)});bar(e,y,'#f0a93b','estimate '+nk(e),q(2));bar(x,y+32,'#7ea2ee','exact '+nk(x),q(3));fade(q(4),()=>{const g=Math.min(e,x)/m*250;c.fillStyle='rgba(194,38,26,.75)';c.fillRect(30+g,y+(e>x?0:32),Math.abs(e-x)/m*250,26);txt(`${nf(p,1)}% error`,200,y+80,0,{bg:RE,c:'#fff',s:18,b:1})})},
+quiz(){const t=ri(0,2),a=ri(21,98)+ri(1,9)/10,b=ri(2,9)+ri(1,9)/10;if(t===0)return[`Estimate ${a} × ${b} by rounding each number to 1 significant figure.`,sfr(a,1)*sfr(b,1),'Keep one figure of each number, then multiply.',`${sfr(a,1)} × ${sfr(b,1)} = ${sfr(a,1)*sfr(b,1)}.`];if(t===1){const x=ri(4,40)*5,e=x+any([-1,1])*ri(1,3)*x/20;return[`A wall is ${x} m long. A student estimates ${nk(e)} m. What is the percentage error?`,Math.abs(e-x)/x*100,'Divide the error by the exact length, not by the estimate.',`${nf(Math.abs(e-x))} ÷ ${x} × 100% = ${nf(Math.abs(e-x)/x*100)}%.`,.06]}const d=any([19.6,31.2,48.9,61.4]),n=ri(3,9)*sfr(d,1)+ri(1,4)+.3;const N=sfr(n,1);return[`Estimate (${nf(n)} × ${a}) ÷ ${d} with 1 significant figure for each number. Round your answer to 2 decimal places.`,N*sfr(a,1)/sfr(d,1),'Round all three numbers first.',`(${N} × ${sfr(a,1)}) ÷ ${sfr(d,1)} = ${nf(N*sfr(a,1)/sfr(d,1))}.`,.011]}});
+// ---- Ratio
+OUT.rtT=tsh;const RN=['Asha','Juma','Neema'],RC2=['#f4a259','#7ea2ee','#8fd19e'],rtR=()=>{const p=[S.rtA,S.rtB,S.rtC].filter(v=>v),n=p.reduce((a,b)=>a+b);return{p,n,u:S.rtT/n}},mon=v=>(Math.abs(v-Math.round(v))<1e-6?'':'≈ ')+tsh(v);
+tab('rt',{steps(z){const {p,n,u}=rtR(),k=z.i;put('rtt',p.map((v,i)=>`<tr><td>${RN[i]}</td><td>${v}</td><td>${k>2?mon(v*u):''}</td><td>${k>3?nf(v/n*100,1)+'%':''}</td></tr>`).join(''));const g=p.reduce(gcd);return[[`Share ${tsh(S.rtT)} in the ratio ${p.join(' : ')}`,g>1?`The ratio can be written more simply: ${p.map(v=>v/g).join(' : ')}. Both give the same shares.`:'Each box is one part. All the boxes hold the same amount.'],['Count all the parts',`${p.join(' + ')} = ${n} parts.`],['Find one part',`${tsh(S.rtT)} ÷ ${n} = ${mon(u)} shillings in each box.`,2],['Give each person their boxes',p.map((v,i)=>`${RN[i]}: ${v} × ${tsh(u)} = ${tsh(v*u)}`).join('. ')+'.',2],['As percentages',p.map((v,i)=>`${RN[i]}: ${v}/${n} = ${nf(v/n*100,1)}%`).join('. ')+'.']]},
+draw(z,q){bg('#fbf4e2');const {p,n,u}=rtR(),w=360/n,x0=20;box(90,40,220,50,8);paint('#bfe3c4','#2f7d43',2);T(tsh(S.rtT)+' TZS',200,65,22,0,'#14532d',1);let i=0,X=x0;const s=q(3),gap=14*s;p.forEach((v,j)=>{const xx=x0+i*w,sh=(j-(p.length-1)/2)*gap;person(xx+v*w/2+sh,196,72,['#d9660a','#1d4ed8','#15803d'][j],1);T(RN[j],xx+v*w/2+sh,112,14,0,INK,1);for(let k=0;k<v;k++){const a=xx+k*w+sh*.6;box(a+1.5,206,w-3,54,4);paint(RC2[j],INK,1.4);fade(q(2),()=>{if(w>46)T(tsh(u),a+w/2,233,13,0,INK,1)})}fade(q(3),()=>txt(tsh(v*u),xx+v*w/2+sh,282,0,{s:14,b:1}));fade(q(4),()=>T(nf(v/n*100,1)+'%',xx+v*w/2+sh,306,15,0,'#8a5a00',1));i+=v});fade(q(1),()=>T(`${n} equal parts`+(z.i>1&&w<=46?`, each ${mon(u)}`:''),200,340,16,0,INK,1))},
+grabs(z){if(z.i)return[];const {p,n}=rtR(),w=360/n,g=[];let i=0;p.slice(0,-1).forEach((v,j)=>{i+=v;const k=i;g.push({x:20+k*w,y:233,tip:'Drag to change the parts',st:w,mv(x){const K=['rtA','rtB','rtC'],d=Math.round((x-20)/w)-k;if(!d)return;const a=S[K[j]]+Math.sign(d),b=S[K[j+1]]-Math.sign(d);if(a>0&&b>0&&a<7&&b<7){S[K[j]]=a;S[K[j+1]]=b;reset('rt')}}})});return g},
+quiz(){const a=ri(1,5),b=ri(1,5),k=ri(3,12)*1000,t=ri(0,2);if(t===0)return[`Share ${tsh((a+b)*k)} shillings in the ratio ${a} : ${b}. How much is the first share?`,a*k,'Add the parts, then find one part.',`One part = ${tsh((a+b)*k)} ÷ ${a+b} = ${tsh(k)}. ${a} × ${tsh(k)} = ${tsh(a*k)}.`,1,a===b?[]:[[b*k,'That is the second share.']]];if(t===1)return[`Two farmers share profit in the ratio ${a} : ${b}. The first gets ${tsh(a*k)} shillings. How much does the second get?`,b*k,`${a} part${a>1?'s are':' is'} ${tsh(a*k)}. Find one part.`,`One part = ${tsh(k)}. ${b} × ${tsh(k)} = ${tsh(b*k)}.`,1];const c0=ri(1,4);return[`Cement, sand and stones are mixed in the ratio ${a} : ${b} : ${c0}. How many buckets of sand are in ${(a+b+c0)*4} buckets of the mixture?`,b*4,'Add all three parts.',`${(a+b+c0)*4} ÷ ${a+b+c0} = 4 buckets in each part. ${b} × 4 = ${b*4}.`]}});
+// ---- Best buy
+const BP=[['Sugar','#fff','#7a8794'],['Rice','#f3e6c0','#8a6a2a'],['Beans','#c98a6a','#6b3420'],['Soap powder','#9cc7f0','#1d5fa8'],['Tea leaves','#b8d59a','#3f6b22']];OUT.bbA=OUT.bbB=v=>v+' g';OUT.bbP=OUT.bbQ=tsh;
+tab('bb',{s:{j:0},steps(z){const A=S.bbP/S.bbA*100,B=S.bbQ/S.bbB*100,n=BP[z.j][0],w=Math.abs(A-B)<.01?0:A<B?'A':'B';return[[`Which packet of ${n.toLowerCase()} is the better buy?`,`A: ${S.bbA} g for ${tsh(S.bbP)}. B: ${S.bbB} g for ${tsh(S.bbQ)}. The larger packet is not always cheaper. Guess first.`],['Price of 100 g in packet A',`${tsh(S.bbP)} ÷ ${S.bbA} × 100 = ${nk(A,1)} shillings.`,2],['Price of 100 g in packet B',`${tsh(S.bbQ)} ÷ ${S.bbB} × 100 = ${nk(B,1)} shillings.`,2],w?[`Packet ${w} is the better buy`,`Each 100 g costs ${nk(Math.abs(A-B),1)} shillings less. That is ${nf(Math.abs(A-B)/Math.max(A,B)*100,1)}% cheaper.`]:['Both are the same','100 g costs the same in both packets.']]},
+draw(z,q){bg('#fbf4e2');c.fillStyle='#a56a3a';c.fillRect(-ox/sc,190,W/sc,12);const A=S.bbP/S.bbA*100,B=S.bbQ/S.bbB*100,m=Math.max(A,B),w=A<B?0:1;[[S.bbA,S.bbP,110,A],[S.bbB,S.bbQ,290,B]].forEach(([g,p,x,u],i)=>{const h=42+Math.cbrt(g/2000)*88,b=h*.74,best=q(3)>0&&Math.abs(A-B)>.01&&w===i;box(x-b/2,190-h,b,h,7);paint(BP[z.j][1],best?GN:BP[z.j][2],best?4:2);c.fillStyle=BP[z.j][2];c.fillRect(x-b/2,190-h*.9,b,4);T('AB'[i],x,190-h*.62,20,0,INK,1);T(g+' g',x,190-h*.28,14,0,INK,1);txt(tsh(p)+' TZS',x,218,0,{bg:'#ffe07a',s:16,b:1});fade(q(i+1),()=>{const H=u/m*96;c.fillStyle=best?'#7cc58c':'#e3b264';c.fillRect(x-30,352-H*q(i+1),60,H*q(i+1));T(nk(u,1),x,342-H,16,0,INK,1)})});fade(q(1),()=>{L(40,352,360,352,INK,1.6);T('price of 100 g, in shillings',200,370,14,0,INK)})},
+quiz(){const t=ri(0,1),g=any([250,400,500,750]),u=ri(3,9);if(t===0)return[`${g} g of tea costs ${tsh(g*u*2)} shillings. What is the price of 100 g?`,u*200,'Divide by the grams, then multiply by 100.',`${tsh(g*u*2)} ÷ ${g} × 100 = ${tsh(u*200)}.`];const n=ri(3,6),p=ri(4,12)*100,s=ri(1,2)*100;return[`One soap costs ${tsh(p)} shillings. A pack of ${n} costs ${tsh(p*n-s*n)}. How much do you save on each soap in the pack?`,s,`Find the price of one soap in the pack: divide by ${n}.`,`${tsh(p*n-s*n)} ÷ ${n} = ${tsh(p-s)}. ${tsh(p)} − ${tsh(p-s)} = ${s}.`]}});
+btn('bbw',()=>{const z=S.bb;z.j=(z.j+1)%BP.length;const u=ri(25,60)/10;S.bbA=ri(2,12)*50;S.bbB=S.bbA+ri(2,14)*50;S.bbP=cl(Math.round(S.bbA*u/100)*100,300,8000);S.bbQ=cl(Math.round(S.bbB*u*any([.85,.9,1.05,1.12])/100)*100,300,8000);reset('bb')});
+// ---- Direct or inverse
+const PR=[['i','People eating from one sack','Days it lasts','A sack of maize flour feeds a family. More people come to stay.',x=>60/x],['d','Loaves of bread','Price (shillings)','Every loaf costs 1,500 shillings.',x=>1500*x],['i','Speed (× 10 km/h)','Hours for the journey','A bus drives from Dodoma to Iringa, taken as 240 km.',x=>24/x],['n','Side of a square (cm)','Area (cm²)','A square grows.',x=>x*x],['d','Cups of tea','Spoons of sugar','Every cup gets 2 spoons.',x=>2*x],['n','Kilometres by taxi','Fare (shillings)','The taxi asks 2,000 to start and 1,000 for each kilometre.',x=>2000+1000*x],['i','Pipes that fill the tank','Hours to fill it','All pipes give the same flow.',x=>30/x],['d','Hours worked','Pay (shillings)','A worker earns 4,000 an hour.',x=>4000*x],['n','Age (years)','Height (cm)','A child grows, but more slowly each year.',x=>Math.round(50+36*Math.sqrt(x))]];
+const PW={d:['Direct: y ÷ x stays the same','When x doubles, y doubles too.'],i:['Inverse: x × y stays the same','When x doubles, y becomes half.'],n:['Neither','Neither y ÷ x nor x × y stays the same.']};
+tab('pr',{s:{j:0},on(z,id){if(id==='prG')z.g=S.prG},say(z){const p=PR[z.j],x=S.prX,g=z.g;$('prX').previousElementSibling.firstElementChild.textContent=p[1];put('prh1',p[1]);put('prh2',p[2]);const R=[...new Set([1,2,4,x])].sort((a,b)=>a-b);put('prt',R.map(v=>`<tr><td>${v}</td><td>${nf(p[4](v)).replace(/\d{4,}/,m=>tsh(m))}</td><td>${g?nf(p[4](v)/v,1):'?'}</td><td>${g?nf(v*p[4](v),1):'?'}</td></tr>`).join(''));$('prw').classList.toggle('go',g===p[0]);return!g?[p[3],'Move the first amount and watch the second. Then choose direct, inverse or neither.']:g===p[0]?['✓ '+PW[g][0],PW[g][1]+' Look at the table.']:[`Not ${{d:'direct',i:'inverse',n:'right'}[g]}`,g==='n'?`Look at the table: one of the last two columns stays the same.`:`Compare the rows for 1 and 2 in the ${g==='d'?'y ÷ x':'x × y'} column. They are not equal.`]},
+draw(z){const p=PR[z.j],x=S.prX,y=p[4](x),m=Math.max(p[4](1),p[4](10));bg('#fbf4e2');const B=(X,v,M,f,s,n)=>{const h=v/M*220;c.fillStyle='#fff';c.fillRect(X-40,90,80,220);c.fillStyle=f;c.fillRect(X-40,310-h,80,h);c.strokeStyle=INK;c.lineWidth=1.8;c.strokeRect(X-40,90,80,220);T(nf(v)===String(v)&&v>=1000?tsh(v):nf(v),X,Math.min(298,Math.max(106,310-h-13)),18,0,INK,1);T(s,X,330,14,0,f,1);T(n,X,s==='x'?352:374,13,0,INK)};B(110,x,10,'#d9820a','x',p[1]);B(290,y,m,'#4b7fd6','y',p[2]);},
+grabs(z){return[{x:70,y:310-S.prX*22,tip:'Drag the first amount up or down',st:22,mv(x,y){S.prX=cl(Math.round((310-y)/22),1,10)}}]},
+quiz(){const t=ri(0,2);if(t===0){const a=ri(2,6),k=ri(2,9)*100,b=ri(7,12);return[`${a} exercise books cost ${tsh(a*k)} shillings. How much do ${b} cost?`,b*k,'Find the price of one first.',`One costs ${k}. ${b} × ${k} = ${tsh(b*k)}.`]}if(t===1){const a=ri(2,6),b=a*ri(2,3),d=ri(2,6)*(b/a);return[`${a} workers dig a trench in ${d} days. How many days do ${b} workers need?`,a*d/b,'More workers, fewer days. Find the total worker-days.',`${a} × ${d} = ${a*d}. ${a*d} ÷ ${b} = ${a*d/b}.`,,[[d*b/a,'More workers cannot need more days.']]]}const v=any([40,60,80]),h=ri(2,6),w=any([20,30,120].filter(q=>v*h%q===0));return[`A journey takes ${h} hours at ${v} km/h. How many hours does it take at ${w} km/h?`,v*h/w,'The distance stays the same: speed × time.',`${v} × ${h} = ${v*h} km. ${v*h} ÷ ${w} = ${nf(v*h/w)} hours.`]}});
+btn('prw',()=>{const z=S.pr;z.j=(z.j+1)%PR.length;z.g=0;S.prG='';S.prX=4});
+// ---- VAT
+OUT.vtP=tsh;tab('vt',{steps(){const r=+S.vtR,P=S.vtP,a=S.vtD==='a',n=a?P:P/(1+r/100),v=n*r/100;return a?[[`A trader sells a radio for ${tsh(P)} before VAT`,`VAT is a tax on what you buy. Here it is ${r}% of the price.`],['Find the VAT',`${r}% of ${tsh(P)} = ${r}/100 × ${tsh(P)} = ${tsh(v)}.`,2],['Add it to the price',`${tsh(P)} + ${tsh(v)} = ${tsh(P+v)} shillings. That is ${100+r}% of the first price.`,2],['The quick way',`${tsh(P)} × ${1+r/100} = ${tsh(P+v)}. The trader pays the ${tsh(v)} to the tax office.`]]:[[`You pay ${tsh(P)}, with VAT inside`,`How much of this is tax? It is not ${r}% of ${tsh(P)}.`],[`The price you pay is ${100+r}%`,`The price without VAT is 100%. With the ${r}% added it becomes ${100+r}%.`,2],['Find 100%',`${tsh(P)} ÷ ${1+r/100} = ${tsh(n)} shillings without VAT.`,2],['The VAT is the rest',`${tsh(P)} − ${tsh(n)} = ${tsh(v)}. Check: ${r}% of ${tsh(n)} is ${tsh(v)}.`]]},
+draw(z,q){bg('#fbf4e2');const r=+S.vtR,P=S.vtP,a=S.vtD==='a',n=a?P:P/(1+r/100),v=n*r/100,k=300/(100+r),u=a?q(1):1,m=a?q(2):1;
+ box(50,40,300,176,4);paint('#fff','#8a7a55',1.6);T('RECEIPT',200,60,16,0,INK,1);T(a?'Radio, before VAT':'Radio, before VAT',66,92,15,-1);T(a||z.i>1?tsh(n):'?',334,92,15,1,INK,1);T(`VAT ${r}%`,66,120,15,-1,RE,1);T(a?z.i>0?tsh(v):'?':z.i>2?tsh(v):'?',334,120,15,1,RE,1);L(62,138,338,138,INK,1.4);T('To pay',66,162,18,-1,INK,1);T(!a||z.i>1?tsh(n+v):'?',334,162,20,1,INK,1);T('Amounts in '+(r===16?'KES':'TZS'),200,194,13,0,GY);
+ const y=262;c.fillStyle='#8fc79c';c.fillRect(50,y,100*k,40);T('100%',50+50*k,y+20,17,0,'#14532d',1);fade(a?u:q(1),()=>{const g=(1-(a?m:1))*24;c.fillStyle='#e98b7d';c.fillRect(50+100*k+g,y,r*k,40);T(r+'%',50+(100+r/2)*k+g,y+20,14,0,'#5f120a',1)});c.strokeStyle=INK;c.lineWidth=1.6;c.strokeRect(50,y,100*k,40);fade(a?q(2):q(1),()=>{L(50,y+52,350,y+52,INK,1.6);L(50,y+46,50,y+58);L(350,y+46,350,y+58);T(`${100+r}% = ${tsh(n+v)}`,200,y+72,16,0,INK,1)});fade(q(3),()=>T(a?`${tsh(P)} × ${1+r/100}`:`${tsh(P)} ÷ ${1+r/100}`,200,y+100,18,0,'#8a5a00',1))},
+quiz(){const p=ri(2,40)*5000,t=ri(0,2);if(t===0)return[`A phone costs ${tsh(p)} shillings before VAT. VAT is 18%. How much do you pay?`,p*1.18,'Find 18% and add it, or multiply by 1.18.',`${tsh(p)} × 1.18 = ${tsh(p*1.18)}.`,1,[[p*.18,'That is only the VAT. Add it to the price.']]];if(t===1)return[`You pay ${tsh(p*1.18)} shillings, with 18% VAT inside. What was the price without VAT?`,p,'What you pay is 118%.',`${tsh(p*1.18)} ÷ 1.18 = ${tsh(p)}.`,1,[[p*1.18*.82,'Do not take 18% off. Divide by 1.18.']]];return[`The VAT on a chair is ${tsh(p*.18)} shillings at 18%. What is the price without VAT?`,p,'18% is known. Find 100%.',`${tsh(p*.18)} ÷ 18 × 100 = ${tsh(p)}.`,1]}});
+// ---- Income tax. Monthly bands for residents of mainland Tanzania
+const TB2=[[0,270000,0],[270000,520000,8],[520000,760000,20],[760000,1000000,25],[1000000,1e12,30]],txR=()=>{const g=S.txS,t=S.txN==='1'?g*.9:g,p=TB2.map(([a,b,r])=>{const v=cl(t-a,0,b-a);return{a,b,r,v,x:v*r/100}});return{g,t,p,x:p.reduce((s,q)=>s+q.x,0)}},taxOf=t=>TB2.reduce((s,[a,b,r])=>s+cl(t-a,0,b-a)*r/100,0);OUT.txS=tsh;
+tab('tx',{steps(z){const {g,t,p,x}=txR(),n=p.filter(q=>q.v>0),l=n.at(-1),pen=g-t;put('txt',p.map(q=>`<tr><td>${q.v||z.i<1?q.b>1e9?'above 1,000,000':`${tsh(q.a)} to ${tsh(q.b)}`:'not reached'}${q.v&&z.i>0?`: <b>${tsh(q.v)}</b>`:''}</td><td>${q.r}%</td><td>${z.i>1?tsh(q.x):''}</td></tr>`).join(''));return[[`A salary of ${tsh(g)} a month`,(pen?`First ${tsh(pen)} goes to the pension. Tax is worked out on ${tsh(t)}. `:'')+'The tax rate is not the same for the whole salary. Each part has its own rate.'],['Fill the bands from the left',`${n.length>1?`The first ${n.length-1===1?'band is':n.length-1+' bands are'} full. `:''}The last ${tsh(l.v)} falls in the ${l.r}% band.`,4],['Tax for each band',x?n.filter(q=>q.r).map(q=>`${q.r}% of ${tsh(q.v)} = ${tsh(q.x)}`).join('. ')+'.':'Up to 270,000 there is no tax.',2],['Add the parts',`Tax = ${tsh(x)} shillings. That is ${nf(x/g*100,1)}% of the whole salary${l.r?`, much less than ${l.r}%`:''}.`],['Take-home pay',`${tsh(g)}${pen?` − ${tsh(pen)}`:''} − ${tsh(x)} = ${tsh(g-pen-x)} shillings.`]]},
+draw(z,q){bg('#fbf4e2');const {g,t,p,x}=txR(),F=q(1)*t,CB=['#a7d7b0','#cfe08a','#f6d267','#f3a95c','#e47c62'],H=170,B=300,top=[270,250,240,240,Math.max(240,t/1000-1000)];const left=t-F;box(40,40,320,34,6);paint('#fff','#8a7a55',1.4);c.fillStyle='#2f8f55';c.fillRect(42,42,316*left/3e6,30);T(z.i?left>1?tsh(left):'all placed':tsh(t),200,57,17,0,INK,1);let k=0;p.forEach((b,i)=>{const X=16+i*75,v=cl(F-b.a,0,Math.min(b.b-b.a,1e12)),h=v/1000/top[i]*H;c.fillStyle='#fff';c.fillRect(X,B-H,66,H);c.fillStyle=CB[i];c.fillRect(X,B-h,66,h);c.strokeStyle=INK;c.lineWidth=1.8;c.beginPath();c.moveTo(X,B-H);c.lineTo(X,B);c.lineTo(X+66,B);c.lineTo(X+66,B-H);c.stroke();T(b.r+'%',X+33,B-H-14,18,0,INK,1);if(v>0)T(sc<.95?nf(v/1000,0)+'k':tsh(v),X+33,B-Math.max(12,h/2),13,0,INK,1);fade(q(2),()=>{T('tax',X+33,B+15,13,0,GY);T(tsh(b.x),X+33,B+33,14,0,RE,1)})});fade(q(3),()=>z.i<4?txt(`Tax ${tsh(x)}`,200,364,0,{bg:RE,c:'#fff',s:19,b:1}):0);fade(q(4),()=>txt(`Tax ${tsh(x)}.  Take-home ${tsh(t-x)}`,200,364,0,{bg:GN,c:'#fff',s:16,b:1}))},
+grabs(z){return z.i?[]:[{x:42+316*S.txS/3e6*(S.txN==='1'?.9:1),y:57,tip:'Drag to change the salary',st:10.6,mv(x){S.txS=cl(Math.round((x-42)/316*300/(S.txN==='1'?.9:1))*10000,100000,3000000);reset('tx')}}]},
+quiz(){const t=ri(0,2);if(t===0){const s=270000+ri(1,24)*10000;return[`Find the monthly tax on ${tsh(s)} shillings. The first 270,000 is free and the rest is taxed at 8%.`,(s-270000)*.08,'Take off 270,000 first.',`8% of ${tsh(s-270000)} = ${tsh((s-270000)*.08)}.`,1,[[s*.08,'Only the part above 270,000 is taxed.']]]}if(t===1){const s=520000+ri(1,23)*10000;return[`Find the monthly tax on ${tsh(s)} shillings: 20,000 plus 20% of the part above 520,000.`,taxOf(s),'Find the part above 520,000 first.',`20,000 + 20% of ${tsh(s-520000)} = ${tsh(taxOf(s))}.`,1]}const s=1000000+ri(1,20)*50000;return[`The tax on ${tsh(s)} shillings is 128,000 plus 30% of the part above 1,000,000. Find the take-home pay.`,s-taxOf(s),'Find the tax, then take it from the salary.',`Tax = 128,000 + ${tsh((s-1e6)*.3)} = ${tsh(taxOf(s))}. ${tsh(s)} − ${tsh(taxOf(s))} = ${tsh(s-taxOf(s))}.`,1,[[taxOf(s),'That is the tax. Now subtract it from the salary.']]]}});
+// ---- Exchange
+const XC={T:['TZS','Tanzanian shillings','#bfe3c4'],K:['KES','Kenyan shillings','#f6d6a8'],U:['USD','US dollars','#cfd9ee']},xrV=k=>k==='T'?1:k==='K'?S.xrK:S.xrU,mo=(v,k)=>k==='T'?tsh(v):v.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});OUT.xrU=v=>tsh(v);OUT.xrN=v=>tsh(v*(S.xrF==='T'?1000:S.xrF==='K'?10:1))+' '+XC[S.xrF][0];
+const xrA=()=>S.xrN*(S.xrF==='T'?1000:S.xrF==='K'?10:1);
+tab('xr',{on(z,id){if(S.xrF===S.xrG)S[id==='xrG'?'xrF':'xrG']=S.xrF==='T'?'U':'T'},steps(){const f=S.xrF,g=S.xrG,a=xrA(),t=a*xrV(f),r=t/xrV(g),n=XC;const o=[[`Change ${mo(a,f)} ${n[f][0]} to ${n[g][0]}`,'Look at the rates on the board. Will the number become larger or smaller?']];if(f!=='T')o.push(['Change to Tanzanian shillings: multiply',`1 ${n[f][0]} is ${nf(xrV(f),1)} TZS, so ${mo(a,f)} ${n[f][0]} = ${mo(a,f)} × ${nf(xrV(f),1)} = ${tsh(t)} TZS.`,2.5]);if(g!=='T')o.push([`Change to ${n[g][1]}: divide`,`Every ${nf(xrV(g),1)} TZS buys 1 ${n[g][0]}: ${tsh(t)} ÷ ${nf(xrV(g),1)} = ${mo(r,g)} ${n[g][0]}.`,2.5]);o.push(['Check that it makes sense',`${mo(a,f)} ${n[f][0]} = ${mo(r,g)} ${n[g][0]}. One ${n[f][0]} is worth ${xrV(f)>xrV(g)?'more':'less'} than one ${n[g][0]}, so the number becomes ${xrV(f)>xrV(g)?'larger':'smaller'}.`]);return o},
+draw(z,q){bg('#fbf4e2');const f=S.xrF,g=S.xrG,a=xrA(),t=a*xrV(f),r=t/xrV(g),n=z.i;box(60,38,280,84,8);paint('#1f3d33','#0f241d',2);T('RATES TODAY',200,54,13,0,'#f3e27a',1);T(`1 USD = ${tsh(S.xrU)} TZS`,200,79,17,0,'#fff',1);T(`1 KES = ${nf(S.xrK,1)} TZS`,200,104,17,0,'#fff',1);const note=(x,y,v,k)=>{for(let i=2;i>=0;i--){box(x-58+i*4,y-28-i*4,116,56,5);paint(XC[k][2],INK,1.4)}T(mo(v,k),x,y-6,sc<.95?13:17,0,INK,1);T(XC[k][0],x,y+15,14,0,INK,1)};const V3=f!=='T'&&g!=='T'?[[70,a,f],[200,t,'T'],[330,r,g]]:[[90,a,f],[310,r,g]];V3.forEach(([x,v,k],i)=>{const w=V3.length===3?.94:1;fade(i?q(i):1,()=>{c.save();c.translate(x,230);c.scale(w,w);c.translate(-x,-230);note(x,230,v,k);c.restore()});if(i){const [X]=V3[i-1],m=k==='T',m0=(X+x)/2;fade(q(i),()=>{arrow(m0-(V3.length===3?7:26),296,m0+(V3.length===3?12:30),296,6,OR);T(m?`× ${nf(xrV(V3[i-1][2]),1).replace(/^\d{4}$/,v=>tsh(v))}`:`÷ ${nf(xrV(k),1).replace(/^\d{4}$/,v=>tsh(v))}`,m0,324,17,0,'#a34404',1)})}})},
+quiz(){const u=any([2500,2600,2800]),k=any([20,21,22]),t=ri(0,3),n=ri(2,30)*10;if(t===0)return[`1 dollar = ${tsh(u)} TZS. How many shillings do you get for ${n} dollars?`,n*u,'Multiply.',`${n} × ${tsh(u)} = ${tsh(n*u)}.`];if(t===1)return[`1 KES = ${k} TZS. How many Kenyan shillings do you get for ${tsh(n*k*10)} TZS?`,n*10,'Every '+k+' TZS buys one KES.',`${tsh(n*k*10)} ÷ ${k} = ${tsh(n*10)}.`,,[[n*k*10*k,'The number must become smaller. Divide.']]];if(t===2)return[`A bank buys dollars at ${tsh(u)} TZS and sells them at ${tsh(u+50)} TZS. A tourist changes ${n} dollars into TZS. How much does the tourist get?`,n*u,'The bank is buying the tourist’s dollars.',`${n} × ${tsh(u)} = ${tsh(n*u)}.`,1,[[n*(u+50),'That is the selling rate. The bank buys the dollars here.']]];return[`A bank buys dollars at ${tsh(u)} TZS and sells them at ${tsh(u+100)} TZS. You need ${n} dollars. How many shillings do you pay?`,n*(u+100),'The bank sells the dollars to you.',`${n} × ${tsh(u+100)} = ${tsh(n*(u+100))}.`,1,[[n*u,'That is the buying rate. The bank sells here.']]]}});
+Q=[
+BQ('Round 0.04962 to 2 significant figures.',['0.04962'],['First figure: 4, second: 9','Next is 6, so round up','0.050'],[['0.050','49.6 rounds to 50. The last zero shows the accuracy.'],['0.05','Written like this it has only 1 significant figure.'],['0.049','The next figure is 6, so round up.'],['0.0','You counted the zeros at the front.']]),
+BQ('Which is the best estimate of 397 × 0.52?',['397 × 0.52'],['400 × 0.5','= 200'],[['200','400 × 0.5.'],['2,000','0.5 is a half, not 5.'],['20','400 × 0.05 gives 20.'],['400','You rounded 0.52 to 1.']]),
+BQ('90,000 shillings are shared in the ratio 4 : 5. How much is the larger share?',['4 : 5','90,000 shillings'],['4 + 5 = 9 parts','One part = 10,000','5 × 10,000 = 50,000'],[['50,000','5 of the 9 parts.'],['40,000','That is the smaller share.'],['18,000','You divided by 5 only.'],['45,000','That is an equal share.']]),
+BQ('8 taps empty a tank in 6 hours. How long do 4 taps take?',['8 taps: 6 hours','4 taps: ?'],['8 × 6 = 48','48 ÷ 4 = 12 hours'],[['12 hours','Half the taps need twice the time.'],['3 hours','Fewer taps cannot be faster.'],['10 hours','You added the difference of 4.'],['6 hours','The number of taps matters.']]),
+BQ('A bill is 59,000 shillings with 18% VAT inside. What was the price before VAT?',['59,000 = 118%'],['59,000 ÷ 1.18','= 50,000'],[['50,000','118% is 59,000, so 100% is 50,000.'],['48,380','You took 18% off 59,000.'],['10,620','That is 18% of 59,000.'],['69,620','You added VAT a second time.']]),
+BQ('Pay up to 270,000 is free of tax, and the next part is taxed at 8%. What is the tax on 370,000?',['370,000'],['370,000 − 270,000 = 100,000','8% of 100,000 = 8,000'],[['8,000','Only the 100,000 above the limit is taxed.'],['29,600','That is 8% of the whole salary.'],['21,600','That is 8% of the free part.'],['0','370,000 is above the limit.']]),
+BQ('1 KES = 20 TZS. How much is 5,000 TZS in KES?',['1 KES = 20 TZS'],['5,000 ÷ 20','= 250 KES'],[['250 KES','Every 20 TZS buys 1 KES.'],['100,000 KES','You multiplied. One KES is worth more than one TZS.'],['25 KES','25 × 20 is only 500.'],['4,980 KES','Divide, do not subtract.']]),
+BQ('Rice costs 5,400 for 2 kg or 13,000 for 5 kg. Which is the better buy?',['2 kg: 5,400','5 kg: 13,000'],['5,400 ÷ 2 = 2,700 a kg','13,000 ÷ 5 = 2,600 a kg'],[['The 5 kg bag','One kilogram costs 100 shillings less.'],['The 2 kg bag','Its total is smaller, but each kilogram costs more.'],['Both are the same','Compare 2,700 with 2,600.'],['We cannot tell','Find the price of 1 kg.']])];
+begin('sf');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

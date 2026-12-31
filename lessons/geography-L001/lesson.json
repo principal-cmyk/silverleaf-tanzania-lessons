@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Geography Student’s Book. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation that sorts things made by nature and things made by people. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -502,6 +503,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "geography-physical-human",
+       "tab": "sor",
+       "at": 2,
+       "title": "Sort features: made by nature or by people?",
+       "intro": "The picture shows a village and the land around it. You sort its features, and the simulation tells you at once if you are right.",
+       "tasks": [
+        "The yellow ring is on the mountain. Press **Physical: made by nature** or **Human: made or done by people**.",
+        "Read the message. If it says you are not right, think again and press the other button.",
+        "Press **Show me another feature** and sort it. Keep going. Look out for the things on your list: lake, rain, farm, road, forest, river and market. The village is like your town.",
+        "Look at your own list of ten. Do the simulation and your list agree?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Sort ten things: nature or people?"
@@ -1948,5 +1964,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation that sorts things made by nature and things made by people. It is extra practice. It does not replace your exercise book."
+ }
 }

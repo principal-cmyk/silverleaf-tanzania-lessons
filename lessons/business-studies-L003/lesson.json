@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The extra video and reading under the video need the internet.",
+   "On one screen you can also try a simulation: sort activities into the four business processes. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1547,6 +1548,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "money-farm-to-table",
+       "tab": "fp",
+       "at": 7,
+       "title": "Sort activities into the four processes",
+       "intro": "You sort twelve activities into production, distribution, exchange and consumption. After each card, the simulation tells you why.",
+       "tasks": [
+        "Read the first card. Does it make the product, move it, buy and sell it, or use it?",
+        "Press **Production**, **Distribution**, **Exchange** or **Consumption**. You can also drag the card into a basket.",
+        "If the simulation says “Not there yet”, read the hint and try another basket.",
+        "Sort all twelve cards. Read the reason after each one.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Fish from Lake Victoria: the four boxes"
@@ -2076,5 +2092,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: sort activities into the four business processes. It is extra practice. It does not replace your exercise book."
+ }
 }

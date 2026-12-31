@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Biology Student’s Book. The links under the video (a short video, a reading and a photo) need the internet.",
+   "On one screen you can also try a simulation about how the body meets a germ. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -575,6 +576,21 @@
         }
        ],
        "of": 18
+      },
+      {
+       "kind": "sim",
+       "sim": "biology-malaria-immunity",
+       "tab": "imm",
+       "at": 7,
+       "title": "Watch a body meet a germ, with and without a vaccine",
+       "intro": "You will watch a body meet the same germ twice. Then you will watch a body that had a vaccine first.",
+       "tasks": [
+        "Look at the shape on the germ. Press the antibody that fits it: **Antibody 1**, **Antibody 2** or **Antibody 3**.",
+        "Watch the days go by. When it stops, look at the table to see how long the body needed.",
+        "Press **Meet the same germ again** and watch again. Compare this row with the first one.",
+        "Press **Give a new person a vaccine**. Choose the antibody that fits, watch, and then press **Now meet the real germ**. Compare all the rows in the table.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Reading check: Medicine"
@@ -1653,5 +1669,9 @@
    "look": "See the original photo, who took it and under which licence."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation about how the body meets a germ. It is extra practice. It does not replace your exercise book."
+ }
 }

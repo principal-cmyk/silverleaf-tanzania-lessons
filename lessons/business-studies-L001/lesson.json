@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation: sort things into goods and services. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -939,6 +940,21 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "business-needs-wants-goods",
+       "tab": "gs",
+       "at": 24,
+       "title": "Sort twelve things into goods and services",
+       "intro": "Each card shows something that people buy or pay for. After you sort it, the simulation tells you why it is goods or a service.",
+       "tasks": [
+        "Read the first card. Ask yourself: can I touch it, or is it something done for me?",
+        "Press **Goods** or **Service**. You can also drag the card into a basket.",
+        "If the simulation says “Not there yet”, read the hint and try the other basket.",
+        "Sort all twelve cards. At the end, the simulation tells you how many you got right the first time.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Goods or services?"
@@ -2043,5 +2059,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: sort things into goods and services. It is extra practice. It does not replace your exercise book."
+ }
 }

@@ -17,7 +17,7 @@
   ],
   "bullets": [
    "Uwe na daftari, kalamu na Kitabu chako cha Mwanafunzi cha Historia ya Tanzania na Maadili, Kidato cha Kwanza. Utasoma ukurasa wa saba hadi wa kumi wa Sura ya Pili.",
-   "Kwenye skrini mbili unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
+   "Kwenye skrini tatu unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -830,6 +830,25 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "historia-jamii-yetu",
+       "tab": "lv",
+       "at": 14,
+       "title": "Tazama jamii ikikua: familia hadi taifa",
+       "intro": "Picha hii inaonyesha makundi ya watu yakikua kutoka dogo hadi kubwa. Bonyeza hatua kwa hatua uone kila kundi.",
+       "tasks": [
+        "Soma maneno ya kwanza karibu na picha.",
+        "Bonyeza **Nionyeshe hatua kwa hatua**. Kisha bonyeza **Hatua inayofuata** mara kadhaa.",
+        "Katika kila hatua, angalia kundi jipya linalotokea na usome maelezo yake.",
+        "Angalia jinsi kila kundi jipya linavyotokana na makundi ya hatua iliyotangulia. Bonyeza **Rudi** ukitaka kurudia hatua.",
+        "Bonyeza **Back to the lesson** (kurudi kwenye somo), kisha jibu swali."
+       ],
+       "kicker": "Jaribu mwenyewe · Uigaji",
+       "button": "Fungua uigaji",
+       "note": "Unafunguka ndani ya somo. Ukimaliza, bonyeza \"Back to the lesson\".",
+       "tasksLabel": "Cha kufanya"
       }
      ],
      "title": "Kutoka familia hadi kundi kubwa"
@@ -2195,7 +2214,7 @@
  ],
  "vocab": [],
  "sims": {
-  "cards": 2,
-  "note": "Kwenye skrini mbili unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
+  "cards": 3,
+  "note": "Kwenye skrini tatu unaweza pia kujaribu uigaji kuhusu makundi ya jamii za Tanzania. Ni mazoezi ya ziada, na hayachukui nafasi ya daftari lako."
  }
 }

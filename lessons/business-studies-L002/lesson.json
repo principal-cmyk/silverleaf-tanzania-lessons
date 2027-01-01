@@ -17,7 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Business Studies Student’s Book. The links in this lesson need the internet.",
-   "On two screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book.",
+   "On three screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1673,6 +1673,21 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "sim",
+       "sim": "money-farm-to-table",
+       "tab": "bc",
+       "at": 2,
+       "title": "Build the sunflower oil chain",
+       "intro": "This is the same case as in the lesson: sunflower oil from Singida. The simulation adds one more card at the end, for the buyer.",
+       "tasks": [
+        "Press **Sunflower oil**. The cards for the people are mixed up.",
+        "Drag the cards into the boxes in the right order, from the farm to the buyer. If a card is not the next one, read the hint.",
+        "Press **Send the product along the chain**. Watch the oil travel.",
+        "Read what each person does. Who makes the oil? Who only moves it or sells it?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Round one: the sunflower chain"
@@ -2220,7 +2235,7 @@
  ],
  "vocab": [],
  "sims": {
-  "cards": 2,
-  "note": "On two screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book."
+  "cards": 3,
+  "note": "On three screens you can also try a simulation about the journey of a product from the farm to the buyer. It is extra practice. It does not replace your exercise book."
  }
 }

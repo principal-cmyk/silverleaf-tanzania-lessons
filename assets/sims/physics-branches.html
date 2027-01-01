@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Branches of physics in everyday life</title>
+<meta name="claude:search" content="An opening activity for physics. Students sort everyday machines such as a bicycle, kettle, torch, radio and solar panel into mechanics, heat, light, electricity and sound, then find the part of a machine that shows each branch. Also called an introduction to physics or physics around us.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700;800&display=swap">
+<style>
+:root{--ink:#1c1637;--soft:#574f78;--line:#dbd7ea;--main:#4a2d9c;--stage:#fdf0cf;--tint:#f4f0fd;--go:#ffc93c;--link:#0b5f9c;--ok:#1d6b2c;--no:#a32108}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:#fff;color:var(--ink);color-scheme:light;font:16px/1.5 Figtree,"Segoe UI",system-ui,sans-serif;overflow-x:clip}
+h1{font-size:clamp(28px,3.4vw,38px);line-height:1.05;margin:0;font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);line-height:1.1;margin:0 0 20px}
+h3{font-size:19px;line-height:1.25;margin:0 0 6px}
+p{margin:0;max-width:68ch}
+#lab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(320px,1fr)}
+#stage{position:sticky;top:0;height:100vh;max-height:860px;min-height:460px;background:var(--stage)}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#side{padding:24px clamp(16px,2.4vw,34px);display:flex;flex-direction:column;gap:18px;min-height:min(100vh,860px)}
+section.m{display:flex;flex-direction:column;gap:16px}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.row>b{flex-basis:100%}
+button,input[type=date]{font:inherit;font-weight:500;min-height:44px;padding:8px 14px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer;text-align:left}
+button:hover{border-color:var(--main)}
+button[aria-pressed=true]{background:var(--main);color:#fff;border-color:var(--main)}
+button.go{background:var(--go);border-color:var(--go);font-weight:700}
+button:disabled{opacity:.5;cursor:default}
+:is(button,summary,input,a):focus-visible{outline:3px solid var(--link);outline-offset:2px}
+.say{min-height:6em}.say b{display:block;font-weight:800;font-size:22px;line-height:1.2;margin-bottom:4px}
+.top{display:flex;justify-content:space-between;gap:10px}label b{font-weight:700}
+output{font-variant-numeric:tabular-nums;color:var(--soft);text-align:right}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--main);cursor:pointer;display:block}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:14px}
+.nums span{display:block;font-size:14px;line-height:1.25;color:var(--soft)}
+.nums strong{display:block;font-size:21px;line-height:1.2;font-variant-numeric:tabular-nums}
+.bar{display:grid;grid-template-columns:6.5em 1fr 3.2em;gap:10px;align-items:center;padding:4px 0}
+.bar i{display:block;height:14px;border-radius:3px;background:var(--tint)}.bar i i{height:100%;background:var(--k)}.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:8px 8px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}th{color:var(--soft);font-weight:500}
+.note{font-size:14px;color:var(--soft)}
+svg.g{width:100%;height:auto;display:block;background:#fff}input[type=text]{font:inherit;font-size:16px;width:7.5em;min-height:44px;padding:8px 10px;border-radius:8px;border:1px solid var(--soft);background:#fff;color:var(--ink)}.ask{border-top:1px solid var(--line);padding-top:14px;display:flex;flex-direction:column;gap:10px}.ask p{white-space:pre-line}.ask label{font-weight:700}input.go{outline:3px solid var(--go);outline-offset:1px}ol{margin:8px 0 0;padding-left:1.3em}ol li{margin:4px 0}th,td{padding-right:6px}
+#opts{display:grid;gap:8px}#opts .ok{background:#e2f3e4;border-color:var(--ok)}#opts .no{background:#fbe6e1;border-color:var(--no)}
+#fb{min-height:5em}.q{font-size:22px;font-weight:700;line-height:1.3}
+.foot{margin-top:auto;padding-top:14px;border-top:1px solid var(--line)}
+.band{padding:clamp(32px,5vw,60px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+#cmp{background:var(--main);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,56px)}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+ul{padding-left:20px;margin:10px 0 0}li+li{margin-top:6px}
+details{border-bottom:1px solid var(--line)}summary{cursor:pointer;padding:14px 0;font-weight:700;font-size:17px}details p{padding:0 0 16px}
+#notes{background:var(--tint)}#notes p+p{margin-top:12px}a{color:var(--link)}
+@media(max-width:700px){#lab,.two,.three{grid-template-columns:minmax(0,1fr)}#stage{height:min(96vw,48vh);height:min(96vw,48svh);min-height:0;z-index:2}#side{padding-top:16px;min-height:0}}
+</style></head><body><main>
+<div id="lab">
+ <div id="stage"><canvas id="cv" role="img" aria-label="Branches of physics in everyday life simulation. The text beside it describes what is happening."></canvas></div>
+ <div id="side">
+  <h1>Branches of physics in everyday life</h1>
+  <div class="row" id="tabs"><button data-m="srt">Sort the machines</button><button data-m="prt">Find the part</button><button data-m="prac">Practice</button></div>
+  <section class="m" id="s-srt">
+   <p class="say" id="srtS" aria-live="polite"></p>
+   <details><summary>How to do this activity</summary><ol><li>Think about what each machine is mainly for.</li><li>Drag it to the branch of physics that explains this.</li><li>Many machines use more than one branch. Read the note after each one.</li></ol></details>
+   <div class="row" id="srtB"></div>
+   <div class="row"><button id="srtN">Start again</button></div>
+   <table><thead><tr><th>Branch</th><th>What it studies</th></tr></thead><tbody><tr><td>Mechanics</td><td>Forces, motion and machines</td></tr><tr><td>Heat</td><td>Temperature and how heat moves</td></tr><tr><td>Light</td><td>How light travels, reflects and bends</td></tr><tr><td>Electricity</td><td>Charges, currents and circuits</td></tr><tr><td>Sound</td><td>Vibrations that we can hear</td></tr></tbody></table>
+  </section>
+  <section class="m" id="s-prt">
+   <p class="say" id="prtS" aria-live="polite"></p>
+   <div class="row" data-g="obj"><b>Machine</b><button data-v="bike">Bicycle</button><button data-v="radio">Radio</button><button data-v="kettle">Electric kettle</button><button data-v="lamp">Solar lamp</button></div>
+   <div class="ask"><p class="q" id="prtQ"></p><p id="prtR" aria-live="polite"></p><div class="row" id="prtB"></div></div>
+   <table><thead><tr><th>Part</th><th>Branch</th><th>Why</th></tr></thead><tbody id="prtT"></tbody></table>
+  </section>
+  <section class="m" id="s-prac">
+   <div class="top"><b id="prN"></b><output id="prK"></output></div>
+   <p class="q" id="prQ" aria-live="polite"></p><div id="opts"></div><p id="fb" aria-live="polite"></p>
+   <div class="row"><button class="go" id="nxt">Next question</button></div>
+  </section>
+  <div class="row foot"><div class="row" data-g="sp"><b>Speed</b><button data-v="0.2">Slow</button><button data-v="0.4">Normal</button><button data-v="0.8">Fast</button></div><button id="pause" aria-pressed="false">Pause</button><button id="names" aria-pressed="true">Labels</button></div>
+ </div>
+</div>
+<div class="band" id="how"><div class="in"><h2>How to use this page</h2><div class="three"><div><h3>Follow the yellow</h3><p>The next step is marked in yellow. The dark line at the top of the picture tells you what to do.</p></div><div><h3>Drag it or press it</h3><p>Things in the picture move with the mouse or a finger. Every action also has a button beside the picture.</p></div><div><h3>Choose the speed</h3><p>Use Slow, Normal or Fast at the bottom of the controls. Pause stops everything, so that you can look closely.</p></div></div></div></div>
+<div class="band" id="cmp"><div class="in"><h2>Physics is behind every one of these jobs</h2><div class="three"><div><h3>Boda boda mechanic</h3><p>Mechanics for gears and brakes, electricity for the lights and the starter.</p></div><div><h3>Solar technician</h3><p>Light falls on the panel, and electricity flows to the battery.</p></div><div><h3>Radio presenter</h3><p>Sound becomes an electric signal, and the radio turns it back into sound.</p></div></div></div></div>
+<div class="band"><div class="in"><h2>Predict, then test it above</h2>
+<details><summary>Is a torch about light or about electricity?</summary><p>Both. Its job is to give light, but a battery and a circuit make it work.</p></details>
+<details><summary>Which branch explains why a bicycle needs oil?</summary><p>Mechanics. Oil reduces friction, which is a force.</p></details>
+<details><summary>Which part of a radio makes the sound?</summary><p>The loudspeaker. Its paper cone vibrates and pushes the air.</p></details>
+</div></div>
+<div class="band" id="notes"><div class="in"><h2>About this page</h2>
+<p>Each machine is placed by its main job. A teacher may accept a second answer when a pupil can give a good reason. Textbooks also use other names, such as optics for light, and list more branches, such as magnetism, waves and nuclear physics.</p>
+</div></div>
+</main>
+<script>
+{
+// ==== Shared tools: canvas, text, controls, practice. The simulation itself starts at "This system".
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),all=q=>document.querySelectorAll(q);
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),mix=(a,b,t)=>a+(b-a)*t,rnd=Math.random,ss=(a,b,v)=>{const t=cl((v-a)/(b-a));return t*t*(3-2*t)},TAU=6.28318;
+const S={m:'',run:!matchMedia('(prefers-reduced-motion:reduce)').matches,lab:true,sp:'0.4',qi:0,score:0,done:0};
+const FT='Figtree,"Segoe UI",system-ui,sans-serif',INK='#1c1637';
+let W=0,H=0,sc=1,ox=0,oy=0; // the scene is 400 by 400 units, centred
+function size(){const r=cv.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0);sc=Math.min(W/400,H/400);ox=(W-400*sc)/2;oy=(H-400*sc)/2}
+const ro=new ResizeObserver(size);ro.observe(cv);size();
+const box=(x,y,w,h,r)=>{c.beginPath();c.roundRect(x,y,w,h,r)},dot=(x,y,r,f)=>{if(f)c.fillStyle=f;c.beginPath();c.arc(x,y,r,0,7);c.fill()},oval=(x,y,a,b,f,q=0)=>{c.beginPath();c.ellipse(x,y,a,b,q,0,7);if(f){c.fillStyle=f;c.fill()}};
+const paint=(f,s,w=1.4)=>{if(f){c.fillStyle=f;c.fill()}if(s){c.strokeStyle=s;c.lineWidth=w;c.lineJoin='round';c.stroke()}};
+// Text stays at least 13 px on screen. al: -1 left, 0 centre, 1 right.
+function txt(s,x,y,al=0,o={}){const px=Math.max(13,(o.s||9)*sc)/sc;c.font=`${o.b?700:500} ${px}px ${FT}`;c.textBaseline='middle';c.textAlign='left';const w=c.measureText(s).width;let X=al<0?x:al>0?x-w:x-w/2;X=cl(X,4-ox/sc,396+ox/sc-w);
+  if(o.bg!==0){c.fillStyle=o.bg||'rgba(255,255,255,.9)';box(X-4,y-px*.72,w+8,px*1.44,3);c.fill()}c.fillStyle=o.c||INK;c.fillText(s,X,y+px*.04)}
+function lead(s,x,y,X,Y,al=0,o){if(!S.lab)return;c.strokeStyle=INK;c.lineWidth=.8;c.beginPath();c.moveTo(X,Y);c.lineTo(x,y);c.stroke();dot(X,Y,1.6,INK);txt(s,x,y,al,o)}
+function arrow(x,y,X,Y,w,f){const a=Math.atan2(Y-y,X-x),L=Math.hypot(X-x,Y-y),h=Math.min(L*.6,w*1.6);c.save();c.translate(x,y);c.rotate(a);c.fillStyle=f;c.beginPath();c.moveTo(0,-w/2);c.lineTo(L-h,-w/2);c.lineTo(L-h,-w*1.15);c.lineTo(L,0);c.lineTo(L-h,w*1.15);c.lineTo(L-h,w/2);c.lineTo(0,w/2);c.fill();c.restore()}
+// A smooth curve through points, with even steps, so things can travel along it.
+function curve(p){const o=[];for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],d=p[i+1],e=p[i+2]||d;for(let k=0;k<16;k++){const t=k/16,f=j=>.5*(2*b[j]+(d[j]-a[j])*t+(2*a[j]-5*b[j]+4*d[j]-e[j])*t*t+(3*b[j]-a[j]-3*d[j]+e[j])*t*t*t);o.push([f(0),f(1)])}}o.push(p[p.length-1]);let L=[0];for(let i=1;i<o.length;i++)L.push(L[i-1]+Math.hypot(o[i][0]-o[i-1][0],o[i][1]-o[i-1][1]));o.L=L;o.len=L[L.length-1];return o}
+function at(o,u){const d=cl(u)*o.len;let a=0,b=o.length-1;while(b-a>1){const m=(a+b)>>1;o.L[m]<=d?a=m:b=m}const k=(d-o.L[a])/(o.L[b]-o.L[a]||1),A=o[a],B=o[b];return[mix(A[0],B[0],k),mix(A[1],B[1],k),Math.atan2(B[1]-A[1],B[0]-A[0])]}
+const trace=(o,a=0,b=1)=>{c.beginPath();if(a>0||b<1){for(let i=0;i<=60;i++){const p=at(o,mix(a,b,i/60));c.lineTo(p[0],p[1])}}else o.forEach(p=>c.lineTo(p[0],p[1]))};
+function tube(o,w,f,s,a=0,b=1){c.lineCap='round';c.lineJoin='round';if(s){trace(o,a,b);c.strokeStyle=s;c.lineWidth=w+2.4;c.stroke()}trace(o,a,b);c.strokeStyle=f;c.lineWidth=w;c.stroke()}
+// Head and trunk, seen from the front.
+function torso(f='#d8b08e',l='#b88a66'){c.beginPath();c.moveTo(183,72);c.bezierCurveTo(184,96,180,104,150,110);c.bezierCurveTo(112,116,98,130,94,170);c.lineTo(112,176);c.bezierCurveTo(122,230,124,262,112,318);c.bezierCurveTo(106,350,106,380,108,402);c.lineTo(292,402);c.bezierCurveTo(294,380,294,350,288,318);c.bezierCurveTo(276,262,278,230,288,176);c.lineTo(306,170);c.bezierCurveTo(302,130,288,116,250,110);c.bezierCurveTo(220,104,216,96,217,72);paint(f,l,1.6);oval(200,46,31,39,f);c.strokeStyle=l;c.lineWidth=1.6;c.beginPath();c.ellipse(200,46,31,39,0,2.45,TAU+.7);c.stroke()}
+const said={};function say(id,a,b){if(said[id]===a+b)return;said[id]=a+b;const h=document.createElement('b');h.textContent=a;$(id).replaceChildren(h,b)}
+const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map(([n,v,k,t])=>`<div class="bar"><span>${n}</span><i style="--k:${k}"><i style="width:${cl(v,0,100)}%"></i></i><span>${t??Math.round(v)+'%'}</span></div>`).join('');
+// Controls: a range with id k sets S[k]; a group data-g=k sets S[k] to the button's data-v. ON[k] runs after a change.
+const ON={},OUT={},SC={};let Q=[];
+const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
+function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
+const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
+all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
+$('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
+$('pause').onclick=()=>set('run',!S.run);$('names').onclick=()=>set('lab',!S.lab);
+cv.onclick=e=>{const r=cv.getBoundingClientRect();SC[scene()].hit?.((e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc)};
+// Practice: [question, scene, before, after, options]. Option 0 is correct; options are shuffled.
+let ans=null;
+function score(){$('prK').textContent=S.done?`${S.score} right of ${S.done}`:''}
+function ask(){const q=Q[S.qi],o=[0,1,2,3];ans=null;for(let i=3;i;i--){const j=Math.floor(rnd()*(i+1));[o[i],o[j]]=[o[j],o[i]]}SC[q[1]].enter?.();q[2]?.();sync();$('prN').textContent=`Question ${S.qi+1} of ${Q.length}`;$('prQ').textContent=q[0];$('opts').innerHTML=o.map(i=>`<button data-o="${i}">${q[4][i][0]}</button>`).join('');$('fb').textContent='Choose an answer. The simulation then shows it.';score()}
+$('opts').onclick=e=>{const i=e.target.dataset.o;if(i==null||ans!=null)return;ans=+i;const q=Q[S.qi],o=q[4];S.done++;if(!ans)S.score++;all('#opts button').forEach(b=>{const k=+b.dataset.o;b.className=!k?'ok':k===ans?'no':'';if(!k||k===ans)b.textContent=(k?'✗ ':'✓ ')+o[k][0]});$('fb').textContent=ans?`Not quite. ${o[ans][1]} The correct answer is marked: ${o[0][1]}`:'Correct. '+o[0][1];q[3]?.();sync();score()};
+$('nxt').onclick=()=>{S.qi=(S.qi+1)%Q.length;if(!S.qi)S.score=S.done=0;ask()};
+let was=0,clock=0,lastT=0;
+// S.sp is the pace the student chose. It scales every step and the clock, so scenes need no speed code of their own.
+function frame(ms){const dt=Math.min(.05,Math.max(0,(ms-was)/1000))*S.sp,s=SC[scene()];was=ms;if(S.run){clock+=dt;s.step?.(dt)}c.clearRect(0,0,W,H);c.save();c.translate(ox,oy);c.scale(sc,sc);s.draw(clock);c.restore();if(ms-lastT>150&&S.m!=='prac'){lastT=ms;s.text?.()}requestAnimationFrame(frame)}
+function begin(m){const go=d=>{S.m=m;if(d&&d.S)Object.assign(S,d.S);for(const k in SC)SC[k].enter?.();if(S.m==='prac')ask();sync();requestAnimationFrame(frame)},h=null;h?.snapshot?.(()=>({S}));h?.ready?h.ready(go):go(h?.data)}
+
+// ==== This system
+const rr=i=>{const v=Math.sin(i*12.9898+1)*43758.5;return v-Math.floor(v)},r2=v=>Math.round(v*100)/100,f2=v=>v.toFixed(2),sig=v=>+v.toPrecision(3),near=(a,b,t)=>Math.abs(a-b)<=t*Math.abs(b);
+const vary=(v,p)=>v*(1+(rnd()*2-1)*p),num=id=>{const s=$(id).value.trim().replace(',','.');return /^\d*\.?\d+$|^\d+\.$/.test(s)?+s:NaN};
+const col=(a,b,t)=>a.map((v,i)=>mix(v,b[i],cl(t))),css=(a,o=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${o})`;
+const rows=a=>a.map(r=>'<tr>'+r.map(x=>`<td>${x}</td>`).join('')+'</tr>').join('');
+let hint={},tries={}; // short messages, and wrong attempts at each calculation
+// Judge a calculation against the student's own readings. The first miss gives a hint, the second the working.
+function judge(id,out,own,tol,good,help,work){const v=num(id);let s;if(isNaN(v)){tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Type your answer first. If you are stuck, press Check again to see the working.':'Here is the working:\n'+work}else if(near(v,own,tol)){s='Correct. '+good;tries[id]=0}else{tries[id]=(tries[id]||0)+1;s=tries[id]<2?'Not yet. '+help:'Here is the working:\n'+work}$(out).textContent=s}
+// ---- Things on the bench
+function bench(y=300){const L=-ox/sc,T=-oy/sc,w=W/sc,b=H/sc+T;c.fillStyle='#f4e4c1';c.fillRect(L,T,w,y-T);
+  c.fillStyle='#e6cf9d';c.fillRect(L,y-9,w,9);const g=c.createLinearGradient(0,y,0,b);g.addColorStop(0,'#a3683a');g.addColorStop(1,'#6e3f1e');c.fillStyle=g;c.fillRect(L,y,w,b-y);
+  c.strokeStyle='rgba(60,28,8,.28)';c.lineWidth=1;for(let i=0;i<9;i++){const k=y+8+i*i*2.2+i*7;if(k<b){c.beginPath();c.moveTo(L,k);c.bezierCurveTo(L+w*.3,k+4,L+w*.6,k-4,L+w,k+2);c.stroke()}}c.fillStyle='#c78a52';c.fillRect(L,y,w,3)}
+const shade=(x,y,w)=>oval(x,y,w,w*.1+2,'rgba(40,18,4,.35)');
+const shine=(x,y,h,w=3)=>{c.fillStyle='rgba(255,255,255,.65)';box(x,y,w,h,w/2);c.fill()};
+const GL='#6f8fa3';
+function balance(x,y,m){shade(x,y+2,84);c.fillStyle='#39424f';box(x-70,y-6,16,7,2);c.fill();box(x+54,y-6,16,7,2);c.fill();c.beginPath();c.moveTo(x-66,y-46);c.lineTo(x+66,y-46);c.lineTo(x+80,y-4);c.lineTo(x-80,y-4);c.closePath();const g=c.createLinearGradient(0,y-46,0,y);g.addColorStop(0,'#fbfcfd');g.addColorStop(1,'#c3cad3');paint(g,'#77828f');
+  c.fillStyle='#b9c0c9';c.fillRect(x-12,y-58,24,13);oval(x,y-59,66,7,'#8b95a1');oval(x,y-61,66,7,'#e8ecf0');box(x-50,y-37,100,26,4);paint('#cfe3b5','#53604a');txt(f2(m)+' g',x+44,y-24,1,{bg:0,s:19,b:1,c:'#17240c'})}
+function heap(x,y,v,f,d){const w=13*Math.cbrt(v);if(w<1)return;c.beginPath();c.moveTo(x-w,y);c.bezierCurveTo(x-w*.6,y-w*.15,x-w*.35,y-w*.72,x,y-w*.72);c.bezierCurveTo(x+w*.35,y-w*.72,x+w*.6,y-w*.15,x+w,y);c.closePath();paint(f,d,1);c.save();c.clip();c.fillStyle=d;for(let i=0;i<w*2.4;i++){c.fillRect(x-w+rr(i)*w*2,y-rr(i+500)*w*.75,1.3,1.3)}c.fillStyle='rgba(255,255,255,.35)';for(let i=0;i<w*1.6;i++)c.fillRect(x-w+rr(i+900)*w*2,y-rr(i+1400)*w*.75,1.4,1.4);c.restore()}
+function burner(x,y,on,hi,t){shade(x,y+2,36);c.beginPath();c.moveTo(x-28,y);c.lineTo(x+28,y);c.lineTo(x+16,y-10);c.lineTo(x-16,y-10);c.closePath();paint('#4c5866','#28303a');c.strokeStyle='#d3622b';c.lineWidth=6;c.beginPath();c.moveTo(x+14,y-8);c.bezierCurveTo(x+60,y-10,x+70,y+16,x+230,y+12);c.stroke();const g=c.createLinearGradient(x-6,0,x+6,0);g.addColorStop(0,'#9b7a34');g.addColorStop(.4,'#f3d98c');g.addColorStop(1,'#8b6a28');c.fillStyle=g;c.fillRect(x-6,y-52,12,44);c.fillStyle='#8a939d';c.fillRect(x-8,y-26,16,10);c.fillStyle='#1b2129';oval(x,y-21,3,hi?3.4:1.8,'#1b2129');
+  if(!on)return;const h=(hi?50:30)+Math.sin(t*17)*1.6;const F=(a,b,f)=>{c.beginPath();c.moveTo(x-a,y-52);c.bezierCurveTo(x-a*1.5,y-52-b*.5,x-a*.3,y-52-b*.8,x,y-52-b);c.bezierCurveTo(x+a*.3,y-52-b*.8,x+a*1.5,y-52-b*.5,x+a,y-52);c.closePath();c.fillStyle=f;c.fill()};F(7,h,'rgba(70,120,235,.55)');F(4,h*.5,'rgba(150,225,255,.9)')}
+function beaker(x,y,w,h,liq,f){shade(x,y+1,w*.55);c.fillStyle='rgba(255,255,255,.35)';box(x-w/2,y-h,w,h,5);c.fill();if(liq>0){c.fillStyle=f;box(x-w/2+2,y-h*liq,w-4,h*liq-2,4);c.fill();oval(x,y-h*liq,w/2-2,3,'rgba(255,255,255,.4)')}c.strokeStyle=GL;c.lineWidth=2;c.beginPath();c.moveTo(x-w/2-5,y-h-3);c.lineTo(x-w/2,y-h+3);c.lineTo(x-w/2,y-4);c.quadraticCurveTo(x-w/2,y,x-w/2+4,y);c.lineTo(x+w/2-4,y);c.quadraticCurveTo(x+w/2,y,x+w/2,y-4);c.lineTo(x+w/2,y-h);c.stroke();c.lineWidth=1;for(let i=1;i<5;i++){c.beginPath();c.moveTo(x+w/2-12,y-h*i*.19);c.lineTo(x+w/2-4,y-h*i*.19);c.stroke()}shine(x-w/2+6,y-h+8,h-20)}
+// Conical flask, base at y, height h, liquid level 0 to 1
+function conical(x,y,w,h,q,f){shade(x,y+1,w*.6);const P=()=>{c.beginPath();c.moveTo(x-w*.16,y-h);c.lineTo(x-w*.16,y-h*.68);c.lineTo(x-w*.5,y-8);c.quadraticCurveTo(x-w*.53,y,x-w*.44,y);c.lineTo(x+w*.44,y);c.quadraticCurveTo(x+w*.53,y,x+w*.5,y-8);c.lineTo(x+w*.16,y-h*.68);c.lineTo(x+w*.16,y-h)};P();c.fillStyle='rgba(255,255,255,.38)';c.fill();if(q>0){c.save();c.clip();c.fillStyle=f;c.fillRect(x-w,y-h*q,w*2,h*q);c.fillStyle='rgba(255,255,255,.35)';c.fillRect(x-w,y-h*q,w*2,2);c.restore()}P();c.strokeStyle=GL;c.lineWidth=2;c.stroke();c.beginPath();c.moveTo(x-w*.2,y-h);c.lineTo(x+w*.2,y-h);c.lineWidth=3.4;c.stroke();c.save();c.translate(x-w*.3,y-h*.36);c.rotate(.47);shine(0,-h*.2,h*.46);c.restore()}
+function lens(x,y,r,f){c.save();c.beginPath();c.arc(x,y,r,0,7);c.fillStyle='#fff';c.fill();c.clip();f();c.restore();c.beginPath();c.arc(x,y,r,0,7);c.strokeStyle='#14233a';c.lineWidth=3.5;c.stroke()}
+function men(x,y,w,d,f,h){c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.lineTo(x+w,y+h);c.lineTo(x-w,y+h);c.closePath();c.fillStyle=f;c.fill();c.strokeStyle='rgba(20,60,110,.7)';c.lineWidth=1.6;c.beginPath();c.moveTo(x-w,y-d);c.quadraticCurveTo(x,y+d,x+w,y-d);c.stroke()}
+// Sort things into groups. sorter(k,{items:[{n,b,why,d(x,y,s)}],bins:[{n,r:[x,y,w,h],f}],home(i),z,back(t),done:[title,text],ask}).
+// Needs <p id=kS>, <div class=row id=kB> for the group buttons, <button id=kN>. Drag a thing to a group, or press it and then the group.
+const SORT={};
+function sorter(k,o){SORT[k]=o;S[k]={at:o.items.map(()=>-1),sel:-1,miss:0,last:null};const z=o.z||30,mm=o.mini||.5;
+ const put1=(i,j)=>{const s=S[k],it=o.items[i];if(it.b===j||it.also?.includes(j)){s.at[i]=j;s.sel=-1;s.last=[it.n,it.why,1]}else{s.miss++;s.last=[`Not ${o.bins[j].n.toLowerCase()}`,o.hint?.(it,j)||it.hint||'Think again, then try another group.',0];s.sel=i}noteT=0;sync();o.on?.()};
+ o.put=put1;$(k+'B').innerHTML=(o.ask?`<b>${o.ask}</b>`:'')+o.bins.map((b,j)=>`<button data-j="${j}">${b.n}</button>`).join('');
+ $(k+'B').onclick=e=>{const j=e.target.dataset.j;if(j==null)return;if(S[k].sel<0){S[k].last=['Choose a thing first','Press it in the picture, then press its group.',0];return}put1(S[k].sel,+j)};
+ $(k+'N').onclick=()=>{S[k]={at:o.items.map(()=>-1),sel:-1,miss:0,last:null};o.on?.()};
+ const inBin=(x,y)=>o.bins.findIndex(({r})=>x>r[0]&&x<r[0]+r[2]&&y>r[1]&&y<r[1]+r[3]);
+ const slot=(i,j)=>{const s=S[k],n=s.at.slice(0,i).filter(v=>v===j).length,[x,y,w]=o.bins[j].r,q=o.per||Math.max(1,Math.floor(w/(z*2*mm+4)));return[x+w/2+((n%q)-(Math.min(q,s.at.filter(v=>v===j).length)-1)/2)*(z*2*mm+4),y+(o.top||26)+z*mm+Math.floor(n/q)*(z*2*mm+3)]};
+ SC[k]={enter(){},draw(t){o.back(t);const s=S[k];o.bins.forEach((b,j)=>{const [x,y,w,h]=b.r;box(x,y,w,h,8);paint(b.f||'#fff',b.s||INK,1.6);txt(b.n,x+w/2,y+12,0,{b:1,bg:0,s:o.fs||8.6,c:b.c||INK})});
+  o.items.forEach((it,i)=>{if(hold?.i.it===i&&hold.far)return;const j=s.at[i];if(j>=0){const [x,y]=slot(i,j);it.d(x,y,mm)}else{const [x,y]=o.home(i);if(s.sel===i){box(x-z-3,y-z-3,z*2+6,z*2+6+(o.lab||0),8);paint('#fff3c4','#ffc93c',3)}it.d(x,y,1);if(S.lab)txt(it.n,x,y+z+8,0,{s:8.4,bg:0})}});o.over?.(t)},
+  text(){const s=S[k],n=s.at.filter(v=>v>=0).length;if(n===o.items.length)say(k+'S',o.done[0],o.done[1]+(s.miss?` Wrong tries: ${s.miss}.`:' No wrong tries.'));else if(s.sel>=0&&(!s.last||s.last[2]))say(k+'S',o.items[s.sel].n,o.pick||'Now press the group where it belongs.');else if(s.last)say(k+'S',s.last[0],s.last[1]);else say(k+'S',...o.start)}};
+ HANDS[k]=()=>{const s=S[k],a=[];o.items.forEach((it,i)=>{if(s.at[i]<0){const [x,y]=o.home(i);a.push({it:i,r:[x-z,y-z,z*2,z*2],fn:()=>{s.sel=s.sel===i?-1:i;s.last=null},drop:(x,y)=>{const j=inBin(x,y);j<0?tell('Drop it on a group'):put1(i,j)},g:(x,y)=>it.d(x,y,1)})}});if(s.sel>=0)o.bins.forEach((b,j)=>a.push({r:b.r,fn:()=>put1(s.sel,j)}));return a};
+ NEXT[k]=()=>'';WAIT[k]=()=>{const s=S[k],n=s.at.filter(v=>v<0).length;return!n?'All sorted. Well done':s.sel>=0?'Now press its group':`${o.verb||'Drag each thing to its group'}. ${n} left`}}
+const HANDS={},NEXT={},WAIT={},TIP={};
+const qz=(t,a,b,...o)=>[t,'brd',...B(a.split('|'),b.split('|')),o.map(s=>s.split(' :: '))];
+const wall=(a='#dcebf2',b='#b9cbd6',y=300)=>{const L=-ox/sc,T=-oy/sc;c.fillStyle=a;c.fillRect(L,T,W/sc,H/sc);c.fillStyle=b;c.fillRect(L,y,W/sc,H/sc-y-T+T*0+400)};
+const seg=(p,f,w=2)=>{c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.lineJoin='round';c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.stroke()};
+const poly=(p,f,s,w)=>{c.beginPath();p.forEach(q=>c.lineTo(q[0],q[1]));c.closePath();paint(f,s,w)};
+const at0=(x,y,s,f)=>{c.save();c.translate(x,y);c.scale(s,s);f();c.restore()};
+// ---- People, drawn simply
+const skin='#8a5a3c';
+function pupil(x,y,o={}){const {coat='#fff',hair='#1d1512',long,goggles,s=1,arm=0,arm2=0}=o;at0(x,y,s,()=>{if(long){c.fillStyle=hair;c.beginPath();c.moveTo(-17,-62);c.quadraticCurveTo(-30,-22,-22,6);c.lineTo(22,6);c.quadraticCurveTo(30,-22,17,-62);c.fill()}
+  c.beginPath();c.moveTo(-24,70);c.lineTo(-24,0);c.quadraticCurveTo(-24,-16,-8,-18);c.lineTo(8,-18);c.quadraticCurveTo(24,-16,24,0);c.lineTo(24,70);c.closePath();paint(coat,'#8fa3b3',1.4);seg([[0,-14],[0,68]],'#b7c5d0',1.2);c.fillStyle=skin;c.fillRect(-6,-28,12,13);oval(0,-44,17,20,skin);c.beginPath();c.ellipse(0,-50,18,16,0,Math.PI,TAU);c.fillStyle=hair;c.fill();dot(-6,-43,2,'#111');dot(6,-43,2,'#111');seg([[-4,-33],[0,-31.5],[4,-33]],'#4a2416',1.4);
+  if(goggles){box(-14,-49,13,10,4);paint('rgba(160,215,240,.6)','#1d4ed8',1.8);box(1,-49,13,10,4);paint('rgba(160,215,240,.6)','#1d4ed8',1.8)}
+  for(const [q,a] of[[-1,arm],[1,arm2]]){seg([[q*20,0],[q*(26+a*8),24-a*8],[q*(24+a*20),44-a*26]],'#8fa3b3',13);seg([[q*20,0],[q*(26+a*8),24-a*8],[q*(24+a*20),44-a*26]],coat,10.5);dot(q*(24+a*20),46-a*26,6,skin)}})}
+const flame1=(x,y,h,t,k)=>{const w=h*.3,q=Math.sin(t*9)*1.5;for(const [a,f] of k||[[1,'rgba(70,120,235,.6)'],[.55,'rgba(160,230,255,.95)']]){c.beginPath();c.moveTo(x-w*a,y);c.quadraticCurveTo(x-w*a*1.4,y-h*a*.5,x+q*a,y-h*a);c.quadraticCurveTo(x+w*a*1.4,y-h*a*.5,x+w*a,y);c.fillStyle=f;c.fill()}},FIRE=[[1,'#f97316'],[.7,'#fbbf24'],[.4,'#fef3c7']];
+S.obj='bike';S.prt={i:0,got:{}};
+const D='#1f2937';
+const wheel=(x,y,r,t=0)=>{c.strokeStyle=D;c.lineWidth=r*.16;c.beginPath();c.arc(x,y,r,0,7);c.stroke();for(let i=0;i<6;i++){const a=i*TAU/12+t;seg([[x-Math.cos(a)*r,y-Math.sin(a)*r],[x+Math.cos(a)*r,y+Math.sin(a)*r]],'#94a3b8',r*.035)}dot(x,y,r*.13,D)};
+// Small pictures, about 56 by 56, centred
+const IC={
+bicycle(){wheel(-15,9,13);wheel(15,9,13);seg([[-15,9],[-8,-9],[9,-9],[0,9],[-15,9]],'#dc2626',3);seg([[0,9],[-9,-13]],'#dc2626',3);seg([[15,9],[8,-14],[14,-17]],'#dc2626',3);seg([[-14,-14],[-5,-14]],D,4)},
+pump(){box(-6,-6,12,30,2);paint('#0f766e','#134e4a',1.6);box(-12,22,24,6,2);paint(D);seg([[0,-6],[0,-18]],'#94a3b8',4);seg([[-24,-10],[8,-20]],D,5);seg([[6,2],[18,2],[18,8]],'#0f766e',6);for(let i=0;i<3;i++)dot(18,14+i*6,2.4,'#38bdf8')},
+kettle(){c.beginPath();c.moveTo(-15,20);c.lineTo(-11,-8);c.quadraticCurveTo(0,-16,11,-8);c.lineTo(15,20);c.closePath();paint('#e2e8f0','#475569',2);seg([[-13,2],[-24,-8]],'#94a3b8',6);c.beginPath();c.arc(13,2,11,-1.3,1.4);paint(0,D,4);dot(0,-14,3,D);for(let i=0;i<2;i++)seg([[-24+i*6,-14],[-27+i*6,-19],[-23+i*6,-24]],'#94a3b8',2)},
+stove(){poly([[-18,-6],[18,-6],[12,14],[-12,14]],'#b45309','#7c2d12',2);box(-14,14,28,10,2);paint('#92400e','#7c2d12',1.6);for(let i=0;i<5;i++)dot(-12+i*6,-7,4,i%2?'#1f2937':'#ea580c');for(const x of[-8,2,10]){c.beginPath();c.moveTo(x-4,-10);c.quadraticCurveTo(x-6,-18,x,-26);c.quadraticCurveTo(x+6,-18,x+4,-10);c.fillStyle='#fb923c';c.fill()}},
+torch(){c.save();c.rotate(-.4);poly([[14,-9],[30,-22],[30,22],[14,9]],'rgba(253,224,71,.75)');box(-26,-6,28,12,3);paint('#1d4ed8','#172554',1.6);poly([[2,-6],[13,-10],[13,10],[2,6]],'#94a3b8','#475569',1.6);c.restore()},
+mirror(){oval(0,-4,16,20,'#7c4f2c');oval(0,-4,12.5,16.5,'#bae6fd');seg([[-7,-2],[4,-14]],'#fff',3);seg([[-3,4],[7,-6]],'#fff',2);box(-3,15,6,12,2);paint('#7c4f2c')},
+panel(){poly([[-24,12],[-14,-16],[24,-16],[16,12]],'#1e3a8a','#cbd5e1',2.4);for(let i=1;i<4;i++)seg([[-24+i*10,12],[-14+i*9.5,-16]],'#93c5fd',1);seg([[-19,-2],[20,-2]],'#93c5fd',1);seg([[0,12],[0,26]],'#64748b',4);dot(20,-24,5,'#facc15')},
+phone(){box(-11,-22,22,40,4);paint(D);box(-8.5,-18,17,30,1);paint('#22c55e');poly([[1,-14],[-5,-1],[0,-1],[-2,8],[5,-5],[0,-5]],'#fff');seg([[0,18],[0,26],[16,26]],D,3)},
+radio(){box(-25,-10,50,30,4);paint('#b91c1c','#7f1d1d',2);dot(-11,5,10,D);dot(-11,5,6,'#64748b');box(4,-4,16,7,1);paint('#fef3c7');dot(8,12,3,'#fef3c7');dot(17,12,3,'#fef3c7');seg([[16,-10],[24,-28]],'#64748b',2)},
+drum(){c.beginPath();c.moveTo(-18,-12);c.quadraticCurveTo(-14,10,-10,22);c.lineTo(10,22);c.quadraticCurveTo(14,10,18,-12);c.closePath();paint('#92400e','#451a03',2);oval(0,-12,18,6,'#fde8c8');c.strokeStyle='#451a03';c.lineWidth=1.6;c.stroke();for(let i=0;i<4;i++)seg([[-14+i*9,-7],[-9+i*6,18]],'#fde8c8',1.4)}};
+const MA=[['Bicycle','bicycle',0,'Pedals, gears and brakes work with forces. It also has a lamp and a bell.'],['Kettle','kettle',1,'It heats water. An electric kettle uses electricity to do so.','electric kettle'],['Torch','torch',2,'Its job is to give light. A battery supplies the electricity.'],['Radio','radio',4,'It turns an electric signal into sound.'],['Solar panel','panel',3,'It turns light into electricity.'],['Water pump','pump',0,'A lever and a piston push the water up.'],['Charcoal stove','stove',1,'Burning charcoal heats the pot.'],['Mirror','mirror',2,'It reflects light.'],['Phone charger','phone',3,'It sends an electric current to the battery.'],['Drum','drum',4,'The skin vibrates and makes sound.']];
+const BR=['Mechanics','Heat','Light','Electricity','Sound'],BF=['#dbeafe','#fee2e2','#fef9c3','#dcfce7','#fae8ff'],also={1:[3],2:[3],4:[2],3:[3]};
+sorter('srt',{z:30,mini:.62,top:22,per:1,fs:8.2,items:MA.map(([n,p,b,why],i)=>({n,b,why:why,also:also[i],d:(x,y,s)=>at0(x,y,s,IC[p])})),bins:BR.map((n,i)=>({n,r:[4+i*79,258,76,130],f:BF[i],s:'#7c6bb0'})),home:i=>[42+(i%5)*79,(i<5?78:182)],
+ ask:'Which branch explains its main job?',pick:'Which branch explains its main job?',start:['What is each machine mainly for?','Drag it to the branch of physics that explains its job.'],done:['All ten are sorted','Now find the parts of one machine that show different branches.'],hint:it=>`What is a ${it.n.toLowerCase()} mainly for? ${['It moves things.','It makes something hot.','It helps us to see.','It gives a current.','We listen to it.'][it.b]}`,back(){wall('#fdf0cf','#f3dca4',400);c.fillStyle='#d9b25f';c.fillRect(-ox/sc,118,W/sc,2);c.fillRect(-ox/sc,222,W/sc,2)}});
+
+// ---- 2. Find the part. [branch, name, area, why, question]
+const OB={bike:[[0,'Gears and chain',[150,240,74,60],'They pass the force from the pedals to the wheel.','Which part passes a force to the wheel?'],[2,'Lamp',[288,138,44,38],'It sends out a beam so that the rider can see.','Which part shows light?'],[3,'Dynamo',[318,196,34,38],'The wheel turns it, and it makes a current for the lamp.','Which part makes electricity?'],[4,'Bell',[244,112,34,32],'A small hammer hits it and the metal vibrates.','Which part shows sound?'],[1,'Brakes',[86,190,44,34],'Friction makes the brake blocks hot.','Which part becomes hot when the bicycle stops?']],
+radio:[[4,'Loudspeaker',[62,170,110,116],'Its cone vibrates and pushes the air.','Which part makes the sound?'],[3,'Batteries',[204,250,120,50],'They push a current round the circuit.','Which part supplies electricity?'],[2,'Display lamp',[204,160,120,38],'It glows so that you can read the station.','Which part shows light?'],[0,'Knob',[284,204,44,42],'You turn it with a force from your fingers.','Which part do you turn with a force?']],
+kettle:[[1,'Heating element',[130,270,120,34],'It gets hot and passes heat to the water.','Which part gives out heat?'],[3,'Flex and plug',[284,262,104,66],'It carries the current from the socket.','Which part carries electricity?'],[2,'Indicator lamp',[262,236,30,30],'It glows when the kettle is on.','Which part shows light?'],[0,'Handle',[264,136,50,96],'You lift the kettle by it with an upward force.','Where do you apply a force to lift it?'],[4,'Whistle in the spout',[78,130,50,50],'Steam rushes through it and makes the air vibrate.','Which part shows sound?']],
+lamp:[[3,'Solar cell',[120,76,160,40],'It turns sunlight into electricity.','Which part makes electricity?'],[2,'LED bulb',[158,170,84,80],'It turns electricity into light.','Which part gives light?'],[0,'Hook',[176,44,50,30],'It holds up the weight of the lamp.','Which part holds up a weight?'],[1,'Metal fins',[150,272,100,34],'They carry heat away from the LED, so it lasts longer.','Which part carries heat away?']]};
+const prtB=()=>{$('prtB').innerHTML=OB[S.obj].map((p,i)=>`<button data-i="${i}">${p[1]}</button>`).join('')},left=()=>OB[S.obj].findIndex((_,i)=>!S.prt.got[S.obj+i]);
+ON.obj=()=>{prtB();$('prtR').textContent=''};const tryP=i=>{const n=left(),p=OB[S.obj];if(n<0)return;if(i===n){S.prt.got[S.obj+i]=1;$('prtR').textContent=`Yes, the ${p[i][1].toLowerCase()}. ${p[i][3]}`}else $('prtR').textContent=`That is the ${p[i][1].toLowerCase()}. ${p[i][3]} Try again.`};
+$('prtB').onclick=e=>{const i=e.target.dataset.i;if(i!=null)tryP(+i)};
+SC.prt={enter:prtB,draw(t){wall('#fdf0cf','#e8cb86',330);const g=i=>S.prt.got[S.obj+i];
+ if(S.obj==='bike'){for(const x of[108,300]){wheel(x,270,58,t*.8)}seg([[108,270],[150,176],[256,176],[186,270],[108,270]],'#dc2626',7);seg([[186,270],[142,152]],'#dc2626',7);seg([[300,270],[258,150],[262,136]],'#dc2626',7);seg([[236,136],[288,130]],D,6);box(118,142,50,11,5);paint(D);dot(186,270,18,'#64748b');dot(186,270,12,'#fdf0cf');dot(186,270,5,D);seg([[108,263],[186,253]],D,2.4);seg([[108,277],[186,287]],D,2.4);const a=t*1.6;seg([[186,270],[186+Math.cos(a)*30,270+Math.sin(a)*30]],D,5);box(178+Math.cos(a)*30,266+Math.sin(a)*30,18,7,2);paint(D);
+  poly([[294,146],[322,140],[322,172],[294,166]],'#cbd5e1','#475569',2);poly([[324,142],[392,118],[392,196],[324,170]],'rgba(253,224,71,.55)');box(322,200,16,30,5);paint('#475569',D,1.6);dot(330,198,6,'#94a3b8');seg([[330,196],[320,176]],D,2);c.beginPath();c.arc(260,132,13,Math.PI,0);paint('#e2e8f0','#475569',2);dot(260,118,3,D);box(94,200,28,9,3);paint(D);seg([[108,200],[142,182]],'#64748b',3)}
+ else if(S.obj==='radio'){box(50,140,300,170,14);paint('#b91c1c','#7f1d1d',3);const q=1+Math.sin(t*22)*.02;dot(117,228,54,D);dot(117,228,44*q,'#64748b');dot(117,228,15*q,D);for(let i=0;i<3;i++){const u=(t*.7+i/3)%1;c.globalAlpha=1-u;c.strokeStyle='#4a2d9c';c.lineWidth=2.5;c.beginPath();c.arc(117,228,54+u*34,2.4,3.9);c.stroke();c.globalAlpha=1}box(204,160,120,38,4);paint('#fde68a','#78350f',2);txt('98.5 FM',264,180,0,{bg:0,b:1,s:13});dot(306,225,18,'#fef3c7');seg([[306,225],[306+Math.cos(t*.5)*13,225+Math.sin(t*.5)*13]],D,3);box(204,254,120,42,4);paint('#7f1d1d','#450a0a',2);for(const x of[214,268]){box(x,264,44,20,3);paint('#111827');c.fillStyle='#e0a526';c.fillRect(x+32,264,12,20)}seg([[320,140],[372,60]],'#64748b',4)}
+ else if(S.obj==='kettle'){c.beginPath();c.moveTo(110,310);c.lineTo(126,170);c.quadraticCurveTo(190,126,254,170);c.lineTo(270,310);c.closePath();paint('rgba(226,232,240,.92)','#475569',3);c.fillStyle='rgba(56,189,248,.4)';poly([[121,216],[259,216],[268,304],[112,304]],'rgba(56,189,248,.4)');seg([[122,206],[86,152]],'#94a3b8',18);box(76,136,28,20,4);paint('#dc2626','#7f1d1d',2);seg([[134,290],[150,280],[166,290],[182,280],[198,290],[214,280],[230,290],[244,282]],'#ea580c',7);for(let i=0;i<14;i++)dot(134+rr(i)*112,276-((rr(i+4)+t*.5)%1)*56,3,'rgba(255,255,255,.9)');c.beginPath();c.moveTo(254,172);c.bezierCurveTo(330,130,320,240,266,232);paint(0,D,11);dot(277,251,8,'#facc15');box(262,300,20,10,2);paint(D);seg([[278,304],[320,320],[350,296]],D,5);box(346,276,34,30,5);paint(D);for(let i=0;i<4;i++){const u=(t*.4+i/4)%1;c.globalAlpha=(1-u)*.8;dot(82-u*20,128-u*50,5+u*9,'#fff');c.globalAlpha=1}}
+ else{seg([[200,84],[200,64]],D,4);c.beginPath();c.arc(200,56,10,1.6,6.6);paint(0,D,4);poly([[126,116],[142,82],[258,82],[274,116]],'#1e3a8a','#cbd5e1',3);for(let i=1;i<5;i++)seg([[126+i*29.6,116],[142+i*23.2,82]],'#93c5fd',1.4);box(146,116,108,18,3);paint('#475569',D,2);const G=c.createRadialGradient(200,206,8,200,206,110);G.addColorStop(0,'rgba(254,240,138,.95)');G.addColorStop(1,'rgba(254,240,138,0)');c.fillStyle=G;c.fillRect(80,100,240,220);box(158,134,84,136,8);paint('rgba(255,255,255,.35)','#475569',2.4);dot(200,206,20,'#fff');for(let i=0;i<7;i++){c.fillStyle='#94a3b8';c.fillRect(152+i*14.5,272,9,32)}box(140,304,120,14,4);paint('#475569',D,2);dot(330,60,20,'#facc15');for(let i=0;i<3;i++)arrow(312-i*8,70+i*3,268-i*12,88+i*2,3,'#eab308')}
+ OB[S.obj].forEach((p,i)=>{if(g(i)&&S.lab){const [x,y,w,h]=p[2];box(x,y,w,h,8);paint(0,'#15803d',2.4);txt(p[1]+': '+BR[p[0]].toLowerCase(),x+w/2,y+h/2+(h>50?0:h/2+9),0,{b:1,bg:'#d9f2dc',s:9})}})},
+ text(){const n=left(),p=OB[S.obj];say('prtS',n<0?'Every part found':'Look at the whole machine',n<0?`This machine shows ${p.length} branches of physics. Choose another one.`:'One machine can use several branches of physics. Press the right part in the picture.');put('prtQ',n<0?'Well done.':p[n][4]);const r=p.filter((_,i)=>S.prt.got[S.obj+i]);put('prtT',rows(r.length?r.map(q=>[q[1],BR[q[0]],q[3]]):[['None yet','','']]))}};
+HANDS.prt=()=>OB[S.obj].map((p,i)=>({r:p[2],fn:()=>tryP(i)}));WAIT.prt=()=>left()<0?'Choose another machine':OB[S.obj][left()][4];
+// Moving things on the bench. HANDS[scene]() lists them: b button it stands for, r area [x,y,w,h], tip advice,
+// to [x,y,radius,name] where to drop it, g picture that follows the pointer, mv(dx,dy,x,y) for things that slide with the pointer.
+// NEXT[scene]() names the next button, TIP its advice, WAIT[scene]() what to say while nothing needs doing.
+let hold=null,over=null,note='',noteT=0;
+{const T0=$('tabs').onclick;$('tabs').onclick=e=>{noteT=0;hint={};T0(e)}}
+const things=()=>(HANDS[scene()]?.()||[]).filter(i=>!i.b||!$(i.b).disabled),xy=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left-ox)/sc,(e.clientY-r.top-oy)/sc]};
+const pick=(x,y)=>things().find(({r})=>x>r[0]-6&&x<r[0]+r[2]+6&&y>r[1]-6&&y<r[1]+r[3]+6);
+const act=(i,x,y)=>{noteT=0;i.fn?i.fn(x,y):i.b&&$(i.b).click()},tell=s=>{note=s;noteT=performance.now()+3800};
+cv.onclick=null;
+cv.addEventListener('touchstart',e=>{if(pick(...xy(e.touches[0])))e.preventDefault()},{passive:false});
+cv.onpointerdown=e=>{const [x,y]=xy(e),i=pick(x,y);if(!i||e.button)return;try{cv.setPointerCapture(e.pointerId)}catch{}hold={i,x,y,X:x,Y:y,far:false}};
+cv.onpointermove=e=>{const [x,y]=xy(e);if(hold){const h=hold,dx=x-h.x,dy=y-h.y;h.x=x;h.y=y;if(Math.hypot(x-h.X,y-h.Y)>6)h.far=true;if(h.i.mv){h.i.mv(dx,dy,x,y);sync()}}else over=pick(x,y);cv.style.cursor=hold?'grabbing':over?over.to||over.mv||over.drop?'grab':'pointer':''};
+cv.onpointerup=()=>{const h=hold;hold=null;cv.style.cursor='';if(!h)return;const i=h.i;if(i.mv){h.far?i.end?.():tell(i.tip);return}if(h.far&&i.drop){noteT=0;i.drop(h.x,h.y);sync();return}if(!h.far||!i.to){act(i,h.x,h.y);sync();return}
+ i.bad&&Math.hypot(h.x-i.bad[0],h.y-i.bad[1])<i.bad[2]?tell(i.bad[3]):Math.hypot(h.x-i.to[0],h.y-i.to[1])<i.to[2]?act(i):tell(`Drop it on ${i.to[3]}`)};
+cv.onpointercancel=()=>{hold=null};
+for(const k in HANDS){const D=SC[k].draw,X=SC[k].text;
+ SC[k].draw=t=>{D(t);const l=things(),n=NEXT[k]?.()||'',i=l.find(v=>(v.n||v.b)===n);if(i&&!hold){const [x,y,w,h]=i.r,q=S.run?1.5+Math.sin(t*2.4)*1.5:0;c.strokeStyle='#ffc93c';c.lineWidth=3;box(x-4-q,y-4-q,w+8+q*2,h+8+q*2,10);c.stroke()}
+  if(hold?.i.to){const [x,y,r]=hold.i.to;c.setLineDash([7,6]);c.strokeStyle='#ffc93c';c.lineWidth=3.5;c.beginPath();c.arc(x,y,r*.62,0,7);c.stroke();c.setLineDash([]);if(hold.far)hold.i.g(hold.x,hold.y)}
+  else if(hold?.i.drop&&hold.far)hold.i.g(hold.x,hold.y);
+  const w=WAIT[k]?.(n),m=performance.now()<noteT?note:hold?.i.to?`Drop it on ${hold.i.to[3]}`:!S.run?'Paused. Press Play':w||i?.tip||TIP[n];if(m)txt(m,200,16,0,{bg:'#14233a',c:'#fff',b:1,s:11})};
+ SC[k].text=()=>{X();const n=NEXT[k]?.()||'';all(`#s-${k} button,#s-${k} input[type=text]`).forEach(b=>b.classList.toggle('go',!!n&&(b.id===n||b.parentNode.dataset.g+':'+b.dataset.v===n||/I$/.test(n)&&b.id===n.slice(0,-1)+'J')))}}
+let BD=[];SC.brd={draw(){bench(330);const y=26,h=276;box(8,y,384,h,4);paint('#8a5a34','#5a3516',2);c.fillStyle='#1f3d33';c.fillRect(18,y+10,364,h-20);c.fillStyle='#d8d2c0';c.fillRect(150,y+h-4,34,5);c.fillStyle='#f3e27a';c.fillRect(196,y+h-4,20,5);BD.forEach((s,i)=>txt(s,30,y+40+i*32,-1,{bg:0,s:i?13.5:15,b:!i,c:i?'#f4f2e6':'#f3e27a'}));conical(70,384,62,52,.35,'rgba(34,115,216,.6)');beaker(330,384,50,44,.5,'rgba(242,190,43,.65)')}};
+const B=(q,a)=>[()=>{BD=q},()=>{BD=q.concat(a)}];
+Q=[
+qz('Which branch of physics explains how a bicycle brake works?','A brake presses|on the wheel','Forces and motion:|mechanics','Mechanics :: Brakes use the force of friction.','Sound :: Brakes may squeak, but that is not how they work.','Light :: No light is needed.','Electricity :: An ordinary bicycle brake has no current.'),
+qz('Which machine turns light into electricity?','Light goes in|Electricity comes out','Solar panel','Solar panel :: Its cells give a current when light falls on them.','Torch :: This does the opposite. It turns electricity into light.','Mirror :: A mirror only reflects light.','Radio :: A radio turns electric signals into sound.'),
+qz('What is physics?','Matter|Energy','Physics is the study of matter|and its relation to energy','The study of matter and energy :: Forces, heat, light, electricity and sound are all part of it.','The study of living things :: That is biology.','The study of substances and how they react :: That is mainly chemistry.','The study of the Earth’s surface :: That is geography.'),
+qz('A doctor uses an X-ray machine. How does physics help medicine here?','X-rays pass through flesh|but less through bone','Physics gives the tool|Medicine uses the picture','It gives a tool for seeing inside the body :: X-rays were discovered by a physicist.','It gives new medicines :: Medicines come mainly from chemistry and biology.','It heals the bone :: The picture only shows the break.','It does not help :: Many hospital machines come from physics.'),
+qz('Which branch explains why a pot handle is made of wood?','Metal carries heat well|Wood does not','Heat','Heat :: Wood is a poor conductor of heat.','Sound :: The handle is not for making sound.','Light :: Its colour is not important.','Electricity :: A charcoal stove has no current.'),
+qz('A radio has a battery, a speaker and a small lamp. How many branches does this show?','Battery: electricity|Speaker: sound|Lamp: light','Three branches','Three :: Electricity, sound and light.','One :: Look at each part separately.','Two :: The lamp shows light as well.','None :: Every part uses physics.')];
+begin('srt');
+}
+</script><script>/* added when the simulation is put into a lesson (the original is not changed): #t=<tab> opens that tab; the notes for the teacher, the mistakes to catch in class and the think-about-it questions with their answers are not shown */
+(function(){try{var m=/[#&]t=([\w-]+)/.exec(location.hash||"");var hide=function(e){if(e){e.hidden=true;e.style.display="none";}};hide(document.getElementById("notes"));hide(document.getElementById("cmp"));var re=/^(predict, then test|think about it|think, then check|tabiri, kisha jaribu|fikiri, kisha hakiki|mistakes to catch|makosa ya)/i;var bs=document.querySelectorAll(".band");for(var i=0;i<bs.length;i++){var h=bs[i].querySelector("h2,h3");if(h&&re.test((h.textContent||"").trim()))hide(bs[i]);}if(m){var b=document.querySelector('#tabs [data-m="'+m[1]+'"]');if(b)b.click();}}catch(e){}})();</script>
+</body></html>

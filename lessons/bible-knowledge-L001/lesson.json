@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Bible Knowledge Student’s Book. If you have a Bible at home, keep it near you.",
+   "On one screen you can also try a simulation: the books of the Bible on their shelves. It is extra practice. It does not replace your Student’s Book or your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -812,6 +813,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "bible-books-find-sort-order",
+       "tab": "ot",
+       "at": 10,
+       "title": "Count the books on the Bible shelves",
+       "intro": "This simulation puts the books of the Bible on shelves. Each shelf says how many books it holds, so you can count them.",
+       "tasks": [
+        "Think first: how many books do you think the Old Testament has? And the New Testament?",
+        "The simulation opens on the **Old Testament** tab. Each of the four shelves shows how many books it holds. Add the four numbers.",
+        "Press the **New Testament** tab. Add the four numbers on its shelves in the same way.",
+        "Compare your two totals with what you thought.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Books in each part of the Bible"
@@ -2130,5 +2146,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: the books of the Bible on their shelves. It is extra practice. It does not replace your Student’s Book or your exercise book."
+ }
 }

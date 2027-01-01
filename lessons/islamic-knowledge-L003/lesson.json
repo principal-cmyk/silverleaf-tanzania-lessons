@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your notebook and a pen. If you have it, keep your Islamic Knowledge Student’s Book near you (Sub-topic 1.1(b), the section on Religion). The pictures and readings need the internet.",
+   "On some screens you can also try a simulation: you raise the pillars of Iman and the pillars of Islam. It is extra practice. It does not replace your Student’s Book or your notebook.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -291,6 +292,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "islamic-six-pillars-of-iman",
+       "tab": "bu",
+       "at": 16,
+       "title": "Raise the six pillars of Iman",
+       "intro": "In this simulation, faith is shown as a building on six pillars. You raise the pillars one by one and read their names.",
+       "tasks": [
+        "Think first: what do you already know about Iman?",
+        "On the **Raise the pillars** tab, choose the pillar that comes first. If you are not sure, press **Show me this one**.",
+        "Keep choosing the pillar that comes next, until six pillars stand. Read each name as it goes up.",
+        "Look at the list of six pillars. Is there anything to add to the row for Iman in your table?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "The three parts of religion"
@@ -545,6 +561,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "islamic-five-pillars-of-islam",
+       "tab": "bu",
+       "at": 20,
+       "title": "Raise the five pillars of Islam",
+       "intro": "In this simulation, the pillars of Islam stand up one by one, like the pillars of a house. You can read the name of each one.",
+       "tasks": [
+        "Decide first: do you think Ihsan is one of the five pillars?",
+        "On the **Build** tab, choose the pillar that comes first. If you are not sure, press **Show me this one**.",
+        "Keep choosing the pillar that comes next, until five pillars stand. Read each name as it goes up.",
+        "Look at the list of five pillars. Does it agree with your decision?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Ihsan and the five pillars"
@@ -1952,5 +1983,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On some screens you can also try a simulation: you raise the pillars of Iman and the pillars of Islam. It is extra practice. It does not replace your Student’s Book or your notebook."
+ }
 }

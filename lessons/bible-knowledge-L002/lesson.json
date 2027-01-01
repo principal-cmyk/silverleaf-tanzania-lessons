@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Bible Knowledge Student’s Book (you will read pages 1 and 5).",
+   "On one screen you can also try a simulation: you make decisions for a school compound. It is extra practice. It does not replace your Student’s Book or your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1546,6 +1547,21 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "sim",
+       "sim": "bible-caring-for-creation",
+       "tab": "sc",
+       "at": 4,
+       "title": "Look after the school compound",
+       "intro": "You make four decisions for a school compound and see what each choice does. It can give you ideas for your own answer.",
+       "tasks": [
+        "Read the first situation. Press **Cut the trees in the compound** and look at the picture and the bars at the top.",
+        "Now press **Plant seedlings, water them, cut only dead wood**. What changes in the picture and in the bars?",
+        "Press **Next decision**. Try both choices each time, and end with the one that looks after the school.",
+        "Press **See the result**. Which of these actions could you do at your school, or at home?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "An action at home and at school"
@@ -2044,5 +2060,9 @@
    "look": "Read the notes for this topic and compare them with the lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: you make decisions for a school compound. It is extra practice. It does not replace your Student’s Book or your exercise book."
+ }
 }

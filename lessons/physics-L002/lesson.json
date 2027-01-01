@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Physics Student’s Book. The links in this lesson need the internet.",
+   "On one screen you can also try a simulation: you sort a kettle and a torch into the branches of Physics. It is extra practice. It does not replace your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -2177,6 +2178,21 @@
         }
        ],
        "of": 20
+      },
+      {
+       "kind": "sim",
+       "sim": "physics-branches",
+       "tab": "srt",
+       "at": 6,
+       "title": "Sort a kettle and a torch into branches",
+       "intro": "Sort each machine by its main job, then read the note after it. The simulation has a kettle and a torch, but no charcoal iron.",
+       "tasks": [
+        "Press the picture of the kettle. Then press **Heat**, the branch of its main job. You can also drag the kettle to **Heat**.",
+        "Read the words by the picture. They name a second branch that an electric kettle uses. Which one is it?",
+        "Now press the picture of the torch and press **Light**. Read the words. Which second branch does a torch use?",
+        "Think about the charcoal iron yourself. The simulation does not show it.",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Round two: two branches"
@@ -2581,5 +2597,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 1,
+  "note": "On one screen you can also try a simulation: you sort a kettle and a torch into the branches of Physics. It is extra practice. It does not replace your exercise book."
+ }
 }

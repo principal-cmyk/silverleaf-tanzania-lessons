@@ -17,6 +17,7 @@
   ],
   "bullets": [
    "Have your exercise book, a pencil and your Form One Bible Knowledge Student’s Book. If you have a Bible at home, keep it near you.",
+   "On two screens you can also try a simulation: the books of the Bible on their shelves. It is extra practice. It does not replace your Student’s Book or your exercise book.",
    "The lesson stops when it is your turn. Answer to go on.",
    "You can go back and listen again at any time."
   ]
@@ -1202,6 +1203,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "bible-books-find-sort-order",
+       "tab": "ot",
+       "at": 17,
+       "title": "Count the books in each Testament",
+       "intro": "Each Testament has its own tab, with its books on four shelves. Each shelf says how many books it holds, so you can compare the two.",
+       "tasks": [
+        "Think first: which Testament do you think has more books, the Old or the New?",
+        "The simulation opens on the **Old Testament** tab. Add the four numbers on its shelves.",
+        "Press the **New Testament** tab. Add the four numbers on its shelves in the same way.",
+        "Compare the two totals. Which Testament has more books?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Spot the mistake"
@@ -1722,6 +1738,21 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "sim",
+       "sim": "bible-books-find-sort-order",
+       "tab": "fi",
+       "at": 4,
+       "title": "Check the first book of each Testament",
+       "intro": "After you write your table, use this simulation to check two parts of it: the number of books and the first book.",
+       "tasks": [
+        "On the **Find a reference** tab, press **Genesis 2:15**. Read what the simulation says about the book. Which Testament is Genesis in? What number is the book?",
+        "Press **Matthew 5:9** and read again. Which Testament is Matthew in? Is it the first book of that Testament?",
+        "Press the **Old Testament** tab, then the **New Testament** tab. On each one, add the four numbers on the shelves.",
+        "Look at your table. Are the number of books and the first book right for each Testament?",
+        "Press **Back to the lesson** and answer the question."
+       ]
       }
      ],
      "title": "Round one: the table"
@@ -2253,5 +2284,9 @@
    "look": "Read the page and find the part that matches this lesson."
   }
  ],
- "vocab": []
+ "vocab": [],
+ "sims": {
+  "cards": 2,
+  "note": "On two screens you can also try a simulation: the books of the Bible on their shelves. It is extra practice. It does not replace your Student’s Book or your exercise book."
+ }
 }

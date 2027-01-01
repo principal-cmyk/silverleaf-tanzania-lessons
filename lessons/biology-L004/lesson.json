@@ -870,6 +870,82 @@
         }
        ],
        "of": 18
+      },
+      {
+       "kind": "clip",
+       "clip": "malaria-life-cycle",
+       "title": "The life cycle of malaria, and how to break it",
+       "secs": 85,
+       "channel": "Silverleaf",
+       "look": "Follow the parasite from a mosquito to a person and back again. Then listen for the ways to break the circle.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         11.5,
+         "Into the body",
+         0
+        ],
+        [
+         25.2,
+         "In the blood",
+         0
+        ],
+        [
+         38.6,
+         "Back to a mosquito",
+         0
+        ],
+        [
+         50.5,
+         "Break the circle",
+         0
+        ],
+        [
+         63.8,
+         "Think",
+         1
+        ],
+        [
+         75.0,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Malaria is caused by a tiny parasite, called Plasmodium. It cannot fly or walk. It needs a mosquito to travel. If we know its journey, we can stop it."
+        ],
+        [
+         "Into the body",
+         "An Anopheles mosquito that carries the parasite bites a person at night. The parasites go into the blood. They travel to the liver. For one or two weeks, they hide there, and multiply. The person feels nothing."
+        ],
+        [
+         "In the blood",
+         "Then thousands of parasites enter the red blood cells. They multiply, and the cells burst. Each time the cells burst, there is fever, with chills and headache. Go to a clinic for a test on the same day."
+        ],
+        [
+         "Back to a mosquito",
+         "Another mosquito bites the sick person, and takes in the parasites. They grow inside the mosquito, for about 10 days or more. Then it bites the next person, and the circle goes on."
+        ],
+        [
+         "Break the circle",
+         "Sleep under a treated net every night. Remove standing water near the house, because mosquitoes lay their eggs there. Let the health workers spray the walls. And if you are ill, take a test, and finish all the medicine."
+        ],
+        [
+         "Think",
+         "Think. Which one spreads malaria? The bite of a female Anopheles mosquito."
+        ],
+        [
+         "Remember",
+         "Remember. Mosquito, liver, blood, mosquito. Nets, no standing water, and spraying. Fever? Take a test on the same day."
+        ]
+       ],
+       "at": 9
       }
      ],
      "title": "Only for doctors?"

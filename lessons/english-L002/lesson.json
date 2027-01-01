@@ -666,6 +666,82 @@
         }
        ],
        "of": 19
+      },
+      {
+       "kind": "clip",
+       "clip": "word-from-context",
+       "title": "Work out a new word from its context",
+       "secs": 90,
+       "channel": "Silverleaf",
+       "look": "The video uses other words, not the five in this lesson. Listen for the clues it finds, and for how the guess is tested.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         7.4,
+         "Listen to the passage",
+         0
+        ],
+        [
+         22.5,
+         "Four steps",
+         0
+        ],
+        [
+         45.2,
+         "Your turn",
+         1
+        ],
+        [
+         65.7,
+         "The answer",
+         0
+        ],
+        [
+         74.8,
+         "Check a dictionary",
+         0
+        ],
+        [
+         81.9,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "You are reading, and you meet a word that you do not know. Do not stop. The words around it can help you."
+        ],
+        [
+         "Listen to the passage",
+         "Listen to this short passage. The walk home was long, and the sun was fierce. By the time Zawadi reached the well, her throat was parched. She drank three full cups of water without stopping. What does parched mean?"
+        ],
+        [
+         "Four steps",
+         "Step one. Read the whole sentence, and the ones around it. Step two. Look for clues. The sun was fierce. So it was very hot. She drank three full cups of water. So she was very thirsty. Step three. Make a guess. Parched may mean very dry. Step four. Test it. Her throat was very dry. Yes, that makes sense."
+        ],
+        [
+         "Your turn",
+         "Now it is your turn. Baraka was reluctant to enter the dark room. He stopped at the door, and looked back twice. He only went in when his sister held his hand. Does reluctant mean happy to do something, or not wanting to do it?"
+        ],
+        [
+         "The answer",
+         "It means not wanting to do it. Did you see the clues? He stopped at the door. He looked back twice. He only went in with his sister."
+        ],
+        [
+         "Check a dictionary",
+         "Last of all, check the word in a dictionary. Then write it in your notebook, in a sentence of your own."
+        ],
+        [
+         "Remember",
+         "Remember. Read around the word. Find the clues. Guess. Test your guess. And check."
+        ]
+       ],
+       "at": 3
       }
      ],
      "title": "Two of the five words"

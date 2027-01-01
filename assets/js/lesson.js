@@ -12,7 +12,7 @@
   const lead = c => c + (/[.?!:]$/.test(c) ? ' ' : ': ');      // an instruction line in front of a question: "Exit ticket: ..." but not "... is it in?: ..."
   const STAGE = {}, STG = {};                                  // stage id -> name, and -> the stage itself (filled from the lesson)
   const MODE_LABEL = { predict: 'Your prediction', check: 'Check your understanding', apply: 'Apply it', quiz: 'Question', reflect: 'Think about it', write: 'In your own words' };
-  const MEDIA = new Set(['slide', 'figure', 'gallery', 'video', 'link', 'book']);        // shown beside the text on a wide screen (unless they wait for the end of the voice)
+  const MEDIA = new Set(['slide', 'figure', 'gallery', 'video', 'clip', 'link', 'book']);        // shown beside the text on a wide screen (unless they wait for the end of the voice)
   const AFTER = 100000000;                                     // "show this when the voice has stopped"
   const REFLECT_THANKS = 'Your honest answer helps you see what to learn next.';
   const main = $('#main');
@@ -463,6 +463,7 @@
       case 'figure': n = figure(b); break;
       case 'gallery': n = el('div', 'b-gallery'); b.items.forEach(f => n.append(figure(f))); break;
       case 'video': n = Reader.videoNode(b); break;
+      case 'clip': n = Reader.clipNode(b); break;
       case 'sim': n = simNode(b); break;
       case 'link': {
         n = el('div', 'src'); n.append(el('div', 'meta', [b.outlet, b.date].filter(Boolean).join(' · ')), el('h3', '', b.title));
@@ -1058,8 +1059,9 @@
     const w0 = k < 0 ? null : document.querySelectorAll('#screen .q')[k];
     if (!w0) return;
     const sim = document.querySelector('#screen .src.sim');     // a simulation card sits just above its question: bring the card into view, not only the question
-    const w = sim && !sim.hidden ? sim : w0;
-    announce(sim ? 'The voice has finished. You can try the simulation, then answer the question below to go on.' : 'The voice has finished. Answer the question below to go on.');
+    const clip = document.querySelector('#screen .src.clip');   // so does a video of ours
+    const w = sim && !sim.hidden ? sim : clip && !clip.hidden ? clip : w0;
+    announce(sim ? 'The voice has finished. You can try the simulation, then answer the question below to go on.' : clip ? 'The voice has finished. You can watch the video, then answer the question below to go on.' : 'The voice has finished. Answer the question below to go on.');
     const top = w.getBoundingClientRect().top;
     if (top > innerHeight - 160 || top < 60) w.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
   }
@@ -1225,7 +1227,7 @@
   function needsArrows(t) {
     if (!t || t === document.body || t === document.documentElement) return false;
     if (t.isContentEditable) return true;
-    if (t.tagName === 'TEXTAREA' || t.tagName === 'SELECT') return true;
+    if (t.tagName === 'TEXTAREA' || t.tagName === 'SELECT' || t.tagName === 'VIDEO') return true;        // a video's own arrow keys skip back and forward: they must not turn the page
     if (t.tagName === 'INPUT') return TYPES_WITH_ARROWS.has(String(t.type || 'text').toLowerCase());
     if (t.closest && t.closest('[role=slider],[role=spinbutton],[role=listbox],[role=combobox],[role=radiogroup],[role=radio],[role=tablist],[role=tab],[role=menu],[role=menuitem],[role=tree],[role=grid],[role=textbox],[role=searchbox],[role=scrollbar]')) return true;
     if (t.scrollWidth > t.clientWidth + 2 && /auto|scroll/.test(getComputedStyle(t).overflowX)) return true;     // a wide table that the arrows scroll

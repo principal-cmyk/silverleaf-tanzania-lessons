@@ -267,6 +267,76 @@
     if (btn) btn.focus({ preventScroll: true });
   };
 
+  /* A video of our own (assets/videos/<id>.mp4, put into the lesson by tools/clip_cards.py): it plays inside the lesson, with its parts to jump to and its words to read.
+     b: {clip, title, secs, channel?, look?, parts: [[start second, name, 1 if it asks the learner]], words: [[name, text]]}
+     Only one sound at a time: pressing play here pauses the lesson's voice, and the voice starting pauses the video. */
+  const clipsAll = () => document.querySelectorAll('.src.clip video');
+  let clipHook = false;
+  R.clipNode = function (b) {
+    const n = el('div', 'src video clip');
+    const len = b.secs ? ` (${mmss(Math.round(b.secs))})` : '';
+    n.append(el('div', 'meta', `Video · ${b.channel || 'Silverleaf'}`), el('h3', '', b.title), el('p', 'hint', `Watch the video${len}. Its words are under it, if you want to read them.`));
+    const box = el('div', 'video'); const v = document.createElement('video');
+    v.controls = true; v.playsInline = true; v.preload = 'metadata';
+    v.poster = `${BASE}assets/videos/${b.clip}.jpg`; v.src = `${BASE}assets/videos/${b.clip}.mp4`;
+    v.setAttribute('aria-label', b.title);
+    box.append(v);
+    const note = el('p', 'v-note'); note.setAttribute('role', 'status'); note.hidden = true;
+    n.append(box, note);
+    const tools = el('div', 'vtools');
+    const big = el('button', 'btn small ghost vbig', 'Larger view'); big.type = 'button'; big.setAttribute('aria-expanded', 'false');
+    big.addEventListener('click', () => R.theatre(n, !n.classList.contains('theatre')));
+    tools.append(big); n.append(tools);
+
+    const parts = (b.parts || []).filter(p => p && p.length > 1);
+    const chips = [], heads = [];
+    if (parts.length > 1) {                                                   // the parts: each one is a button that jumps there and plays
+      const row = el('div', 'vparts'); row.setAttribute('role', 'group'); row.setAttribute('aria-label', 'Parts of the video: press one to jump to it');
+      parts.forEach(p => {
+        const c = el('button', 'vpart' + (p[2] ? ' ask' : ''), p[1]); c.type = 'button';
+        c.append(el('span', 't', mmss(Math.floor(p[0]))));
+        c.addEventListener('click', () => { try { v.currentTime = p[0] + 0.05; } catch (e) { /* not ready yet: it starts from the beginning */ } v.play().catch(() => {}); });
+        chips.push(c); row.append(c);
+      });
+      n.append(row);
+    }
+    if (b.look) { const look = el('div', 'look'); look.append(el('b', '', 'Look and listen for: ')); look.append(K.rich ? K.rich(b.look) : document.createTextNode(b.look)); n.append(look); }
+    if ((b.words || []).length) {                                              // the words of the video, part by part: for reading, and for a learner who cannot play it
+      const d = el('details', 'vwords'); d.append(el('summary', '', 'Read the words of the video'));
+      b.words.forEach((w, i) => {
+        const h = el('h4', '', w[0]); const st = parts[i]; if (st) h.append(el('span', 't', ' · ' + mmss(Math.floor(st[0]))));
+        d.append(h, el('p', '', w[1])); heads.push(h);
+      });
+      n.append(d);
+    }
+
+    /* which part is playing: its button carries aria-current and its words are marked */
+    let now = -1;
+    const mark = () => {
+      let k = -1; parts.forEach((p, i) => { if (v.currentTime + 0.3 >= p[0]) k = i; });
+      if (v.ended || (!v.currentTime && v.paused)) k = -1;
+      if (k === now) return; now = k;
+      chips.forEach((c, i) => { if (i === k) c.setAttribute('aria-current', 'true'); else c.removeAttribute('aria-current'); });
+      heads.forEach((h, i) => h.classList.toggle('on', i === k));
+    };
+    v.addEventListener('timeupdate', mark); v.addEventListener('seeked', mark); v.addEventListener('ended', () => { now = -2; mark(); });
+
+    /* one sound at a time */
+    v.addEventListener('play', () => {
+      if (AUDIO && !AUDIO.paused) AUDIO.pause();
+      clipsAll().forEach(x => { if (x !== v && !x.paused) x.pause(); });
+    });
+    if (AUDIO && !clipHook) { clipHook = true; AUDIO.addEventListener('play', () => clipsAll().forEach(x => { if (!x.paused) x.pause(); })); }
+
+    /* a video that does not load (no internet, the file is missing) is said plainly: never a blank box */
+    let slow = 0;
+    const say = t => { note.textContent = t; note.hidden = !t; };
+    v.addEventListener('waiting', () => { clearTimeout(slow); slow = setTimeout(() => say('The video is slow to load. Check your internet connection.'), 5000); });
+    ['playing', 'canplay', 'pause', 'ended'].forEach(ev => v.addEventListener(ev, () => { clearTimeout(slow); if (ev !== 'pause') say(''); }));
+    v.addEventListener('error', () => { clearTimeout(slow); say('The video did not load. Check your internet connection, then press play again. You can still read its words below.'); });
+    return n;
+  };
+
   R.videoNode = function (b) {
     b = Object.assign({ start: 0 }, b);                                        // a video may have no end (a whole video)
     const part = b.end ? `from ${mmss(b.start)} to ${mmss(b.end)}` : b.start ? `from ${mmss(b.start)}` : 'the video';

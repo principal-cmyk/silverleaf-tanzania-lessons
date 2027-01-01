@@ -583,6 +583,73 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "clip",
+       "clip": "interview-a-customer",
+       "title": "Asking good questions: a weak interview and a good one",
+       "secs": 73,
+       "channel": "Silverleaf",
+       "look": "A seller interviews the same person twice. Listen to how each question begins, and notice what the seller learns each time.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         9.2,
+         "A weak interview",
+         0
+        ],
+        [
+         20.3,
+         "A good interview",
+         0
+        ],
+        [
+         34.3,
+         "What changed?",
+         0
+        ],
+        [
+         50.7,
+         "Think",
+         1
+        ],
+        [
+         63.1,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Juma wants to sell fruit juice at school. First, he must learn what people want. Let us watch him interview Amina, twice."
+        ],
+        [
+         "A weak interview",
+         "You will buy my juice, won't you? Umm. Yes. Great! My juice is the best! Amina was only being polite. Juma learned nothing."
+        ],
+        [
+         "A good interview",
+         "What did you drink at break yesterday, and why? Water. Juice is nice, but it is always warm, and it costs too much. I see. What price would be fair? About 500 shillings, if it is cold."
+        ],
+        [
+         "What changed?",
+         "The first question pushed Amina to say yes. The good questions began with what and why. This time, Juma listened, and then asked for more. Now he knows two useful things. The juice must be cold, and the price must be about 500 shillings."
+        ],
+        [
+         "Think",
+         "Think. Which question will teach you the most? The second one. It is open, and it asks about real life."
+        ],
+        [
+         "Remember",
+         "Remember. Ask open questions, with what, why and how. Listen more than you talk. Ask about real life, and write the answers down."
+        ]
+       ],
+       "at": 0
       }
      ],
      "title": "Which box?"

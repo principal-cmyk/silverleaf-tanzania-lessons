@@ -102,3 +102,7 @@ html.reader-open,html.reader-open body,html.theatre-open,html.theatre-open body{
 .r-tasks li{margin:5px 0}
 @media (min-width:900px) and (hover:hover){.r-sim{flex-direction:row}.r-sim .r-frame{min-width:0}.r-tasks{width:300px;max-height:none;padding:0 18px 12px;border-bottom:0;border-right:1px solid #c5d6ef}}
 @media (max-width:899px),(hover:none){.r-tasks summary::after{content:' · tap to hide';font-weight:500;color:var(--muted)}.r-tasks:not([open]) summary::after{content:' · tap to show'}}
+
+/* the larger view of a video of our own (reader.js Reader.clipNode): only the video and its buttons */
+.src.video.theatre .video video{position:absolute;inset:0}
+.src.video.theatre .vparts,.src.video.theatre .vwords{display:none}

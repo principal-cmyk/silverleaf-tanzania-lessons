@@ -642,6 +642,82 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "clip",
+       "clip": "trust-a-web-page",
+       "title": "Can I trust this web page?",
+       "secs": 92,
+       "channel": "Silverleaf",
+       "look": "Count the questions the video asks about a web page. Then listen for why the first page is not reliable.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         9.6,
+         "Check the first page",
+         0
+        ],
+        [
+         41.5,
+         "Doubtful: what now?",
+         0
+        ],
+        [
+         50.8,
+         "Check the second page",
+         0
+        ],
+        [
+         64.3,
+         "Which one would you use?",
+         1
+        ],
+        [
+         72.7,
+         "Write down your source",
+         0
+        ],
+        [
+         84.0,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Anyone can put a page on the internet. So how do you know if it is true? Ask five questions. Let us use them on a page."
+        ],
+        [
+         "Check the first page",
+         "This page says that a tea can cure malaria in one day. Question one. Who wrote it? It only says Admin. We do not know who that is. Question two. When was it written? There is no date, so it may be very old. Question three. What is the web address? It is a shop, not a hospital or a school. Question four. Why was it written? Look at this button. The page wants to sell you something. Question five. What is the evidence? It says, everyone knows it works. That is not evidence."
+        ],
+        [
+         "Doubtful: what now?",
+         "So this page is doubtful. Do not use it, and do not share it. And if you think you have malaria, go to a health centre and get a test."
+        ],
+        [
+         "Check the second page",
+         "Now look at this second page. It names a doctor. It has a date. And the address belongs to a health organisation. It explains, and it sells nothing. It also lists its sources at the end."
+        ],
+        [
+         "Which one would you use?",
+         "Which page would you use for your homework, and why?"
+        ],
+        [
+         "Write down your source",
+         "The second page. But still check the facts on one more page that you trust. Then write down your source: the author, the title, the web address, and the date you read it."
+        ],
+        [
+         "Remember",
+         "Remember the five questions. Who? When? Where? Why? And what is the evidence?"
+        ]
+       ],
+       "at": 18
       }
      ],
      "title": "Four types"

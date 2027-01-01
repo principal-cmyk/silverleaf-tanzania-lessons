@@ -857,6 +857,82 @@
         }
        ],
        "of": 20
+      },
+      {
+       "kind": "clip",
+       "clip": "dirty-water-to-safe-water",
+       "title": "How dirty water becomes safe to drink",
+       "secs": 88,
+       "channel": "Silverleaf",
+       "look": "Listen for the stages that take the dirt out of the water. Then listen for the stage that kills the germs.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         11.8,
+         "Screen and settle",
+         0
+        ],
+        [
+         25.7,
+         "Filter",
+         0
+        ],
+        [
+         36.7,
+         "Kill the germs",
+         0
+        ],
+        [
+         50.2,
+         "At home",
+         0
+        ],
+        [
+         61.3,
+         "Think",
+         1
+        ],
+        [
+         75.1,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "River water has leaves, mud, and germs that make people sick. Before it reaches your tap, it goes through four stages. Let us follow it."
+        ],
+        [
+         "Screen and settle",
+         "First, a metal screen stops leaves, plastic and sticks. Next, the water stands in a large tank. A chemical called alum makes the tiny bits of mud stick together, and sink."
+        ],
+        [
+         "Filter",
+         "Then the water goes slowly through layers of sand and gravel. They hold back the small bits. The water looks clear now. But it is not safe yet."
+        ],
+        [
+         "Kill the germs",
+         "Through a microscope, we would still see germs. They cause cholera and typhoid. So a little chlorine is added. It kills the germs. Now the water is safe to drink."
+        ],
+        [
+         "At home",
+         "At home, you can filter the water with a clean cloth, and then boil it. Let it boil, then cool it, and keep it in a clean, covered container."
+        ],
+        [
+         "Think",
+         "Think. The water looks perfectly clear. Is it safe to drink? Not always. Germs are far too small to see."
+        ],
+        [
+         "Remember",
+         "Remember. Screen, to stop the large things. Settle, so that the mud sinks. Filter, through sand and gravel. Chlorinate, to kill the germs."
+        ]
+       ],
+       "at": 6
       }
      ],
      "title": "Chemistry only for laboratories?"
@@ -1329,6 +1405,73 @@
         }
        ],
        "of": 20
+      },
+      {
+       "kind": "clip",
+       "clip": "rusting",
+       "title": "What makes iron rust? The nail experiment",
+       "secs": 80,
+       "channel": "Silverleaf",
+       "look": "Look at what is different in each of the three tubes. Then listen for why paint or zinc keeps iron safe.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         10.6,
+         "Set up three tubes",
+         0
+        ],
+        [
+         28.7,
+         "Wait one week",
+         0
+        ],
+        [
+         37.5,
+         "Think",
+         1
+        ],
+        [
+         56.1,
+         "Stop the rust",
+         0
+        ],
+        [
+         67.5,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "An iron gate left in the rain turns brown and weak. It has rusted. What does iron need, before it can rust? Let us test it."
+        ],
+        [
+         "Set up three tubes",
+         "Put a clean nail in tube A, with water and air. In tube B, use water that was boiled to drive out the air. A layer of oil on top keeps the air out. In tube C, there is dry air only. Calcium chloride takes in any water."
+        ],
+        [
+         "Wait one week",
+         "Now we wait for one week. Look. Only the nail in tube A is rusty."
+        ],
+        [
+         "Think",
+         "Think about the three tubes. What does iron need to rust? Tube B had no air. Tube C had no water. Neither one rusted. So iron needs both, water and the oxygen in the air."
+        ],
+        [
+         "Stop the rust",
+         "So to stop rust, keep water and air away from the iron. You can paint it, oil it, or cover it with zinc. Covering with zinc is called galvanising."
+        ],
+        [
+         "Remember",
+         "Remember. Rust needs water and oxygen, together. Change one thing in each tube, and keep the rest the same. Paint, oil or zinc keeps iron safe."
+        ]
+       ],
+       "at": 1
       }
      ],
      "title": "Two reasons to study chemistry"

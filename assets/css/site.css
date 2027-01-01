@@ -497,3 +497,17 @@ input[type=checkbox],input[type=radio]{accent-color:var(--navy)}
 .sim-intro{margin:0 0 12px}
 .sim-body .hint{margin:8px 0 0}
 @media (max-width:520px){.src.sim{grid-template-columns:minmax(0,1fr)}.sim-thumb{max-height:190px;aspect-ratio:auto}.sim-body .btn{width:100%}}
+
+/* A video of our own in the lesson (reader.js Reader.clipNode): the video, its parts to jump to, what to look and listen for, and its words */
+.video video{position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;object-fit:contain}
+.vparts{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.vpart{display:inline-flex;align-items:center;gap:7px;min-height:44px;padding:6px 12px;border:1.5px solid var(--line);border-radius:999px;background:#fff;color:var(--ink,#1b2a2e);font:inherit;font-size:.9rem;font-weight:600;cursor:pointer}
+.vpart .t{font-weight:500;font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.vpart:hover{border-color:var(--blue)}
+.vpart.ask{border-style:dashed}
+.vpart[aria-current="true"]{background:var(--blue-l);border-color:var(--blue);color:var(--blue)}
+.vwords h4{margin:.9em 0 .15em;font-size:.95rem}
+.vwords h4 .t{font-weight:500;color:var(--muted);font-variant-numeric:tabular-nums}
+.vwords h4.on{color:var(--blue);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.vwords p{margin:.1em 0 .4em}
+@media (max-width:520px){.vpart{font-size:.85rem;padding:6px 10px}}

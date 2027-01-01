@@ -142,7 +142,7 @@ const put=(id,h)=>{if(said[id]!==h){said[id]=h;$(id).innerHTML=h}},bars=a=>a.map
 const ON={},OUT={},SC={};let Q=[];
 const scene=()=>S.m==='prac'?Q[S.qi][1]:S.m;
 function sync(){all('input[type=range]').forEach(e=>{e.value=S[e.id];const o=$(e.id+'-o');if(o)o.textContent=OUT[e.id]?OUT[e.id](S[e.id]):S[e.id]});all('[data-g] button').forEach(b=>b.setAttribute('aria-pressed',String(S[b.parentNode.dataset.g])===b.dataset.v));all('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.m));all('section.m').forEach(s=>s.hidden=s.id!=='s-'+S.m);$('pause').textContent=S.run?'Pause':'Play';$('pause').setAttribute('aria-pressed',!S.run);$('names').setAttribute('aria-pressed',S.lab)}
-const set=(k,v)=>{S[k]=v;ON[k]?.(v);sync()};
+const set=(k,v)=>{const w=S[k];S[k]=v;ON[k]?.(v);if(k==='pk'&&v!==w)TB.cm.on(S.cm,k);sync()};
 all('input[type=range]').forEach(e=>e.oninput=()=>set(e.id,+e.value));
 all('[data-g]').forEach(g=>g.onclick=e=>{const v=e.target.dataset.v;if(v!=null)set(g.dataset.g,v)});
 $('tabs').onclick=e=>{const m=e.target.dataset.m;if(!m||m===S.m)return;S.m=m;m==='prac'?ask():SC[m].enter?.();sync()};
@@ -380,7 +380,7 @@ const cost0=()=>Object.fromEntries(mids().map(s=>[s[0],[s[4],s[5]]]));let CE={};
 const chain=(v=ce())=>{let p=0;return mids().map(s=>{const[a,b]=v[s[0]],o={id:s[0],n:s[1],buy:p,c:a,e:b,sell:p+a+b};p=o.sell;return o})};
 OUT.cmC=OUT.cmE=v=>tz(v);ON.cmC=v=>{ce()[S.cm.at][0]=v};ON.cmE=v=>{ce()[S.cm.at][1]=v};
 const cmSel=id=>{S.cm.at=id;[S.cmC,S.cmE]=ce()[id];sync()},cmG={x:44,w:348,b:336,t:54},cmH=()=>(cmG.b-cmG.t)/Math.max(1200,...Object.values(PK[S.pk].s.reduce((o,s)=>(o.a+=s[4]+s[5],o),{a:0})),chain().at(-1).sell)/1.06;
-tab('cm',{s:{at:'f'},on(z,id){if(id==='pk')cmSel('f')},enter(z){if(!ce()[z.at])z.at='f';cmSel(z.at)},
+tab('cm',{s:{at:'f'},on(z,id){if(id==='pk')cmSel('f');else if(id==='cmC')ce()[z.at][0]=S.cmC;else if(id==='cmE')ce()[z.at][1]=S.cmE},enter(z){if(!ce()[z.at])z.at='f';cmSel(z.at)},
 say(z){const C=chain(),F=C.at(-1).sell,o=C.find(v=>v.id===z.at),w=C[0].sell/F*100,m=[...C].sort((a,b)=>b.e-a.e)[0];put('cmB','<b>Stage</b>'+C.map(v=>`<button data-s="${v.id}" aria-pressed="${v.id===z.at}">${v.n}</button>`).join(''));put('cmT',C.map(v=>`<tr${v.id===z.at?' style="background:var(--tint)"':''}><td>${v.n}</td><td>${tsh(v.buy)}</td><td>${tsh(v.c)}</td><td>${tsh(v.e)}</td><td><b>${tsh(v.sell)}</b></td></tr>`).join(''));return[`The buyer pays ${tz(F)}`,`${o.n}: buys at ${tsh(o.buy)}, spends ${tsh(o.c)}, earns ${tsh(o.e)} and sells at ${tsh(o.sell)}. The farm gets ${nf(w,0)}% of what the buyer pays. The ${m.n.toLowerCase()} earns the most for each unit, ${tsh(m.e)}.`]},
 tip:z=>'Tap a column, then drag its circles',
 draw(z){bg('#fbf4e8');const C=chain(),n=C.length+1,h=cmH(),w=cmG.w/n;T(`Price of ${pk().n}, in shillings`,200,40,14,0,INK,1);C.forEach((v,i)=>{const x=cmG.x-20+i*w+4,W=w-8,y=a=>cmG.b-a*h,on=v.id===z.at;c.fillStyle='#cfc4b4';c.fillRect(x,y(v.buy),W,v.buy*h);c.fillStyle='#e8842c';c.fillRect(x,y(v.buy+v.c),W,v.c*h);c.fillStyle='#2f8f4e';c.fillRect(x,y(v.sell),W,v.e*h);if(i<C.length)L(x+W,y(v.sell),x+w,y(v.sell),'#8a7a66',1.2,1);if(on){c.strokeStyle='#ffc93c';c.lineWidth=4;c.strokeRect(x-2,y(v.sell)-2,W+4,v.sell*h+4)}T(tsh(v.sell),x+W/2,y(v.sell)-(on?24:9),13,0,INK,1);wrap(v.n,x+W/2,cmG.b+18,w-2,13,0,on?RE:INK,on)});

@@ -814,6 +814,82 @@
         }
        ],
        "of": 19
+      },
+      {
+       "kind": "clip",
+       "clip": "hookes-law",
+       "title": "Stretch a spring: Hooke's law",
+       "secs": 100,
+       "channel": "Silverleaf",
+       "look": "Watch how the extension is measured each time a mass is added. Then notice the shape that the dots make on the graph.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         10.9,
+         "Add the masses",
+         0
+        ],
+        [
+         32.4,
+         "Plot the graph",
+         0
+        ],
+        [
+         43.2,
+         "The law",
+         0
+        ],
+        [
+         59.3,
+         "Do not pull too far",
+         0
+        ],
+        [
+         68.8,
+         "Your turn",
+         1
+        ],
+        [
+         88.5,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Pull a spring gently, and it gets longer. Pull twice as hard. What happens? Robert Hooke asked the same question. Let us find out."
+        ],
+        [
+         "Add the masses",
+         "Hang the spring beside a ruler. Mark where its end is, with no load. That is zero. Add 100 grams at a time. Each one pulls with a force of 1 newton. Read how far the end has moved. The extension is the new length minus the first length."
+        ],
+        [
+         "Plot the graph",
+         "Plot the force against the extension. The points make a straight line through zero. Double the force, and the extension doubles."
+        ],
+        [
+         "The law",
+         "This is Hooke’s law. The force equals a constant, times the extension. For our spring, 5 newtons gives 10 centimetres. That is 0.1 metres. So the spring constant is 50 newtons per metre."
+        ],
+        [
+         "Do not pull too far",
+         "If you pull too hard, the line bends. The spring is damaged. Past this limit, the spring does not go back to its first length."
+        ],
+        [
+         "Your turn",
+         "Your turn. A spring stretches 3 centimetres with 2 newtons. How far does it stretch with 6 newtons? The force is 3 times bigger. So the extension is 3 times bigger, 9 centimetres."
+        ],
+        [
+         "Remember",
+         "Remember. Extension is new length minus first length. Force and extension grow together, in a straight line. Only up to the limit."
+        ]
+       ],
+       "at": 3
       }
      ],
      "title": "A new spring: find the force"

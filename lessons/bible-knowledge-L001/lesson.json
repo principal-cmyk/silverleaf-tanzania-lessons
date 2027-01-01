@@ -952,6 +952,73 @@
         }
        ],
        "of": 22
+      },
+      {
+       "kind": "clip",
+       "clip": "find-a-bible-reference",
+       "title": "Find a Bible reference",
+       "secs": 66,
+       "channel": "Silverleaf",
+       "look": "The lesson gives a Bible reference: 2 Timothy 3:16. Count the parts of a reference that the video names.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         8.4,
+         "Three parts",
+         0
+        ],
+        [
+         19.1,
+         "Find the book",
+         0
+        ],
+        [
+         33.5,
+         "Find chapter and verse",
+         0
+        ],
+        [
+         42.8,
+         "Your turn",
+         1
+        ],
+        [
+         55.4,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Your teacher writes, Genesis 1:1. Where is that? A reference is like an address, with three parts."
+        ],
+        [
+         "Three parts",
+         "First comes the name of the book. Here it is Genesis. Then the chapter. It is the number before the colon. Then the verse. It is the number after the colon."
+        ],
+        [
+         "Find the book",
+         "Open the page of contents at the front. The Bible has two parts, the Old Testament and the New Testament. Genesis is the first book of the Old Testament. Go to its page. The page numbers are different in each printing."
+        ],
+        [
+         "Find chapter and verse",
+         "The large number is the chapter. The small numbers are the verses. Verse 1 says, In the beginning God created the heaven and the earth."
+        ],
+        [
+         "Your turn",
+         "Your turn. In John 3:16, what is the 16? It is the verse. The book is John, and the chapter is 3."
+        ],
+        [
+         "Remember",
+         "Remember. Book, chapter, verse. Use the page of contents to find the book. Large numbers are chapters. Small numbers are verses."
+        ]
+       ],
+       "at": 1
       }
      ],
      "title": "Who wrote the Bible?"

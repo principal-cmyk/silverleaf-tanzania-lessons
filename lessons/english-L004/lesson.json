@@ -821,6 +821,82 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "clip",
+       "clip": "search-smarter",
+       "title": "Search smarter: quotes, minus and site",
+       "secs": 66,
+       "channel": "Silverleaf",
+       "look": "Count the tricks the video uses to make a search better. Watch how the results change each time.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         8.8,
+         "Too many results",
+         0
+        ],
+        [
+         16.9,
+         "Take a word away",
+         0
+        ],
+        [
+         25.3,
+         "Keep the words together",
+         0
+        ],
+        [
+         34.6,
+         "Choose the website",
+         0
+        ],
+        [
+         43.4,
+         "Your turn",
+         1
+        ],
+        [
+         57.0,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "You type a question, and you get millions of results. Most of them do not help. Three small tricks can fix that."
+        ],
+        [
+         "Too many results",
+         "We want to know how fast a jaguar runs. So we type, jaguar speed. But most of the results are about cars."
+        ],
+        [
+         "Take a word away",
+         "Put a minus sign in front of a word that you do not want. No space after it. Now the pages about cars are gone."
+        ],
+        [
+         "Keep the words together",
+         "Put quotation marks around words that must stay together, in the same order. The search finds only pages with exactly those words."
+        ],
+        [
+         "Choose the website",
+         "Type site, a colon, and a web address, or just its ending. Now you see only those websites. But still check who wrote the page."
+        ],
+        [
+         "Your turn",
+         "Your turn. You want the fruit, not the company. What do you type? Add the word fruit, and use a minus sign to take phones away."
+        ],
+        [
+         "Remember",
+         "Remember. Minus takes a word away. Quotation marks keep words together. Site chooses the website."
+        ]
+       ],
+       "at": 0
       }
      ],
      "title": "True or false?"

@@ -909,6 +909,73 @@
         }
        ],
        "of": 24
+      },
+      {
+       "kind": "clip",
+       "clip": "salamu",
+       "title": "Salamu: kwa mkubwa na kwa rafiki",
+       "secs": 69,
+       "channel": "Silverleaf",
+       "look": "Linganisha salamu kwa babu na salamu kwa rafiki. Sikiliza pia jibu la kila mmoja.",
+       "parts": [
+        [
+         0,
+         "Mwanzo",
+         0
+        ],
+        [
+         8.8,
+         "Kumsalimia mkubwa",
+         0
+        ],
+        [
+         22,
+         "Kumsalimia rafiki",
+         0
+        ],
+        [
+         33.1,
+         "Mtu mmoja au wengi",
+         0
+        ],
+        [
+         45.0,
+         "Fikiri",
+         1
+        ],
+        [
+         58.1,
+         "Kumbuka",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Mwanzo",
+         "Karibu. Leo tutajifunza salamu. Hatuwasalimii watu wote kwa namna moja. Tumsalimie nani, na vipi?"
+        ],
+        [
+         "Kumsalimia mkubwa",
+         "Shikamoo, babu. Marahaba, mjukuu wangu. Hujambo? Sijambo, babu. Shikamoo ni salamu ya heshima, kwa mtu aliyekuzidi umri. Jibu lake ni marahaba."
+        ],
+        [
+         "Kumsalimia rafiki",
+         "Mambo, Juma? Poa! Habari za shule? Nzuri sana. Mambo na poa ni salamu za marafiki. Usizitumie kwa mwalimu au mzee."
+        ],
+        [
+         "Mtu mmoja au wengi",
+         "Kwa mtu mmoja, sema hujambo. Jibu ni sijambo. Kwa watu wengi, sema hamjambo. Jibu ni hatujambo. Unaweza pia kuuliza habari, na kujibu nzuri."
+        ],
+        [
+         "Fikiri",
+         "Fikiri. Unakutana na mwalimu mkuu asubuhi. Utasema nini? Utasema shikamoo. Ni salamu ya heshima."
+        ],
+        [
+         "Kumbuka",
+         "Kumbuka. Shikamoo kwa wakubwa. Jibu ni marahaba. Mambo kwa marafiki. Jibu ni poa. Hujambo kwa mmoja. Hamjambo kwa wengi."
+        ]
+       ],
+       "at": 1
       }
      ],
      "title": "Listen and look"

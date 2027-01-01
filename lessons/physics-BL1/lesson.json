@@ -752,6 +752,82 @@
         }
        ],
        "of": 11
+      },
+      {
+       "kind": "clip",
+       "clip": "pendulum",
+       "title": "Time a pendulum accurately",
+       "secs": 87,
+       "channel": "Silverleaf",
+       "look": "Count how many swings the video times together. Then listen for why it does not time just one swing.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         8.5,
+         "What is one swing?",
+         0
+        ],
+        [
+         17.7,
+         "Why not time one swing?",
+         0
+        ],
+        [
+         28.9,
+         "Time 20 swings",
+         0
+        ],
+        [
+         46.8,
+         "Divide",
+         0
+        ],
+        [
+         64.4,
+         "Your turn",
+         1
+        ],
+        [
+         77.5,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "A pendulum is a weight that swings on a string. How long does one swing take? It is harder to time than you think."
+        ],
+        [
+         "What is one swing?",
+         "Pull the bob a little to one side, and let it go. One complete swing is there, and back again to the start."
+        ],
+        [
+         "Why not time one swing?",
+         "If you time only one swing, you may get 1.4 seconds, and then 1.6. Your thumb is slow to press the button. On one short swing, that is a big error."
+        ],
+        [
+         "Time 20 swings",
+         "So let it swing 20 times. Start the stopwatch as the bob passes a mark, and count zero. Then count each complete swing, up to 20. The video runs fast here. 20 swings take 28 seconds."
+        ],
+        [
+         "Divide",
+         "Now divide the total time by 20. One swing takes 1.40 seconds. This is called the period. The error of 0.2 seconds is now shared between 20 swings. So it becomes very small. Repeat it two more times, and find the mean."
+        ],
+        [
+         "Your turn",
+         "Your turn. 20 swings take 40 seconds. What is the period? 40 divided by 20 is 2 seconds."
+        ],
+        [
+         "Remember",
+         "Remember. One swing is there and back. Time 20 swings, and divide by 20. Use small swings, and repeat."
+        ]
+       ],
+       "at": 0
       }
      ],
      "title": "Numbers and a graph"

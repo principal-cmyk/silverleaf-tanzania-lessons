@@ -842,6 +842,118 @@
         }
        ],
        "of": 21
+      },
+      {
+       "kind": "clip",
+       "clip": "bunsen-burner",
+       "title": "How to use a Bunsen burner",
+       "secs": 198,
+       "channel": "Silverleaf",
+       "look": "Watch how the burner is lit. Then look at the colour of the flame before and after the air hole is opened.",
+       "parts": [
+        [
+         0,
+         "Start",
+         0
+        ],
+        [
+         15,
+         "The parts",
+         0
+        ],
+        [
+         35,
+         "Get ready",
+         0
+        ],
+        [
+         50.5,
+         "Check tap, tube and air hole",
+         0
+        ],
+        [
+         65,
+         "Match or gas first?",
+         1
+        ],
+        [
+         85.5,
+         "Light the burner",
+         0
+        ],
+        [
+         105,
+         "Yellow flame",
+         0
+        ],
+        [
+         114.2,
+         "Blue flame",
+         0
+        ],
+        [
+         130.2,
+         "Stay safe",
+         0
+        ],
+        [
+         140.5,
+         "How do you put it out?",
+         1
+        ],
+        [
+         172.5,
+         "Remember",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Start",
+         "Hello, and welcome to the laboratory! Today, I will show you how to use a Bunsen burner safely. Watch first. Then try it only in the laboratory, with your teacher beside you."
+        ],
+        [
+         "The parts",
+         "First, let's meet the burner. The base is wide and heavy, so the burner does not fall over. Gas comes in here, through the rubber tube. This ring is the collar. It turns to open and close the air hole. And the gas burns up here, at the top of the barrel."
+        ],
+        [
+         "Get ready",
+         "Now, let's get ready. Put on your safety goggles. Tie back long hair, and tuck in loose clothing. Move books and paper far away from the burner. And check that the burner stands on a heatproof mat."
+        ],
+        [
+         "Check tap, tube and air hole",
+         "Step one. Check that the gas tap is off, and that the rubber tube is fitted tightly, with no cracks. Step two. Turn the collar to close the air hole. Now no air can enter at the bottom."
+        ],
+        [
+         "Match or gas first?",
+         "Think for a moment. What comes next? Do you light the match, or turn on the gas? Light the match first! If the gas comes out before there is a flame ready, it spreads into the room, and that is dangerous."
+        ],
+        [
+         "Light the burner",
+         "Step three. Strike the match, away from your body. Step four. Turn on the gas tap. Straight away, bring the match to the top of the barrel, from the side. Keep your face well back. Then shake out the match, and put it in water."
+        ],
+        [
+         "Yellow flame",
+         "The burner now has a yellow flame. The yellow flame is easy to see, but it leaves black soot. So we do not heat with it."
+        ],
+        [
+         "Blue flame",
+         "Step six. Open the air hole slowly, and watch the flame. Air mixes with the gas, and the flame turns blue. This blue flame is much hotter, and it leaves no soot. This is the flame we use for heating."
+        ],
+        [
+         "Stay safe",
+         "Never reach over the flame, and never leave it alone. If you stop heating for a while, close the air hole, so that everyone can see the flame."
+        ],
+        [
+         "How do you put it out?",
+         "Now, you have finished. How do you put the flame out? Do you blow it out, or turn off the gas? Turn off the gas! That is step seven. Turn off the gas at the tap, and the flame goes out. Never blow it out, because the gas would keep coming. Let the burner cool down before you touch it. The metal stays hot. And if you ever smell gas, tell your teacher at once."
+        ],
+        [
+         "Remember",
+         "Let's remember the order. Check the tap and the tube. Close the air hole. Light the match. Turn on the gas. Light the burner from the side. Open the air hole slowly. And at the end, turn off the gas at the tap. Now you are ready to try it with your teacher. Work safely!"
+        ]
+       ],
+       "at": 0
       }
      ],
      "title": "Why does the blue flame leave no soot?"

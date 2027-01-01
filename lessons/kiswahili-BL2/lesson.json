@@ -1257,6 +1257,73 @@
         }
        ],
        "of": 9
+      },
+      {
+       "kind": "clip",
+       "clip": "alama-za-uandishi",
+       "title": "Alama za uandishi hubadilisha maana",
+       "secs": 64,
+       "channel": "Silverleaf",
+       "look": "Angalia sentensi mbili zenye maneno yale yale, lakini mkato uko mahali tofauti. Maana zinatofautianaje?",
+       "parts": [
+        [
+         0,
+         "Mwanzo",
+         0
+        ],
+        [
+         8.4,
+         "Nukta, kiulizo, mshangao",
+         0
+        ],
+        [
+         21.1,
+         "Mkato mmoja",
+         0
+        ],
+        [
+         31.8,
+         "Weka alama",
+         0
+        ],
+        [
+         41.1,
+         "Zoezi",
+         1
+        ],
+        [
+         53.7,
+         "Kumbuka",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Mwanzo",
+         "Alama ndogo inaweza kubadilisha maana ya sentensi nzima. Hebu tuone jinsi inavyotokea."
+        ],
+        [
+         "Nukta, kiulizo, mshangao",
+         "Baba amefika. Nukta inaonyesha taarifa. Baba amefika? Alama ya kuuliza inaonyesha swali. Baba amefika! Alama ya mshangao inaonyesha furaha, au kushangaa."
+        ],
+        [
+         "Mkato mmoja",
+         "Mama Asha amefika. Hapa, aliyefika ni mama yake Asha. Mama, Asha amefika. Sasa ninazungumza na mama. Aliyefika ni Asha."
+        ],
+        [
+         "Weka alama",
+         "Sentensi hii haina alama. Tunahitaji nini? Anza na herufi kubwa. Weka mkato kati ya vitu katika orodha. Maliza kwa nukta."
+        ],
+        [
+         "Zoezi",
+         "Zoezi. Unaenda wapi. Alama gani inafaa? Ni alama ya kuuliza, kwa sababu hili ni swali."
+        ],
+        [
+         "Kumbuka",
+         "Kumbuka. Nukta kwa taarifa. Kiulizo kwa swali. Mkato hutenganisha maneno, na unaweza kubadilisha maana. Anza kila sentensi kwa herufi kubwa."
+        ]
+       ],
+       "at": 2
       }
      ],
      "title": "Umemaliza aya mapema. Unafanya nini?"
@@ -1345,6 +1412,73 @@
         }
        ],
        "of": 9
+      },
+      {
+       "kind": "clip",
+       "clip": "andika-aya-nzuri",
+       "title": "Andika aya nzuri",
+       "secs": 61,
+       "channel": "Silverleaf",
+       "look": "Angalia jinsi sentensi zinavyopangwa kuwa aya moja. Sikiliza kwa nini sentensi moja inaondolewa.",
+       "parts": [
+        [
+         0,
+         "Mwanzo",
+         0
+        ],
+        [
+         7.2,
+         "Sentensi zimechanganyika",
+         0
+        ],
+        [
+         18.2,
+         "Sehemu tatu za aya",
+         0
+        ],
+        [
+         32.1,
+         "Sentensi isiyofaa",
+         0
+        ],
+        [
+         40.5,
+         "Fikiri",
+         1
+        ],
+        [
+         54.0,
+         "Kumbuka",
+         0
+        ]
+       ],
+       "words": [
+        [
+         "Mwanzo",
+         "Aya ni kundi la sentensi zinazoeleza wazo moja. Aya nzuri ina mpangilio. Hebu tuone."
+        ],
+        [
+         "Sentensi zimechanganyika",
+         "Sentensi hizi nne zimechanganyika. Zinahusu miti. Tafuta sentensi inayotaja wazo kuu. Kisha panga zingine zifuate."
+        ],
+        [
+         "Sehemu tatu za aya",
+         "Sentensi ya kwanza hutaja wazo kuu. Sentensi zinazofuata hutoa maelezo na mifano. Zinaunganishwa na maneno kama kwanza, pia, na lakini. Sentensi ya mwisho hufunga wazo. Hii ni hitimisho."
+        ],
+        [
+         "Sentensi isiyofaa",
+         "Vipi kuhusu sentensi hii? Ninapenda kucheza mpira. Haihusu miti. Iondoe. Aya moja, wazo moja."
+        ],
+        [
+         "Fikiri",
+         "Fikiri. Ipi ni sentensi ya wazo kuu? Ng’ombe ni mnyama mwenye faida. Sentensi zingine zinaeleza faida hizo."
+        ],
+        [
+         "Kumbuka",
+         "Kumbuka. Anza na wazo kuu. Ongeza maelezo na mifano. Maliza kwa hitimisho."
+        ]
+       ],
+       "at": 12
       }
      ],
      "title": "Aya ya mazoezi: chakula ninachokipenda"
